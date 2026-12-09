@@ -1,10 +1,10 @@
 ---
 title: Gõ 1 lần, AI nhớ bạn là ai mãi — ChatGPT, Gemini miễn phí #Shorts
-description: Cài hướng dẫn tuỳ chỉnh 1 lần, khỏi phải giới thiệu bản thân mỗi lần chat. ChatGPT: Cài đặt → Cá nhân hoá. Gemini: Cài đặt → Thông tin đã lưu. Mẫu ở dưới.
-tags: #Shorts #MeoAI #ChatGPT
-tool: ChatGPT / Gemini (bản miễn phí) — kiểm tra lại tên mục cài đặt trên bản hiện tại
-tested: CHƯA — phải thử lại trên ít nhất 1 công cụ trước khi đăng
-quay: ChatGPT → bấm ảnh đại diện → Cài đặt → Cá nhân hoá → Hướng dẫn tuỳ chỉnh → dán mẫu → Lưu → chat mới hỏi 1 câu, thấy AI trả lời đúng kiểu. Che email.
+description: Cài hướng dẫn tuỳ chỉnh 1 lần, khỏi phải giới thiệu bản thân mỗi lần chat. ChatGPT: ảnh đại diện → Tuỳ chỉnh cá nhân. Gemini: bánh răng → Trí thông minh cá nhân → Chỉ dẫn cho Gemini. Mẫu ở dưới.
+tags: #Shorts #MeoAI #Gemini
+tool: Gemini (bản miễn phí) — cảnh quay dùng Gemini vì ChatGPT đã có sẵn dữ liệu cá nhân thật của anh, không tiện quay
+tested: Gemini 09/12/2026 — menu đổi tên thành "Trí thông minh cá nhân → Chỉ dẫn cho Gemini" (không còn gọi "Thông tin đã lưu"); dán mẫu xong hỏi thử 1 câu, AI trả lời đúng giọng kế toán, có mẫu cụ thể. Xong thì xoá mục demo khỏi tài khoản thật.
+quay: Gemini → bánh răng (góc dưới trái) → Trí thông minh cá nhân → Chỉ dẫn cho Gemini → + Thêm → dán mẫu → Gửi → chat mới hỏi 1 câu, thấy AI trả lời đúng kiểu.
 ---
 
 ## hook
@@ -22,9 +22,10 @@ AI nhớ cho mọi cuộc chat sau
 ## o-dau
 CHỮ:
 > Ở ĐÂU?
-ChatGPT: Cài đặt → Cá nhân hoá
-Gemini: Cài đặt → Thông tin đã lưu
-ĐỌC: Trong ChatGPT, vào cài đặt, chọn cá nhân hoá. Với Gemini, vào cài đặt, chọn thông tin đã lưu.
+ChatGPT: ảnh đại diện → Tuỳ chỉnh cá nhân
+Gemini: bánh răng → Trí thông minh cá nhân → Chỉ dẫn cho Gemini
+CLIP: 05-nhap-chi-dan.png
+ĐỌC: Trong ChatGPT, bấm vào ảnh đại diện, chọn tuỳ chỉnh cá nhân. Với Gemini, bấm biểu tượng bánh răng, chọn trí thông minh cá nhân, rồi chỉ dẫn cho Gemini.
 
 ## nen-ghi
 CHỮ:
@@ -42,4 +43,5 @@ GIỮ: 9
 CHỮ:
 ! Lưu lại để dùng
 Bạn muốn AI nhớ gì về bạn?
+CLIP: 05-sau-gemini.png
 ĐỌC: Lưu lại để dùng. Bạn muốn AI nhớ điều gì về bạn nhất?

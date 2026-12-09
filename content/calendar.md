@@ -13,7 +13,7 @@ Nhịp tuần: **T1** nền tảng câu lệnh · **T2** văn phòng · **T3** h
 | 02 | 09/12/2026 15:05 | Bắt AI hỏi lại bạn trước khi trả lời | Thêm 1 câu này, AI hết trả lời lạc đề | đã đăng | https://youtube.com/shorts/JKrqD48XB4I · FB 09/12 |
 | 03 | 09/12/2026 14:57 | Bắt AI ghi nguồn và nói 'không biết' để bớt bịa | AI bịa số liệu? Dán câu này vào trước | đã đăng | https://youtube.com/shorts/2mPh5qWVQBg · FB 09/12 |
 | 04 | 09/12/2026 14:57 | Đưa 1 ví dụ mẫu để AI viết đúng giọng của bạn | Muốn AI viết giống bạn, đừng tả — hãy đưa 1 ví dụ | đã đăng | https://youtube.com/shorts/_9skVX5Xw9g · FB 09/12 |
-| 05 | 10/12/2026 19:00 | Cài hướng dẫn tuỳ chỉnh / bộ nhớ 1 lần, dùng mãi | Gõ 1 lần, AI nhớ bạn là ai mãi mãi | kịch bản xong | |
+| 05 | 10/12/2026 19:00 | Cài hướng dẫn tuỳ chỉnh / bộ nhớ 1 lần, dùng mãi | Gõ 1 lần, AI nhớ bạn là ai mãi mãi | đã hẹn giờ | https://youtube.com/shorts/Y9VphAuCy9o |
 | 06 | 11/12/2026 19:00 | Bảo AI chấm điểm và tự sửa câu trả lời của chính nó | Câu trả lời đầu tiên của AI luôn chưa phải tốt nhất | kịch bản xong | |
 | 07 | 12/12/2026 19:00 | Yêu cầu trả về dạng bảng để dán thẳng vào Excel/Sheets | Đừng copy từng dòng — bảo AI trả về bảng | kịch bản xong | |
 | 08 | 13/12/2026 19:00 | TREND: sửa ảnh bằng câu tiếng Việt với Nano Banana 3 trong Gemini (ra 08/12): xoá người thừa, đổi nền, giữ mặt | Xoá người lạ khỏi ảnh chỉ bằng 1 câu — Gemini miễn phí | ý tưởng | thử trên Gemini free ở VN trước khi viết |

@@ -33,3 +33,10 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 - 09/12 15:00 (anh bảo): đăng ngay 03, 04 bằng `upload.py publish`; lịch 05–30 dời lên mỗi ngày từ 10/12, video dài 13/12, 20/12, 27/12, 03/01. 02 vẫn hẹn 16/12.
 - 09/12 15:20: anh bảo đăng YouTube là đăng cả Facebook → Reels 03, 04 lên trang Dev . AI Dùng Ngay (nhãn AI bật); 01 đã có sẵn (132 lượt xem). Luật ghi vào CLAUDE.md + daily-run 3c.
 - 09/12: anh bảo công khai 02 → `upload.py publish 02` + Reel 02 lên Facebook (nhãn AI). 01–04 đều đã lên cả 2 nơi.
+
+## 2026-12-09 — publish_due bài 05
+- Token: OK. Thử mẹo trên Gemini free (menu đổi tên: "Trí thông minh cá nhân → Chỉ dẫn cho Gemini", không còn "Thông tin đã lưu"); ChatGPT đã có dữ liệu cá nhân thật của anh nên không quay, chỉ xác nhận đường dẫn menu còn đúng. Thêm mẫu "kế toán" demo vào Gemini → hỏi thử → AI trả lời đúng giọng, đúng mẫu → xoá mục demo khỏi tài khoản thật, chỉ giữ ảnh chụp.
+- Sửa kịch bản 05 theo tên menu mới + CLIP thật (content/clips/05-nhap-chi-dan.png, 05-sau-gemini.png).
+- Dựng (Remotion, theme rung, 43,6s) → hẹn giờ YouTube 10/12 19:00: https://youtube.com/shorts/Y9VphAuCy9o
+- FB Reel: chưa đăng (giờ hẹn YouTube chưa tới) → đặt timer publish_due 10/12 19:05 để đăng Reel cùng lúc YouTube lên.
+- Việc cần anh: không có.
