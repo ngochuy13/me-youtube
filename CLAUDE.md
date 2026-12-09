@@ -4,16 +4,16 @@
 > Cái gì anh muốn em nhớ lâu → em ghi vào đây (mục 6 – Bài học & góp ý).
 > Chỗ nào còn `[ĐIỀN]` là chưa chốt: hỏi anh trước khi làm việc liên quan.
 
-**Kênh:** `[ĐIỀN: tên kênh]` · **Chủ đề:** **Mẹo AI dùng ngay** · **Định dạng:** YouTube Shorts dọc 9:16
+**Kênh:** **AI Dùng Ngay** · **Chủ đề:** **Mẹo AI dùng ngay** · **Định dạng:** YouTube Shorts dọc 9:16
 **Khán giả:** người đi làm, sinh viên Việt Nam dùng AI (ChatGPT, Claude, Gemini, Copilot…) nhưng chưa khai thác hết; cần 1 mẹo làm theo được ngay trong 1 phút, miễn phí hoặc có bản free.
-**Thời gian giao việc:** 30 ngày, từ `[ĐIỀN: ngày bắt đầu]`
+**Thời gian giao việc:** 30 ngày, từ **15/12/2026** (kết thúc 13/01/2027)
+**Màu kênh:** nền tối `#0F172A`, chữ nhấn xanh ngọc `#22D3EE`, phụ vàng `#FACC15` · **Giọng đọc:** tiếng Việt, nữ, giọng Bắc
 
 ### Chủ đề "Mẹo AI dùng ngay" — phạm vi
 - **Trong chủ đề:** câu lệnh (prompt) mẫu cho việc thật (email, Excel, CV, học, tóm tắt, dịch); tính năng ít người biết của công cụ AI phổ biến; công cụ AI miễn phí giải quyết 1 việc cụ thể; so sánh nhanh 2 cách làm.
 - **Ngoài chủ đề:** tin tức AI chung chung, dự đoán tương lai, "kiếm tiền với AI", tool trả phí không có bản free, nội dung hù dọa "AI thay thế bạn".
 - **Bắt buộc:** mọi mẹo phải **tự thử lại được** và đúng với phiên bản công cụ hiện tại; ghi tên công cụ + ngày kiểm tra trong kịch bản. Không quảng cáo/affiliate.
 - Mỗi video kết bằng câu hỏi thật, ví dụ: "Bạn hay dùng AI cho việc gì nhất?"
-**Màu kênh:** `[ĐIỀN: mã màu chính / phụ]` · **Giọng đọc:** tiếng Việt, `[ĐIỀN: nam/nữ, Bắc/Nam]`
 
 ---
 
@@ -60,7 +60,7 @@ Không bài nào được đăng chỉ để đủ số. Trước khi đăng, t�
 
 - Bảng 30 ngày nằm ở **`content/calendar.md`**. Mỗi bài có trạng thái:
   `ý tưởng → kịch bản xong → video xong → đã hẹn giờ → đã đăng`
-- Giờ đăng mặc định: `[ĐIỀN: ví dụ 19:00]` (giờ Việt Nam).
+- Giờ đăng mặc định: **19:00** (giờ Việt Nam).
 - Không trùng ý giữa các bài. Kịch bản lưu ở `content/scripts/NN-ten-ngan.md`.
 
 ## 5. Việc hằng ngày (chạy 1 lần/ngày, ví dụ 21:30)
