@@ -20,3 +20,4 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 - Bài hôm nay: chưa có (lịch bắt đầu 15/12/2026).
 - Việc cần anh: quyết đổi tên kênh sang "AI Dùng Ngay" hay giữ tên; xử lý danh sách phát "nhac Relax" (giữ / ẩn).
 
+- 09/12 bài 01: 122 xem, ở lại 23,4%, xem TB 14/31s, 0 chia sẻ → hook yếu; bài sau mở bằng clip kết quả trước/sau (docs/research.md).

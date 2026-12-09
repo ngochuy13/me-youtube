@@ -7,7 +7,8 @@
 **Kênh:** [Dev · AI Dùng Ngay · @HuyPham1989](https://www.youtube.com/@HuyPham1989) (đổi tên lần 2 ngày 09/12/2026, hết lượt đổi tới 23/12) · **Facebook:** [Dev . AI Dùng Ngay](https://www.facebook.com/profile.php?id=100093430483860) (đổi tên 09/12/2026, khoá đổi 60 ngày) · **Chủ đề:** **Mẹo AI dùng ngay** · **Định dạng:** YouTube Shorts dọc 9:16 hằng ngày + **1 video dài ngang 16:9 mỗi Chủ nhật** (bài 31–34)
 **Khán giả:** người đi làm, sinh viên Việt Nam dùng AI (ChatGPT, Claude, Gemini, Copilot…) nhưng chưa khai thác hết; cần 1 mẹo làm theo được ngay trong 1 phút, miễn phí hoặc có bản free.
 **Thời gian giao việc:** 30 ngày, từ **15/12/2026** (kết thúc 13/01/2027)
-**Màu kênh:** nền tối `#0F172A`, chữ nhấn xanh ngọc `#22D3EE`, phụ vàng `#FACC15` · **Giọng đọc:** **giọng anh tự thu** (xem `playbooks/thu-am-quay-man-hinh.md`); chỉ dùng giọng AI Piper khi anh chưa thu, và khi đó bật nhãn AI
+**Màu kênh:** nền tối `#0F172A`, chữ nhấn xanh ngọc `#22D3EE`, phụ vàng `#FACC15` · **Giọng đọc:** **giọng nhân bản của anh** (VieNeu-TTS, mẫu `content/voice/_ref.wav`, anh duyệt 09/12/2026) — `make_video.py` tự dùng; luôn bật nhãn AI. Bản thu tay `content/voice/NN-*.m4a` nếu có thì được ưu tiên.
+**Tự động từ đầu tới cuối:** em tự viết kịch bản → tự thử mẹo trên công cụ thật bằng Chrome → tự quay màn hình (`tools/record.py`) → dựng → đăng YouTube + Facebook Reels → đọc số liệu → tối ưu bài sau. Anh không phải thu hay quay gì.
 
 ### Chủ đề "Mẹo AI dùng ngay" — phạm vi
 - **Trong chủ đề:** câu lệnh (prompt) mẫu cho việc thật (email, Excel, CV, học, tóm tắt, dịch); tính năng ít người biết của công cụ AI phổ biến; công cụ AI miễn phí giải quyết 1 việc cụ thể; so sánh nhanh 2 cách làm.
@@ -65,13 +66,13 @@ Không bài nào được đăng chỉ để đủ số. Trước khi đăng, t�
 - **Kết bằng 1 câu hỏi thật** + nhắc "lưu lại để dùng". Không "nhớ like và sub".
 - **Tiêu đề** ≤ 60 ký tự, mẫu `[Việc cụ thể] trong [thời gian/kết quả] — [công cụ] miễn phí`. **Tránh** mẫu chung chung "3 mẹo ChatGPT…" (bão hoà, < 1K view). **Mô tả** 2–3 dòng + câu lệnh + 3 hashtag (có `#Shorts`).
 - **Không làm:** troll/meme AI, tin giật gân, "qua mặt AI detector".
-- **Có người thật, không rập khuôn** (YouTube đang lọc nội dung AI sản xuất hàng loạt): ưu tiên giọng anh thu + clip quay màn hình thật; đổi cách mở/bố cục giữa các bài, không để 2 bài liền nhau cùng khuôn. Không giấu việc dùng AI — giọng AI thì bật nhãn.
+- **Không rập khuôn** (YouTube đang lọc nội dung AI sản xuất hàng loạt): giọng nhân bản của anh + clip quay màn hình thao tác thật; đổi cách mở/bố cục giữa các bài, không để 2 bài liền nhau cùng khuôn. Không giấu việc dùng AI — giọng AI thì bật nhãn.
 - **Nhãn nội dung bị thay đổi/tổng hợp (altered or synthetic content):** bật khi video có giọng AI hoặc hình do AI tạo.
 - **Kỹ thuật:** 1080×1920, 9:16, chữ to theo màu kênh, giọng đọc TV chạy trên máy (miễn phí), nhạc nền nhỏ (≈ -20 dB so với giọng).
 
 ### Video dài hằng tuần (để kiếm tiền: Shorts kéo sub, video dài lấy giờ xem)
-- Chủ nhật 10:00, 8–10 phút, `format: long` trong kịch bản → 1920×1080 + ảnh bìa. Gom 5–7 mẹo của tuần, **làm mẫu kỹ từng bước bằng clip quay màn hình**, giọng anh thu.
-- Mỗi mục có dòng `CHƯƠNG:` (≥ 3 chương) → mốc thời gian tự vào mô tả. Kịch bản xong trước thứ Sáu để anh kịp thu giọng.
+- Chủ nhật 10:00, 8–10 phút, `format: long` trong kịch bản → 1920×1080 + ảnh bìa. Gom 5–7 mẹo của tuần, **làm mẫu kỹ từng bước bằng clip quay màn hình** (em tự quay), giọng nhân bản.
+- Mỗi mục có dòng `CHƯƠNG:` (≥ 3 chương) → mốc thời gian tự vào mô tả. Kịch bản + clip xong trước thứ Bảy.
 - Sau khi đăng: gắn video dài làm "Video liên quan" cho các Shorts của tuần đó (anh làm trên Studio, hoặc em làm bằng Chrome nếu anh bảo).
 
 ## 4. Lịch đăng
@@ -94,7 +95,7 @@ Không bài nào được đăng chỉ để đủ số. Trước khi đăng, t�
 
 > Mỗi lần anh góp ý ("chữ to hơn", "đọc chậm lại"…), em ghi một dòng vào đây kèm ngày.
 
-- _(chưa có)_
+- 09/12/2026: Repo phải **tự động từ đầu tới cuối** — anh không thu, không quay; dùng giọng nhân bản + tự quay màn hình, tự đăng, tự đọc số liệu để tối ưu.
 
 ## Bản đồ repo
 
@@ -105,7 +106,9 @@ Không bài nào được đăng chỉ để đủ số. Trước khi đăng, t�
 | `docs/research.md` | Kết quả phân tích video top cùng chủ đề |
 | `docs/prompts.md` | Các câu lệnh mẫu anh dùng để giao việc |
 | `playbooks/upload-youtube.md` | Các bước đăng bài + cài OAuth |
-| `playbooks/thu-am-quay-man-hinh.md` | Anh thu giọng + quay màn hình cho từng bài |
+| `playbooks/thu-am-quay-man-hinh.md` | (Dự phòng) anh tự thu giọng/quay tay |
+| `tools/record.py` | Em tự quay màn hình cửa sổ Chrome |
+| `tools/clone_tts.py` | Đọc lời bằng giọng nhân bản |
 | `playbooks/daily-run.md` | Prompt cho lịch chạy hằng ngày 21:30 |
 | `tools/` | Công cụ dựng video, đăng bài |
 | `logs/journal.md` | Nhật ký hằng ngày |

@@ -38,3 +38,9 @@ Nguồn: tìm trên YouTube (đã đăng nhập) với 3 truy vấn `mẹo chatg
 3. Cảnh quay màn hình thao tác thật, không chỉ chữ trên nền.
 4. Kết: câu hỏi thật + nhắc "lưu lại để dùng". Có thể làm chuỗi "phần 1/2" cho chủ đề lớn (Excel, học tiếng Anh).
 5. Không làm troll/meme, không làm "qua mặt AI detector" (lừa dối, sai luật chất lượng).
+
+## Bài học từ số liệu
+
+| Ngày | Bài | Xem | Xem có chủ đích | Xem TB / dài | Ở lại / lướt qua | Thích·Chia sẻ·Sub | Nhận xét → làm gì |
+|---|---|---|---|---|---|---|---|
+| 09/12/2026 | 01 prompt 4 phần (chữ trên nền, giọng Piper) | 122 (100% từ nguồn cấp Shorts) | 25 | 0:14 / 0:31 | 23,4% / 76,6% | 0·0·0 | 3/4 người lướt qua ngay → hook yếu. Bài sau: 2 giây đầu hiện **kết quả trước/sau** trên màn hình thật (clip quay), chữ hook ≤ 6 từ, vào câu lệnh trước giây 8; giọng nhân bản thay Piper. |

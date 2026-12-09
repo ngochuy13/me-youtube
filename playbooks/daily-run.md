@@ -11,10 +11,12 @@ Lệnh python: `$env:PYTHONUTF8=1; .venv\Scripts\python`
 2. Mở content/calendar.md. Bài hôm nay có trạng thái "đã hẹn giờ" và giờ đăng đã qua → đổi thành "đã đăng".
 3. Bài NGÀY MAI (và ngày kia nếu còn hạn mức) chưa "đã hẹn giờ":
    - chưa có kịch bản → viết content/scripts/NN-ten-ngan.md theo công thức mục 3 và mẫu 01-prompt-4-phan.md;
-   - mẹo phải kiểm chứng được: nếu chưa tự thử được trên công cụ thật thì để `tested: CHƯA`, ghi nhật ký, báo anh — KHÔNG bịa ngày thử;
-   - `tools\make_video.py <kịch bản>` → kiểm tra độ dài 30–45s;
+   - tự thử mẹo trên công cụ thật bằng Chrome (ChatGPT/Gemini bản free, phiên anh đã đăng nhập sẵn), vừa thử vừa quay: `tools\record.py start content/clips/NN-ten.mp4` … `tools\record.py stop`; đúng thì ghi `tested: <công cụ> <ngày>`, thêm `CLIP:` vào kịch bản. Không thử được (bị đăng xuất, captcha) → để `tested: CHƯA`, KHÔNG đăng, báo anh — KHÔNG bịa ngày thử;
+   - `tools\make_video.py <kịch bản>` (tự đọc bằng giọng nhân bản) → kiểm tra độ dài 30–45s;
    - qua 3 câu hỏi chất lượng → `tools\upload.py upload <kịch bản>` (tự hẹn giờ + cập nhật lịch).
-3b. Nếu hôm nay là THỨ NĂM: viết kịch bản video dài Chủ nhật này (bài 31–34, `format: long`, có `CHƯƠNG:`, mỗi mục 1 `CLIP:`), ghi vào nhật ký "chờ anh thu giọng + quay clip". Thứ Bảy: có bản thu thì dựng + đăng.
+3b. Nếu hôm nay là THỨ NĂM: viết kịch bản video dài Chủ nhật này (bài 31–34, `format: long`, có `CHƯƠNG:`, mỗi mục 1 `CLIP:`). Thứ Sáu: tự quay đủ clip. Thứ Bảy: dựng + hẹn giờ.
+3c. Đăng Facebook Reels bài hôm nay bằng Chrome (trang Dev . AI Dùng Ngay, bật nhãn AI) nếu chưa đăng.
+3d. Nếu hôm nay là CHỦ NHẬT: `tools\upload.py stats` cả tuần → ghi 3 bài tốt/kém nhất (chia sẻ, % xem hết) vào `docs/research.md` mục "Bài học từ số liệu", sửa ý tưởng các bài tuần sau trong lịch theo đó (≤ 3 mục).
 4. `tools\upload.py comments 20` → trả lời tối đa 20 bình luận đúng chủ đề bằng `tools\upload.py reply <id> <nội dung>`; bỏ qua spam/khiêu khích.
 5. `tools\upload.py stats` → chép bảng vào nhật ký.
 6. Ghi logs/journal.md ≤ 8 dòng theo mẫu. Commit + push (không commit output/, token, client_secret).
