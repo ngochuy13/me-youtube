@@ -41,6 +41,15 @@ Windows Task Scheduler có task **`AI-Dung-Ngay-Agent`**, chạy khi anh đăng 
 3. Có sự kiện đã chín thì chạy 1 phiên Claude (Sonnet, Chrome bật, tối đa 60 phút mỗi việc; task Windows cho phép 6 tiếng). Nếu lỗi thì 30 phút sau thử lại. Lỗi 3 lần thì bỏ bước đó, báo anh, rồi vẫn đi tiếp bước kế.
 4. Gửi tin trong hộp thư đi.
 
+## Trang theo dõi trên máy
+
+`agent.py web` mở trang **http://127.0.0.1:8765** (chỉ máy này xem được). Trang tự làm mới 15 giây một lần.
+- Mỗi **vòng**: 5 ô việc (✓ xong, ⟳ đang chạy, ✖ lỗi, ○ chưa tới), giờ bắt đầu/kết thúc, chi phí.
+- Mỗi **việc**: các bước đã làm (ghi chú `note` theo giờ), kết quả cuối, đầu ra (commit, tệp đổi), số lượt, chi phí.
+- Bên phải: việc sắp tới và tài liệu của các team (bản tin Marketing, bảng việc PM, việc dở, lịch đăng, nghiên cứu).
+
+Dữ liệu nằm trong `state/agent.db` (bảng `rounds`, `runs`, `notes`). Mã: `serve()` trong `tools/agent.py` + `tools/dashboard.html`.
+
 ## Tắt máy / mở máy lại — làm tiếp từ chỗ dừng
 
 - **Sổ tiến độ `memory/progress.md`**: worker tự ghi `▶ bắt đầu` / `■ xong` / `✖ lỗi`; trong lúc chạy, agent ghi **mỗi bước xong** bằng `agent.py note "..."` (bài NN, bước gì, tệp/ID, bước tiếp). Tệp nằm trên đĩa nên tắt máy không mất.

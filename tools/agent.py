@@ -21,6 +21,7 @@ Lệnh:
   note "<tiến độ>"             agent ghi 1 bước vừa xong vào memory/progress.md (tắt máy vẫn còn)
   status                       xem hộp thư, hẹn giờ, tiến độ, lần chạy gần nhất
   run-now                      chạy worker ngay (bỏ qua thời gian chờ gom)
+  web [cổng]                   trang theo dõi trên máy: http://127.0.0.1:8765 (từng vòng, từng việc, kết quả)
 """
 import datetime as dt
 import json
@@ -85,7 +86,13 @@ def db():
     CREATE TABLE IF NOT EXISTS outbox(id INTEGER PRIMARY KEY, kind TEXT, body TEXT, status TEXT DEFAULT 'pending',
         created TEXT, sent TEXT, urgent INTEGER DEFAULT 0);
     CREATE TABLE IF NOT EXISTS kv(k TEXT PRIMARY KEY, v TEXT);
+    CREATE TABLE IF NOT EXISTS rounds(id INTEGER PRIMARY KEY, started TEXT, ended TEXT);
+    CREATE TABLE IF NOT EXISTS runs(id INTEGER PRIMARY KEY, round INTEGER, session TEXT, kinds TEXT, started TEXT,
+        ended TEXT, ok INTEGER, summary TEXT, cost REAL, turns INTEGER, commits TEXT, files TEXT);
+    CREATE TABLE IF NOT EXISTS notes(id INTEGER PRIMARY KEY, ts TEXT, session TEXT, text TEXT);
     """)
+    if not c.execute("SELECT 1 FROM runs").fetchone():
+        backfill(c)
     return c
 
 
@@ -178,6 +185,51 @@ def poll_sources(c):
         log(f"poll lỗi: {e!r}"[:300])
 
 
+def git(*args):
+    try:
+        return subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True, encoding="utf-8",
+                              creationflags=NOWIN, timeout=30).stdout.strip()
+    except Exception:
+        return ""
+
+
+def backfill(c):
+    """DB cũ chưa có bảng runs: dựng lại lịch sử từ memory/progress.md + state/runs.log (1 lần)."""
+    year = NOW().year
+    pat = re.compile(r"^- (\d\d/\d\d \d\d:\d\d)(?: \[(\w{8})\])? (.*)$")
+    rows = []
+    for ln in (PROGRESS.read_text(encoding="utf-8").splitlines() if PROGRESS.exists() else []):
+        m = pat.match(ln)
+        if m:
+            ts = dt.datetime.strptime(f"{year}/{m.group(1)}", "%Y/%d/%m %H:%M").isoformat()
+            rows.append((ts, m.group(2) or "", m.group(3)))
+    oks = []
+    for ln in (RUN_LOG.read_text(encoding="utf-8").splitlines() if RUN_LOG.exists() else []):
+        if ln[17:20] in ("OK ", "LỖI"):
+            oks.append((ln[:16].replace(" ", "T") + ":00", ln[17:].split(" ", 1)[1] if " " in ln[17:] else ""))
+    cur = {}
+    for ts, sid, text in rows:
+        c.execute("INSERT INTO notes(ts,session,text) VALUES(?,?,?)", (ts, sid, text))
+        if text.startswith("▶ Bắt đầu") and sid:
+            kinds = text[text.find("(") + 1:text.find(")")]
+            rnd = None
+            if any(k in CYCLE_TYPES for k in kinds.split(", ")):
+                if CYCLE_TYPES[0] in kinds or not c.execute("SELECT 1 FROM rounds").fetchone():
+                    rnd = c.execute("INSERT INTO rounds(started) VALUES(?)", (ts,)).lastrowid
+                else:
+                    rnd = c.execute("SELECT MAX(id) FROM rounds").fetchone()[0]
+            cur[sid] = c.execute("INSERT INTO runs(round,session,kinds,started) VALUES(?,?,?,?)",
+                                 (rnd, sid, kinds, ts)).lastrowid
+        elif text[:1] in ("■", "✖") and sid in cur:
+            full = next((s for t, s in oks if t >= ts[:16]), text[7:])
+            c.execute("UPDATE runs SET ended=?, ok=?, summary=? WHERE id=?",
+                      (ts, int(text[0] == "■"), full, cur[sid]))
+            if text[0] == "■" and CYCLE_TYPES[-1] in (c.execute("SELECT kinds FROM runs WHERE id=?",
+                                                                (cur[sid],)).fetchone()[0] or ""):
+                c.execute("UPDATE rounds SET ended=? WHERE id=(SELECT round FROM runs WHERE id=?)", (ts, cur[sid]))
+    c.commit()
+
+
 # ---------- 3. worker ----------
 RESUME_NOTE = """
 !! LẦN CHẠY TRƯỚC BỊ NGẮT GIỮA CHỪNG (tắt máy/treo). Đây là phiên nối lại. Làm TIẾP từ bước cuối trong sổ tiến độ, kiểm tra
@@ -214,6 +266,7 @@ Công cụ của agent (chạy bằng {py} tools\\agent.py ...):
 - `ask "<câu hỏi>"` — khi cần anh duyệt (việc ngoài quyền, đăng nhập, tiền, xoá). Hỏi xong thì DỪNG việc đó, làm việc khác.
 
 GHI TIẾN ĐỘ (bắt buộc — anh có thể tắt máy bất cứ lúc nào):
+- Ghi chú viết **tiếng Việt CÓ DẤU** (anh đọc trên trang theo dõi http://127.0.0.1:8765), 1 dòng, nêu kết quả cụ thể (tệp, link, số).
 - Xong MỖI bước có kết quả (thử mẹo, chụp cảnh, viết kịch bản, dựng video, đăng YouTube kèm id, đăng Facebook, trả lời bình luận…)
   → chạy ngay `{py} tools\\agent.py note "<bài NN: bước gì xong, tệp/ID ở đâu, bước tiếp>"`.
 - Trước khi làm 1 bước, xem sổ tiến độ: bước đã ghi xong thì KHÔNG làm lại. Trước khi đăng: kiểm tra kênh/lịch xem bài đã lên chưa
@@ -247,6 +300,11 @@ def note(text, sid=""):
     old = PROGRESS.read_text(encoding="utf-8").splitlines()[2:] if PROGRESS.exists() else []
     old.append(f"- {NOW():%d/%m %H:%M}{f' [{sid[:8]}]' if sid else ''} {text}")
     PROGRESS.write_text(head + "\n".join(old[-80:]) + "\n", encoding="utf-8")
+    try:   # bản đầy đủ cho trang web (sổ .md chỉ giữ 80 dòng)
+        with sqlite3.connect(DB) as k:
+            k.execute("INSERT INTO notes(ts,session,text) VALUES(?,?,?)", (NOW().isoformat(), sid[:8], text))
+    except sqlite3.Error:
+        pass
 
 
 def progress_tail(n=15):
@@ -305,6 +363,17 @@ def worker(c, force=False):
     os.environ["AGENT_SESSION"] = sid
     kinds = ", ".join(sorted({e["type"] for e in evs}))
     note(f"▶ Bắt đầu ({kinds}){' — nối lại phiên ' + resume[:8] if resume else ''}", sid)
+    rnd = None
+    if any(e["type"] in CYCLE_TYPES for e in evs):
+        if any(e["type"] == CYCLE_TYPES[0] for e in evs) or not c.execute("SELECT 1 FROM rounds").fetchone():
+            rnd = c.execute("INSERT INTO rounds(started) VALUES(?)", (NOW().isoformat(),)).lastrowid
+        else:
+            rnd = c.execute("SELECT MAX(id) FROM rounds").fetchone()[0]
+    head0 = git("rev-parse", "HEAD")
+    run_id = c.execute("INSERT INTO runs(round,session,kinds,started) VALUES(?,?,?,?)",
+                       (rnd, sid[:8], kinds, NOW().isoformat())).lastrowid
+    c.commit()
+    meta = {}
     log(f"RUN {len(evs)} sự kiện: {kinds}")
     try:
         r = subprocess.run(cmd, cwd=ROOT, input=prompt, capture_output=True, text=True, encoding="utf-8",
@@ -312,6 +381,7 @@ def worker(c, force=False):
         ok = r.returncode == 0
         try:
             out = json.loads(r.stdout or "{}")
+            meta = out
             summary = (out.get("result") or "")[-400:]
             if out.get("is_error"):
                 ok = False
@@ -334,6 +404,13 @@ def worker(c, force=False):
                   [(NOW() + dt.timedelta(minutes=30)).isoformat()] + ids)
         if any(e["tries"] + 1 >= 3 for e in evs):
             queue_msg(c, "alert", f"Agent chạy lỗi 3 lần ({summary[:120]}). Xem state/runs.log.", urgent=1)
+    commits = git("log", "--format=%h %s", f"{head0}..HEAD") if head0 else ""
+    files = git("diff", "--name-only", head0, "HEAD") if head0 else ""
+    c.execute("UPDATE runs SET ended=?, ok=?, summary=?, cost=?, turns=?, commits=?, files=? WHERE id=?",
+              (NOW().isoformat(), int(ok), (meta.get("result") or summary)[:8000], meta.get("total_cost_usd"),
+               meta.get("num_turns"), commits, files, run_id))
+    if ok and rnd and any(e["type"] == CYCLE_TYPES[-1] for e in evs):
+        c.execute("UPDATE rounds SET ended=? WHERE id=?", (NOW().isoformat(), rnd))
     c.commit()
     advance_cycle(c, evs)
     return summary
@@ -383,6 +460,95 @@ def dispatch(c):
 
 
 # ---------- lệnh ----------
+# ---------- 5. trang theo dõi trên máy ----------
+STAGE_LABEL = {
+    "mkt_trend": ("Marketing", "Xu hướng"), "mkt_report": ("Marketing", "Số liệu"),
+    "mkt_comments": ("Marketing", "Bình luận"), "content_make": ("Content", "Sản xuất"),
+    "content_optimize": ("Content", "Tối ưu"),
+}
+WEB_FILES = {"brief": "memory/brief.md", "board": "memory/board.md", "tasks": "memory/tasks.md",
+             "calendar": "content/calendar.md", "research": "docs/research.md"}
+
+
+def web_state():
+    c = db()
+    lock = json.loads(LOCK.read_text()) if LOCK.exists() else None
+    if lock and not pid_alive(lock.get("pid", 0)):
+        lock = None
+    # lần chạy bằng mã cũ (không ghi bảng runs): lấy kết thúc từ ghi chú "■ Xong"/"✖ Lỗi" cùng phiên
+    for r in c.execute("SELECT id,session,kinds FROM runs WHERE ended IS NULL").fetchall():
+        if lock and lock.get("session", "")[:8] == r["session"]:
+            continue
+        n = c.execute("SELECT ts,text FROM notes WHERE session=? AND (text LIKE '■%' OR text LIKE '✖%') "
+                      "ORDER BY id DESC", (r["session"],)).fetchone()
+        if n:
+            c.execute("UPDATE runs SET ended=?, ok=?, summary=COALESCE(summary,?) WHERE id=?",
+                      (n["ts"], int(n["text"][0] == "■"), n["text"][7:], r["id"]))
+            if n["text"][0] == "■" and CYCLE_TYPES[-1] in (r["kinds"] or ""):
+                c.execute("UPDATE rounds SET ended=? WHERE id=(SELECT round FROM runs WHERE id=?)", (n["ts"], r["id"]))
+    c.commit()
+    notes = [dict(r) for r in c.execute("SELECT ts,session,text FROM notes ORDER BY id")]
+    runs = []
+    for r in c.execute("SELECT * FROM runs ORDER BY id"):
+        d = dict(r)
+        d["running"] = bool(lock and lock.get("session", "")[:8] == d["session"] and d["ended"] is None)
+        d["notes"] = [n for n in notes if n["session"] == d["session"]
+                      and not n["text"].startswith(("▶ Bắt đầu", "■ Xong", "✖ Lỗi"))]
+        runs.append(d)
+    return {
+        "now": NOW().isoformat(), "gap": CYCLE_GAP,
+        "stages": [{"type": t, "team": STAGE_LABEL[t][0], "name": STAGE_LABEL[t][1]} for t in CYCLE_TYPES],
+        "rounds": [dict(r) for r in c.execute("SELECT * FROM rounds ORDER BY id")],
+        "runs": runs, "running": lock,
+        "timers": [dict(r) for r in c.execute("SELECT type,kind,due,body FROM timers WHERE status='active' ORDER BY due")],
+        "events": [dict(r) for r in c.execute("SELECT id,type,status,ready,tries FROM events "
+                                              "WHERE status IN ('pending','running','failed') ORDER BY id")],
+        "last_tick": (c.execute("SELECT v FROM kv WHERE k='last_tick'").fetchone() or [""])[0],
+        "files": list(WEB_FILES),
+    }
+
+
+def serve(port):
+    from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+    from urllib.parse import parse_qs, urlparse
+    page = ROOT / "tools/dashboard.html"
+
+    class H(BaseHTTPRequestHandler):
+        def send(self, body, ctype):
+            b = body.encode("utf-8")
+            self.send_response(200)
+            self.send_header("Content-Type", ctype + "; charset=utf-8")
+            self.send_header("Cache-Control", "no-store")
+            self.send_header("Content-Length", str(len(b)))
+            self.end_headers()
+            self.wfile.write(b)
+
+        def do_GET(self):
+            u = urlparse(self.path)
+            try:
+                if u.path == "/":
+                    self.send(page.read_text(encoding="utf-8"), "text/html")
+                elif u.path == "/api/state":
+                    self.send(json.dumps(web_state(), ensure_ascii=False), "application/json")
+                elif u.path == "/api/file":
+                    key = parse_qs(u.query).get("f", [""])[0]
+                    if key not in WEB_FILES:   # chỉ cho xem đúng các tệp trong danh sách
+                        return self.send_error(404)
+                    f = ROOT / WEB_FILES[key]
+                    self.send(f.read_text(encoding="utf-8") if f.exists() else "(chưa có)", "text/plain")
+                else:
+                    self.send_error(404)
+            except Exception as e:  # noqa: BLE001
+                self.send_error(500, repr(e)[:200])
+
+        def log_message(self, *a):
+            pass
+
+    srv = ThreadingHTTPServer(("127.0.0.1", port), H)   # chỉ máy này xem được
+    print(f"Trang theo dõi: http://127.0.0.1:{port}")
+    srv.serve_forever()
+
+
 def main():
     if sys.stdout:  # pythonw (Task Scheduler) không có stdout
         sys.stdout.reconfigure(encoding="utf-8")
@@ -438,6 +604,8 @@ def main():
             print(f"  {t['due'][5:16]} {t['kind']:8} {t['type']} {t['body'] or ''}"[:120])
         print("\nTiến độ gần nhất:\n" + progress_tail(8))
         print("\nTin chưa gửi:", c.execute("SELECT COUNT(*) FROM outbox WHERE status='pending'").fetchone()[0])
+    elif cmd == "web":
+        serve(int(a[0]) if a else 8765)
     else:
         sys.exit(__doc__)
 

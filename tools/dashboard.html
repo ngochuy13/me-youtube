@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent PM · Dev · AI Dùng Ngay</title>
+<style>
+  :root {
+    --bg: #0F172A; --panel: #16213a; --panel2: #1c2945; --line: #2a3a5c;
+    --text: #e2e8f0; --muted: #94a3b8; --cyan: #22D3EE; --yellow: #FACC15;
+    --ok: #34d399; --bad: #f87171; --run: #60a5fa;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 14px/1.5 "Segoe UI", system-ui, sans-serif; }
+  header { position: sticky; top: 0; z-index: 2; background: rgba(15,23,42,.95); backdrop-filter: blur(6px);
+           border-bottom: 1px solid var(--line); padding: 14px 24px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+  h1 { font-size: 18px; margin: 0; }
+  h1 span { color: var(--cyan); }
+  .pill { padding: 4px 12px; border-radius: 999px; font-size: 13px; background: var(--panel2); border: 1px solid var(--line); }
+  .pill.run { border-color: var(--run); color: #bfdbfe; }
+  .pill.run::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%;
+                      background: var(--run); margin-right: 8px; animation: blink 1.2s infinite; }
+  @keyframes blink { 50% { opacity: .2; } }
+  .muted { color: var(--muted); font-size: 12px; }
+  main { display: grid; grid-template-columns: minmax(0, 1fr) 420px; gap: 20px; padding: 20px 24px; }
+  @media (max-width: 1100px) { main { grid-template-columns: 1fr; } }
+  .round { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; margin-bottom: 18px; overflow: hidden; }
+  .round > .head { padding: 14px 16px; display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap;
+                   border-bottom: 1px solid var(--line); }
+  .round > .head b { font-size: 16px; }
+  .pipe { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; padding: 12px 16px; }
+  .stage { border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; background: var(--panel2); cursor: pointer; }
+  .stage .team { font-size: 11px; text-transform: uppercase; letter-spacing: .04em; }
+  .stage.Marketing .team { color: var(--cyan); }
+  .stage.Content .team { color: var(--yellow); }
+  .stage .st { float: right; font-weight: 700; }
+  .stage.ok { border-color: rgba(52,211,153,.5); } .stage.ok .st { color: var(--ok); }
+  .stage.bad { border-color: rgba(248,113,113,.6); } .stage.bad .st { color: var(--bad); }
+  .stage.running { border-color: var(--run); } .stage.running .st { color: var(--run); }
+  .stage.todo { opacity: .5; }
+  details.step { border-top: 1px solid var(--line); }
+  details.step > summary { list-style: none; cursor: pointer; padding: 10px 16px; display: flex; gap: 10px; align-items: baseline; flex-wrap: wrap; }
+  details.step > summary::-webkit-details-marker { display: none; }
+  details.step > summary::before { content: "▸"; color: var(--muted); }
+  details.step[open] > summary::before { content: "▾"; }
+  details.step > summary:hover { background: var(--panel2); }
+  .tag { font-size: 11px; padding: 1px 8px; border-radius: 999px; border: 1px solid var(--line); }
+  .tag.Marketing { color: var(--cyan); border-color: rgba(34,211,238,.4); }
+  .tag.Content { color: var(--yellow); border-color: rgba(250,204,21,.4); }
+  .tag.Khác { color: var(--muted); }
+  .res-ok { color: var(--ok); } .res-bad { color: var(--bad); } .res-run { color: var(--run); }
+  .body { padding: 4px 16px 16px 38px; display: grid; gap: 12px; }
+  .box { background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; }
+  .box h4 { margin: 0 0 6px; font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; font-weight: 600; }
+  .pre { white-space: pre-wrap; word-break: break-word; }
+  ol.tl { margin: 0; padding-left: 18px; } ol.tl li { margin: 3px 0; } ol.tl .t { color: var(--muted); font-variant-numeric: tabular-nums; margin-right: 6px; }
+  code { font-family: Consolas, monospace; font-size: 12px; color: #cbd5e1; }
+  aside .card { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; margin-bottom: 16px; }
+  aside h3 { margin: 0 0 10px; font-size: 14px; }
+  .tabs { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 10px; }
+  .tabs button { background: var(--panel2); color: var(--text); border: 1px solid var(--line); border-radius: 6px; padding: 4px 10px; cursor: pointer; font: inherit; font-size: 12px; }
+  .tabs button.on { border-color: var(--cyan); color: var(--cyan); }
+  #file { max-height: 60vh; overflow: auto; font-size: 12.5px; }
+  table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+  td { padding: 4px 6px 4px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .empty { color: var(--muted); padding: 16px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Agent PM · <span>Dev · AI Dùng Ngay</span></h1>
+  <div id="status" class="pill">…</div>
+  <div class="muted" id="tick"></div>
+</header>
+<main>
+  <section id="rounds"></section>
+  <aside>
+    <div class="card">
+      <h3>Sắp tới</h3>
+      <table id="timers"></table>
+    </div>
+    <div class="card">
+      <h3>Tài liệu của các team</h3>
+      <div class="tabs" id="tabs"></div>
+      <div id="file" class="pre box"></div>
+    </div>
+  </aside>
+</main>
+<script>
+const FILE_NAMES = { brief: "Bản tin Marketing", board: "Bảng việc PM", tasks: "Việc dở", calendar: "Lịch đăng", research: "Nghiên cứu" };
+const LABEL = { check_stats: "Đọc số liệu (hẹn riêng)", publish_due: "Đăng bài (hẹn riêng)", user: "Anh giao việc", answer: "Anh trả lời" };
+let state = null, curFile = "brief";
+const open = new Set();
+
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const hm = iso => iso ? iso.slice(11, 16) : "";
+const dmhm = iso => iso ? `${iso.slice(8, 10)}/${iso.slice(5, 7)} ${iso.slice(11, 16)}` : "";
+const mins = (a, b) => { if (!a) return ""; const m = Math.round(((b ? new Date(b) : new Date()) - new Date(a)) / 60000); return m >= 60 ? `${Math.floor(m / 60)} giờ ${m % 60} phút` : `${m} phút`; };
+const money = v => v ? `$${v.toFixed(2)}` : "";
+
+function stageOf(kinds) {
+  const t = (kinds || "").split(", ").find(k => state.stages.some(s => s.type === k));
+  return state.stages.find(s => s.type === t);
+}
+function runResult(r) {
+  if (r.running) return ["res-run", "⟳ đang chạy"];
+  if (r.ok === 1) return ["res-ok", "✓ xong"];
+  if (r.ok === 0) return ["res-bad", "✖ lỗi"];
+  return ["muted", "— bị ngắt"];
+}
+
+function renderStep(r) {
+  const st = stageOf(r.kinds);
+  const d = el("details", "step"); d.id = "run-" + r.id;
+  if (open.has(r.id) || r.running) d.open = true;
+  d.addEventListener("toggle", () => d.open ? open.add(r.id) : open.delete(r.id));
+  const s = el("summary");
+  s.append(el("span", "tag " + (st ? st.team : "Khác"), st ? st.team : "Khác"));
+  s.append(el("b", null, st ? st.name : (r.kinds || "").split(", ").map(k => LABEL[k] || k).join(", ")));
+  s.append(el("span", "muted", `${dmhm(r.started)} · ${mins(r.started, r.ended)}${r.turns ? " · " + r.turns + " lượt" : ""}${r.cost ? " · " + money(r.cost) : ""}`));
+  const [cls, txt] = runResult(r);
+  s.append(el("span", cls, txt));
+  d.append(s);
+
+  const body = el("div", "body");
+  if (r.notes.length) {
+    const b = el("div", "box"); b.append(el("h4", null, "Các bước đã làm"));
+    const ol = el("ol", "tl");
+    r.notes.forEach(n => { const li = el("li"); li.append(el("span", "t", hm(n.ts)), document.createTextNode(n.text)); ol.append(li); });
+    b.append(ol); body.append(b);
+  }
+  const res = el("div", "box"); res.append(el("h4", null, "Kết quả"));
+  res.append(el("div", "pre", r.summary || (r.running ? "Đang làm…" : "(không có báo cáo)")));
+  body.append(res);
+  if (r.commits || r.files) {
+    const o = el("div", "box"); o.append(el("h4", null, "Đầu ra (commit · tệp đổi)"));
+    (r.commits || "").split("\n").filter(Boolean).forEach(l => o.append(el("div", null, "● " + l)));
+    const f = (r.files || "").split("\n").filter(Boolean);
+    if (f.length) { const p = el("div", "muted"); p.style.marginTop = "6px"; f.forEach(x => { p.append(el("code", null, x)); p.append(document.createTextNode("  ")); }); o.append(p); }
+    body.append(o);
+  }
+  d.append(body);
+  return d;
+}
+
+function renderRound(rd, runs) {
+  const box = el("div", "round");
+  const head = el("div", "head");
+  const cost = runs.reduce((a, r) => a + (r.cost || 0), 0);
+  head.append(el("b", null, rd ? `Vòng ${rd.id}` : "Ngoài vòng"));
+  head.append(el("span", "muted", rd
+    ? `${dmhm(rd.started)} → ${rd.ended ? hm(rd.ended) : "đang chạy"} · ${mins(rd.started, rd.ended)}${cost ? " · " + money(cost) : ""}`
+    : "việc hẹn riêng, anh giao, đăng bài theo giờ"));
+  box.append(head);
+  if (rd) {
+    const pipe = el("div", "pipe");
+    state.stages.forEach((sg, i) => {
+      const r = [...runs].reverse().find(x => (x.kinds || "").split(", ").includes(sg.type));
+      const cls = !r ? "todo" : r.running ? "running" : r.ok === 1 ? "ok" : "bad";
+      const c = el("div", `stage ${sg.team} ${cls}`);
+      const st = el("span", "st", { todo: "○", running: "⟳", ok: "✓", bad: "✖" }[cls]);
+      c.append(st, el("div", "team", `${i + 1} · ${sg.team}`), el("div", null, sg.name));
+      if (r) c.onclick = () => { const d = document.getElementById("run-" + r.id); d.open = true; d.scrollIntoView({ behavior: "smooth", block: "start" }); };
+      pipe.append(c);
+    });
+    box.append(pipe);
+  }
+  [...runs].reverse().forEach(r => box.append(renderStep(r)));
+  return box;
+}
+
+function render() {
+  const s = state;
+  const run = s.runs.find(r => r.running);
+  const stat = document.getElementById("status");
+  if (run) {
+    const st = stageOf(run.kinds);
+    stat.className = "pill run";
+    stat.textContent = `Đang chạy: ${st ? st.team + " · " + st.name : run.kinds} · ${mins(run.started)}`;
+  } else {
+    const nxt = s.timers.find(t => s.stages.some(x => x.type === t.type));
+    stat.className = "pill";
+    stat.textContent = nxt ? `Đang nghỉ · vòng/việc tiếp lúc ${dmhm(nxt.due)}` : "Đang nghỉ";
+  }
+  document.getElementById("tick").textContent = s.last_tick ? "Tick cuối: " + s.last_tick.slice(0, 16) : "";
+
+  const wrap = document.getElementById("rounds"); wrap.replaceChildren();
+  const rounds = [...s.rounds].reverse();
+  rounds.forEach(rd => wrap.append(renderRound(rd, s.runs.filter(r => r.round === rd.id))));
+  const loose = s.runs.filter(r => r.round == null);
+  if (loose.length) wrap.append(renderRound(null, loose));
+  if (!rounds.length && !loose.length) wrap.append(el("div", "empty", "Chưa có lần chạy nào."));
+
+  const tb = document.getElementById("timers"); tb.replaceChildren();
+  s.timers.forEach(t => {
+    const st = s.stages.find(x => x.type === t.type);
+    const tr = el("tr");
+    tr.append(el("td", "muted", dmhm(t.due)), el("td", null, st ? `${st.team} · ${st.name}` : (LABEL[t.type] || t.type)));
+    tb.append(tr);
+  });
+  if (!s.timers.length) tb.append(el("tr")).append(el("td", "muted", "Không có hẹn nào."));
+}
+
+async function loadFile(k) {
+  curFile = k;
+  document.querySelectorAll("#tabs button").forEach(b => b.classList.toggle("on", b.dataset.k === k));
+  const r = await fetch("/api/file?f=" + k);
+  document.getElementById("file").textContent = await r.text();
+}
+
+async function refresh() {
+  try {
+    state = await (await fetch("/api/state")).json();
+    render();
+    if (!document.getElementById("tabs").children.length) {
+      state.files.forEach(k => { const b = el("button", null, FILE_NAMES[k] || k); b.dataset.k = k; b.onclick = () => loadFile(k); document.getElementById("tabs").append(b); });
+      loadFile(curFile);
+    }
+  } catch (e) {
+    const stat = document.getElementById("status"); stat.className = "pill"; stat.textContent = "Mất kết nối tới agent.py web";
+  }
+}
+refresh();
+setInterval(refresh, 15000);
+setInterval(() => loadFile(curFile), 60000);
+</script>
+</body>
+</html>

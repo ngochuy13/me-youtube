@@ -122,6 +122,7 @@ Không bài nào được đăng chỉ để đủ số. Trước khi đăng, t�
 | `tools/agent.py` + `playbooks/always-on.md` | Agent luôn bật: hộp sự kiện, hẹn giờ, hộp thư đi (`state/` không commit) |
 | `memory/` | Bộ nhớ dài hạn của agent (ghi chú, việc dở, tin đã gửi, `board.md` của PM, `brief.md` bản tin Marketing) |
 | `.claude/agents/` | 2 team: `marketing.md`, `content.md` |
+| `tools/dashboard.html` | Trang theo dõi agent (`agent.py web` → http://127.0.0.1:8765) |
 | `tools/remotion/` | Bộ dựng chuyển động (Remotion, React) — `npm run studio` để xem thử |
 | `tools/` | Công cụ dựng video, đăng bài |
 | `logs/journal.md` | Nhật ký hằng ngày |
