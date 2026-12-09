@@ -8,4 +8,5 @@ Vòng hiện tại (bắt đầu lại từ việc 1, kích hoạt 19:13 do anh 
 - Việc 5 (Tối ưu) xong 09/12: không sửa bài cũ (02/03 chưa đủ 24-48h); giao Content viết kịch bản bài 08 (trend Nano Banana 3/Gemini sửa ảnh) — đã tự thử thật trên Gemini free, lưu content/scripts/08-xoa-nguoi-doi-nen.md + 3 ảnh content/clips/08-*.png, calendar.md bài 08 → "kịch bản xong".
 - Việc dở: dựng + đăng bài 08 (hẹn 13/12 19:00); đọc lại số liệu 02/03 sau 24-48h; đăng FB Reel bài 06 khi qua giờ công khai 11/12 19:00 (timer đã đặt).
 - Việc 4/5 (Sản xuất) xong 09/12 19:2x: Content dựng + hẹn giờ bài 07 ("Yêu cầu trả về dạng bảng") — tự thử thật trên Gemini free (ghi vào script), theme Remotion "dem" (khác bài 06 "sang"), YouTube hẹn 12/12/2026 19:00 https://youtube.com/shorts/d8NH63RSONE, calendar.md → "đã hẹn giờ". Facebook Reel CHƯA đăng (đúng quy ước, chỉ đăng khi YouTube công khai) — đã đặt timer publish_due 12/12 19:05 và check_stats 11/12 19:26. Bài 08 vẫn "kịch bản xong", để vòng sau.
-- Chờ sự kiện kế (việc 5/5 Tối ưu của vòng mới).
+- Việc 5/5 (Tối ưu) vòng mới (19:28): KHÔNG sửa bài cũ — bài 02/03 chưa đủ 24h (mốc 10/12 ~15:00), bài 01 cần video dài tuần 1 (bài 31) đăng trước nhưng bài 31 mới "kịch bản xong". Theo quy ước, giao Content viết kịch bản bài 09 (Excel bằng tiếng Việt) — đang chạy nền, chờ kết quả.
+- Chờ agent Content báo cáo (script + ảnh + calendar.md bài 09).
