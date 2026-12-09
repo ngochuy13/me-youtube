@@ -47,15 +47,29 @@ QUIET = (23, 7)                   # giờ im lặng
 NOWIN = getattr(subprocess, "CREATE_NO_WINDOW", 0)   # chạy ngầm, không bật cửa sổ đen
 MODEL = os.environ.get("AGENT_MODEL", "sonnet")
 
-# Sự kiện nào đợi gom bao lâu trước khi đánh thức Claude (phút). Bình luận gom 2 tiếng/lần cho đỡ tốn.
-BATCH_DELAY = {"comments": 120, "user": 0, "answer": 0}
+# Sự kiện nào đợi gom bao lâu trước khi đánh thức Claude (phút).
+BATCH_DELAY = {"user": 0, "answer": 0}
 
-# Lịch định kỳ mặc định (tạo khi DB mới). every = phút.
-# daily_run 21:30 vẫn do lịch "youtube-ai-dung-ngay-hang-ngay" của app Claude chạy; muốn agent này làm thay thì tắt lịch đó
-# rồi `timer add` một schedule daily_run. Không để cả hai cùng chạy.
-DEFAULT_SCHEDULES = [
-    ("trend_monday", "09:00", 7 * 24 * 60, "Thứ Hai: tra trend, chỉnh ≤ 2 bài ý tưởng tuần tới (bước 5b daily-run)"),
+# VÒNG CHẠY MÃI (anh giao 09/12/2026): 4 bước nối nhau, xong bước này 1 tiếng sau chạy bước kế, hết bước 4 quay lại bước 1.
+# Mỗi lần chạy chỉ làm 1 bước → phiên ngắn, đỡ tốn hạn mức, tắt máy thì nối lại đúng bước.
+CYCLE_GAP = int(os.environ.get("AGENT_GAP_MIN", "60"))
+CYCLE = [
+    ("cycle_trend", "BƯỚC 1/4 — XU HƯỚNG: tra nhanh (2–4 lần search, ưu tiên tin 7 ngày qua) tính năng AI mới có bản free ở "
+                    "Việt Nam, chủ đề AI người Việt đang tìm, dịp lễ/sự kiện sắp tới. Ghi gọn vào docs/research.md mục "
+                    "\"Trend\" (thêm ngày tra, nguồn). Cái đã ghi trong 24 giờ qua thì không tra lại."),
+    ("cycle_report", "BƯỚC 2/4 — SỐ LIỆU: `upload.py stats` (+ Data API views/likes/comments từng bài). So với lần đọc trước "
+                     "trong docs/research.md: bài nào tăng/giảm, tăng bao nhiêu từ lần trước, sub mới, bài nào giữ chân tốt. "
+                     "Ghi 1 dòng/bài vào bảng số liệu + 1–2 bài học. Có gì bất thường (tăng vọt, tụt mạnh) → `send` báo anh."),
+    ("cycle_comments", "BƯỚC 3/4 — BÌNH LUẬN: `upload.py comments 50` → trả lời TẤT CẢ bình luận chưa trả lời (đúng chủ đề, "
+                       "lịch sự, ngắn, tiếng Việt; trả lời câu hỏi cụ thể; bỏ spam/khiêu khích) bằng `upload.py reply`. "
+                       "Có thể xem bình luận Facebook Reels bằng Chrome nếu nhanh. Câu hỏi hay → ghi làm ý tưởng bài sau."),
+    ("cycle_create", "BƯỚC 4/4 — LÀM VIDEO TIẾP: dựa trend (bước 1) + số liệu (bước 2) + câu hỏi trong bình luận (bước 3): "
+                     "chỉnh các bài \"ý tưởng\" sắp tới trong content/calendar.md cho đúng trend (≤ 3 mục). Rồi làm bài SỚM "
+                     "NHẤT chưa \"đã hẹn giờ\" theo bước 3 trong khối ```steps``` của playbooks/daily-run.md (thử mẹo thật → "
+                     "kịch bản → dựng → đăng/hẹn giờ YouTube) và đăng Reel theo playbooks/dang-facebook.md. Bài đã đủ trước "
+                     "≥ 2 ngày thì chỉ viết sẵn kịch bản bài kế tiếp, không đăng thêm."),
 ]
+CYCLE_TYPES = [t for t, _ in CYCLE]
 
 NOW = lambda: dt.datetime.now().replace(microsecond=0)  # noqa: E731
 
@@ -73,18 +87,39 @@ def db():
         created TEXT, sent TEXT, urgent INTEGER DEFAULT 0);
     CREATE TABLE IF NOT EXISTS kv(k TEXT PRIMARY KEY, v TEXT);
     """)
-    if not c.execute("SELECT 1 FROM timers WHERE kind='schedule'").fetchone():
-        for name, hm, every, body in DEFAULT_SCHEDULES:
-            h, m = map(int, hm.split(":"))
-            due = NOW().replace(hour=h, minute=m, second=0)
-            if name == "trend_monday":
-                due += dt.timedelta(days=(7 - due.weekday()) % 7)
-            if due <= NOW():
-                due += dt.timedelta(minutes=every)
-            c.execute("INSERT INTO timers(name,kind,due,every,type,body) VALUES(?,?,?,?,?,?)",
-                      (name, "schedule", due.isoformat(), every, name, body))
-        c.commit()
     return c
+
+
+def schedule_stage(c, typ, minutes):
+    body = dict(CYCLE)[typ]
+    due = NOW() + dt.timedelta(minutes=minutes)
+    c.execute("INSERT INTO timers(name,kind,due,every,type,body) VALUES(?,?,?,?,?,?)",
+              (typ, "cycle", due.isoformat(), None, typ, body))
+    c.commit()
+    return due
+
+
+def ensure_cycle(c):
+    """Vòng phải luôn có đúng 1 bước đang chờ (hẹn giờ hoặc sự kiện). Mất (DB mới, lỗi) → bắt đầu lại từ bước 1."""
+    marks = ",".join("?" * len(CYCLE_TYPES))
+    alive = c.execute(f"SELECT 1 FROM timers WHERE status='active' AND type IN ({marks})", CYCLE_TYPES).fetchone() \
+        or c.execute(f"SELECT 1 FROM events WHERE status IN ('pending','running') AND type IN ({marks})",
+                     CYCLE_TYPES).fetchone()
+    if not alive:
+        schedule_stage(c, CYCLE_TYPES[0], 0)
+        log("vòng: bắt đầu từ bước 1")
+
+
+def advance_cycle(c, evs):
+    """Gọi sau 1 lần chạy: bước nào xong hẳn (done/failed) → hẹn bước kế tiếp sau CYCLE_GAP phút."""
+    for e in evs:
+        if e["type"] not in CYCLE_TYPES:
+            continue
+        st = c.execute("SELECT status FROM events WHERE id=?", (e["id"],)).fetchone()["status"]
+        if st in ("done", "failed"):
+            nxt = CYCLE_TYPES[(CYCLE_TYPES.index(e["type"]) + 1) % len(CYCLE_TYPES)]
+            due = schedule_stage(c, nxt, CYCLE_GAP)
+            note(f"⏭ Hẹn {nxt} lúc {due:%H:%M}")
 
 
 def add_event(c, typ, body, src=None, delay=None):
@@ -130,41 +165,18 @@ def parse_when(s):
 
 # ---------- 2. nguồn sự kiện (không tốn token) ----------
 def poll_sources(c):
+    """Chỉ kiểm tra token YouTube (rẻ, không tốn token Claude). Bình luận/bài đăng do vòng 4 bước lo."""
     sys.path.insert(0, str(ROOT / "tools"))
-    # Bình luận mới chưa trả lời
     try:
         import upload
-        y = upload.yt()
-        ch = y.channels().list(part="id", mine=True).execute()["items"][0]["id"]
-        r = y.commentThreads().list(part="snippet", allThreadsRelatedToChannelId=ch, maxResults=20,
-                                    order="time").execute()
-        for t in r.get("items", []):
-            if t["snippet"]["totalReplyCount"]:
-                continue
-            cm = t["snippet"]["topLevelComment"]
-            s = cm["snippet"]
-            if s.get("authorChannelId", {}).get("value") == ch:
-                continue
-            add_event(c, "comments", f"{cm['id']} | {s['videoId']} | {s['authorDisplayName']}: "
-                                     f"{s['textOriginal'][:200]}", src=f"cmt:{cm['id']}")
+        upload.yt().channels().list(part="id", mine=True).execute()
     except SystemExit as e:   # upload.die(): token hỏng → báo anh 1 lần/ngày, không tự đăng nhập
         add_event(c, "auth_problem", f"upload.py báo DỪNG ({e}). Anh cần chạy `upload.py login`.",
                   src=f"auth:{NOW():%Y-%m-%d}", delay=0)
-        queue_msg(c, "alert", "Token YouTube hỏng/hết hạn — anh chạy `.venv\\Scripts\\python tools\\upload.py login` giúp em.",
-                  urgent=1, src_day=True)
+        queue_msg(c, "alert", "Token YouTube hỏng/hết hạn — anh chạy `.venv" + "\\" + "Scripts" + "\\" +
+                  "python tools" + "\\" + "upload.py login` giúp em.", urgent=1, src_day=True)
     except Exception as e:  # mạng chập chờn: bỏ qua lần này
         log(f"poll lỗi: {e!r}"[:300])
-    # Bài trong lịch tới giờ trong 26 tiếng tới mà chưa "đã hẹn giờ"/"đã đăng"
-    row = re.compile(r"^\| (\d\d) \| (\d\d/\d\d/\d{4} \d\d:\d\d) \|(.*)\|([^|]*)\|([^|]*)\|$")
-    for ln in (ROOT / "content/calendar.md").read_text(encoding="utf-8").splitlines():
-        m = row.match(ln)
-        if not m:
-            continue
-        when = dt.datetime.strptime(m.group(2), "%d/%m/%Y %H:%M")
-        status = m.group(4).strip()
-        if status not in ("đã hẹn giờ", "đã đăng") and NOW() <= when <= NOW() + dt.timedelta(hours=26):
-            add_event(c, "publish_due", f"Bài {m.group(1)} ({m.group(2)}) đang '{status}' — chuẩn bị và đăng/hẹn giờ.",
-                      src=f"due:{m.group(1)}:{m.group(2)}", delay=0)
 
 
 # ---------- 3. worker ----------
@@ -186,12 +198,8 @@ SỰ KIỆN CẦN XỬ LÝ (gom thành 1 lần chạy):
 {events}
 
 Cách xử lý từng loại:
-- daily_run: làm đúng các bước trong khối ```steps``` của playbooks/daily-run.md (bỏ bước 5b).
-- trend_monday: bước 5b trong khối ```steps``` của playbooks/daily-run.md.
-- publish_due: chuẩn bị bài đó theo bước 3 khối ```steps``` của playbooks/daily-run.md (thử mẹo → kịch bản → dựng → đăng YouTube),
-  rồi đăng Reel Facebook theo playbooks/dang-facebook.md.
-- comments: trả lời bằng `tools\\upload.py reply <id> <nội dung>` (lịch sự, đúng chủ đề, bỏ spam).
-- check_stats / follow-up tự đặt: làm đúng ghi chú của hẹn giờ, rồi ghi bài học vào docs/research.md.
+- cycle_*: làm ĐÚNG bước ghi trong sự kiện, chỉ bước đó (bước kế tiếp tự chạy sau 1 tiếng). Kết quả bước trước nằm trong sổ tiến độ/docs/research.md — dùng lại, đừng làm lại.
+- check_stats / follow-up tự đặt (vd. đăng Reel FB lúc bài YouTube lên): làm đúng ghi chú của hẹn giờ.
 - user: anh nhắn — làm theo (trong giới hạn CLAUDE.md). answer: anh trả lời câu em hỏi trước đó — làm tiếp.
 - auth_problem: KHÔNG đăng nhập; chỉ ghi nhật ký.
 
@@ -322,6 +330,7 @@ def worker(c, force=False):
         if any(e["tries"] + 1 >= 3 for e in evs):
             queue_msg(c, "alert", f"Agent chạy lỗi 3 lần ({summary[:120]}). Xem state/runs.log.", urgent=1)
     c.commit()
+    advance_cycle(c, evs)
     return summary
 
 
@@ -375,6 +384,7 @@ def main():
     cmd, *a = sys.argv[1:] or ["-h"]
     c = db()
     if cmd == "tick":
+        ensure_cycle(c)
         fire_timers(c)
         poll_sources(c)
         res = worker(c)

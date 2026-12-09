@@ -7,24 +7,32 @@ Làm theo bài [Building always-on agents](https://claude.com/fr/resources/artic
 | Phần trong bài | Ở đây |
 |---|---|
 | **Event inbox**: hộp sự kiện bền, chống trùng, 1 worker, gom lô | Bảng `events` trong `state/agent.db`. Sự kiện trùng thì bỏ (cột `src`). Tệp `state/worker.lock` giữ để chỉ 1 worker chạy một lúc. Các sự kiện đã chín được gom thành **1 lần `claude -p`** |
-| **Timers**: lịch định kỳ + hẹn tự đặt | Bảng `timers`. Có `trend_monday` (Thứ Hai 09:00). Agent tự hẹn việc bằng `agent.py timer add 2d check_stats "..."` |
+| **Timers**: lịch định kỳ + hẹn tự đặt | Bảng `timers`. Vòng 4 bước (`cycle_*`, cách nhau 1 tiếng). Agent tự hẹn việc bằng `agent.py timer add 2d check_stats "..."` |
 | **Memory**: chỉ lưu cái không tra lại được | `CLAUDE.md` là lời dặn của anh. `memory/README.md` là chỉ mục. Ngoài ra có `memory/notes.md`, `memory/tasks.md` (việc dở) và `memory/sent.md` (tin đã báo, để khỏi lặp) |
 | **Permissions**: chế độ auto, việc lớn thì hỏi anh | `claude -p --permission-mode auto` + luật ở mục 2 của CLAUDE.md. Việc ngoài quyền thì gọi `agent.py ask`, rồi dừng việc đó cho tới khi anh trả lời |
 | **Outbox**: gửi ít, có nhịp | Bảng `outbox`. Tin đến anh qua **thông báo Windows** và được ghi vào `logs/outbox.md`. Tối đa 3 tin/ngày. 23:00–07:00 im lặng, trừ tin khẩn |
 
+## Việc của agent: vòng 4 bước chạy mãi (anh giao 09/12/2026)
+
+| Bước | Sự kiện | Làm gì |
+|---|---|---|
+| 1 | `cycle_trend` | Tra xu hướng AI mới (có bản free ở VN), ghi `docs/research.md` |
+| 2 | `cycle_report` | Đọc số liệu các video đã đăng: tăng/giảm view, like, bình luận, sub so với lần trước |
+| 3 | `cycle_comments` | Trả lời mọi bình luận chưa trả lời |
+| 4 | `cycle_create` | Chỉnh ý tưởng theo trend + số liệu, làm video kế tiếp, đăng YouTube + Facebook |
+
+Xong một bước thì **1 tiếng sau** chạy bước kế (`AGENT_GAP_MIN`, mặc định 60). Hết bước 4 quay lại bước 1. Mỗi lần Claude chỉ làm 1 bước nên phiên ngắn. Vòng bị mất (DB mới) thì tick tự bắt đầu lại từ bước 1. Nội dung từng bước nằm ở `CYCLE` trong `tools/agent.py`.
+
+Lịch 21:30 của app Claude: anh tự tắt. Agent không cần nó.
+
 ## Vòng chạy
 
-Windows Task Scheduler có task **`AI-Dung-Ngay-Agent`**, chạy khi anh đăng nhập máy và cứ 15 phút gọi `pythonw tools\agent.py tick` một lần, chạy ngầm, không mở cửa sổ. Mỗi tick làm 4 bước:
+Windows Task Scheduler có task **`AI-Dung-Ngay-Agent`**, chạy khi anh đăng nhập máy và cứ 15 phút gọi `pythonw toolsgent.py tick` một lần, chạy ngầm, không mở cửa sổ. Mỗi tick:
 
-1. Hẹn giờ nào đến hạn thì thành sự kiện.
-2. Quét các nguồn, không tốn token:
-   - bình luận YouTube mới (gom 2 tiếng một lần);
-   - bài trong `content/calendar.md` lên lịch trong 26 giờ tới mà chưa "đã hẹn giờ";
-   - token hỏng (báo anh).
-3. Có sự kiện đã chín thì chạy 1 phiên Claude (Sonnet, Chrome bật, tối đa 60 phút). Nếu lỗi thì 30 phút sau thử lại. Lỗi 3 lần thì bỏ và báo anh.
+1. Đảm bảo vòng 4 bước luôn có 1 bước đang chờ; hẹn giờ nào đến hạn thì thành sự kiện.
+2. Kiểm tra token YouTube (hỏng thì báo anh).
+3. Có sự kiện đã chín thì chạy 1 phiên Claude (Sonnet, Chrome bật, tối đa 60 phút). Nếu lỗi thì 30 phút sau thử lại. Lỗi 3 lần thì bỏ bước đó, báo anh, rồi vẫn đi tiếp bước kế.
 4. Gửi tin trong hộp thư đi.
-
-Lịch **21:30** "youtube-ai-dung-ngay-hang-ngay" của app Claude **không tự làm việc nữa**: khối ```text``` của `playbooks/daily-run.md` chỉ bảo nó chạy `agent.py enqueue daily_run` rồi thôi. Agent nhận sự kiện đó và làm các bước trong khối ```steps```. Vì cùng đi qua 1 hộp sự kiện và 1 khoá worker, hai lịch **không bao giờ chạy chồng nhau** (không đăng trùng, không trả lời bình luận 2 lần). Thả nhiều lần trong ngày cũng chỉ tính 1 lần. Cách đăng Facebook: `playbooks/dang-facebook.md`.
 
 ## Tắt máy / mở máy lại — làm tiếp từ chỗ dừng
 
