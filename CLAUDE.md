@@ -38,6 +38,14 @@
 - **Không mở nhiều trình duyệt/phiên cùng lúc.** Ưu tiên YouTube Data API thay vì bấm trên giao diện.
 - Gặp trang khoá, captcha, cảnh báo bản quyền/vi phạm, bị đăng xuất, hết hạn mức API → **dừng ngay**, ghi vào `logs/journal.md`, báo anh.
 
+### Luật tiết kiệm token (anh dùng gói Pro, hạn mức theo khung giờ)
+- Mỗi lần chạy chỉ đọc tệp cần cho việc đó; **không đọc lại cả repo**, không đọc lại tệp vừa sửa.
+- Trình duyệt: ưu tiên `get_page_text`/`find` với `max_chars` nhỏ (≤ 6000); **hạn chế ảnh chụp màn hình**, nếu cần thì `scale` ≤ 0.5; gom thao tác vào `browser_batch`; đóng tab khi xong.
+- Ưu tiên YouTube Data API / script trong `tools/` hơn bấm trình duyệt (rẻ token hơn nhiều).
+- "Việc hằng ngày" chạy bằng model nhẹ (Sonnet/Haiku) nếu được; báo cáo ngắn ≤ 10 dòng; nhật ký mỗi ngày ≤ 8 dòng.
+- Không web search khi đã có sẵn trong `docs/research.md`. Không tạo subagent nếu tự làm được trong vài bước.
+- Sắp hết hạn mức → dừng ở điểm an toàn, ghi việc dở vào nhật ký để lần sau làm tiếp.
+
 ### Luật chất lượng
 Không bài nào được đăng chỉ để đủ số. Trước khi đăng, tự hỏi 3 câu — thiếu 1 câu "có" thì **không đăng**:
 1. Người xem **làm theo được ngay** không?
@@ -48,11 +56,15 @@ Không bài nào được đăng chỉ để đủ số. Trước khi đăng, t�
 
 > Bản khởi điểm. Sau bước nghiên cứu (`docs/research.md`) em cập nhật lại mục này.
 
-- **Hook 2 giây đầu:** câu đầu nói thẳng lợi ích hoặc điều bất ngờ; chữ lớn trên màn hình ngay khung đầu.
-- **1 ý mỗi video.** Không nhồi.
+> Cập nhật 09/12/2026 theo `docs/research.md`.
+
+- **Hook 2 giây đầu:** nêu **việc cụ thể + kết quả đo được** ("Viết công thức Excel trong 3 giây"), chữ lớn ngay khung đầu. Không mở bằng "Xin chào các bạn".
+- **1 việc thật + 1 câu lệnh dán vào là chạy** mỗi video. Câu lệnh hiện **nguyên văn ≥ 3 giây** để người xem chụp lại; dán nguyên văn vào mô tả.
+- **Cảnh:** ưu tiên quay màn hình thao tác thật (ô chat, Excel, Docs), không chỉ chữ trên nền.
 - **Dài 30–45 giây.**
-- **Kết bằng 1 câu hỏi thật** (người xem có thể trả lời trong bình luận), không phải "nhớ like và sub".
-- **Tiêu đề** ≤ 60 ký tự, có từ khoá chủ đề. **Mô tả** 2–3 dòng + nguồn + 3 hashtag (có `#Shorts`).
+- **Kết bằng 1 câu hỏi thật** + nhắc "lưu lại để dùng". Không "nhớ like và sub".
+- **Tiêu đề** ≤ 60 ký tự, mẫu `[Việc cụ thể] trong [thời gian/kết quả] — [công cụ] miễn phí`. **Tránh** mẫu chung chung "3 mẹo ChatGPT…" (bão hoà, < 1K view). **Mô tả** 2–3 dòng + câu lệnh + 3 hashtag (có `#Shorts`).
+- **Không làm:** troll/meme AI, tin giật gân, "qua mặt AI detector".
 - **Nhãn nội dung bị thay đổi/tổng hợp (altered or synthetic content):** bật khi video có giọng AI hoặc hình do AI tạo.
 - **Kỹ thuật:** 1080×1920, 9:16, chữ to theo màu kênh, giọng đọc TV chạy trên máy (miễn phí), nhạc nền nhỏ (≈ -20 dB so với giọng).
 
