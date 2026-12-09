@@ -76,7 +76,7 @@ cd E:\WorkSpace\GroupMe\me-youtube
 
 Nhật ký các lần chạy nằm ở `state/runs.log`. Tin agent gửi anh nằm ở `logs/outbox.md`. Muốn tắt agent thì chạy `Disable-ScheduledTask AI-Dung-Ngay-Agent`.
 
-## Tiết kiệm token (10/12/2026)
+## Tiết kiệm token (09/12/2026)
 
 Đo vòng 2: 5 việc tốn ≈ $4 (giá API), mỗi phiên mở ra đã nặng sẵn ~57K token (khung hệ thống + toàn bộ tool), mà phần lớn việc trong vòng không có gì làm (0 bình luận, lịch đủ bài, xu hướng vừa xem 1 tiếng trước).
 - **Cửa chặn 0 token** (`gate()` trong `tools/agent.py`): trước khi mở Claude, Python tự kiểm. Không có việc thật → ghi `⏭ Bỏ qua … (0 token)` và vòng đi tiếp.
