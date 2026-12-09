@@ -12,6 +12,7 @@ tiến độ việc, tin đã gửi anh), content/calendar.md, logs/journal.md. 
 
 Lệnh:
   tick                         (Task Scheduler gọi) hẹn giờ → nguồn → worker → gửi tin
+  enqueue <loại> [ghi chú]     lịch ngoài thả sự kiện (1 lần/ngày/loại), vd. enqueue daily_run
   say "<lời nhắn>"             anh giao việc bất kỳ lúc nào → agent làm ở lần tick tới (≤ 15 phút)
   answer <id> "<trả lời>"      anh trả lời câu agent hỏi (ask)
   timer add <khi> <loại> [ghi chú]   agent tự hẹn: <khi> = 2h | 30m | 1d | 2026-12-11T09:00
@@ -185,9 +186,10 @@ SỰ KIỆN CẦN XỬ LÝ (gom thành 1 lần chạy):
 {events}
 
 Cách xử lý từng loại:
-- daily_run: làm đúng các bước trong khối ```text``` của playbooks/daily-run.md.
-- trend_monday: bước 5b của playbooks/daily-run.md.
-- publish_due: chuẩn bị bài đó theo playbooks/daily-run.md bước 3 (thử mẹo → kịch bản → dựng → đăng YouTube + Facebook).
+- daily_run: làm đúng các bước trong khối ```steps``` của playbooks/daily-run.md (bỏ bước 5b).
+- trend_monday: bước 5b trong khối ```steps``` của playbooks/daily-run.md.
+- publish_due: chuẩn bị bài đó theo bước 3 khối ```steps``` của playbooks/daily-run.md (thử mẹo → kịch bản → dựng → đăng YouTube),
+  rồi đăng Reel Facebook theo playbooks/dang-facebook.md.
 - comments: trả lời bằng `tools\\upload.py reply <id> <nội dung>` (lịch sự, đúng chủ đề, bỏ spam).
 - check_stats / follow-up tự đặt: làm đúng ghi chú của hẹn giờ, rồi ghi bài học vào docs/research.md.
 - user: anh nhắn — làm theo (trong giới hạn CLAUDE.md). answer: anh trả lời câu em hỏi trước đó — làm tiếp.
@@ -200,7 +202,7 @@ Công cụ của agent (chạy bằng {py} tools\\agent.py ...):
 
 GHI TIẾN ĐỘ (bắt buộc — anh có thể tắt máy bất cứ lúc nào):
 - Xong MỖI bước có kết quả (thử mẹo, chụp cảnh, viết kịch bản, dựng video, đăng YouTube kèm id, đăng Facebook, trả lời bình luận…)
-  → chạy ngay `{py} tools\agent.py note "<bài NN: bước gì xong, tệp/ID ở đâu, bước tiếp>"`.
+  → chạy ngay `{py} tools\\agent.py note "<bài NN: bước gì xong, tệp/ID ở đâu, bước tiếp>"`.
 - Trước khi làm 1 bước, xem sổ tiến độ: bước đã ghi xong thì KHÔNG làm lại. Trước khi đăng: kiểm tra kênh/lịch xem bài đã lên chưa
   (`upload.py stats` hoặc cột ghi chú lịch) để không bao giờ đăng trùng.
 
@@ -386,6 +388,9 @@ def main():
     elif cmd == "note":
         note(" ".join(a), os.environ.get("AGENT_SESSION", ""))
         print("Đã ghi tiến độ.")
+    elif cmd == "enqueue":           # lịch ngoài (vd. lịch 21:30 của app Claude) chỉ thả sự kiện, agent tự làm
+        new = add_event(c, a[0], " ".join(a[1:]) or a[0], src=f"{a[0]}:{NOW():%Y-%m-%d}", delay=0)
+        print(f"Đã thả {a[0]} vào hộp sự kiện." if new else f"{a[0]} hôm nay đã có trong hộp — bỏ qua.")
     elif cmd == "say":
         add_event(c, "user", " ".join(a), src=f"user:{NOW().isoformat()}")
         print("Đã nhận — agent làm ở lần tick tới (≤ 15 phút).")

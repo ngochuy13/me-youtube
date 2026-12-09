@@ -24,7 +24,7 @@ Windows Task Scheduler có task **`AI-Dung-Ngay-Agent`**, chạy khi anh đăng 
 3. Có sự kiện đã chín thì chạy 1 phiên Claude (Sonnet, Chrome bật, tối đa 60 phút). Nếu lỗi thì 30 phút sau thử lại. Lỗi 3 lần thì bỏ và báo anh.
 4. Gửi tin trong hộp thư đi.
 
-Lịch **21:30** "youtube-ai-dung-ngay-hang-ngay" của app Claude vẫn chạy việc hằng ngày. Agent này không chạy `daily_run` để khỏi làm trùng.
+Lịch **21:30** "youtube-ai-dung-ngay-hang-ngay" của app Claude **không tự làm việc nữa**: khối ```text``` của `playbooks/daily-run.md` chỉ bảo nó chạy `agent.py enqueue daily_run` rồi thôi. Agent nhận sự kiện đó và làm các bước trong khối ```steps```. Vì cùng đi qua 1 hộp sự kiện và 1 khoá worker, hai lịch **không bao giờ chạy chồng nhau** (không đăng trùng, không trả lời bình luận 2 lần). Thả nhiều lần trong ngày cũng chỉ tính 1 lần. Cách đăng Facebook: `playbooks/dang-facebook.md`.
 
 ## Tắt máy / mở máy lại — làm tiếp từ chỗ dừng
 

@@ -3,6 +3,14 @@
 Dán nguyên khối dưới đây làm prompt của tác vụ hẹn giờ. Thư mục làm việc: gốc repo `me-youtube`. Nên chạy bằng model nhẹ (Sonnet).
 
 ```text
+CHỈ LÀM ĐÚNG 1 VIỆC, KHÔNG LÀM GÌ KHÁC (không đăng bài, không trả lời bình luận, không mở Chrome — kể cả các luật nhắc trong lời giao việc):
+chạy `$env:PYTHONUTF8=1; .venv\Scripts\python tools\agent.py enqueue daily_run` rồi báo 1 dòng kết quả và KẾT THÚC.
+Agent luôn bật (tools/agent.py) sẽ làm việc hằng ngày trong ≤ 15 phút, có khoá chống chạy chồng và sổ tiến độ.
+```
+
+## Các bước việc hằng ngày (agent luôn bật làm khi có sự kiện `daily_run`)
+
+```steps
 Em là agent vận hành kênh YouTube theo CLAUDE.md của repo này. Đọc CLAUDE.md mục 2, 3, 5, 6 (không đọc cả repo). Tiết kiệm token: việc nào API/script làm được thì không mở trình duyệt; ảnh chụp để xem thì scale ≤ 0.5; dùng Claude in Chrome (Chrome của anh), đóng tab khi xong.
 
 Lệnh python: `$env:PYTHONUTF8=1; .venv\Scripts\python`
@@ -15,11 +23,11 @@ Lệnh python: `$env:PYTHONUTF8=1; .venv\Scripts\python`
    - `tools\make_video.py <kịch bản>` (tự đọc bằng giọng nhân bản) → xem độ dài (khoảng 30–45s; dài hơn cũng được, không cắt nội dung chỉ để đủ khung);
    - qua 3 câu hỏi chất lượng → `tools\upload.py upload <kịch bản>` (tự hẹn giờ + cập nhật lịch). Giờ trong lịch đã qua (máy tắt, chạy bù) → `tools\upload.py upload <kịch bản> now` đăng công khai ngay. Không hẹn xa hơn 2 ngày.
 3b. Nếu hôm nay là THỨ NĂM: viết kịch bản video dài Chủ nhật này (bài 31–34, `format: long`, có `CHƯƠNG:`, mỗi mục 1 `CLIP:`). Thứ Sáu: tự chụp đủ cảnh cho từng chương. Thứ Bảy: dựng + hẹn giờ.
-3c. **Facebook đi kèm YouTube:** mọi bài trong lịch đã lên YouTube ("đã đăng", hoặc "đã hẹn giờ" mà giờ đã qua) nhưng cột ghi chú chưa có `FB` → đăng Reel bằng Chrome lên trang Dev . AI Dùng Ngay (video output/NN-*.mp4, chú thích = tiêu đề + câu lệnh mẫu + hashtag, bật nhãn AI) → ghi `· FB dd/mm` vào cột ghi chú. Bài vừa hẹn giờ YouTube → hẹn giờ Reel cùng giờ nếu Facebook cho hẹn; không thì đăng ở lần chạy sau khi YouTube đã lên.
+3c. **Facebook đi kèm YouTube** (cách bấm: playbooks/dang-facebook.md): mọi bài trong lịch đã lên YouTube ("đã đăng", hoặc "đã hẹn giờ" mà giờ đã qua) nhưng cột ghi chú chưa có `FB` → đăng Reel bằng Chrome lên trang Dev . AI Dùng Ngay (video output/NN-*.mp4, chú thích = tiêu đề + câu lệnh mẫu + hashtag, bật nhãn AI) → ghi `· FB dd/mm` vào cột ghi chú. Bài vừa hẹn giờ YouTube → hẹn giờ Reel cùng giờ nếu Facebook cho hẹn; không thì đăng ở lần chạy sau khi YouTube đã lên.
 3d. Nếu hôm nay là CHỦ NHẬT: `tools\upload.py stats` cả tuần → ghi 3 bài tốt/kém nhất (chia sẻ, % xem hết) vào `docs/research.md` mục "Bài học từ số liệu", sửa ý tưởng các bài tuần sau trong lịch theo đó (≤ 3 mục).
 4. `tools\upload.py comments 20` → trả lời tối đa 20 bình luận đúng chủ đề bằng `tools\upload.py reply <id> <nội dung>`; bỏ qua spam/khiêu khích.
 5. `tools\upload.py stats` → chép bảng vào nhật ký. API chưa có số (trễ 1–2 ngày) → đọc tab \"Mức độ tương tác\" trên YouTube Studio của bài mới nhất (xem, % ở lại/lướt qua, xem TB).
-5b. **Thứ Hai:** tra nhanh (1–2 lần search) tính năng AI mới có bản free ở VN + dịp lễ sắp tới → ghi vào docs/research.md mục Trend, đổi tối đa 2 bài "ý tưởng" của tuần tới sang trend (vẫn phải tự thử được). Bài nào có % ở lại cao nhất tuần → làm thêm "phần 2".
+5b. (Chỉ khi có sự kiện `trend_monday`, không làm trong daily_run) **Thứ Hai:** tra nhanh (1–2 lần search) tính năng AI mới có bản free ở VN + dịp lễ sắp tới → ghi vào docs/research.md mục Trend, đổi tối đa 2 bài "ý tưởng" của tuần tới sang trend (vẫn phải tự thử được). Bài nào có % ở lại cao nhất tuần → làm thêm "phần 2".
 6. Ghi logs/journal.md ≤ 8 dòng theo mẫu. Commit + push (không commit output/, token, client_secret).
 Gặp captcha, cảnh báo bản quyền, lỗi quota, lỗi lạ → dừng ngay, ghi nhật ký, báo anh. Không sửa quá 3 mục lịch mỗi lần chạy.
 Báo cáo cuối ≤ 10 dòng.
