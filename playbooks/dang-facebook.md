@@ -1,15 +1,23 @@
-# Đăng Reel lên trang Facebook "Dev . AI Dùng Ngay"
+# Hẹn giờ Reel lên trang Facebook "Dev . AI Dùng Ngay"
 
-Đăng YouTube là đăng cả Facebook. Mỗi bài đã lên YouTube mà cột ghi chú trong `content/calendar.md` chưa có `FB` thì đăng Reel bằng Chrome của anh (Claude in Chrome).
+Đăng YouTube là đăng cả Facebook. **Vừa `upload.py upload` xong bài nào (YouTube hẹn giờ) thì hẹn giờ Reel FB cùng giờ ngay trong lần chạy đó**, để bài nằm sẵn ở Content Library › Scheduled (anh xem được giống YouTube). Không đặt timer `publish_due` để đăng sau nữa.
+Bài đăng ngay (`upload ... now`) thì chọn "Publish now" thay vì hẹn giờ. Cột ghi chú trong `content/calendar.md` đã có `FB` = đã hẹn/đã đăng, không làm lại.
 
-1. Mở https://www.facebook.com/profile.php?id=100093430483860. Nếu đang ở hồ sơ cá nhân thì bấm "Switch" để chuyển sang trang.
-2. Mở https://www.facebook.com/reels/create. Dùng `find` tìm ô chọn tệp bị ẩn, rồi `file_upload` tệp `output/NN-*.mp4`.
-3. Gõ chú thích gồm:
-   - tiêu đề;
+Dùng Chrome của anh (Claude in Chrome), 1 tab, đóng tab khi xong.
+
+1. Tệp: `.venv\Scripts\python tools\fb_video.py output\NN-*.mp4` → in ra đường dẫn để tải (tệp ≥ 9,5 MB thì tự nén bản riêng vào `output/fb/`, vì công cụ tải tệp giới hạn 10 MB).
+2. Mở https://www.facebook.com/reels/create (đang ở hồ sơ cá nhân thì chuyển sang trang trước). `find` ô chọn tệp bị ẩn → `file_upload` tệp ở bước 1.
+3. Bấm vào ô mô tả, gõ chú thích:
+   - tiêu đề (bỏ `#Shorts`);
    - "Câu lệnh mẫu:" kèm nguyên văn dòng `LỆNH:`;
-   - câu "Đã thử trên <công cụ> bản miễn phí. Lưu lại để dùng nhé!";
-   - hashtag `#MeoAI #ChatGPT #AI`.
-4. Đợi Facebook kiểm tra bản quyền xong rồi bấm Next. Bật "Add AI label", rồi bấm Post.
-5. Chờ khoảng 30 giây, mở tab Reels của trang và xem bài mới đã hiện chưa. Có rồi thì ghi `· FB dd/mm` vào cột ghi chú của lịch, và ghi `agent.py note "bài NN: đã lên FB"`.
+   - "Đã thử trên <công cụ> bản miễn phí. Lưu lại để dùng nhé!";
+   - `#MeoAI #ChatGPT #AI ` (có dấu cách cuối), rồi bấm Escape để đóng gợi ý hashtag.
+4. Đợi dòng dưới cùng báo "Your reel is safe to publish" (kiểm tra bản quyền, ~20 giây) → Next.
+5. Bật **Add AI label**. Bấm **Schedule** (cạnh nút Post):
+   - "Schedule for later" → ô Date mở lịch, bấm đúng ngày;
+   - ô Time mở danh sách → `find` option đúng giờ (vd. "7:00 PM", "9:30 PM", "7:00 AM", "12:00 PM") → `scroll_to` rồi bấm;
+   - `zoom` kiểm tra lại ngày + giờ (múi giờ trang là Asia/Saigon) → Done → nút dưới cùng thành "Schedule post" → bấm.
+6. Mở https://www.facebook.com/professional_dashboard/content/content_library/?filter=SCHEDULED&post_type=ALL_CONTENT → `get_page_text` thấy bài kèm đúng ngày giờ (có thể chậm ~20 giây, tải lại 1 lần). Có rồi thì ghi `· FB hẹn dd/mm HH:MM` vào cột ghi chú của lịch, và `agent.py note "bài NN: đã hẹn FB dd/mm HH:MM"`.
 
 Không bấm Boost. Không đổi cài đặt trang. Gặp captcha, cảnh báo bản quyền hoặc bị đăng xuất thì dừng lại và báo anh.
+Business Suite (`business.facebook.com/latest/reels_composer`) không mở được với trang này — dùng facebook.com như trên.
