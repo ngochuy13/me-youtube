@@ -14,7 +14,7 @@ Làm theo bài [Building always-on agents](https://claude.com/fr/resources/artic
 
 ## Vòng chạy
 
-Windows Task Scheduler có task **`AI-Dung-Ngay-Agent`**, cứ 15 phút gọi `pythonw tools\agent.py tick` một lần, chạy ngầm, không mở cửa sổ. Mỗi tick làm 4 bước:
+Windows Task Scheduler có task **`AI-Dung-Ngay-Agent`**, chạy khi anh đăng nhập máy và cứ 15 phút gọi `pythonw tools\agent.py tick` một lần, chạy ngầm, không mở cửa sổ. Mỗi tick làm 4 bước:
 
 1. Hẹn giờ nào đến hạn thì thành sự kiện.
 2. Quét các nguồn, không tốn token:
@@ -25,6 +25,13 @@ Windows Task Scheduler có task **`AI-Dung-Ngay-Agent`**, cứ 15 phút gọi `p
 4. Gửi tin trong hộp thư đi.
 
 Lịch **21:30** "youtube-ai-dung-ngay-hang-ngay" của app Claude vẫn chạy việc hằng ngày. Agent này không chạy `daily_run` để khỏi làm trùng.
+
+## Tắt máy / mở máy lại — làm tiếp từ chỗ dừng
+
+- **Sổ tiến độ `memory/progress.md`**: worker tự ghi `▶ bắt đầu` / `■ xong` / `✖ lỗi`; trong lúc chạy, agent ghi **mỗi bước xong** bằng `agent.py note "..."` (bài NN, bước gì, tệp/ID, bước tiếp). Tệp nằm trên đĩa nên tắt máy không mất.
+- **Mở máy**: task chạy lại 2 phút sau khi đăng nhập (và tick 15 phút bù lượt lỡ). `recover()` thấy khoá của tiến trình đã chết → trả sự kiện về hàng đợi, ghi `⚠ bị ngắt` vào sổ.
+- **Nối lại đúng phiên**: mỗi lần chạy có `--session-id` riêng. Bị ngắt thì lần sau chạy `claude -p --resume <phiên cũ> --fork-session` → Claude còn nguyên ngữ cảnh lần trước + đọc 15 dòng cuối sổ tiến độ, **không làm lại bước đã ghi xong** và kiểm tra kênh trước khi đăng để không đăng trùng.
+- `agent.py status` cho anh xem 8 dòng tiến độ gần nhất.
 
 ## Anh dùng
 

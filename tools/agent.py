@@ -17,7 +17,8 @@ Lệnh:
   timer add <khi> <loại> [ghi chú]   agent tự hẹn: <khi> = 2h | 30m | 1d | 2026-12-11T09:00
   send "<tin>"                 agent báo anh (tối đa 3 tin/ngày, không gửi 23:00–07:00 trừ khi khẩn)
   ask "<câu hỏi>"              agent xin duyệt/hỏi; câu trả lời quay về thành sự kiện mới
-  status                       xem hộp thư, hẹn giờ, lần chạy gần nhất
+  note "<tiến độ>"             agent ghi 1 bước vừa xong vào memory/progress.md (tắt máy vẫn còn)
+  status                       xem hộp thư, hẹn giờ, tiến độ, lần chạy gần nhất
   run-now                      chạy worker ngay (bỏ qua thời gian chờ gom)
 """
 import datetime as dt
@@ -28,6 +29,7 @@ import shutil
 import sqlite3
 import subprocess
 import sys
+import uuid
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -35,6 +37,7 @@ STATE = ROOT / "state"
 DB = STATE / "agent.db"
 LOCK = STATE / "worker.lock"
 OUTBOX_MD = ROOT / "logs/outbox.md"
+PROGRESS = ROOT / "memory/progress.md"    # sổ tiến độ: tắt máy giữa chừng vẫn biết làm tới đâu
 RUN_LOG = STATE / "runs.log"
 PY = ROOT / ".venv/Scripts/python.exe"
 WORKER_TIMEOUT = 60 * 60          # 1 phiên tối đa 60 phút
@@ -164,12 +167,20 @@ def poll_sources(c):
 
 
 # ---------- 3. worker ----------
+RESUME_NOTE = """
+!! LẦN CHẠY TRƯỚC BỊ NGẮT GIỮA CHỪNG (tắt máy/treo). Đây là phiên nối lại. Làm TIẾP từ bước cuối trong sổ tiến độ, kiểm tra
+kết quả thật (tệp trong output/, video trên kênh) trước khi làm lại bất cứ bước nào. Tệp đang dựng dở thì dựng lại từ đầu.
+"""
+
 PROMPT = """Em là agent LUÔN BẬT của kênh YouTube "Dev · AI Dùng Ngay" + trang Facebook "Dev . AI Dùng Ngay".
 Lần chạy này do bộ hẹn giờ/sự kiện đánh thức (anh KHÔNG ngồi xem). Thư mục: {root}.
 
 Bộ nhớ — đọc trước, theo thứ tự: CLAUDE.md (lời dặn của anh, luật an toàn), memory/README.md (chỉ mục),
 memory/sent.md (tin đã báo anh — đừng lặp lại). Chỉ mở tệp khác khi việc cần tới.
 
+SỔ TIẾN ĐỘ — 15 dòng cuối của memory/progress.md:
+{progress}
+{resume}
 SỰ KIỆN CẦN XỬ LÝ (gom thành 1 lần chạy):
 {events}
 
@@ -187,6 +198,12 @@ Công cụ của agent (chạy bằng {py} tools\\agent.py ...):
 - `send "<tin>"` — chỉ báo anh khi đáng biết (bài đã lên, lỗi cần anh, số liệu bất thường). Mặc định IM LẶNG. ≤ 1 tin/lần chạy, ≤ 3 dòng.
 - `ask "<câu hỏi>"` — khi cần anh duyệt (việc ngoài quyền, đăng nhập, tiền, xoá). Hỏi xong thì DỪNG việc đó, làm việc khác.
 
+GHI TIẾN ĐỘ (bắt buộc — anh có thể tắt máy bất cứ lúc nào):
+- Xong MỖI bước có kết quả (thử mẹo, chụp cảnh, viết kịch bản, dựng video, đăng YouTube kèm id, đăng Facebook, trả lời bình luận…)
+  → chạy ngay `{py} tools\agent.py note "<bài NN: bước gì xong, tệp/ID ở đâu, bước tiếp>"`.
+- Trước khi làm 1 bước, xem sổ tiến độ: bước đã ghi xong thì KHÔNG làm lại. Trước khi đăng: kiểm tra kênh/lịch xem bài đã lên chưa
+  (`upload.py stats` hoặc cột ghi chú lịch) để không bao giờ đăng trùng.
+
 Kết thúc mỗi lần chạy:
 1. Cập nhật bộ nhớ: memory/tasks.md (việc dở + bước tiếp), logs/journal.md (≤ 8 dòng/ngày), memory/sent.md nếu đã send.
 2. Commit + push (không commit output/, state/, token, client_secret).
@@ -195,29 +212,85 @@ Luật tiết kiệm token trong CLAUDE.md vẫn áp dụng. Gặp captcha/khoá
 """
 
 
-def worker(c, force=False):
-    if LOCK.exists():
+def pid_alive(pid):
+    """Windows: hỏi tiến trình còn sống không (KHÔNG dùng os.kill — trên Windows nó giết luôn)."""
+    import ctypes
+    k = ctypes.windll.kernel32
+    h = k.OpenProcess(0x1000, False, int(pid))        # PROCESS_QUERY_LIMITED_INFORMATION
+    if not h:
+        return False
+    code = ctypes.c_ulong()
+    k.GetExitCodeProcess(h, ctypes.byref(code))
+    k.CloseHandle(h)
+    return code.value == 259                           # STILL_ACTIVE
+
+
+def note(text, sid=""):
+    """Ghi 1 dòng vào sổ tiến độ (giữ 80 dòng cuối)."""
+    PROGRESS.parent.mkdir(exist_ok=True)
+    head = "# Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)\n\n"
+    old = PROGRESS.read_text(encoding="utf-8").splitlines()[2:] if PROGRESS.exists() else []
+    old.append(f"- {NOW():%d/%m %H:%M}{f' [{sid[:8]}]' if sid else ''} {text}")
+    PROGRESS.write_text(head + "\n".join(old[-80:]) + "\n", encoding="utf-8")
+
+
+def progress_tail(n=15):
+    return "\n".join(PROGRESS.read_text(encoding="utf-8").splitlines()[2:][-n:]) if PROGRESS.exists() else "(trống)"
+
+
+def recover(c):
+    """Máy tắt / worker chết giữa chừng → trả sự kiện về hàng đợi, nhớ phiên cũ để nối lại."""
+    if not LOCK.exists():
+        stuck = c.execute("SELECT COUNT(*) FROM events WHERE status='running'").fetchone()[0]
+        if not stuck:
+            return False
+        info = {}
+    else:
         try:
-            age = NOW().timestamp() - LOCK.stat().st_mtime
-        except FileNotFoundError:
-            age = 0
-        if age < WORKER_TIMEOUT + 300:
-            return "đang có worker chạy"
-        LOCK.unlink(missing_ok=True)          # worker trước chết giữa chừng → lấy lại sự kiện
+            info = json.loads(LOCK.read_text())
+        except (ValueError, OSError):
+            info = {"pid": 0}
+        if not isinstance(info, dict):                     # khoá kiểu cũ: chỉ có số pid
+            info = {"pid": info}
+        age = NOW().timestamp() - LOCK.stat().st_mtime
+        if pid_alive(info.get("pid", 0)) and age < WORKER_TIMEOUT + 300:
+            return True                                   # đang chạy thật
+        LOCK.unlink(missing_ok=True)
+    c.execute("UPDATE events SET status='pending', ready=? WHERE status='running'", (NOW().isoformat(),))
+    if info.get("session"):
+        c.execute("INSERT OR REPLACE INTO kv VALUES('resume_session',?)", (info["session"],))
+    c.commit()
+    note("⚠ Lần chạy trước bị ngắt (tắt máy/treo) — sẽ làm tiếp từ bước ghi cuối.", info.get("session", ""))
+    log("RECOVER: lấy lại sự kiện đang dở")
+    return False
+
+
+def worker(c, force=False):
+    if recover(c):
+        return "đang có worker chạy"
     q = "SELECT * FROM events WHERE status='pending'" + ("" if force else " AND ready<=?")
     evs = c.execute(q + " ORDER BY id", () if force else (NOW().isoformat(),)).fetchall()
     if not evs:
         return "không có việc"
-    LOCK.write_text(str(os.getpid()))
+    resume = (c.execute("SELECT v FROM kv WHERE k='resume_session'").fetchone() or [None])[0]
+    sid = str(uuid.uuid4())
+    LOCK.write_text(json.dumps({"pid": os.getpid(), "session": sid, "started": NOW().isoformat()}))
     ids = [e["id"] for e in evs]
     c.execute(f"UPDATE events SET status='running', tries=tries+1 WHERE id IN ({','.join('?' * len(ids))})", ids)
+    c.execute("DELETE FROM kv WHERE k='resume_session'")
     c.commit()
     lines = "\n".join(f"- [{e['type']}] {e['body']}" for e in evs)
-    prompt = PROMPT.format(root=ROOT, events=lines, py=PY.relative_to(ROOT))
+    prompt = PROMPT.format(root=ROOT, events=lines, py=PY.relative_to(ROOT), progress=progress_tail(),
+                           resume=RESUME_NOTE if resume else "")
     exe = shutil.which("claude") or str(Path.home() / ".local/bin/claude.exe")
     # Lời nhắc đi qua stdin (không qua dòng lệnh) để khỏi vỡ dấu ngoặc/xuống dòng trên Windows.
+    # Nối lại phiên bị ngắt (giữ nguyên ngữ cảnh) nếu có; phiên mới luôn có id riêng để lần sau nối được.
     cmd = [exe, "-p", "--permission-mode", "auto", "--model", MODEL, "--chrome", "--output-format", "json"]
-    log(f"RUN {len(evs)} sự kiện: {', '.join(sorted({e['type'] for e in evs}))}")
+    cmd += ["--resume", resume, "--fork-session", "--session-id", sid] if resume else ["--session-id", sid]
+    os.environ["AGENT_SESSION"] = sid
+    kinds = ", ".join(sorted({e["type"] for e in evs}))
+    note(f"▶ Bắt đầu ({kinds}){' — nối lại phiên ' + resume[:8] if resume else ''}", sid)
+    log(f"RUN {len(evs)} sự kiện: {kinds}")
     try:
         r = subprocess.run(cmd, cwd=ROOT, input=prompt, capture_output=True, text=True, encoding="utf-8",
                            timeout=WORKER_TIMEOUT, creationflags=NOWIN)
@@ -233,6 +306,9 @@ def worker(c, force=False):
         ok, summary = False, "quá 60 phút"
     finally:
         LOCK.unlink(missing_ok=True)
+    if resume and not ok and "No conversation found" in summary:   # phiên cũ mất → lần sau chạy phiên mới
+        log("phiên cũ không còn, lần sau chạy mới")
+    note(("■ Xong: " if ok else "✖ Lỗi: ") + summary.replace("\n", " ")[:200], sid)
     log(("OK " if ok else "LỖI ") + summary.replace("\n", " ")[:400])
     if ok:
         c.execute(f"UPDATE events SET status='done', done=? WHERE id IN ({','.join('?' * len(ids))})",
@@ -307,6 +383,9 @@ def main():
         fire_timers(c)
         print(worker(c, force=True))
         dispatch(c)
+    elif cmd == "note":
+        note(" ".join(a), os.environ.get("AGENT_SESSION", ""))
+        print("Đã ghi tiến độ.")
     elif cmd == "say":
         add_event(c, "user", " ".join(a), src=f"user:{NOW().isoformat()}")
         print("Đã nhận — agent làm ở lần tick tới (≤ 15 phút).")
@@ -333,6 +412,7 @@ def main():
         print("\nHẹn giờ:")
         for t in c.execute("SELECT * FROM timers WHERE status='active' ORDER BY due"):
             print(f"  {t['due'][5:16]} {t['kind']:8} {t['type']} {t['body'] or ''}"[:120])
+        print("\nTiến độ gần nhất:\n" + progress_tail(8))
         print("\nTin chưa gửi:", c.execute("SELECT COUNT(*) FROM outbox WHERE status='pending'").fetchone()[0])
     else:
         sys.exit(__doc__)

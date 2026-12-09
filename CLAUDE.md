@@ -102,6 +102,7 @@ Không bài nào được đăng chỉ để đủ số. Trước khi đăng, t�
 - 09/12/2026: **Mỗi video 1 theme khác nhau** (anh: "giống nhau hết ko ổn") — `make_video.py` có 6 theme (dem, giay, neon, chanh, rung, sang), tự xoay vòng theo số bài hoặc ghi `theme:` trong kịch bản; ảnh chụp đặt trong khung cửa sổ, cảnh tĩnh có máy quay chậm. Không để 2 bài liền nhau cùng theme.
 - 09/12/2026: **Dựng bằng Remotion** (anh bảo thêm): chữ bay vào, câu lệnh gõ từng chữ, phụ đề chạy theo lời đọc, cửa sổ trình duyệt động. `make_video.py` tự dùng nếu có `tools/remotion/node_modules` (cài: `cd tools/remotion; npm i`); lỗi thì chạy `ENGINE=ffmpeg` để dùng bộ dựng cũ.
 - 09/12/2026: **Agent luôn bật** (anh: "alway on chứ ko phải mỗi lần tao nói mới làm"): `tools/agent.py` tick 15 phút qua Windows Task Scheduler, tự bắt sự kiện (bài sắp tới giờ, bình luận, hẹn tự đặt), tự chạy Claude, báo anh ít và đúng lúc. Xem `playbooks/always-on.md`. Mỗi lần chạy: đọc `memory/README.md`, kết thúc thì cập nhật `memory/tasks.md`.
+- 09/12/2026: **Làm tới đâu ghi tới đó** (anh: tắt máy mở lại phải biết làm tiếp từ đâu): xong mỗi bước → `agent.py note "..."` vào `memory/progress.md`; mở máy agent tự nối lại phiên bị ngắt và làm tiếp, không làm lại bước đã xong, không đăng trùng.
 - 09/12/2026: Repo phải **tự động từ đầu tới cuối** — anh không thu, không quay; dùng giọng nhân bản + tự quay màn hình, tự đăng, tự đọc số liệu để tối ưu.
 
 ## Bản đồ repo

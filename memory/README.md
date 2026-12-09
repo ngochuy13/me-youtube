@@ -8,6 +8,7 @@ Theo bài "Building always-on agents": bộ nhớ chỉ giữ cái **không tra 
 | Ghi chú về anh / kênh | `memory/notes.md` |
 | Tin đã báo anh (đừng lặp lại) | `memory/sent.md` |
 | Việc dở + bước tiếp | `memory/tasks.md` |
+| Sổ tiến độ từng bước (tắt máy vẫn còn) | `memory/progress.md` — đọc 15 dòng cuối trước khi làm |
 | Lịch bài + trạng thái | `content/calendar.md` (con trỏ, không chép) |
 | Số liệu + trend | `docs/research.md` |
 | Nhật ký ngày | `logs/journal.md` |
