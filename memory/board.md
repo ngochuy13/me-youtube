@@ -11,7 +11,6 @@ Việc dở (chờ timer/vòng sau):
 - Dựng + đăng bài 08 (kịch bản đã xong, hẹn 13/12 19:00).
 - Dựng bài 09 khi tới lượt Sản xuất (kịch bản đã xong, hẹn 14/12 19:00).
 - Đọc lại số liệu bài 02/03 sau mốc 24h (10/12 ~15:00) — timer check_stats đã đặt 11/12 09:00 và 17:55.
-- Đăng FB Reel bài 06 khi qua giờ công khai 11/12 19:00 (timer publish_due đã đặt).
-- Đăng FB Reel bài 07 khi qua giờ công khai 12/12 19:00 (timer publish_due 12/12 19:05 đã đặt).
+- FB Reel 05–07 đã hẹn giờ sẵn trên Facebook (10–12/12 19:00), không cần timer publish_due nữa.
 
 Vòng 5 việc hoàn tất → nghỉ 1 tiếng rồi chạy vòng mới (theo quy ước "nguyên một vòng cách nhau 1h").

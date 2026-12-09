@@ -57,3 +57,25 @@
 - 09/12 19:33 [8eebed2d] Content: bai 09: viet kich ban xong tai content/scripts/09-cong-thuc-excel.md (hook + van de + cach + lenh SUMIF that + dan ket qua + ket, theme mac dinh xoay vong = neon, khac bai 08 giay/bai 07 dem). Cap nhat calendar.md bai 09: y tuong -> kich ban xong, ghi chu duong dan script + tested Gemini free 09/12. Buoc tiep: dung video + dang (de vong San xuat sau, KHONG lam lan nay theo chi dao PM).
 - 09/12 19:34 [8eebed2d] Content: bai 09 xong viec 5/5 (Toi uu) PM giao - khong sua bai cu, da commit+push (515135f). Khong co gi can bao anh.
 - 09/12 19:34 [8eebed2d] Viec 5/5 (Toi uu) vong moi xong: KHONG sua bai cu (02/03 chua du 24h, bai 01 cho video dai tuan 1 chua dang). Giao Content viet kich ban bai 09 (cong thuc Excel tieng Viet) - da tu thu that tren Gemini free (09/12) + dan vao Google Sheets ra dung 24, luu content/scripts/09-cong-thuc-excel.md + 2 anh content/clips/09-*.png, calendar.md bai 09 -> kich ban xong. Content da tu commit+push (515135f). Vong 5 viec hoan tat, nghi 1 tieng truoc vong moi.
+- 09/12 19:35 [8eebed2d] ■ Xong: Việc 5/5 (Tối ưu) xong: không sửa bài cũ (02/03 chưa đủ 24h, bài 01 chờ video dài tuần 1 chưa đăng); giao Content viết kịch bản bài 09 ("công thức Excel bằng tiếng Việt") — đã tự thử thật trên Gemini 
+- 09/12 19:35 ⏭ Hẹn mkt_trend lúc 20:35
+- 09/12 20:46 ⏭ Bỏ qua Xu hướng — vừa chạy 1 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
+- 09/12 20:46 ⏭ Hẹn mkt_report lúc 20:46
+- 09/12 20:46 ⏭ Bỏ qua Số liệu — vừa chạy 1 giờ trước (chạy lại sau 6 giờ) (không mở Claude, 0 token)
+- 09/12 20:46 ⏭ Hẹn mkt_comments lúc 20:46
+- 09/12 20:46 ⏭ Bỏ qua Bình luận — YouTube không có bình luận mới chưa trả lời (Facebook kiểm lại sau 5 giờ) (không mở Claude, 0 token)
+- 09/12 20:46 ⏭ Hẹn content_make lúc 20:46
+- 09/12 20:46 ⏭ Bỏ qua Sản xuất — lịch đã hẹn sẵn 3 bài, bài kế đã có kịch bản (không mở Claude, 0 token)
+- 09/12 20:46 ⏭ Hẹn content_optimize lúc 20:46
+- 09/12 20:46 ⏭ Bỏ qua Tối ưu — vừa chạy 1 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
+- 09/12 20:46 ⏭ Hẹn mkt_trend lúc 21:46
+- 09/12 22:01 ⏭ Bỏ qua Xu hướng — vừa chạy 3 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
+- 09/12 22:01 ⏭ Hẹn mkt_report lúc 22:01
+- 09/12 22:01 ⏭ Bỏ qua Số liệu — vừa chạy 3 giờ trước (chạy lại sau 6 giờ) (không mở Claude, 0 token)
+- 09/12 22:01 ⏭ Hẹn mkt_comments lúc 22:01
+- 09/12 22:01 ⏭ Bỏ qua Bình luận — YouTube không có bình luận mới chưa trả lời (Facebook kiểm lại sau 3 giờ) (không mở Claude, 0 token)
+- 09/12 22:01 ⏭ Hẹn content_make lúc 22:01
+- 09/12 22:01 [984e76f0] ▶ Bắt đầu (content_make)
+- 09/12 22:08 [984e76f0] Content: bai 08: dung video xong (Remotion, theme giay - khac bai 07 dem/bai 06 sang, 45.5s, 4 clip Gemini that: truoc/lenh/sau). Qua 3 cau hoi chat luong. Buoc tiep: upload.py upload (hen gio 10/12 07:00).
+- 09/12 22:09 [984e76f0] Content: bai 08: da hen gio YouTube 10/12/2026 07:00 (https://youtube.com/shorts/0jS5AcRc8ds, nhan AI bat). calendar.md tu cap nhat 'da hen gio'. FB CHUA dang - theo quy uoc daily-run.md 3c: chi dang Reel khi YouTube da cong khai (gio chua toi, con ~9h nua). Se dang FB sau khi qua 10/12 07:00.
+- 09/12 22:09 [984e76f0] Content: bai 08: da dat timer publish_due (10/12 07:05, nhac dang FB Reel sau YouTube cong khai) va check_stats (11/12 22:09, 2 ngay). Xong viec PM giao (dung Remotion theme giay, hen gio YouTube, lich cap nhat). Khong sua calendar.md muc y tuong (doi chieu brief.md: Nano Banana/Gemini Live da co san bai 08/17, khong can sua).
