@@ -39,6 +39,8 @@ MARGIN = 90           # lề trái/phải
 SAFE_TOP, SAFE_BOTTOM = 260, 1450   # tránh vùng nút/chú thích của Shorts
 VOICE_SPEED = 1.0     # length_scale của Piper: <1 nhanh hơn
 VOICE_DIR, CLIP_DIR, MUSIC_DIR = ROOT / "content/voice", ROOT / "content/clips", ROOT / "content/music"
+CLONE_REF = VOICE_DIR / "_ref.wav"   # đoạn 3–8 giây giọng anh, cắt từ _mau-giong.*
+TTS_PY = ROOT / ".venv-tts/Scripts/python.exe"
 AUDIO_EXT = (".m4a", ".wav", ".mp3", ".aac", ".ogg", ".opus", ".flac", ".webm", ".3gp", ".amr")
 CLIP_W, CLIP_H, CLIP_Y = 960, 820, 680   # khung clip quay màn hình
 CLIP_X = None         # None = giữa; video dài: clip bên phải, chữ bên trái
@@ -164,6 +166,23 @@ def tts(text, out):
         return w.getnframes() / w.getframerate()
 
 
+def clone_all(scenes, work):
+    """Đọc mọi dòng ĐỌC: bằng giọng nhân bản trong 1 lần nạp mô hình → [(wav, giây)]."""
+    jobs = [{"text": sc["voice"], "out": str(work / f"c{i:02d}.wav")}
+            for i, sc in enumerate(scenes) if sc["voice"]]
+    jp = work / "clone_jobs.json"
+    jp.write_text(json.dumps(jobs, ensure_ascii=False), encoding="utf-8")
+    subprocess.run([str(TTS_PY), str(ROOT / "tools/clone_tts.py"), str(CLONE_REF), str(jp)],
+                   check=True, capture_output=True, env={**os.environ, "PYTHONUTF8": "1"})
+    out = []
+    for j in jobs:
+        wav = Path(j["out"]).with_name(Path(j["out"]).stem + "_n.wav")
+        ff("-i", j["out"], "-af", "loudnorm=I=-16:TP=-1.5,apad=pad_dur=0.3", "-ar", "44100", "-ac", "1", wav)
+        with wave.open(str(wav)) as w:
+            out.append((wav, w.getnframes() / w.getframerate()))
+    return out
+
+
 def ff(*args):
     subprocess.run([FFMPEG, "-y", "-loglevel", "error", *map(str, args)], check=True)
 
@@ -265,6 +284,9 @@ def build(script_path: Path):
     if rec:
         voices = split_recording(rec, sum(1 for s in scenes if s["voice"]), work)
         print(f"Giọng thật: {rec.name}")
+    elif CLONE_REF.exists() and TTS_PY.exists():
+        voices = clone_all(scenes, work)
+        print("Giọng nhân bản của anh (AI) → phải gắn nhãn.")
     else:
         voices = None
         print("CẢNH BÁO: chưa có bản thu content/voice/" + name + ".* → dùng giọng AI (phải gắn nhãn).")
@@ -304,7 +326,7 @@ def build(script_path: Path):
            "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", final)
     else:
         ff("-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", final)
-    info = {"ai_voice": rec is None, "clips": sum(1 for s in scenes if s["clip"]),
+    info = {"ai_voice": rec is None, "voice": "thu" if rec else ("nhan-ban" if voices else "piper"), "clips": sum(1 for s in scenes if s["clip"]),
             "music": music or None, "duration": round(total, 1), "long": long, "chapters": chapters}
     if long:
         render_thumb(meta, final.with_name(f"{name}-thumb.png"))

@@ -27,3 +27,4 @@ content/voice/*
 content/clips/*
 content/music/*
 !content/*/.gitkeep
+.venv-tts/

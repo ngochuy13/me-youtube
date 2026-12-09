@@ -24,3 +24,10 @@ Ra `output/<tên-kịch-bản>.mp4` (1080×1920, 30 fps) + ảnh/âm từng cả
 - `upload.py`: xong — xem `playbooks/upload-youtube.md` (anh cần tạo OAuth client + chạy `login`).
 - Chèn đoạn quay màn hình thật vào cảnh (hiện mới là cảnh chữ trên nền màu kênh).
 - Nhạc nền (YouTube Audio Library, ≈ -20 dB).
+
+## Giọng nhân bản (VieNeu-TTS v3 Turbo, Apache-2.0, chạy CPU)
+```powershell
+py -3.10 -m venv .venv-tts; .venv-tts\Scripts\python -m pip install vieneu
+```
+Đặt đoạn 3–8 giây giọng anh ở `content/voice/_ref.wav` → `make_video.py` tự đọc mọi bài bằng giọng đó
+(ưu tiên: bản thu riêng của bài > giọng nhân bản > Piper). Vẫn là giọng AI → bật nhãn.
