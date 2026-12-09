@@ -72,6 +72,9 @@
          font-size: 13px; font-weight: 600; cursor: pointer; }
   .btn.ghost { background: transparent; color: var(--text); border: 1px solid var(--line); }
   .btn:disabled { opacity: .5; cursor: wait; }
+  #ask { position: fixed; inset: 0; background: rgba(2,6,23,.7); display: none; align-items: center; justify-content: center; z-index: 6; }
+  #ask .card { background: var(--panel); border: 1px solid var(--cyan); border-radius: 12px; padding: 18px 20px; max-width: 420px; }
+  #ask .acts { justify-content: flex-end; margin-top: 14px; }
   #toast { position: fixed; right: 20px; bottom: 20px; background: var(--panel2); border: 1px solid var(--cyan);
            border-radius: 8px; padding: 10px 14px; display: none; z-index: 5; }
 </style>
@@ -98,6 +101,8 @@
   </aside>
 </main>
 <div id="toast"></div>
+<div id="ask"><div class="card"><div id="askText"></div>
+  <div class="acts"><button class="btn ghost" id="askNo">Thôi</button><button class="btn" id="askYes">Đồng ý</button></div></div></div>
 <script>
 const FILE_NAMES = { brief: "Bản tin Marketing", board: "Bảng việc PM", tasks: "Việc dở", calendar: "Lịch đăng", research: "Nghiên cứu" };
 const LABEL = { check_stats: "Đọc số liệu (hẹn riêng)", publish_due: "Đăng bài (hẹn riêng)", user: "Anh giao việc", answer: "Anh trả lời" };
@@ -232,8 +237,19 @@ function toast(msg) {
   const t = document.getElementById("toast"); t.textContent = msg; t.style.display = "block";
   clearTimeout(toast.h); toast.h = setTimeout(() => t.style.display = "none", 5000);
 }
+function confirmBox(text) {   // không dùng confirm(): trình duyệt trong app tự bấm "Hủy"
+  const box = document.getElementById("ask");
+  document.getElementById("askText").textContent = text;
+  box.style.display = "flex";
+  return new Promise(res => {
+    const done = v => { box.style.display = "none"; res(v); };
+    document.getElementById("askYes").onclick = () => done(true);
+    document.getElementById("askNo").onclick = () => done(false);
+    box.onclick = e => { if (e.target === box) done(false); };
+  });
+}
 async function act(kind, run, ask, btn) {
-  if (!confirm(ask)) return;
+  if (!(await confirmBox(ask))) return;
   if (btn) btn.disabled = true;
   try {
     const r = await fetch("/api/action", { method: "POST", headers: { "Content-Type": "application/json", "X-Agent": "1" },
