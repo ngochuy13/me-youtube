@@ -9,35 +9,35 @@ Nhịp tuần: **T1** nền tảng câu lệnh · **T2** văn phòng · **T3** h
 |---|---|---|---|---|---|
 | 01 | 15/12/2026 19:00 | Công thức prompt 4 phần: vai trò – việc – bối cảnh – định dạng | Câu lệnh của bạn thiếu 1 trong 4 thứ này nên AI trả lời dở | đã đăng | https://youtube.com/shorts/xnYKx-WG20o |
 | 02 | 16/12/2026 19:00 | Bắt AI hỏi lại bạn trước khi trả lời | Thêm 1 câu này, AI hết trả lời lạc đề | đã hẹn giờ | https://youtube.com/shorts/JKrqD48XB4I |
-| 03 | 17/12/2026 19:00 | Bắt AI ghi nguồn và nói 'không biết' để bớt bịa | AI bịa số liệu? Dán câu này vào trước | đã hẹn giờ | https://youtube.com/shorts/2mPh5qWVQBg |
-| 04 | 18/12/2026 19:00 | Đưa 1 ví dụ mẫu để AI viết đúng giọng của bạn | Muốn AI viết giống bạn, đừng tả — hãy đưa 1 ví dụ | đã hẹn giờ | https://youtube.com/shorts/_9skVX5Xw9g |
-| 05 | 19/12/2026 19:00 | Cài hướng dẫn tuỳ chỉnh / bộ nhớ 1 lần, dùng mãi | Gõ 1 lần, AI nhớ bạn là ai mãi mãi | kịch bản xong | |
-| 06 | 20/12/2026 19:00 | Bảo AI chấm điểm và tự sửa câu trả lời của chính nó | Câu trả lời đầu tiên của AI luôn chưa phải tốt nhất | kịch bản xong | |
-| 07 | 21/12/2026 19:00 | Yêu cầu trả về dạng bảng để dán thẳng vào Excel/Sheets | Đừng copy từng dòng — bảo AI trả về bảng | kịch bản xong | |
-| 08 | 22/12/2026 19:00 | Viết email từ chối / nhắc việc lịch sự trong 10 giây | Email khó nói nhất, AI viết trong 10 giây | ý tưởng | |
-| 09 | 23/12/2026 19:00 | Viết công thức Excel bằng tiếng Việt: mô tả → ra hàm | Không nhớ hàm Excel? Nói tiếng Việt là đủ | ý tưởng | |
-| 10 | 24/12/2026 19:00 | Sửa công thức Excel bị lỗi: dán công thức + lỗi + mẫu dữ liệu | #VALUE! lại hiện? Gửi AI đủ 3 thứ này | ý tưởng | |
-| 11 | 25/12/2026 19:00 | Biên bản họp từ ghi chú lộn xộn → việc, người, hạn | Ghi chú họp lộn xộn thành danh sách việc trong 5 giây | ý tưởng | |
-| 12 | 26/12/2026 19:00 | Tóm tắt file PDF dài thành 5 ý + câu hỏi cần làm rõ | PDF 40 trang, đọc trong 30 giây | ý tưởng | |
-| 13 | 27/12/2026 19:00 | Dàn ý slide 10 trang từ 1 đoạn mô tả | Sếp cần slide trong 1 tiếng? Bắt đầu từ câu này | ý tưởng | |
-| 14 | 28/12/2026 19:00 | Viết lại tin nhắn cho sếp/khách cho chuyên nghiệp | Tin nhắn này gửi sếp được chưa? Hỏi AI trước | ý tưởng | |
-| 15 | 29/12/2026 19:00 | Giải thích khái niệm khó theo 3 mức: trẻ 10 tuổi → chuyên gia | Không hiểu bài? Bảo AI giải thích như cho trẻ 10 tuổi | ý tưởng | |
-| 16 | 30/12/2026 19:00 | Biến tài liệu thành 10 câu trắc nghiệm tự kiểm tra | Đọc xong nhớ được bao nhiêu? Để AI kiểm tra bạn | ý tưởng | |
-| 17 | 31/12/2026 19:00 | Luyện nói tiếng Anh với chế độ giọng nói miễn phí | Luyện nói tiếng Anh mỗi sáng, không cần gia sư | ý tưởng | |
-| 18 | 01/01/2027 19:00 | Sửa lỗi ngữ pháp tiếng Anh kèm giải thích ngắn | Đừng chỉ sửa câu — bắt AI chỉ lỗi bạn hay sai | ý tưởng | |
-| 19 | 02/01/2027 19:00 | Lập lộ trình học 30 ngày cho 1 kỹ năng | Muốn học kỹ năng mới? Xin AI lộ trình 30 ngày | ý tưởng | |
-| 20 | 03/01/2027 19:00 | Học từ video dài: dán transcript → tóm tắt + flashcard | Video 1 tiếng, học trong 3 phút | ý tưởng | |
-| 21 | 04/01/2027 19:00 | Phương pháp Feynman: tự giảng lại, AI chỉ lỗ hổng | Cách học nhớ lâu nhất: giảng lại cho AI nghe | ý tưởng | |
-| 22 | 05/01/2027 19:00 | Chụp ảnh hoá đơn/bảng → AI ra bảng số liệu | Chụp 1 tấm ảnh, ra ngay bảng Excel | ý tưởng | |
-| 23 | 06/01/2027 19:00 | NotebookLM: hỏi đáp trên chính tài liệu của bạn | AI chỉ trả lời từ tài liệu của bạn — không bịa | ý tưởng | |
-| 24 | 07/01/2027 19:00 | Tạo podcast tóm tắt tài liệu để nghe khi đi xe | Biến tài liệu thành podcast nghe trên đường đi làm | ý tưởng | |
-| 25 | 08/01/2027 19:00 | Viết CV theo đúng mô tả công việc | CV này trượt vì thiếu từ khoá — AI chỉ ra trong 10 giây | ý tưởng | |
-| 26 | 09/01/2027 19:00 | Luyện phỏng vấn: AI đóng vai nhà tuyển dụng | Phỏng vấn thử với AI trước khi gặp thật | ý tưởng | |
-| 27 | 10/01/2027 19:00 | Lên thực đơn tuần + danh sách đi chợ theo ngân sách | Thực đơn 7 ngày, 500 nghìn, AI lo hết | ý tưởng | |
-| 28 | 11/01/2027 19:00 | Lên lịch trình du lịch theo ngân sách & sở thích | Lịch trình Đà Lạt 3 ngày trong 20 giây | ý tưởng | |
-| 29 | 12/01/2027 19:00 | Kiểm tra tin giả / ảnh AI: 3 câu hỏi nên hỏi | Ảnh này thật hay AI? Hỏi 3 câu này | ý tưởng | |
-| 30 | 13/01/2027 19:00 | Tổng kết: 1 câu lệnh 'trợ lý cá nhân' gom các mẹo 30 ngày | 30 ngày mẹo AI gom trong 1 câu lệnh — lưu lại | ý tưởng | |
-| 31 | 20/12/2026 10:00 | VIDEO DÀI tuần 1 (16:9, 8–10 phút): gom + làm mẫu kỹ bài 01–06, quay màn hình từng bước | Mở bằng kết quả trước/sau rõ nhất trong tuần | kịch bản xong | |
-| 32 | 27/12/2026 10:00 | VIDEO DÀI tuần 2: gom + làm mẫu kỹ bài 07–13 | Mở bằng mẹo được chia sẻ nhiều nhất tuần | ý tưởng | |
-| 33 | 03/01/2027 10:00 | VIDEO DÀI tuần 3: gom + làm mẫu kỹ bài 14–20 | Mở bằng mẹo được chia sẻ nhiều nhất tuần | ý tưởng | |
-| 34 | 10/01/2027 10:00 | VIDEO DÀI tuần 4: gom + làm mẫu kỹ bài 21–27 | Mở bằng mẹo được chia sẻ nhiều nhất tuần | ý tưởng | |
+| 03 | 09/12/2026 14:57 | Bắt AI ghi nguồn và nói 'không biết' để bớt bịa | AI bịa số liệu? Dán câu này vào trước | đã đăng | https://youtube.com/shorts/2mPh5qWVQBg |
+| 04 | 09/12/2026 14:57 | Đưa 1 ví dụ mẫu để AI viết đúng giọng của bạn | Muốn AI viết giống bạn, đừng tả — hãy đưa 1 ví dụ | đã đăng | https://youtube.com/shorts/_9skVX5Xw9g |
+| 05 | 10/12/2026 19:00 | Cài hướng dẫn tuỳ chỉnh / bộ nhớ 1 lần, dùng mãi | Gõ 1 lần, AI nhớ bạn là ai mãi mãi | kịch bản xong | |
+| 06 | 11/12/2026 19:00 | Bảo AI chấm điểm và tự sửa câu trả lời của chính nó | Câu trả lời đầu tiên của AI luôn chưa phải tốt nhất | kịch bản xong | |
+| 07 | 12/12/2026 19:00 | Yêu cầu trả về dạng bảng để dán thẳng vào Excel/Sheets | Đừng copy từng dòng — bảo AI trả về bảng | kịch bản xong | |
+| 08 | 13/12/2026 19:00 | Viết email từ chối / nhắc việc lịch sự trong 10 giây | Email khó nói nhất, AI viết trong 10 giây | ý tưởng | |
+| 09 | 14/12/2026 19:00 | Viết công thức Excel bằng tiếng Việt: mô tả → ra hàm | Không nhớ hàm Excel? Nói tiếng Việt là đủ | ý tưởng | |
+| 10 | 15/12/2026 19:00 | Sửa công thức Excel bị lỗi: dán công thức + lỗi + mẫu dữ liệu | #VALUE! lại hiện? Gửi AI đủ 3 thứ này | ý tưởng | |
+| 11 | 16/12/2026 19:00 | Biên bản họp từ ghi chú lộn xộn → việc, người, hạn | Ghi chú họp lộn xộn thành danh sách việc trong 5 giây | ý tưởng | |
+| 12 | 17/12/2026 19:00 | Tóm tắt file PDF dài thành 5 ý + câu hỏi cần làm rõ | PDF 40 trang, đọc trong 30 giây | ý tưởng | |
+| 13 | 18/12/2026 19:00 | Dàn ý slide 10 trang từ 1 đoạn mô tả | Sếp cần slide trong 1 tiếng? Bắt đầu từ câu này | ý tưởng | |
+| 14 | 19/12/2026 19:00 | Viết lại tin nhắn cho sếp/khách cho chuyên nghiệp | Tin nhắn này gửi sếp được chưa? Hỏi AI trước | ý tưởng | |
+| 15 | 20/12/2026 19:00 | Giải thích khái niệm khó theo 3 mức: trẻ 10 tuổi → chuyên gia | Không hiểu bài? Bảo AI giải thích như cho trẻ 10 tuổi | ý tưởng | |
+| 16 | 21/12/2026 19:00 | Biến tài liệu thành 10 câu trắc nghiệm tự kiểm tra | Đọc xong nhớ được bao nhiêu? Để AI kiểm tra bạn | ý tưởng | |
+| 17 | 22/12/2026 19:00 | Luyện nói tiếng Anh với chế độ giọng nói miễn phí | Luyện nói tiếng Anh mỗi sáng, không cần gia sư | ý tưởng | |
+| 18 | 23/12/2026 19:00 | Sửa lỗi ngữ pháp tiếng Anh kèm giải thích ngắn | Đừng chỉ sửa câu — bắt AI chỉ lỗi bạn hay sai | ý tưởng | |
+| 19 | 24/12/2026 19:00 | Lập lộ trình học 30 ngày cho 1 kỹ năng | Muốn học kỹ năng mới? Xin AI lộ trình 30 ngày | ý tưởng | |
+| 20 | 25/12/2026 19:00 | Học từ video dài: dán transcript → tóm tắt + flashcard | Video 1 tiếng, học trong 3 phút | ý tưởng | |
+| 21 | 26/12/2026 19:00 | Phương pháp Feynman: tự giảng lại, AI chỉ lỗ hổng | Cách học nhớ lâu nhất: giảng lại cho AI nghe | ý tưởng | |
+| 22 | 27/12/2026 19:00 | Chụp ảnh hoá đơn/bảng → AI ra bảng số liệu | Chụp 1 tấm ảnh, ra ngay bảng Excel | ý tưởng | |
+| 23 | 28/12/2026 19:00 | NotebookLM: hỏi đáp trên chính tài liệu của bạn | AI chỉ trả lời từ tài liệu của bạn — không bịa | ý tưởng | |
+| 24 | 29/12/2026 19:00 | Tạo podcast tóm tắt tài liệu để nghe khi đi xe | Biến tài liệu thành podcast nghe trên đường đi làm | ý tưởng | |
+| 25 | 30/12/2026 19:00 | Viết CV theo đúng mô tả công việc | CV này trượt vì thiếu từ khoá — AI chỉ ra trong 10 giây | ý tưởng | |
+| 26 | 31/12/2026 19:00 | Luyện phỏng vấn: AI đóng vai nhà tuyển dụng | Phỏng vấn thử với AI trước khi gặp thật | ý tưởng | |
+| 27 | 01/01/2027 19:00 | Lên thực đơn tuần + danh sách đi chợ theo ngân sách | Thực đơn 7 ngày, 500 nghìn, AI lo hết | ý tưởng | |
+| 28 | 02/01/2027 19:00 | Lên lịch trình du lịch theo ngân sách & sở thích | Lịch trình Đà Lạt 3 ngày trong 20 giây | ý tưởng | |
+| 29 | 03/01/2027 19:00 | Kiểm tra tin giả / ảnh AI: 3 câu hỏi nên hỏi | Ảnh này thật hay AI? Hỏi 3 câu này | ý tưởng | |
+| 30 | 04/01/2027 19:00 | Tổng kết: 1 câu lệnh 'trợ lý cá nhân' gom các mẹo 30 ngày | 30 ngày mẹo AI gom trong 1 câu lệnh — lưu lại | ý tưởng | |
+| 31 | 13/12/2026 10:00 | VIDEO DÀI tuần 1 (16:9, 8–10 phút): gom + làm mẫu kỹ bài 01–06, quay màn hình từng bước | Mở bằng kết quả trước/sau rõ nhất trong tuần | kịch bản xong | |
+| 32 | 20/12/2026 10:00 | VIDEO DÀI tuần 2: gom + làm mẫu kỹ bài 07–13 | Mở bằng mẹo được chia sẻ nhiều nhất tuần | ý tưởng | |
+| 33 | 27/12/2026 10:00 | VIDEO DÀI tuần 3: gom + làm mẫu kỹ bài 14–20 | Mở bằng mẹo được chia sẻ nhiều nhất tuần | ý tưởng | |
+| 34 | 03/01/2027 10:00 | VIDEO DÀI tuần 4: gom + làm mẫu kỹ bài 21–27 | Mở bằng mẹo được chia sẻ nhiều nhất tuần | ý tưởng | |

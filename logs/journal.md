@@ -29,3 +29,5 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 - #04: thử ChatGPT free, trước 4 icon + 3 hashtag, sau đúng nhịp bài mẫu. 38,5s, hẹn 18/12 19:00 https://youtube.com/shorts/_9skVX5Xw9g
 - Bình luận: 0 mới · Số liệu: API chưa có số; không đọc lại Studio (đã ghi số bài 01 sáng nay).
 - FB Reels: chưa có bài nào tới ngày đăng → bỏ qua. Việc cần anh: không có.
+
+- 09/12 15:00 (anh bảo): đăng ngay 03, 04 bằng `upload.py publish`; lịch 05–30 dời lên mỗi ngày từ 10/12, video dài 13/12, 20/12, 27/12, 03/01. 02 vẫn hẹn 16/12.

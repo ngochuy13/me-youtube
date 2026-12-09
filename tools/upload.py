@@ -2,7 +2,8 @@
 
   login                       (ANH tự chạy 1 lần) mở trình duyệt để đăng nhập + cấp quyền → token.json
   check                       token còn hợp lệ? in tên kênh. Agent chạy lệnh này đầu mỗi lần.
-  upload <kịch-bản.md>        đăng output/<tên>.mp4 ở chế độ riêng tư + hẹn giờ theo content/calendar.md
+  upload <kịch-bản.md> [now]  đăng output/<tên>.mp4: hẹn giờ theo content/calendar.md; `now` → công khai ngay
+  publish <NN>                bài đã hẹn giờ → công khai ngay (cập nhật lịch)
   stats                       số liệu các bài đã đăng (lượt xem, chia sẻ, % xem, sub mới)
   comments [n]                bình luận mới chưa trả lời (mặc định 20)
   reply <comment_id> <nội dung>
@@ -89,15 +90,16 @@ def find_row(num):
     die(f"không thấy bài {num} trong lịch.")
 
 
-def set_row(num, status, note):
+def set_row(num, status, note, date=None):
     lines = calendar_rows()
     i, m = find_row(num)
-    lines[i] = f"| {m.group(1)} | {m.group(2)} |{m.group(3)}| {status} | {note} |"
+    lines[i] = f"| {m.group(1)} | {date or m.group(2)} |{m.group(3)}| {status} | {note} |"
     CALENDAR.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
 # ---------- đăng ----------
-def upload(script):
+def upload(script, now=""):
+    now = now == "now"
     script = Path(script)
     meta, scenes = parse(script.read_text(encoding="utf-8"))
     num = script.stem[:2]
@@ -111,7 +113,9 @@ def upload(script):
     if status in ("đã hẹn giờ", "đã đăng"):
         die(f"bài {num} đã ở trạng thái '{status}' — không đăng lại.", 0)
     when = dt.datetime.strptime(m.group(2), "%d/%m/%Y %H:%M").replace(tzinfo=TZ)
-    if when <= dt.datetime.now(TZ) + dt.timedelta(minutes=15):
+    if now:
+        when = dt.datetime.now(TZ)
+    elif when <= dt.datetime.now(TZ) + dt.timedelta(minutes=15):
         die(f"giờ đăng {m.group(2)} đã qua/quá sát — báo anh chọn giờ mới.")
 
     info_f = video.with_suffix(".json")
@@ -135,8 +139,8 @@ def upload(script):
             "tags": [t.lstrip("#") for t in meta.get("tags", "").split()],
         },
         "status": {
-            "privacyStatus": "private",
-            "publishAt": when.isoformat(),
+            "privacyStatus": "public" if now else "private",
+            **({} if now else {"publishAt": when.isoformat()}),
             "selfDeclaredMadeForKids": False,
             "containsSyntheticMedia": ai_voice,   # giọng AI → bật nhãn; giọng anh thu → tắt
         },
@@ -156,8 +160,28 @@ def upload(script):
             yt().thumbnails().set(videoId=resp["id"], media_body=MediaFileUpload(str(thumb))).execute()
         except HttpError as e:
             print(f"CẢNH BÁO: chưa đặt được ảnh bìa ({e.status_code}) — kênh cần xác minh số điện thoại.")
-    set_row(num, "đã hẹn giờ", url)
-    print(f"Đã hẹn giờ {m.group(2)}: {url} · nhãn AI: {'bật' if ai_voice else 'tắt'}")
+    if now:
+        set_row(num, "đã đăng", url, when.strftime("%d/%m/%Y %H:%M"))
+        print(f"Đã đăng công khai: {url} · nhãn AI: {'bật' if ai_voice else 'tắt'}")
+    else:
+        set_row(num, "đã hẹn giờ", url)
+        print(f"Đã hẹn giờ {m.group(2)}: {url} · nhãn AI: {'bật' if ai_voice else 'tắt'}")
+
+
+def publish(num):
+    _, m = find_row(num)
+    if m.group(4).strip() != "đã hẹn giờ":
+        die(f"bài {num} đang '{m.group(4).strip()}', không phải 'đã hẹn giờ'.", 0)
+    vid = re.search(r"(?:shorts/|v=)([\w-]{11})", m.group(5))
+    if not vid:
+        die(f"bài {num} không có link video trong lịch.")
+    vid = vid.group(1)
+    cur = yt().videos().list(part="status", id=vid).execute()["items"][0]["status"]
+    st = {"privacyStatus": "public", "selfDeclaredMadeForKids": False,
+          "containsSyntheticMedia": cur.get("containsSyntheticMedia", True)}
+    yt().videos().update(part="status", body={"id": vid, "status": st}).execute()
+    set_row(num, "đã đăng", m.group(5).strip(), dt.datetime.now(TZ).strftime("%d/%m/%Y %H:%M"))
+    print(f"Đã công khai bài {num}: {m.group(5).strip()} · nhãn AI: {'bật' if st['containsSyntheticMedia'] else 'tắt'}")
 
 
 # ---------- số liệu & bình luận ----------
@@ -209,7 +233,7 @@ def reply(cid, *words):
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     cmd, *args = sys.argv[1:] or ["-h"]
-    fn = {"login": login, "check": check, "upload": upload, "stats": stats,
+    fn = {"login": login, "check": check, "upload": upload, "publish": publish, "stats": stats,
           "comments": comments, "reply": reply}.get(cmd)
     if not fn:
         sys.exit(__doc__)

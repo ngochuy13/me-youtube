@@ -6,7 +6,7 @@
 
 **Kênh:** [Dev · AI Dùng Ngay · @HuyPham1989](https://www.youtube.com/@HuyPham1989) (đổi tên lần 2 ngày 09/12/2026, hết lượt đổi tới 23/12) · **Facebook:** [Dev . AI Dùng Ngay](https://www.facebook.com/profile.php?id=100093430483860) (đổi tên 09/12/2026, khoá đổi 60 ngày) · **Chủ đề:** **Mẹo AI dùng ngay** · **Định dạng:** YouTube Shorts dọc 9:16 hằng ngày + **1 video dài ngang 16:9 mỗi Chủ nhật** (bài 31–34)
 **Khán giả:** người đi làm, sinh viên Việt Nam dùng AI (ChatGPT, Claude, Gemini, Copilot…) nhưng chưa khai thác hết; cần 1 mẹo làm theo được ngay trong 1 phút, miễn phí hoặc có bản free.
-**Thời gian giao việc:** 30 ngày, từ **15/12/2026** (kết thúc 13/01/2027)
+**Thời gian giao việc:** từ **09/12/2026** (anh bảo đăng luôn, không hẹn xa), bài 30 ngày 04/01/2027
 **Màu kênh:** nền tối `#0F172A`, chữ nhấn xanh ngọc `#22D3EE`, phụ vàng `#FACC15` · **Giọng đọc:** **giọng nhân bản của anh** (VieNeu-TTS, mẫu `content/voice/_ref.wav`, anh duyệt 09/12/2026) — `make_video.py` tự dùng; luôn bật nhãn AI. Bản thu tay `content/voice/NN-*.m4a` nếu có thì được ưu tiên.
 **Tự động từ đầu tới cuối:** em tự viết kịch bản → tự thử mẹo trên công cụ thật bằng Chrome → tự chụp cảnh màn hình thật bằng Chrome → dựng → đăng YouTube + Facebook Reels → đọc số liệu → tối ưu bài sau. Anh không phải thu hay quay gì.
 
@@ -96,6 +96,7 @@ Không bài nào được đăng chỉ để đủ số. Trước khi đăng, t�
 > Mỗi lần anh góp ý ("chữ to hơn", "đọc chậm lại"…), em ghi một dòng vào đây kèm ngày.
 
 - 09/12/2026: Cảnh màn hình: ChatGPT hoặc Gemini, **chế độ trò chuyện tạm thời, thu gọn thanh bên** (không lộ lịch sử chat). ChatGPT của anh xưng "tao/mày" — anh duyệt: **cứ để, như vậy mới thật**. Không quay vùng màn hình máy (dính cửa sổ khác) — chụp ảnh tab bằng Chrome.
+- 09/12/2026: **Đăng luôn, đừng hẹn xa** — bài 03, 04 công khai ngay; lịch dời lên mỗi ngày từ 10/12. Bài xong mà giờ trong lịch đã qua → đăng ngay (`upload.py upload <kb> now`).
 - 09/12/2026: **Video dài hơn 45 giây cũng không sao** — đừng cắt bớt nội dung chỉ để đủ khung 30–45s.
 - 09/12/2026: Repo phải **tự động từ đầu tới cuối** — anh không thu, không quay; dùng giọng nhân bản + tự quay màn hình, tự đăng, tự đọc số liệu để tối ưu.
 
