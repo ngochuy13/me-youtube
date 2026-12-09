@@ -674,9 +674,33 @@ def web_state(nr=5, nl=10):
 def serve(port):
     from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
     from urllib.parse import parse_qs, urlparse
+    import hmac
+    import secrets
+    import socket
     page = ROOT / "tools/dashboard.html"
+    # Xem từ điện thoại trong mạng nhà (anh duyệt 10/12/2026): máy khác phải có mã bí mật
+    # (mở 1 lần http://<IP>:<cổng>/?k=<mã> → lưu cookie). Mã nằm ở state/web_key (không commit).
+    kf = STATE / "web_key"
+    if not kf.exists():
+        kf.write_text(secrets.token_urlsafe(16), encoding="utf-8")
+    secret = kf.read_text(encoding="utf-8").strip()
+    try:
+        ips = {i[4][0] for i in socket.getaddrinfo(socket.gethostname(), None, socket.AF_INET)}
+    except OSError:
+        ips = set()
+    hosts = {f"{h}:{port}" for h in ips | {"127.0.0.1", "localhost"}}
 
     class H(BaseHTTPRequestHandler):
+        def allowed(self):
+            """Máy này: luôn được. Máy khác: phải có cookie mã bí mật."""
+            if self.client_address[0] == "127.0.0.1":
+                return True
+            for part in (self.headers.get("Cookie") or "").split(";"):
+                k, _, v = part.strip().partition("=")
+                if k == "ak" and hmac.compare_digest(v, secret):
+                    return True
+            return False
+
         def send(self, body, ctype):
             b = body.encode("utf-8")
             self.send_response(200)
@@ -688,6 +712,15 @@ def serve(port):
 
         def do_GET(self):
             u = urlparse(self.path)
+            k = parse_qs(u.query).get("k", [""])[0]
+            if u.path == "/" and k and hmac.compare_digest(k, secret):   # mở link có mã → lưu cookie 1 năm
+                self.send_response(303)
+                self.send_header("Set-Cookie", f"ak={secret}; Path=/; Max-Age=31536000; HttpOnly; SameSite=Strict")
+                self.send_header("Location", "/")
+                self.end_headers()
+                return
+            if not self.allowed():
+                return self.send_error(403, "Can ma: mo link co ?k=... (xem state/web_key)")
             try:
                 if u.path == "/":
                     self.send(page.read_text(encoding="utf-8"), "text/html")
@@ -709,10 +742,10 @@ def serve(port):
 
         def do_POST(self):
             u = urlparse(self.path)
-            host_ok = self.headers.get("Host", "") in (f"127.0.0.1:{port}", f"localhost:{port}")
+            host = self.headers.get("Host", "")
             origin = self.headers.get("Origin")
-            if (u.path != "/api/action" or self.headers.get("X-Agent") != "1" or not host_ok
-                    or origin not in (None, f"http://127.0.0.1:{port}", f"http://localhost:{port}")):
+            if (u.path != "/api/action" or self.headers.get("X-Agent") != "1" or host not in hosts
+                    or origin not in (None, f"http://{host}") or not self.allowed()):
                 return self.send_error(403)
             try:
                 n = min(int(self.headers.get("Content-Length") or 0), 4096)
@@ -725,8 +758,10 @@ def serve(port):
         def log_message(self, *a):
             pass
 
-    srv = ThreadingHTTPServer(("127.0.0.1", port), H)   # chỉ máy này xem được
+    srv = ThreadingHTTPServer(("0.0.0.0", port), H)   # mạng nhà; tường lửa chỉ mở cho mạng nội bộ
     print(f"Trang theo dõi: http://127.0.0.1:{port}")
+    for ip in sorted(ips):
+        print(f"Điện thoại (cùng Wi-Fi): http://{ip}:{port}/?k={secret}")
     srv.serve_forever()
 
 

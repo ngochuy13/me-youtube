@@ -87,3 +87,7 @@ Nhật ký các lần chạy nằm ở `state/runs.log`. Tin agent gửi anh n�
   - Anh bấm **Chạy lại ngay / Chạy việc tiếp ngay** trên trang theo dõi → không chặn lần đó.
 - **Phiên gọn** (`LEAN`): `--tools` chỉ những tool agent dùng, `--strict-mcp-config`, `--disable-slash-commands` → ngữ cảnh nền ~57K → ~37K (có Chrome).
 - Sửa ngưỡng: `STAGE_MIN_H` trong `tools/agent.py`.
+
+## Xem trên điện thoại (cùng Wi-Fi nhà)
+
+Trang theo dõi nghe ở mọi card mạng, nhưng máy khác phải có mã bí mật: mở 1 lần `http://<IP máy>:8765/?k=<mã>` (mã ở `state/web_key`, không commit; `agent.py web` in sẵn link) → điện thoại lưu cookie 1 năm. Tường lửa Windows chỉ mở cổng 8765 cho mạng nội bộ (luật "AI Dung Ngay - trang theo doi (LAN)"). Đổi mã: xoá `state/web_key` rồi khởi động lại task AI-Dung-Ngay-Web.
