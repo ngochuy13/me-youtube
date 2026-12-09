@@ -1,8 +1,26 @@
 # tools/
 
-Chưa có gì — agent sẽ viết ở bước ③ và ④ (`docs/prompts.md`):
+## Cài 1 lần (Windows, Python 3.10+)
 
-- `make_video` — kịch bản → video dọc 9:16 (chữ lớn, giọng đọc TV chạy trên máy, nhạc nền nhỏ).
-- `upload` — tải lên + hẹn giờ qua YouTube Data API.
+```powershell
+python -m venv .venv
+.venv\Scripts\python -m pip install -r tools\requirements.txt
+.venv\Scripts\python -m piper_tts.download_voices --download-dir tools\voices vi_VN-vais1000-medium
+```
 
-Yêu cầu dự kiến: Python 3.11+, `ffmpeg`, một engine TTS tiếng Việt chạy offline (ví dụ Piper với giọng `vi_VN`).
+- `imageio-ffmpeg` kèm sẵn ffmpeg, không cần cài riêng.
+- Giọng `vi_VN-vais1000-medium` (Piper, chạy trên máy, miễn phí). Thư mục `tools/voices/` không commit.
+
+## Dựng video
+
+```powershell
+$env:PYTHONUTF8=1; .venv\Scripts\python tools\make_video.py content\scripts\01-prompt-4-phan.md
+```
+
+Ra `output/<tên-kịch-bản>.mp4` (1080×1920, 30 fps) + ảnh/âm từng cảnh trong `output/<tên>/`.
+Định dạng kịch bản: xem docstring đầu `make_video.py` hoặc `content/scripts/01-prompt-4-phan.md`.
+
+## Chưa làm
+- `upload.py`: đăng + hẹn giờ qua YouTube Data API (bước ④, cần anh tạo OAuth client).
+- Chèn đoạn quay màn hình thật vào cảnh (hiện mới là cảnh chữ trên nền màu kênh).
+- Nhạc nền (YouTube Audio Library, ≈ -20 dB).

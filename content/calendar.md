@@ -7,7 +7,7 @@ Nhịp tuần: **T1** nền tảng câu lệnh · **T2** văn phòng · **T3** h
 
 | # | Ngày đăng | Ý chính (1 ý) | Hook 2 giây | Trạng thái | Link / ghi chú |
 |---|---|---|---|---|---|
-| 01 | 15/12/2026 19:00 | Công thức prompt 4 phần: vai trò – việc – bối cảnh – định dạng | Câu lệnh của bạn thiếu 1 trong 4 thứ này nên AI trả lời dở | ý tưởng | |
+| 01 | 15/12/2026 19:00 | Công thức prompt 4 phần: vai trò – việc – bối cảnh – định dạng | Câu lệnh của bạn thiếu 1 trong 4 thứ này nên AI trả lời dở | video xong (chờ thử mẹo) | output/01-prompt-4-phan.mp4 · 30,9s |
 | 02 | 16/12/2026 19:00 | Bắt AI hỏi lại bạn trước khi trả lời | Thêm 1 câu này, AI hết trả lời lạc đề | ý tưởng | |
 | 03 | 17/12/2026 19:00 | Bắt AI ghi nguồn và nói 'không biết' để bớt bịa | AI bịa số liệu? Dán câu này vào trước | ý tưởng | |
 | 04 | 18/12/2026 19:00 | Đưa 1 ví dụ mẫu để AI viết đúng giọng của bạn | Muốn AI viết giống bạn, đừng tả — hãy đưa 1 ví dụ | ý tưởng | |
