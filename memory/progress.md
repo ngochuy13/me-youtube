@@ -34,3 +34,7 @@
 - 09/12 19:13 👆 Anh bấm chạy ngay: mkt_trend
 - 09/12 19:13 [948a5ed8] ▶ Bắt đầu (mkt_trend)
 - 09/12 19:14 [948a5ed8] Viec 1 (Xu huong) - BO QUA giao lai Marketing: docs/research.md muc Trend vua tra xong 09/12 18:20 (<1h truoc), brief.md da co 'Xu huong dang lam' day du, chinh brief.md da chot 'lap lai tra vao thu Hai toi'. Khong co gi moi de tim trong vong chua day 1h. Giu nguyen uu tien: Nano Banana 3/Gemini sua anh (dang lam bai 08), Gemini Live luyen noi (bai 17).
+- 09/12 19:16 [948a5ed8] ■ Xong: ngay `mkt_trend` nhưng `docs/research.md` mục Trend mới tra xong lúc 18:20 (<1h), brief.md còn đúng nguyên — PM quyết định **bỏ qua** giao lại cho Marketing để không tốn token vô ích (đúng luật + kế h
+- 09/12 19:16 ⏭ Hẹn mkt_report lúc 19:16
+- 09/12 19:16 [1530909d] ▶ Bắt đầu (mkt_report)
+- 09/12 19:18 [1530909d] Viec 2/5 (So lieu) vong moi - BO QUA giao lai Marketing: brief.md muc So lieu vua cap nhat vong truoc cung ngay (bai 04 cao nhat 240 xem, bai 02/03 moi dang ~15:00 chua du 24h - moc 24h la 10/12 15:00), YouTube Analytics can 1-3 ngay moi co so thuc. Da co timer check_stats 11/12 09:00 va 17:55 de doc lai dung luc. Khong co gi can bao anh.
