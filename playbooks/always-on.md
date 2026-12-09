@@ -12,7 +12,7 @@ Làm theo bài [Building always-on agents](https://claude.com/fr/resources/artic
 | **Permissions**: chế độ auto, việc lớn thì hỏi anh | `claude -p --permission-mode auto` + luật ở mục 2 của CLAUDE.md. Việc ngoài quyền thì gọi `agent.py ask`, rồi dừng việc đó cho tới khi anh trả lời |
 | **Outbox**: gửi ít, có nhịp | Bảng `outbox`. Tin đến anh qua **thông báo Windows** và được ghi vào `logs/outbox.md`. Tối đa 3 tin/ngày. 23:00–07:00 im lặng, trừ tin khẩn |
 
-## Việc của agent: PM quản 2 team, vòng 5 việc chạy mãi (anh giao 09/12/2026)
+## Việc của agent: PM quản 2 team, vòng 5 việc chạy liền, nghỉ 1 tiếng giữa các vòng (anh giao 09/12/2026)
 
 Agent là **PM**. Nó không tự làm, mà giao việc cho 2 team (subagent của dự án trong `.claude/agents/`), kiểm kết quả rồi ghi `memory/board.md`.
 
@@ -25,7 +25,7 @@ Agent là **PM**. Nó không tự làm, mà giao việc cho 2 team (subagent c�
 | 5 | `content_optimize` | Content | Tối ưu bài cũ liên quan: tiêu đề/mô tả (`upload.py meta`, ≤ 2 video/ngày), nối link bài liên quan |
 
 - **Marketing → Content** qua bản tin `memory/brief.md` (xu hướng, số liệu, câu hỏi khán giả, đề xuất).
-- Xong một việc thì **1 tiếng sau** tới việc kế (`AGENT_GAP_MIN`, mặc định 60). Hết việc 5 quay lại việc 1.
+- 5 việc **chạy liền nhau** trong một lượt (mỗi việc 1 phiên Claude riêng). Xong việc 5 thì **nghỉ 1 tiếng** rồi bắt đầu vòng mới (`AGENT_GAP_MIN`, mặc định 60). Việc nào lỗi thì vòng dừng ở đó, 30 phút sau thử lại.
 - PM được chỉnh trọng tâm hoặc bỏ qua việc vô ích (ghi lý do vào board).
 - Mỗi lần Claude chỉ làm 1 việc nên phiên ngắn. Vòng bị mất (DB mới) thì tick tự bắt đầu lại từ việc 1.
 - Nội dung việc: `CYCLE` trong `tools/agent.py`. Cách làm của từng team: `.claude/agents/marketing.md`, `.claude/agents/content.md`.
@@ -38,7 +38,7 @@ Windows Task Scheduler có task **`AI-Dung-Ngay-Agent`**, chạy khi anh đăng 
 
 1. Đảm bảo vòng 4 bước luôn có 1 bước đang chờ; hẹn giờ nào đến hạn thì thành sự kiện.
 2. Kiểm tra token YouTube (hỏng thì báo anh).
-3. Có sự kiện đã chín thì chạy 1 phiên Claude (Sonnet, Chrome bật, tối đa 60 phút). Nếu lỗi thì 30 phút sau thử lại. Lỗi 3 lần thì bỏ bước đó, báo anh, rồi vẫn đi tiếp bước kế.
+3. Có sự kiện đã chín thì chạy 1 phiên Claude (Sonnet, Chrome bật, tối đa 60 phút mỗi việc; task Windows cho phép 6 tiếng). Nếu lỗi thì 30 phút sau thử lại. Lỗi 3 lần thì bỏ bước đó, báo anh, rồi vẫn đi tiếp bước kế.
 4. Gửi tin trong hộp thư đi.
 
 ## Tắt máy / mở máy lại — làm tiếp từ chỗ dừng

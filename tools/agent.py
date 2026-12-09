@@ -53,7 +53,8 @@ BATCH_DELAY = {"user": 0, "answer": 0}
 # VÒNG CHẠY MÃI — agent là PM quản 2 team (anh giao 09/12/2026):
 #   team Marketing (.claude/agents/marketing.md): xu hướng, số liệu, bình luận → bản tin memory/brief.md
 #   team Content   (.claude/agents/content.md):   làm video theo bản tin, tối ưu bài liên quan
-# Mỗi lần chạy PM giao ĐÚNG 1 việc dưới đây; xong việc này 1 tiếng sau tới việc kế, hết thì quay lại đầu.
+# Mỗi lần chạy PM giao ĐÚNG 1 việc; 5 việc chạy LIỀN nhau trong 1 lượt tick (anh: "nguyên một vòng cách nhau 1h"),
+# xong việc 5 thì nghỉ CYCLE_GAP phút rồi mới bắt đầu vòng mới.
 CYCLE_GAP = int(os.environ.get("AGENT_GAP_MIN", "60"))
 CYCLE = [
     ("mkt_trend", "Giao team MARKETING — việc 1 (Xu hướng): tra xu hướng AI mới, ghi docs/research.md mục Trend, "
@@ -116,7 +117,7 @@ def advance_cycle(c, evs):
         st = c.execute("SELECT status FROM events WHERE id=?", (e["id"],)).fetchone()["status"]
         if st in ("done", "failed"):
             nxt = CYCLE_TYPES[(CYCLE_TYPES.index(e["type"]) + 1) % len(CYCLE_TYPES)]
-            due = schedule_stage(c, nxt, CYCLE_GAP)
+            due = schedule_stage(c, nxt, CYCLE_GAP if nxt == CYCLE_TYPES[0] else 0)
             note(f"⏭ Hẹn {nxt} lúc {due:%H:%M}")
 
 
@@ -389,10 +390,14 @@ def main():
     c = db()
     if cmd == "tick":
         ensure_cycle(c)
-        fire_timers(c)
         poll_sources(c)
-        res = worker(c)
-        dispatch(c)
+        start = NOW()
+        for _ in range(len(CYCLE) + 3):   # chạy liền các việc đã chín (cả vòng), tối đa 5 tiếng
+            fire_timers(c)
+            res = worker(c)
+            dispatch(c)
+            if res in ("không có việc", "đang có worker chạy") or NOW() - start > dt.timedelta(hours=5):
+                break
         c.execute("INSERT OR REPLACE INTO kv VALUES('last_tick',?)", (f"{NOW()} · {res[:200]}",))
         c.commit()
     elif cmd == "run-now":
