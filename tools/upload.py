@@ -198,4 +198,7 @@ if __name__ == "__main__":
           "comments": comments, "reply": reply}.get(cmd)
     if not fn:
         sys.exit(__doc__)
-    fn(*args)
+    try:
+        fn(*args)
+    except HttpError as e:
+        die(f"API lỗi {e.status_code}: {e.reason}")
