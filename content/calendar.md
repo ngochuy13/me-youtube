@@ -15,7 +15,7 @@ Nhịp tuần: **T1** nền tảng câu lệnh · **T2** văn phòng · **T3** h
 | 04 | 09/12/2026 14:57 | Đưa 1 ví dụ mẫu để AI viết đúng giọng của bạn | Muốn AI viết giống bạn, đừng tả — hãy đưa 1 ví dụ | đã đăng | https://youtube.com/shorts/_9skVX5Xw9g · FB 09/12 |
 | 05 | 10/12/2026 19:00 | Cài hướng dẫn tuỳ chỉnh / bộ nhớ 1 lần, dùng mãi | Gõ 1 lần, AI nhớ bạn là ai mãi mãi | đã hẹn giờ | https://youtube.com/shorts/Y9VphAuCy9o |
 | 06 | 11/12/2026 19:00 | Bảo AI chấm điểm và tự sửa câu trả lời của chính nó | Câu trả lời đầu tiên của AI luôn chưa phải tốt nhất | đã hẹn giờ | https://youtube.com/shorts/3UH5W8RF-kM |
-| 07 | 12/12/2026 19:00 | Yêu cầu trả về dạng bảng để dán thẳng vào Excel/Sheets | Đừng copy từng dòng — bảo AI trả về bảng | kịch bản xong | |
+| 07 | 12/12/2026 19:00 | Yêu cầu trả về dạng bảng để dán thẳng vào Excel/Sheets | Đừng copy từng dòng — bảo AI trả về bảng | đã hẹn giờ | https://youtube.com/shorts/d8NH63RSONE |
 | 08 | 13/12/2026 19:00 | TREND: sửa ảnh bằng câu tiếng Việt với Nano Banana 3 trong Gemini (ra 08/12): xoá người thừa, đổi nền, giữ mặt | Xoá 1 người khỏi ảnh, đổi cả nền trong 10 giây — Gemini miễn phí | kịch bản xong | content/scripts/08-xoa-nguoi-doi-nen.md — tested Gemini free 09/12 |
 | 09 | 14/12/2026 19:00 | Viết công thức Excel bằng tiếng Việt: mô tả → ra hàm | Không nhớ hàm Excel? Nói tiếng Việt là đủ | ý tưởng | |
 | 10 | 15/12/2026 19:00 | Sửa công thức Excel bị lỗi: dán công thức + lỗi + mẫu dữ liệu | #VALUE! lại hiện? Gửi AI đủ 3 thứ này | ý tưởng | |

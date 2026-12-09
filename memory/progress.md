@@ -42,3 +42,11 @@
 - 09/12 19:18 ⏭ Hẹn mkt_comments lúc 19:18
 - 09/12 19:18 [0e1a2982] ▶ Bắt đầu (mkt_comments)
 - 09/12 19:20 [0e1a2982] Vong moi viec 3/5 (Binh luan): bo qua giao lai Marketing - kiem tra gan nhat moi xong 18:52 (26 phut truoc), 0 binh luan YouTube+FB bai 01-04, khong co video moi cong khai tu luc do nen khong the co binh luan moi. brief.md giu nguyen. Khong co gi can bao anh. Cho su kien ke (viec 4/5 hoac 5/5).
+- 09/12 19:20 [0e1a2982] ■ Xong: Việc 3/5 (Bình luận) vòng mới xong — bỏ qua giao Marketing vì lần kiểm gần nhất (18:52) mới 26 phút trước, 0 bình luận cả YouTube+FB và không có video mới công khai từ đó nên chắc chắn chưa có gì mới.
+- 09/12 19:20 ⏭ Hẹn content_make lúc 19:20
+- 09/12 19:20 [0a86dd6f] ▶ Bắt đầu (content_make)
+- 09/12 19:22 [0a86dd6f] bai 07: da thu meo tren Gemini free (09/12/2026, tro chuyen tam thoi) - cau lenh 'tra ve dang bang' dung nhu ky vong: dan ghi chu chi tieu lon xon, Gemini tra dung 4 cot Ngay|Khoan chi|So tien (VND)|Nhom, khong giai thich. Luu 2 anh content/clips/07-lenh-gemini.png, 07-bang-gemini.png. Buoc tiep: cap nhat tested: + CLIP: trong script, dung make_video.py.
+- 09/12 19:25 [0a86dd6f] bai 07: dung video xong (Remotion, theme dem - khac bai 06 theme sang, 37.3s, 2 clip Gemini that: lenh + bang ket qua). Qua 3 cau hoi chat luong. Buoc tiep: upload.py upload (hen gio 12/12 19:00).
+- 09/12 19:26 [0a86dd6f] bai 07: da hen gio YouTube 12/12/2026 19:00 (https://youtube.com/shorts/d8NH63RSONE, nhan AI bat). calendar.md tu cap nhat 'da hen gio'. FB CHUA dang - theo quy uoc daily-run.md 3c: chi dang Reel khi YouTube da cong khai (gio chua toi, con 3 ngay). Se dang FB sau khi qua 12/12 19:00. Dat timer check_stats + publish_due.
+- 09/12 19:26 [0a86dd6f] bai 07: da dat timer check_stats (11/12 19:26, 2 ngay tu luc dang) va publish_due (12/12 19:05, nhac dang FB Reel sau khi YouTube cong khai). FB Reel CHUA dang vi video con dang 'da hen gio', chua cong khai (giong quy uoc bai 06). Xong Viec 4/5 (San xuat) PM giao.
+- 09/12 19:27 [0a86dd6f] Bài 07 (bảng Excel/Sheets): tự thử Gemini free, dựng Remotion theme dem, đăng YouTube hẹn 12/12 19:00 (https://youtube.com/shorts/d8NH63RSONE), calendar.md -> đã hẹn giờ. FB Reel chờ tới giờ công khai (timer publish_due 12/12 19:05). Việc dở: đăng FB bài 07 khi tới giờ; bài 08 chờ vòng sau.

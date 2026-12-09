@@ -59,4 +59,5 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 - Việc 1: bỏ qua giao lại Marketing — research.md mới tra 18:20 (<1h), brief.md còn đúng, chốt lặp lại vào thứ Hai.
 - Việc 2 (Số liệu): bỏ qua — brief.md vừa cập nhật cùng ngày, bài 02/03 chưa đủ 24h; timer check_stats đã đặt 11/12.
 - Việc 3 (Bình luận): bỏ qua — kiểm tra gần nhất 18:52 (26 phút trước) đã ra 0 bình luận, không có video mới công khai từ đó nên không thể có bình luận mới.
+- Việc 4 (Sản xuất): giao Content làm bài 07 (sớm nhất chưa hẹn giờ, "trả về dạng bảng") — thử thật trên Gemini free, theme "dem", đã hẹn giờ YouTube 12/12 19:00: https://youtube.com/shorts/d8NH63RSONE. FB Reel đặt timer đăng 12/12 19:05.
 - Việc cần anh: không có.
