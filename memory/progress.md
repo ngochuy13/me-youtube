@@ -1,23 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 09/12 17:48 Cài agent luôn bật (tick 15 phút + chạy khi đăng nhập). Lần chạy 17:46 đang chuẩn bị bài 05 (bản cũ, chưa ghi tiến độ từng bước).
-- 09/12 18:16 [efb4a418] ▶ Bắt đầu (mkt_trend)
-- 09/12 18:17 [efb4a418] Marketing: cap nhat brief.md muc Xu huong (dung lai docs/research.md Trend 09/12, trong 24h khong search lai) - Nano Banana 3 sua anh, Gemini Live luyen noi, demo tieng Viet tren Gemini, mua le cuoi nam
-- 09/12 18:18 [efb4a418] Vong PM: giao Marketing viec 1 (Xu huong) xong - brief.md da co noi bat sua anh bang 1 cau (Nano Banana 3) + Gemini Live + uu tien Gemini/tieng Viet. docs/research.md khong sua (du lieu <24h). Buoc tiep: cho su kien ke (check_stats/content) de giao viec 2.
-- 09/12 18:18 [efb4a418] ■ Xong: Đã giao team Marketing việc 1 (Xu hướng): brief.md có mẹo nổi bật nhất là "sửa ảnh bằng 1 câu" (Nano Banana 3, Gemini) + ưu tiên quay Gemini/tiếng Việt cho vòng Content kế tiếp. Không có việc cần anh.
-- 09/12 18:18 ⏭ Hẹn mkt_report lúc 19:18
-- 09/12 18:46 [a8582696] ▶ Bắt đầu (mkt_report)
-- 09/12 18:46 [a8582696] Vong PM viec 2/5 (So lieu): da giao Marketing doc so lieu YouTube+Facebook cac bai da dang, so lan truoc, cap nhat brief.md muc So lieu. Agent dang chay nen, cho ket qua.
-- 09/12 18:48 [a8582696] Marketing: xong việc Số liệu — YouTube Analytics (shares/%xem) chưa có dữ liệu (video quá mới, trễ xử lý 1-3 ngày); dùng view thô: bài 04 cao nhất (240), bài 02 thấp nhất (1 xem, quá mới chưa kết luận); bài 01 giảm 122->88 view (nghi do YouTube lọc view ảo). FB Reels 4 bài: 209/138/124/135 view, bài 01 tăng nhẹ 132->135. Đã cập nhật memory/brief.md mục Số liệu + Đề xuất.
-- 09/12 18:49 [a8582696] Vong PM viec 2/5 (So lieu) xong - Marketing da cap nhat brief.md: bai 04 cao nhat (240 xem), bai 02/03 thap nhung moi dang chua ket luan, YouTube Analytics (%xem/chia se) chua co so (video qua moi, khong phai loi). Khong co viec can bao anh. Buoc tiep: cho su kien ke de giao viec 3.
-- 09/12 18:50 [a8582696] ■ Xong: Đã xong vòng việc 2/5 — không có gì cần báo anh, đã commit & push.  **Tóm tắt:** Team Marketing đọc số liệu YouTube+Facebook: bài 04 đang cao nhất (240 xem), bài 02/03 còn thấp nhưng mới đăng nên chưa
-- 09/12 18:50 ⏭ Hẹn mkt_comments lúc 18:50
-- 09/12 18:50 [e766ff03] ▶ Bắt đầu (mkt_comments)
-- 09/12 18:52 [e766ff03] Marketing: xong việc Bình luận (vòng 2, 09/12) - kiểm tra YouTube (API, bài 01-04) + Facebook Reels (4 reel, Chrome): khong co binh luan nao can tra loi, kenh con qua moi. Cap nhat brief.md muc Khan gia hoi gi + De xuat cho Content.
-- 09/12 18:52 [e766ff03] Vong PM viec 3/5 (Binh luan) xong - Marketing kiem tra YouTube (API) + Facebook Reels (Chrome) bai 01-04: 0 binh luan ca 2 nen tang, kenh qua moi, khong phai loi. brief.md muc Khan gia hoi gi + De xuat cho Content da chot. Khong co viec can bao anh. Buoc tiep: cho su kien ke (thuong la giao Content lam bai moi theo xu huong Nano Banana 3 / Gemini Live).
-- 09/12 18:53 [e766ff03] ■ Xong: Xong vòng việc 3/5 (Bình luận) — không có gì cần báo anh, đã commit & push.  **Tóm tắt:** Team Marketing kiểm tra bình luận trên YouTube (bài 01–04, API) và Facebook Reels (Chrome) — cả 2 nền tảng đều
-- 09/12 18:53 ⏭ Hẹn content_make lúc 18:53
-- 09/12 18:53 [f08eadfe] ▶ Bắt đầu (content_make)
 - 09/12 18:54 [f08eadfe] Vong PM viec 4/5 (San xuat): da giao Content lam bai 06 (som nhat chua hen gio, kich ban da co) - uu tien quay Gemini tieng Viet theo brief.md. Agent dang chay nen, cho ket qua.
 - 09/12 18:58 [f08eadfe] bai 06: da thu meo tren Gemini free (09/12/2026, tro chuyen tam thoi) - dung nhu kich ban: ban 1 co placeholder [X]/sao ngu, cham 6.5/10, chi ra 3 diem yeu, ban 2 co so lieu cu the (22% chot deal, 4.2 ty, 115% KPI), het [X]. Da luu 4 anh content/clips/06-*.png. Buoc tiep: cap nhat tested: trong script, them CLIP:, dung make_video.py.
 - 09/12 19:01 [f08eadfe] bai 06: dung video xong (Remotion, theme sang - khac bai 05 theme rung, 39.7s, 4 clip Gemini that). Qua 3 cau hoi chat luong. Buoc tiep: upload.py upload (hen gio 11/12 19:00).
@@ -79,3 +61,22 @@
 - 09/12 22:08 [984e76f0] Content: bai 08: dung video xong (Remotion, theme giay - khac bai 07 dem/bai 06 sang, 45.5s, 4 clip Gemini that: truoc/lenh/sau). Qua 3 cau hoi chat luong. Buoc tiep: upload.py upload (hen gio 10/12 07:00).
 - 09/12 22:09 [984e76f0] Content: bai 08: da hen gio YouTube 10/12/2026 07:00 (https://youtube.com/shorts/0jS5AcRc8ds, nhan AI bat). calendar.md tu cap nhat 'da hen gio'. FB CHUA dang - theo quy uoc daily-run.md 3c: chi dang Reel khi YouTube da cong khai (gio chua toi, con ~9h nua). Se dang FB sau khi qua 10/12 07:00.
 - 09/12 22:09 [984e76f0] Content: bai 08: da dat timer publish_due (10/12 07:05, nhac dang FB Reel sau YouTube cong khai) va check_stats (11/12 22:09, 2 ngay). Xong viec PM giao (dung Remotion theme giay, hen gio YouTube, lich cap nhat). Khong sua calendar.md muc y tuong (doi chieu brief.md: Nano Banana/Gemini Live da co san bai 08/17, khong can sua).
+- 09/12 22:12 [984e76f0] ■ Xong: Xong việc 4 (Sản xuất): bài 08 ("xoá người đổi nền — Nano Banana 3/Gemini") đã dựng bằng Remotion (theme "giay") và hẹn giờ YouTube 10/12 07:00 (https://youtube.com/shorts/0jS5AcRc8ds); FB Reel còn tr
+- 09/12 22:12 ⏭ Hẹn content_optimize lúc 22:12
+- 09/12 22:12 ⏭ Bỏ qua Tối ưu — vừa chạy 3 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
+- 09/12 22:12 ⏭ Hẹn mkt_trend lúc 23:12
+- 09/12 22:16 PM (tay): bai 08 da hen FB Reel 10/12 07:00 (Scheduled). Huy timer publish_due bai 08. Tu nay content_make hen FB cung gio YouTube ngay sau upload.
+- 09/12 22:25 👆 Anh bấm chạy ngay: mkt_trend
+- 09/12 22:25 ⏭ Bỏ qua Xu hướng — vừa chạy 3 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
+- 09/12 22:25 ⏭ Hẹn mkt_report lúc 22:25
+- 09/12 22:25 ⏭ Bỏ qua Số liệu — vừa chạy 3 giờ trước (chạy lại sau 6 giờ) (không mở Claude, 0 token)
+- 09/12 22:25 ⏭ Hẹn mkt_comments lúc 22:25
+- 09/12 22:25 ⏭ Bỏ qua Bình luận — YouTube không có bình luận mới chưa trả lời (Facebook kiểm lại sau 3 giờ) (không mở Claude, 0 token)
+- 09/12 22:25 ⏭ Hẹn content_make lúc 22:25
+- 09/12 22:25 [32cde328] ▶ Bắt đầu (content_make)
+- 10/12 06:32 [32cde328] ⚠ Lần chạy trước bị ngắt (tắt máy/treo) — sẽ làm tiếp từ bước ghi cuối.
+- 10/12 06:32 [c51121b2] ▶ Bắt đầu (content_make) — nối lại phiên 32cde328
+- 10/12 06:33 [c51121b2] PM: phien truoc (32cde328) bi ngat khi dang dung bai 09 - da tao xong 3 file TTS (output/09-cong-thuc-excel/*.wav) nhung chua dung video/dang. Giao lai Content tiep tuc (khong tao lai TTS), du kien xong dung+upload YouTube+FB bai 09 slot 10/12 12:00.
+- 10/12 06:36 [c51121b2] Content: bai 09: tai dung 3 cau TTS da co (c00-c02.wav hop le, ~6-8.5s/cau), sua make_video.py clone_all() de bo qua TTS da co san; dang dung video Remotion theme neon (tu dong chon theo so bai 09, khac bai 07 dem/08 giay). Buoc tiep: cho render xong -> soat 3 cau hoi chat luong -> upload YouTube.
+- 10/12 06:38 [c51121b2] bài 09: đã hẹn giờ YouTube 10/12/2026 12:00 (https://youtube.com/shorts/E5by-1q91JY, nhãn AI bật). Bước tiếp: nén video cho FB (11.26MB ≥ 9.5MB) + hẹn Reel FB cùng giờ.
+- 10/12 06:44 [c51121b2] bài 09: đã hẹn giờ Reel FB 10/12/2026 12:00 cùng giờ YouTube (nhãn AI bật, caption có câu lệnh SUMIF). calendar.md -> đã hẹn giờ kèm cả 2 link. Bước tiếp: timer check_stats 2 ngày.

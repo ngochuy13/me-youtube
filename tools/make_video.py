@@ -272,15 +272,26 @@ def tts(text, out):
 
 
 def clone_all(scenes, work):
-    """Đọc mọi dòng ĐỌC: bằng giọng nhân bản trong 1 lần nạp mô hình → [(wav, giây)]."""
-    jobs = [{"text": sc["voice"], "out": str(work / f"c{i:02d}.wav")}
-            for i, sc in enumerate(scenes) if sc["voice"]]
-    jp = work / "clone_jobs.json"
-    jp.write_text(json.dumps(jobs, ensure_ascii=False), encoding="utf-8")
-    subprocess.run([str(TTS_PY), str(ROOT / "tools/clone_tts.py"), str(CLONE_REF), str(jp)],
-                   check=True, capture_output=True, env={**os.environ, "PYTHONUTF8": "1"})
+    """Đọc mọi dòng ĐỌC: bằng giọng nhân bản trong 1 lần nạp mô hình → [(wav, giây)].
+    Tệp cNN.wav đã có sẵn (phiên trước bị ngắt) và đọc được → giữ lại, không tạo lại."""
+    jobs_all = [{"text": sc["voice"], "out": str(work / f"c{i:02d}.wav")}
+                for i, sc in enumerate(scenes) if sc["voice"]]
+
+    def valid(p):
+        try:
+            with wave.open(p) as w:
+                return w.getnframes() / w.getframerate() > 0.3
+        except Exception:
+            return False
+
+    jobs = [j for j in jobs_all if not valid(j["out"])]
+    if jobs:
+        jp = work / "clone_jobs.json"
+        jp.write_text(json.dumps(jobs, ensure_ascii=False), encoding="utf-8")
+        subprocess.run([str(TTS_PY), str(ROOT / "tools/clone_tts.py"), str(CLONE_REF), str(jp)],
+                       check=True, capture_output=True, env={**os.environ, "PYTHONUTF8": "1"})
     out = []
-    for j in jobs:
+    for j in jobs_all:
         wav = Path(j["out"]).with_name(Path(j["out"]).stem + "_n.wav")
         ff("-i", j["out"], "-af", "loudnorm=I=-16:TP=-1.5,apad=pad_dur=0.3", "-ar", "44100", "-ac", "1", wav)
         with wave.open(str(wav)) as w:

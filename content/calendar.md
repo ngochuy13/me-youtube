@@ -14,7 +14,7 @@ Nhịp tuần: **T1** nền tảng câu lệnh · **T2** văn phòng · **T3** h
 | 03 | 09/12/2026 14:57 | Bắt AI ghi nguồn và nói 'không biết' để bớt bịa | AI bịa số liệu? Dán câu này vào trước | đã đăng | https://youtube.com/shorts/2mPh5qWVQBg · FB 09/12 |
 | 04 | 09/12/2026 14:57 | Đưa 1 ví dụ mẫu để AI viết đúng giọng của bạn | Muốn AI viết giống bạn, đừng tả — hãy đưa 1 ví dụ | đã đăng | https://youtube.com/shorts/_9skVX5Xw9g · FB 09/12 |
 | 08 | 10/12/2026 07:00 | TREND: sửa ảnh bằng câu tiếng Việt với Nano Banana 3 trong Gemini (ra 08/12): xoá người thừa, đổi nền, giữ mặt | Xoá 1 người khỏi ảnh, đổi cả nền trong 10 giây — Gemini miễn phí | đã hẹn giờ | https://youtube.com/shorts/0jS5AcRc8ds · FB hẹn 10/12 07:00 |
-| 09 | 10/12/2026 12:00 | Viết công thức Excel bằng tiếng Việt: mô tả → ra hàm | Không nhớ hàm Excel? Nói tiếng Việt là đủ | kịch bản xong | content/scripts/09-cong-thuc-excel.md — tested Gemini free 09/12 |
+| 09 | 10/12/2026 12:00 | Viết công thức Excel bằng tiếng Việt: mô tả → ra hàm | Không nhớ hàm Excel? Nói tiếng Việt là đủ | đã hẹn giờ | https://youtube.com/shorts/E5by-1q91JY · FB hẹn 10/12 12:00 |
 | 05 | 10/12/2026 19:00 | Cài hướng dẫn tuỳ chỉnh / bộ nhớ 1 lần, dùng mãi | Gõ 1 lần, AI nhớ bạn là ai mãi mãi | đã hẹn giờ | https://youtube.com/shorts/Y9VphAuCy9o · FB hẹn 10/12 19:00 |
 | 10 | 10/12/2026 21:30 | Sửa công thức Excel bị lỗi: dán công thức + lỗi + mẫu dữ liệu | #VALUE! lại hiện? Gửi AI đủ 3 thứ này | ý tưởng | |
 | 11 | 11/12/2026 07:00 | Biên bản họp từ ghi chú lộn xộn → việc, người, hạn | Ghi chú họp lộn xộn thành danh sách việc trong 5 giây | ý tưởng | |

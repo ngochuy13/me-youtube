@@ -1,13 +1,12 @@
 # Bảng việc của PM
 
-Vòng vừa xong (sự kiện content_make 22:01):
-- Việc 4 (Sản xuất): soát lịch theo brief.md (bài 10→19) trước — không cần sửa, 2 trend chính (Nano Banana, Gemini Live) đã có sẵn ở bài 08/17. Giao Content dựng + hẹn giờ bài 08 ("xoá người đổi nền — Nano Banana 3/Gemini"): Remotion theme "giay" (khác bài 06 sang/bài 07 dem), 45.5s, 4 clip Gemini thật. YouTube đã hẹn giờ 10/12/2026 07:00: https://youtube.com/shorts/0jS5AcRc8ds (nhãn AI bật). calendar.md bài 08 → "đã hẹn giờ". Commit 74b7e3f.
-- (Song song, không phải việc PM giao vòng này) commit 8a3c641: đổi cách đăng FB Reel — hẹn giờ FB **ngay khi upload YouTube** (cùng giờ) thay vì chờ timer publish_due sau khi YouTube công khai; đã hẹn bù FB cho bài 05–07. Bài 08 upload TRƯỚC commit này nên FB Reel bài 08 vẫn đang chờ timer publish_due cũ (10/12 07:05) — vòng sau kiểm tra lại, có thể hẹn luôn theo cách mới cho gọn.
+Vòng đang chạy (sự kiện content_make 22:25, phiên bị ngắt 06:32 rồi nối lại):
+- Bài 08: FB Reel đã hẹn giờ 10/12 07:00 (PM tự tay, note 22:16), huỷ timer publish_due cũ. Xong.
+- Bài 09 ("Viết công thức Excel bằng tiếng Việt", slot 10/12 12:00): phiên Content đầu bị máy tắt giữa lúc tạo TTS — đã kiểm tra thực tế, chưa đăng gì nên không trùng. Giao lại: đã dựng video xong (Remotion theme "neon", tái dùng audio cũ hợp lệ, sửa make_video.py để bỏ qua TTS đã có) → `output/09-cong-thuc-excel.mp4` (~11.8 MB). Đang giao bước cuối: soát 3 câu hỏi chất lượng + upload YouTube hẹn giờ 10/12 12:00 + hẹn FB Reel cùng giờ + cập nhật calendar.md (agent a2d502902f0e910fb, chờ báo cáo).
 
 Việc dở (chờ timer/vòng sau):
-- FB Reel bài 08 — xem ghi chú trên.
-- Dựng bài 09 khi tới lượt Sản xuất kế tiếp (kịch bản đã xong, slot 10/12 12:00).
 - Đọc lại số liệu bài 02/03 sau mốc 24h (~10/12 15:00) — timer check_stats đã đặt.
 - Bài 31 video dài tuần 1: dựng Remotion bản ngang (slot 13/12 10:00).
+- Nhắc vòng sau: make_video.py đã bị sửa (bỏ qua TTS có sẵn) — kiểm tra lại không ảnh hưởng bài khác trước khi dựng bài 10+.
 
 Vòng việc hoàn tất → nghỉ theo quy ước, chờ sự kiện/timer kế tiếp.
