@@ -28,3 +28,6 @@ content/clips/*
 content/music/*
 !content/*/.gitkeep
 .venv-tts/
+
+# Trạng thái agent luôn bật (hộp thư, hẹn giờ) — chỉ trên máy
+state/
