@@ -96,6 +96,7 @@ Không bài nào được đăng chỉ để đủ số. Trước khi đăng, t�
 > Mỗi lần anh góp ý ("chữ to hơn", "đọc chậm lại"…), em ghi một dòng vào đây kèm ngày.
 
 - 09/12/2026: Cảnh màn hình: ChatGPT hoặc Gemini, **chế độ trò chuyện tạm thời, thu gọn thanh bên** (không lộ lịch sử chat). ChatGPT của anh xưng "tao/mày" — anh duyệt: **cứ để, như vậy mới thật**. Không quay vùng màn hình máy (dính cửa sổ khác) — chụp ảnh tab bằng Chrome.
+- 09/12/2026: **Đăng YouTube là đăng cả Facebook** — mỗi bài lên YouTube (đăng ngay hoặc tới giờ hẹn) thì đăng Reel lên trang Dev . AI Dùng Ngay cùng lúc (hoặc hẹn giờ Reel cùng giờ); ghi `· FB dd/mm` vào cột ghi chú của lịch.
 - 09/12/2026: **Đăng luôn, đừng hẹn xa** — bài 03, 04 công khai ngay; lịch dời lên mỗi ngày từ 10/12. Bài xong mà giờ trong lịch đã qua → đăng ngay (`upload.py upload <kb> now`).
 - 09/12/2026: **Video dài hơn 45 giây cũng không sao** — đừng cắt bớt nội dung chỉ để đủ khung 30–45s.
 - 09/12/2026: Repo phải **tự động từ đầu tới cuối** — anh không thu, không quay; dùng giọng nhân bản + tự quay màn hình, tự đăng, tự đọc số liệu để tối ưu.

@@ -31,3 +31,4 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 - FB Reels: chưa có bài nào tới ngày đăng → bỏ qua. Việc cần anh: không có.
 
 - 09/12 15:00 (anh bảo): đăng ngay 03, 04 bằng `upload.py publish`; lịch 05–30 dời lên mỗi ngày từ 10/12, video dài 13/12, 20/12, 27/12, 03/01. 02 vẫn hẹn 16/12.
+- 09/12 15:20: anh bảo đăng YouTube là đăng cả Facebook → Reels 03, 04 lên trang Dev . AI Dùng Ngay (nhãn AI bật); 01 đã có sẵn (132 lượt xem). Luật ghi vào CLAUDE.md + daily-run 3c.
