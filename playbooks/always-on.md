@@ -44,9 +44,10 @@ Windows Task Scheduler có task **`AI-Dung-Ngay-Agent`**, chạy khi anh đăng 
 ## Trang theo dõi trên máy
 
 `agent.py web` mở trang **http://127.0.0.1:8765** (chỉ máy này xem được). Trang tự làm mới 15 giây một lần.
-- Mỗi **vòng**: 5 ô việc (✓ xong, ⟳ đang chạy, ✖ lỗi, ○ chưa tới), giờ bắt đầu/kết thúc, chi phí.
-- Mỗi **việc**: các bước đã làm (ghi chú `note` theo giờ), kết quả cuối, đầu ra (commit, tệp đổi), số lượt, chi phí.
-- Bên phải: việc sắp tới và tài liệu của các team (bản tin Marketing, bảng việc PM, việc dở, lịch đăng, nghiên cứu).
+3 trang (thanh trên cùng):
+- **Agent** (`#agent`, trang chính): vòng đang chạy mở sẵn; vòng cũ thu gọn thành 1 dòng (5 chấm ✓ ⟳ ✖ ⚠ ○), bấm để mở. Chỉ tải 5 vòng gần nhất + 10 lần chạy ngoài vòng, nút **Xem thêm** tải thêm (`/api/state?r=&l=`). Mỗi việc: các bước đã làm, kết quả, đầu ra (commit, tệp đổi), lượt, chi phí.
+- **Lịch sắp tới** (`#lich`): việc agent đã hẹn (giờ, còn bao lâu) + lịch đăng bài đọc từ `content/calendar.md`, lọc **Chưa đăng / Tất cả**.
+- **Tài liệu** (`#tailieu`): bản tin Marketing, bảng việc PM, việc dở, lịch đăng, nghiên cứu — hiện dạng markdown.
 
 Nút trên trang (chỉ đụng hàng đợi của agent, rồi chạy 1 tick ngay — không chờ 15 phút):
 - **Chạy việc tiếp ngay** (khi đang nghỉ giữa vòng): bỏ thời gian nghỉ, chạy việc kế tiếp luôn.

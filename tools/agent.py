@@ -622,7 +622,7 @@ def serve(port):
                     self.send(page.read_text(encoding="utf-8"), "text/html")
                 elif u.path == "/api/state":
                     q = parse_qs(u.query)
-                    num = lambda k, d: max(1, min(int((q.get(k) or [d])[0] or d), 500))  # noqa: E731
+                    num = lambda k, d: max(1, min(int(v) if (v := (q.get(k) or [""])[0]).isdigit() else d, 500))  # noqa: E731
                     self.send(json.dumps(web_state(num("r", 5), num("l", 10)), ensure_ascii=False),
                               "application/json")
                 elif u.path == "/api/file":
