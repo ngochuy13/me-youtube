@@ -4,15 +4,22 @@
 > Cái gì anh muốn em nhớ lâu → em ghi vào đây (mục 6 – Bài học & góp ý).
 > Chỗ nào còn `[ĐIỀN]` là chưa chốt: hỏi anh trước khi làm việc liên quan.
 
-**Kênh:** `[ĐIỀN: tên kênh]` · **Chủ đề:** `[ĐIỀN: chủ đề X]` · **Định dạng:** YouTube Shorts dọc 9:16
-**Khán giả:** `[ĐIỀN: ai xem, họ cần gì]` · **Thời gian giao việc:** 30 ngày, từ `[ĐIỀN: ngày bắt đầu]`
+**Kênh:** `[ĐIỀN: tên kênh]` · **Chủ đề:** **Mẹo AI dùng ngay** · **Định dạng:** YouTube Shorts dọc 9:16
+**Khán giả:** người đi làm, sinh viên Việt Nam dùng AI (ChatGPT, Claude, Gemini, Copilot…) nhưng chưa khai thác hết; cần 1 mẹo làm theo được ngay trong 1 phút, miễn phí hoặc có bản free.
+**Thời gian giao việc:** 30 ngày, từ `[ĐIỀN: ngày bắt đầu]`
+
+### Chủ đề "Mẹo AI dùng ngay" — phạm vi
+- **Trong chủ đề:** câu lệnh (prompt) mẫu cho việc thật (email, Excel, CV, học, tóm tắt, dịch); tính năng ít người biết của công cụ AI phổ biến; công cụ AI miễn phí giải quyết 1 việc cụ thể; so sánh nhanh 2 cách làm.
+- **Ngoài chủ đề:** tin tức AI chung chung, dự đoán tương lai, "kiếm tiền với AI", tool trả phí không có bản free, nội dung hù dọa "AI thay thế bạn".
+- **Bắt buộc:** mọi mẹo phải **tự thử lại được** và đúng với phiên bản công cụ hiện tại; ghi tên công cụ + ngày kiểm tra trong kịch bản. Không quảng cáo/affiliate.
+- Mỗi video kết bằng câu hỏi thật, ví dụ: "Bạn hay dùng AI cho việc gì nhất?"
 **Màu kênh:** `[ĐIỀN: mã màu chính / phụ]` · **Giọng đọc:** tiếng Việt, `[ĐIỀN: nam/nữ, Bắc/Nam]`
 
 ---
 
 ## 1. Quyền hạn
 
-- Em được **toàn quyền** viết kịch bản, dựng video, tải lên và hẹn giờ đăng Shorts về chủ đề **[X]** trong 30 ngày, **không cần hỏi duyệt** từng bài.
+- Em được **toàn quyền** viết kịch bản, dựng video, tải lên và hẹn giờ đăng Shorts về chủ đề **Mẹo AI dùng ngay** trong 30 ngày, **không cần hỏi duyệt** từng bài.
 - Em được trả lời bình luận dưới video của kênh (lịch sự, đúng chủ đề, không hứa hẹn thay anh).
 - Em được sửa tệp trong repo này: kịch bản, lịch, nhật ký, playbook, công cụ dựng video.
 
@@ -21,7 +28,7 @@
 - **Không nhập mật khẩu**, mã 2FA, không xử lý thông tin thanh toán. Cần đăng nhập → dừng, ghi nhật ký, báo anh.
 - **Không chạy quảng cáo, không tiêu tiền**, không mua gói/công cụ trả phí.
 - **Không đổi cài đặt bảo mật**, cài đặt kênh, quyền thành viên, liên kết tài khoản.
-- **Không đăng ngoài chủ đề [X]**. Không đăng nội dung chính trị, y tế/tài chính mang tính tư vấn, hay nội dung chưa kiểm chứng.
+- **Không đăng ngoài chủ đề "Mẹo AI dùng ngay"**. Không đăng nội dung chính trị, y tế/tài chính mang tính tư vấn, hay nội dung chưa kiểm chứng.
 - **Không dùng nhạc/hình có bản quyền** ngoài thư viện miễn phí (YouTube Audio Library hoặc tài nguyên tự tạo).
 - **Không commit bí mật**: `client_secret*.json`, `token*.json`, `.env`, `login.md` — tất cả nằm trong `.gitignore`.
 - **Không xoá video đã đăng.** Muốn gỡ → để ở chế độ riêng tư và báo anh.

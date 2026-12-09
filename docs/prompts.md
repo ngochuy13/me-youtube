@@ -1,14 +1,14 @@
 # Câu lệnh mẫu để giao việc cho agent
 
-Dán lần lượt vào Claude Code (mở trong thư mục repo này). Thay `[X]` bằng chủ đề kênh.
+Dán lần lượt vào Claude Code (mở trong thư mục repo này). Chủ đề kênh: **Mẹo AI dùng ngay**.
 
 ## ① Viết bản giao việc
 
-> Anh muốn giao cho em vận hành kênh YouTube Shorts chủ đề [X] trong 30 ngày. Em đọc CLAUDE.md, hỏi anh những gì còn `[ĐIỀN]` và những gì cần biết, rồi tự hoàn thiện CLAUDE.md làm bản giao việc cho chính em.
+> Anh muốn giao cho em vận hành kênh YouTube Shorts chủ đề "Mẹo AI dùng ngay" trong 30 ngày. Em đọc CLAUDE.md, hỏi anh những gì còn `[ĐIỀN]` và những gì cần biết, rồi tự hoàn thiện CLAUDE.md làm bản giao việc cho chính em.
 
 ## ② Học trước khi làm
 
-> Em mở 5–10 Shorts đang nhiều lượt xem cùng chủ đề [X] trên YouTube. Rút ra điểm chung về câu mở đầu, độ dài, chữ trên màn hình, cách kết, lý do người xem chia sẻ. Ghi chi tiết vào docs/research.md, cập nhật mục "Công thức nội dung" trong CLAUDE.md, rồi lập lịch 30 ngày không trùng ý trong content/calendar.md.
+> Em mở 5–10 Shorts đang nhiều lượt xem cùng chủ đề "Mẹo AI dùng ngay" trên YouTube. Rút ra điểm chung về câu mở đầu, độ dài, chữ trên màn hình, cách kết, lý do người xem chia sẻ. Ghi chi tiết vào docs/research.md, cập nhật mục "Công thức nội dung" trong CLAUDE.md, rồi lập lịch 30 ngày không trùng ý trong content/calendar.md.
 
 ## ③ Tự làm video và lồng tiếng
 
