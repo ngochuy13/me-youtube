@@ -18,9 +18,12 @@
 - Tổng: kênh còn rất mới (bài đầu đăng hôm nay 09/12), chưa có đủ dữ liệu nhiều ngày để nói xu hướng tăng/giảm rõ; việc số liệu vòng sau nên đọc lại Analytics khi đã có %xem + chia sẻ thật cho bài 02–05.
 
 ## Khán giả hỏi gì (từ bình luận)
-(Chưa làm trong lượt này — team Marketing cập nhật ở việc "Bình luận" của vòng sau.)
+- Đã kiểm tra: YouTube (`upload.py comments 50`, API) — không có bình luận chưa trả lời nào trên bài 01–04 (bài 05 còn riêng tư, bỏ qua) → thực ra kênh **chưa có bình luận nào** để trả lời, không phải bỏ sót.
+- Facebook Reels (xem bằng Chrome, mở lần lượt 4 reel bài 01–04): cả 4 đều "No comments yet" — chưa có bình luận.
+- Kết luận: chưa có câu hỏi khán giả nào để gom insight lượt này; kênh còn quá mới (bài đầu đăng hôm nay). Việc Bình luận vòng sau nên kiểm tra lại, đặc biệt sau khi bài 05 công khai và có thêm reach.
 
 ## Đề xuất cho Content
 - Bài mới nên làm: mẹo "sửa ảnh bằng 1 câu" với Nano Banana 3 trên Gemini (trước/sau rõ, dễ chia sẻ) hoặc mẹo luyện nói tiếng Anh bằng Gemini Live.
 - Ưu tiên quay thao tác trên Gemini, câu lệnh tiếng Việt, nhóm sinh viên/học tập.
 - Bài cũ nên tối ưu: bài 02 (1 xem) — nếu sau 24–48h vẫn thấp, thử đổi mô tả/thêm hashtag liên kết bài 01 (chủ đề gần); bài 01 — gắn "video liên quan" sang bài 04 (đang chạy tốt nhất) khi có bài dài tuần 1.
+- Vì chưa có bình luận nào: cuối mỗi video nên nhắc rõ hơn câu hỏi kết ("Bạn hay dùng AI cho việc gì nhất?") để mời tương tác, có thể ghim/trả lời 1 bình luận mẫu của kênh để mồi.
