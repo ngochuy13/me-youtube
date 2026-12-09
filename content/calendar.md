@@ -37,3 +37,7 @@ Nhịp tuần: **T1** nền tảng câu lệnh · **T2** văn phòng · **T3** h
 | 28 | 11/01/2027 19:00 | Lên lịch trình du lịch theo ngân sách & sở thích | Lịch trình Đà Lạt 3 ngày trong 20 giây | ý tưởng | |
 | 29 | 12/01/2027 19:00 | Kiểm tra tin giả / ảnh AI: 3 câu hỏi nên hỏi | Ảnh này thật hay AI? Hỏi 3 câu này | ý tưởng | |
 | 30 | 13/01/2027 19:00 | Tổng kết: 1 câu lệnh 'trợ lý cá nhân' gom các mẹo 30 ngày | 30 ngày mẹo AI gom trong 1 câu lệnh — lưu lại | ý tưởng | |
+| 31 | 20/12/2026 10:00 | VIDEO DÀI tuần 1 (16:9, 8–10 phút): gom + làm mẫu kỹ bài 01–06, quay màn hình từng bước | Mở bằng kết quả trước/sau rõ nhất trong tuần | ý tưởng | |
+| 32 | 27/12/2026 10:00 | VIDEO DÀI tuần 2: gom + làm mẫu kỹ bài 07–13 | Mở bằng mẹo được chia sẻ nhiều nhất tuần | ý tưởng | |
+| 33 | 03/01/2027 10:00 | VIDEO DÀI tuần 3: gom + làm mẫu kỹ bài 14–20 | Mở bằng mẹo được chia sẻ nhiều nhất tuần | ý tưởng | |
+| 34 | 10/01/2027 10:00 | VIDEO DÀI tuần 4: gom + làm mẫu kỹ bài 21–27 | Mở bằng mẹo được chia sẻ nhiều nhất tuần | ý tưởng | |

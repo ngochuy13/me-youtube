@@ -4,7 +4,7 @@
 > Cái gì anh muốn em nhớ lâu → em ghi vào đây (mục 6 – Bài học & góp ý).
 > Chỗ nào còn `[ĐIỀN]` là chưa chốt: hỏi anh trước khi làm việc liên quan.
 
-**Kênh:** **AI Dùng Ngay** (dự kiến) — hiện là kênh cá nhân [Huy Pham · @HuyPham1989](https://www.youtube.com/@HuyPham1989), đổi tên kênh là việc của anh · **Chủ đề:** **Mẹo AI dùng ngay** · **Định dạng:** YouTube Shorts dọc 9:16
+**Kênh:** [Huy · AI Dùng Ngay · @HuyPham1989](https://www.youtube.com/@HuyPham1989) (đổi tên 09/12/2026) · **Chủ đề:** **Mẹo AI dùng ngay** · **Định dạng:** YouTube Shorts dọc 9:16 hằng ngày + **1 video dài ngang 16:9 mỗi Chủ nhật** (bài 31–34)
 **Khán giả:** người đi làm, sinh viên Việt Nam dùng AI (ChatGPT, Claude, Gemini, Copilot…) nhưng chưa khai thác hết; cần 1 mẹo làm theo được ngay trong 1 phút, miễn phí hoặc có bản free.
 **Thời gian giao việc:** 30 ngày, từ **15/12/2026** (kết thúc 13/01/2027)
 **Màu kênh:** nền tối `#0F172A`, chữ nhấn xanh ngọc `#22D3EE`, phụ vàng `#FACC15` · **Giọng đọc:** **giọng anh tự thu** (xem `playbooks/thu-am-quay-man-hinh.md`); chỉ dùng giọng AI Piper khi anh chưa thu, và khi đó bật nhãn AI
@@ -68,6 +68,11 @@ Không bài nào được đăng chỉ để đủ số. Trước khi đăng, t�
 - **Có người thật, không rập khuôn** (YouTube đang lọc nội dung AI sản xuất hàng loạt): ưu tiên giọng anh thu + clip quay màn hình thật; đổi cách mở/bố cục giữa các bài, không để 2 bài liền nhau cùng khuôn. Không giấu việc dùng AI — giọng AI thì bật nhãn.
 - **Nhãn nội dung bị thay đổi/tổng hợp (altered or synthetic content):** bật khi video có giọng AI hoặc hình do AI tạo.
 - **Kỹ thuật:** 1080×1920, 9:16, chữ to theo màu kênh, giọng đọc TV chạy trên máy (miễn phí), nhạc nền nhỏ (≈ -20 dB so với giọng).
+
+### Video dài hằng tuần (để kiếm tiền: Shorts kéo sub, video dài lấy giờ xem)
+- Chủ nhật 10:00, 8–10 phút, `format: long` trong kịch bản → 1920×1080 + ảnh bìa. Gom 5–7 mẹo của tuần, **làm mẫu kỹ từng bước bằng clip quay màn hình**, giọng anh thu.
+- Mỗi mục có dòng `CHƯƠNG:` (≥ 3 chương) → mốc thời gian tự vào mô tả. Kịch bản xong trước thứ Sáu để anh kịp thu giọng.
+- Sau khi đăng: gắn video dài làm "Video liên quan" cho các Shorts của tuần đó (anh làm trên Studio, hoặc em làm bằng Chrome nếu anh bảo).
 
 ## 4. Lịch đăng
 

@@ -8,7 +8,9 @@ Ra:    output/01-prompt-4-phan.mp4 (+ thư mục output/01-prompt-4-phan/ chứa
   LỆNH:  câu lệnh mẫu, hiện trong khung (thay cho CHỮ).
   ĐỌC:   lời đọc (Piper TTS tiếng Việt, chạy trên máy).
   GIỮ:   số giây tối thiểu của cảnh (mặc định = độ dài lời đọc + 0.5s).
+  CHƯƠNG: tên chương (video dài) → ghi mốc thời gian vào mô tả YouTube.
   CLIP:  tên tệp quay màn hình trong content/clips/ → chiếu dưới chữ (chữ cảnh đó nên ≤ 3 dòng).
+Front-matter `format: long` → video ngang 1920×1080 (video dài hằng tuần, 6–12 phút) + ảnh bìa thumb.png.
 Front-matter thêm `music: tên.mp3` (trong content/music/, nhạc YouTube Audio Library) → nhạc nền ≈ -20 dB.
 
 GIỌNG THẬT: đặt bản thu ở content/voice/<tên-kịch-bản>.m4a (hoặc .wav/.mp3…), đọc lần lượt
@@ -39,6 +41,8 @@ VOICE_SPEED = 1.0     # length_scale của Piper: <1 nhanh hơn
 VOICE_DIR, CLIP_DIR, MUSIC_DIR = ROOT / "content/voice", ROOT / "content/clips", ROOT / "content/music"
 AUDIO_EXT = (".m4a", ".wav", ".mp3", ".aac", ".ogg", ".opus", ".flac", ".webm", ".3gp", ".amr")
 CLIP_W, CLIP_H, CLIP_Y = 960, 820, 680   # khung clip quay màn hình
+CLIP_X = None         # None = giữa; video dài: clip bên phải, chữ bên trái
+TEXT_W_CLIP = None    # bề rộng chữ khi cảnh có clip (None = cả khung)
 MUSIC_VOL = 0.1       # ≈ -20 dB so với giọng
 
 
@@ -58,7 +62,7 @@ def parse(md: str):
     scenes = []
     for block in re.split(r"^## ", body, flags=re.M)[1:]:
         name, *lines = block.strip().splitlines()
-        sc = {"name": name.strip(), "text": [], "prompt": "", "voice": "", "hold": 0.0, "clip": ""}
+        sc = {"name": name.strip(), "text": [], "prompt": "", "voice": "", "hold": 0.0, "clip": "", "chapter": ""}
         key = None
         for ln in lines:
             if ln.startswith("CHỮ:"):
@@ -70,6 +74,8 @@ def parse(md: str):
                 key, sc["prompt"] = None, ln[5:].strip()
             elif ln.startswith("ĐỌC:"):
                 key, sc["voice"] = None, ln[4:].strip()
+            elif ln.startswith("CHƯƠNG:"):
+                key, sc["chapter"] = None, ln[7:].strip()
             elif ln.startswith("CLIP:"):
                 key, sc["clip"] = None, ln[5:].strip()
             elif ln.startswith("GIỮ:"):
@@ -115,7 +121,8 @@ def render_text(sc, idx, total, out):
             f, c, s = font(FONT_B, 110), CYAN, ln[2:]
         else:
             f, c, s = font(FONT_B if not ln.startswith('"') else FONT_R, 64), WHITE, ln
-        for part in wrap(d, s, f, W - 2 * MARGIN):
+        tw = TEXT_W_CLIP if sc["clip"] and TEXT_W_CLIP else W - 2 * MARGIN
+        for part in wrap(d, s, f, tw):
             rows.append((part, f, c, int(f.size * 0.35)))
         rows[-1] = rows[-1][:3] + (int(f.size * 0.8),)
     total_h = sum(r[1].size + r[3] for r in rows)
@@ -216,8 +223,9 @@ def scene_video(png, wav, dur, out, clip=None):
     args += ["-i", wav]
     a_idx = 2 if clip else 1
     if clip:
+        ox = f"{CLIP_X}+({CLIP_W}-w)/2" if CLIP_X else "(W-w)/2"
         fc = (f"[1:v]scale={CLIP_W}:{CLIP_H}:force_original_aspect_ratio=decrease,setsar=1,fps=30[c];"
-              f"[0:v][c]overlay=(W-w)/2:{CLIP_Y}+({CLIP_H}-h)/2,format=yuv420p[v]")
+              f"[0:v][c]overlay={ox}:{CLIP_Y}+({CLIP_H}-h)/2,format=yuv420p[v]")
         args += ["-filter_complex", fc, "-map", "[v]", "-map", f"{a_idx}:a"]
     else:
         args += ["-tune", "stillimage", "-pix_fmt", "yuv420p"]
@@ -225,8 +233,31 @@ def scene_video(png, wav, dur, out, clip=None):
        "-c:a", "aac", "-ar", "44100", "-ac", "2", out)
 
 
+def use_long():
+    """Bố cục ngang 16:9 cho video dài."""
+    global W, H, MARGIN, SAFE_TOP, SAFE_BOTTOM, CLIP_W, CLIP_H, CLIP_Y, CLIP_X, TEXT_W_CLIP
+    W, H, MARGIN, SAFE_TOP, SAFE_BOTTOM = 1920, 1080, 140, 230, 1000
+    CLIP_X, CLIP_W, CLIP_H, CLIP_Y, TEXT_W_CLIP = 760, 1060, 700, 260, 560
+
+
+def render_thumb(meta, out):
+    img = Image.new("RGB", (1280, 720), BG)
+    d = ImageDraw.Draw(img)
+    d.rectangle([0, 0, 1280, 16], fill=CYAN)
+    f = font(FONT_B, 96)
+    lines = wrap(d, meta.get("thumb", meta["title"]).upper(), f, 1280 - 160)[:3]
+    y = (720 - len(lines) * 115) // 2
+    for i, ln in enumerate(lines):
+        d.text((80, y + i * 115), ln, font=f, fill=YELLOW if i == len(lines) - 1 else WHITE)
+    d.text((80, 640), "AI DÙNG NGAY", font=font(FONT_B, 40), fill=CYAN)
+    img.save(out)
+
+
 def build(script_path: Path):
     meta, scenes = parse(script_path.read_text(encoding="utf-8"))
+    long = meta.get("format") == "long"
+    if long:
+        use_long()
     name = script_path.stem
     work = ROOT / "output" / name
     work.mkdir(parents=True, exist_ok=True)
@@ -240,7 +271,7 @@ def build(script_path: Path):
     for sc in scenes:
         if sc["clip"] and not (CLIP_DIR / sc["clip"]).exists():
             sys.exit(f"DỪNG: thiếu clip content/clips/{sc['clip']}")
-    parts, vi = [], 0
+    parts, vi, chapters = [], 0, []
     for i, sc in enumerate(scenes):
         png, mp4 = work / f"{i:02d}.png", work / f"{i:02d}.mp4"
         (render_prompt if sc["prompt"] else render_text)(sc, i, len(scenes), png)
@@ -255,6 +286,8 @@ def build(script_path: Path):
         else:
             ff("-f", "lavfi", "-i", "anullsrc=r=44100:cl=mono", "-t", "0.1", wav)
         dur = max(dur, sc["hold"], 1.5)
+        if sc["chapter"]:
+            chapters.append((round(sum(d for _, d in parts)), sc["chapter"]))
         scene_video(png, wav, dur, mp4, sc["clip"])
         parts.append((mp4, dur))
     lst = work / "list.txt"
@@ -272,11 +305,14 @@ def build(script_path: Path):
     else:
         ff("-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", final)
     info = {"ai_voice": rec is None, "clips": sum(1 for s in scenes if s["clip"]),
-            "music": music or None, "duration": round(total, 1)}
+            "music": music or None, "duration": round(total, 1), "long": long, "chapters": chapters}
+    if long:
+        render_thumb(meta, final.with_name(f"{name}-thumb.png"))
     final.with_suffix(".json").write_text(json.dumps(info, ensure_ascii=False), encoding="utf-8")
     print(f"{final}  {total:.1f}s  {len(parts)} cảnh  {info}")
-    if not 30 <= total <= 45:
-        print("CẢNH BÁO: ngoài khung 30–45 giây")
+    lo, hi = (360, 720) if long else (30, 45)
+    if not lo <= total <= hi:
+        print(f"CẢNH BÁO: ngoài khung {lo}–{hi} giây")
     return final, meta, total
 
 

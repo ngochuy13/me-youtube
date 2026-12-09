@@ -115,12 +115,18 @@ def upload(script):
         die(f"giờ đăng {m.group(2)} đã qua/quá sát — báo anh chọn giờ mới.")
 
     info_f = video.with_suffix(".json")
-    ai_voice = json.loads(info_f.read_text(encoding="utf-8")).get("ai_voice", True) if info_f.exists() else True
+    info = json.loads(info_f.read_text(encoding="utf-8")) if info_f.exists() else {}
+    ai_voice, long = info.get("ai_voice", True), info.get("long", False)
     prompt = next((s["prompt"] for s in scenes if s["prompt"]), "")
     title = meta["title"][:100]
     desc = meta.get("description", "")
     if prompt:
         desc += f"\n\nCâu lệnh mẫu:\n{prompt}"
+    ch = info.get("chapters") or []
+    if long and len(ch) >= 3:
+        if ch[0][0] != 0:
+            ch = [[0, "Mở đầu"]] + ch
+        desc += "\n\n" + "\n".join(f"{t // 60}:{t % 60:02d} {n}" for t, n in ch)
     desc += f"\n\nCông cụ: {meta.get('tool', '')} · kiểm tra {meta['tested']}\n{meta.get('tags', '#Shorts')}"
     body = {
         "snippet": {
@@ -143,7 +149,13 @@ def upload(script):
             _, resp = req.next_chunk()
     except HttpError as e:
         die(f"API lỗi {e.status_code}: {e.reason} — ghi nhật ký, không thử lại liên tục.")
-    url = f"https://youtube.com/shorts/{resp['id']}"
+    url = f"https://youtube.com/{'watch?v=' if long else 'shorts/'}{resp['id']}"
+    thumb = video.with_name(f"{script.stem}-thumb.png")
+    if long and thumb.exists():
+        try:
+            yt().thumbnails().set(videoId=resp["id"], media_body=MediaFileUpload(str(thumb))).execute()
+        except HttpError as e:
+            print(f"CẢNH BÁO: chưa đặt được ảnh bìa ({e.status_code}) — kênh cần xác minh số điện thoại.")
     set_row(num, "đã hẹn giờ", url)
     print(f"Đã hẹn giờ {m.group(2)}: {url} · nhãn AI: {'bật' if ai_voice else 'tắt'}")
 

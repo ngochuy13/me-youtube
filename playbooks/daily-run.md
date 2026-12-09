@@ -14,6 +14,7 @@ Lệnh python: `$env:PYTHONUTF8=1; .venv\Scripts\python`
    - mẹo phải kiểm chứng được: nếu chưa tự thử được trên công cụ thật thì để `tested: CHƯA`, ghi nhật ký, báo anh — KHÔNG bịa ngày thử;
    - `tools\make_video.py <kịch bản>` → kiểm tra độ dài 30–45s;
    - qua 3 câu hỏi chất lượng → `tools\upload.py upload <kịch bản>` (tự hẹn giờ + cập nhật lịch).
+3b. Nếu hôm nay là THỨ NĂM: viết kịch bản video dài Chủ nhật này (bài 31–34, `format: long`, có `CHƯƠNG:`, mỗi mục 1 `CLIP:`), ghi vào nhật ký "chờ anh thu giọng + quay clip". Thứ Bảy: có bản thu thì dựng + đăng.
 4. `tools\upload.py comments 20` → trả lời tối đa 20 bình luận đúng chủ đề bằng `tools\upload.py reply <id> <nội dung>`; bỏ qua spam/khiêu khích.
 5. `tools\upload.py stats` → chép bảng vào nhật ký.
 6. Ghi logs/journal.md ≤ 8 dòng theo mẫu. Commit + push (không commit output/, token, client_secret).
