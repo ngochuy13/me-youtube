@@ -4,7 +4,7 @@
 > Cái gì anh muốn em nhớ lâu → em ghi vào đây (mục 6 – Bài học & góp ý).
 > Chỗ nào còn `[ĐIỀN]` là chưa chốt: hỏi anh trước khi làm việc liên quan.
 
-**Kênh:** [Dev · AI Dùng Ngay · @HuyPham1989](https://www.youtube.com/@HuyPham1989) (đổi tên lần 2 ngày 09/12/2026, hết lượt đổi tới 23/12) · **Chủ đề:** **Mẹo AI dùng ngay** · **Định dạng:** YouTube Shorts dọc 9:16 hằng ngày + **1 video dài ngang 16:9 mỗi Chủ nhật** (bài 31–34)
+**Kênh:** [Dev · AI Dùng Ngay · @HuyPham1989](https://www.youtube.com/@HuyPham1989) (đổi tên lần 2 ngày 09/12/2026, hết lượt đổi tới 23/12) · **Facebook:** [Dev . AI Dùng Ngay](https://www.facebook.com/profile.php?id=100093430483860) (đổi tên 09/12/2026, khoá đổi 60 ngày) · **Chủ đề:** **Mẹo AI dùng ngay** · **Định dạng:** YouTube Shorts dọc 9:16 hằng ngày + **1 video dài ngang 16:9 mỗi Chủ nhật** (bài 31–34)
 **Khán giả:** người đi làm, sinh viên Việt Nam dùng AI (ChatGPT, Claude, Gemini, Copilot…) nhưng chưa khai thác hết; cần 1 mẹo làm theo được ngay trong 1 phút, miễn phí hoặc có bản free.
 **Thời gian giao việc:** 30 ngày, từ **15/12/2026** (kết thúc 13/01/2027)
 **Màu kênh:** nền tối `#0F172A`, chữ nhấn xanh ngọc `#22D3EE`, phụ vàng `#FACC15` · **Giọng đọc:** **giọng anh tự thu** (xem `playbooks/thu-am-quay-man-hinh.md`); chỉ dùng giọng AI Piper khi anh chưa thu, và khi đó bật nhãn AI
