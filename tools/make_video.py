@@ -11,6 +11,7 @@ Ra:    output/01-prompt-4-phan.mp4 (+ thư mục output/01-prompt-4-phan/ chứa
   CHƯƠNG: tên chương (video dài) → ghi mốc thời gian vào mô tả YouTube.
   CLIP:  tên tệp quay màn hình trong content/clips/ → chiếu dưới chữ (chữ cảnh đó nên ≤ 3 dòng).
          Ảnh (.png) được đặt trong khung cửa sổ trình duyệt; mọi cảnh tĩnh có máy quay chậm (zoom/lia).
+Bộ dựng: Remotion (tools/remotion, cần Node) nếu đã `npm i`; ENGINE=ffmpeg → bộ dựng PIL+ffmpeg cũ.
 Front-matter `theme: dem|giay|neon|chanh|rung|sang` chọn giao diện; bỏ trống → xoay vòng theo số bài.
 Front-matter `format: long` → video ngang 1920×1080 (video dài hằng tuần, 6–12 phút) + ảnh bìa thumb.png.
 Front-matter thêm `music: tên.mp3` (trong content/music/, nhạc YouTube Audio Library) → nhạc nền ≈ -20 dB.
@@ -22,6 +23,7 @@ Không có bản thu → dùng giọng AI Piper và ghi ai_voice=true vào outpu
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 import wave
@@ -386,6 +388,52 @@ def render_thumb(meta, out):
     img.save(out)
 
 
+REMOTION_DIR = ROOT / "tools/remotion"
+REMOTION_CLI = REMOTION_DIR / "node_modules/@remotion/cli/remotion-cli.js"
+FAMILY = {"arial": "Arial", "cambria": "Cambria", "segoeui": "Segoe UI", "verdana": "Verdana",
+          "calibri": "Calibri", "tahoma": "Tahoma"}
+ANIM = {"dem": "up", "giay": "left", "neon": "scale", "chanh": "up", "rung": "scale", "sang": "left"}
+
+
+def use_remotion():
+    return os.environ.get("ENGINE", "remotion") != "ffmpeg" and REMOTION_CLI.exists() and shutil.which("node")
+
+
+def render_remotion(name, theme, scenes, timing, work, music, out, long):
+    """Dựng bằng Remotion: chữ bay vào, gõ câu lệnh, phụ đề chạy theo lời, cửa sổ trình duyệt động."""
+    pub = work / "pub"
+    if pub.exists():
+        shutil.rmtree(pub)
+    pub.mkdir()
+    items = []
+    for i, (sc, (wav, dur, speech)) in enumerate(zip(scenes, timing)):
+        audio = ""
+        if sc["voice"] and wav and Path(wav).exists():
+            audio = f"a{i:02d}{Path(wav).suffix}"
+            shutil.copy(wav, pub / audio)
+        clip = ""
+        if sc["clip"]:
+            clip = sc["clip"]
+            shutil.copy(CLIP_DIR / clip, pub / clip)
+        items.append({"dur": round(dur, 3), "text": sc["text"], "prompt": sc["prompt"], "clip": clip,
+                      "clipIsImage": bool(clip) and is_image(clip), "audio": audio,
+                      "voice": sc["voice"], "speech": round(speech, 3)})
+    mus = ""
+    if music:
+        mus = "music" + Path(music).suffix
+        shutil.copy(MUSIC_DIR / music, pub / mus)
+    th = dict(THEMES[theme])
+    th["font"] = FAMILY.get(Path(th["fr"]).stem, "Arial")
+    props = {"width": W, "height": H, "long": long, "anim": ANIM.get(theme, "up"), "brand": "MẸO AI DÙNG NGAY",
+             "theme": th, "music": mus or None, "musicVol": MUSIC_VOL, "scenes": items}
+    pf = work / "props.json"
+    pf.write_text(json.dumps(props, ensure_ascii=False), encoding="utf-8")
+    r = subprocess.run([shutil.which("node"), str(REMOTION_CLI), "render", "src/index.jsx", "Video", str(out),
+                        f"--props={pf}", f"--public-dir={pub}", "--log=error"], cwd=REMOTION_DIR)
+    if r.returncode:
+        sys.exit("DỪNG: Remotion dựng lỗi (thử ENGINE=ffmpeg để dùng bộ dựng cũ)")
+
+
 def build(script_path: Path):
     meta, scenes = parse(script_path.read_text(encoding="utf-8"))
     long = meta.get("format") == "long"
@@ -411,41 +459,51 @@ def build(script_path: Path):
     for sc in scenes:
         if sc["clip"] and not (CLIP_DIR / sc["clip"]).exists():
             sys.exit(f"DỪNG: thiếu clip content/clips/{sc['clip']}")
-    parts, vi, chapters = [], 0, []
+    remo = use_remotion()
+    print("Bộ dựng:", "Remotion" if remo else "ffmpeg")
+    parts, vi, chapters, timing = [], 0, [], []
     for i, sc in enumerate(scenes):
         png, mp4 = work / f"{i:02d}.png", work / f"{i:02d}.mp4"
-        (render_prompt if sc["prompt"] else render_text)(sc, i, len(scenes), png, name)
         wav, dur = work / f"{i:02d}.wav", 0.0
         if sc["voice"]:
             if voices:
                 wav, dur = voices[vi]
-                dur += 0.2
                 vi += 1
+                speech, dur = dur, dur + 0.2
             else:
-                dur = tts(sc["voice"], wav) + 0.5
+                speech = tts(sc["voice"], wav)
+                dur = speech + 0.5
         else:
-            ff("-f", "lavfi", "-i", "anullsrc=r=44100:cl=mono", "-t", "0.1", wav)
+            speech = 0.0
+            if not remo:
+                ff("-f", "lavfi", "-i", "anullsrc=r=44100:cl=mono", "-t", "0.1", wav)
         dur = max(dur, sc["hold"], 1.5)
         if sc["chapter"]:
             chapters.append((round(sum(d for _, d in parts)), sc["chapter"]))
-        scene_video(png, wav, dur, mp4, sc["clip"], i)
+        if not remo:
+            (render_prompt if sc["prompt"] else render_text)(sc, i, len(scenes), png, name)
+            scene_video(png, wav, dur, mp4, sc["clip"], i)
         parts.append((mp4, dur))
-    lst = work / "list.txt"
-    lst.write_text("".join(f"file '{p.as_posix()}'\n" for p, _ in parts), encoding="utf-8")
+        timing.append((wav, dur, speech))
     final = ROOT / "output" / f"{name}.mp4"
     total = sum(d for _, d in parts)
     music = meta.get("music")
-    if music:
-        joined = work / "joined.mp4"
-        ff("-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", joined)
-        fc = (f"[1:a]volume={MUSIC_VOL},afade=t=out:st={max(total - 1.5, 0):.2f}:d=1.5[m];"
-              "[0:a][m]amix=inputs=2:duration=first:normalize=0[a]")
-        ff("-i", joined, "-stream_loop", "-1", "-i", MUSIC_DIR / music, "-filter_complex", fc,
-           "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", final)
+    if remo:
+        render_remotion(name, theme, scenes, timing, work, music, final, long)
     else:
-        ff("-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", final)
+        lst = work / "list.txt"
+        lst.write_text("".join(f"file '{p.as_posix()}'\n" for p, _ in parts), encoding="utf-8")
+        if music:
+            joined = work / "joined.mp4"
+            ff("-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", joined)
+            fc = (f"[1:a]volume={MUSIC_VOL},afade=t=out:st={max(total - 1.5, 0):.2f}:d=1.5[m];"
+                  "[0:a][m]amix=inputs=2:duration=first:normalize=0[a]")
+            ff("-i", joined, "-stream_loop", "-1", "-i", MUSIC_DIR / music, "-filter_complex", fc,
+               "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", final)
+        else:
+            ff("-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", final)
     info = {"ai_voice": rec is None, "voice": "thu" if rec else ("nhan-ban" if voices else "piper"), "clips": sum(1 for s in scenes if s["clip"]),
-            "music": music or None, "theme": theme, "duration": round(total, 1), "long": long, "chapters": chapters}
+            "music": music or None, "theme": theme, "engine": "remotion" if remo else "ffmpeg", "duration": round(total, 1), "long": long, "chapters": chapters}
     if long:
         render_thumb(meta, final.with_name(f"{name}-thumb.png"))
     final.with_suffix(".json").write_text(json.dumps(info, ensure_ascii=False), encoding="utf-8")

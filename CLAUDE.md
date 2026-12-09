@@ -100,6 +100,7 @@ Không bài nào được đăng chỉ để đủ số. Trước khi đăng, t�
 - 09/12/2026: **Đăng luôn, đừng hẹn xa** — bài 03, 04 công khai ngay; lịch dời lên mỗi ngày từ 10/12. Bài xong mà giờ trong lịch đã qua → đăng ngay (`upload.py upload <kb> now`).
 - 09/12/2026: **Video dài hơn 45 giây cũng không sao** — đừng cắt bớt nội dung chỉ để đủ khung 30–45s.
 - 09/12/2026: **Mỗi video 1 theme khác nhau** (anh: "giống nhau hết ko ổn") — `make_video.py` có 6 theme (dem, giay, neon, chanh, rung, sang), tự xoay vòng theo số bài hoặc ghi `theme:` trong kịch bản; ảnh chụp đặt trong khung cửa sổ, cảnh tĩnh có máy quay chậm. Không để 2 bài liền nhau cùng theme.
+- 09/12/2026: **Dựng bằng Remotion** (anh bảo thêm): chữ bay vào, câu lệnh gõ từng chữ, phụ đề chạy theo lời đọc, cửa sổ trình duyệt động. `make_video.py` tự dùng nếu có `tools/remotion/node_modules` (cài: `cd tools/remotion; npm i`); lỗi thì chạy `ENGINE=ffmpeg` để dùng bộ dựng cũ.
 - 09/12/2026: Repo phải **tự động từ đầu tới cuối** — anh không thu, không quay; dùng giọng nhân bản + tự quay màn hình, tự đăng, tự đọc số liệu để tối ưu.
 
 ## Bản đồ repo
@@ -114,6 +115,7 @@ Không bài nào được đăng chỉ để đủ số. Trước khi đăng, t�
 | `playbooks/thu-am-quay-man-hinh.md` | (Dự phòng) anh tự thu giọng/quay tay |
 | `tools/clone_tts.py` | Đọc lời bằng giọng nhân bản |
 | `playbooks/daily-run.md` | Prompt cho lịch chạy hằng ngày 21:30 |
+| `tools/remotion/` | Bộ dựng chuyển động (Remotion, React) — `npm run studio` để xem thử |
 | `tools/` | Công cụ dựng video, đăng bài |
 | `logs/journal.md` | Nhật ký hằng ngày |
 | `output/` | Video đã dựng (không commit) |
