@@ -9,8 +9,8 @@ Nhịp tuần: **T1** nền tảng câu lệnh · **T2** văn phòng · **T3** h
 |---|---|---|---|---|---|
 | 01 | 15/12/2026 19:00 | Công thức prompt 4 phần: vai trò – việc – bối cảnh – định dạng | Câu lệnh của bạn thiếu 1 trong 4 thứ này nên AI trả lời dở | đã đăng | https://youtube.com/shorts/xnYKx-WG20o |
 | 02 | 16/12/2026 19:00 | Bắt AI hỏi lại bạn trước khi trả lời | Thêm 1 câu này, AI hết trả lời lạc đề | đã hẹn giờ | https://youtube.com/shorts/JKrqD48XB4I |
-| 03 | 17/12/2026 19:00 | Bắt AI ghi nguồn và nói 'không biết' để bớt bịa | AI bịa số liệu? Dán câu này vào trước | kịch bản xong | |
-| 04 | 18/12/2026 19:00 | Đưa 1 ví dụ mẫu để AI viết đúng giọng của bạn | Muốn AI viết giống bạn, đừng tả — hãy đưa 1 ví dụ | kịch bản xong | |
+| 03 | 17/12/2026 19:00 | Bắt AI ghi nguồn và nói 'không biết' để bớt bịa | AI bịa số liệu? Dán câu này vào trước | đã hẹn giờ | https://youtube.com/shorts/2mPh5qWVQBg |
+| 04 | 18/12/2026 19:00 | Đưa 1 ví dụ mẫu để AI viết đúng giọng của bạn | Muốn AI viết giống bạn, đừng tả — hãy đưa 1 ví dụ | đã hẹn giờ | https://youtube.com/shorts/_9skVX5Xw9g |
 | 05 | 19/12/2026 19:00 | Cài hướng dẫn tuỳ chỉnh / bộ nhớ 1 lần, dùng mãi | Gõ 1 lần, AI nhớ bạn là ai mãi mãi | kịch bản xong | |
 | 06 | 20/12/2026 19:00 | Bảo AI chấm điểm và tự sửa câu trả lời của chính nó | Câu trả lời đầu tiên của AI luôn chưa phải tốt nhất | kịch bản xong | |
 | 07 | 21/12/2026 19:00 | Yêu cầu trả về dạng bảng để dán thẳng vào Excel/Sheets | Đừng copy từng dòng — bảo AI trả về bảng | kịch bản xong | |

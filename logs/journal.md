@@ -22,3 +22,10 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 
 - 09/12 bài 01: 122 xem, ở lại 23,4%, xem TB 14/31s, 0 chia sẻ → hook yếu; bài sau mở bằng clip kết quả trước/sau (docs/research.md).
 - 09/12 bài 02: thử ChatGPT+Gemini (Gemini tự hỏi lại cả khi không có mẹo → sửa kịch bản nói ChatGPT), cảnh Gemini, giọng nhân bản, 43,7s, hẹn 16/12 19:00 https://youtube.com/shorts/JKrqD48XB4I
+
+## 2026-12-09 14:30 — chạy hằng ngày
+- Token: OK · Bài hôm nay: không có (lịch đăng từ 16/12; #02 đã hẹn 16/12).
+- #03: thử ChatGPT free (hỏi thường cũng đã tự ghi nguồn → sửa kịch bản, bỏ ý "không có câu này AI bịa"); có câu lệnh → "tôi không chắc" số khách 2025. 34,8s, hẹn 17/12 19:00 https://youtube.com/shorts/2mPh5qWVQBg
+- #04: thử ChatGPT free, trước 4 icon + 3 hashtag, sau đúng nhịp bài mẫu. 38,5s, hẹn 18/12 19:00 https://youtube.com/shorts/_9skVX5Xw9g
+- Bình luận: 0 mới · Số liệu: API chưa có số; không đọc lại Studio (đã ghi số bài 01 sáng nay).
+- FB Reels: chưa có bài nào tới ngày đăng → bỏ qua. Việc cần anh: không có.

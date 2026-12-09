@@ -1,31 +1,33 @@
 ---
-title: Muốn AI viết giống bạn? Đưa 1 ví dụ, đừng tả #Shorts
-description: Đừng tả giọng văn kiểu "viết vui, gần gũi". Dán 1 bài bạn từng viết, AI bắt chước đúng giọng. Dùng cho ChatGPT, Gemini, Claude bản miễn phí.
+title: AI viết đúng giọng bạn: đưa 1 bài mẫu — ChatGPT miễn phí #Shorts
+description: Đừng tả giọng văn kiểu "vui vẻ, gần gũi". Dán 1 bài bạn từng viết, ChatGPT bắt chước đúng độ dài, cách nói, không thêm icon. Đã thử trên ChatGPT bản miễn phí. Câu lệnh mẫu ở dưới.
 tags: #Shorts #MeoAI #ChatGPT
-tool: ChatGPT / Gemini / Claude (bản miễn phí)
-tested: CHƯA — phải thử lại trên ít nhất 1 công cụ trước khi đăng
-quay: Dán 1 caption Facebook cũ của anh làm mẫu → bảo viết caption mới về chủ đề khác → so 2 bản cạnh nhau.
+tool: ChatGPT (bản miễn phí) — dùng được cả Gemini, Claude
+tested: ChatGPT free 09/12/2026 — "Viết caption Facebook về tập dậy sớm, giọng vui vẻ, gần gũi, tự nhiên" → 3 đoạn, 4 biểu tượng cảm xúc, 3 hashtag, giọng chung chung. Dán bài mẫu 5 câu ngắn (bài mẫu do em soạn để thử, không phải bài thật của anh) → ra đúng 5 câu ngắn, cùng nhịp "Ngày đầu… Ngày hai… Ngày ba…", không icon, không hashtag.
+quay: Cảnh ChatGPT trò chuyện tạm thời: bản "trước" (tả giọng) và bản "sau" (dán bài mẫu).
 ---
 
 ## hook
 CHỮ:
-! Đừng tả giọng văn
-Hãy đưa 1 ví dụ
-ĐỌC: Muốn AI viết giống bạn? Đừng tả giọng văn. Hãy đưa nó một ví dụ.
-
-## sai
-CHỮ:
-> CÁCH HAY DÙNG
-"Viết vui vẻ, gần gũi, tự nhiên"
-→ ra giọng quảng cáo, ai đọc cũng biết AI viết
-ĐỌC: Đa số người gõ: viết vui vẻ, gần gũi, tự nhiên. Kết quả ra giọng quảng cáo, đọc là biết AI viết.
+> TRƯỚC: "viết vui vẻ, gần gũi"
+4 icon, 3 hashtag, giọng ai cũng giống
+CLIP: 04-truoc-chatgpt.png
+ĐỌC: Bảo ChatGPT viết vui vẻ, gần gũi, và đây là kết quả: bốn cái icon, ba hashtag, đọc là biết AI viết.
 
 ## dung
 CHỮ:
 > CÁCH ĐÚNG
+Đừng tả giọng văn
 Dán 1 bài bạn từng viết
-AI tự bắt chước độ dài, từ ngữ, cách xuống dòng
-ĐỌC: Thay vào đó, dán một bài bạn từng viết. AI tự bắt chước độ dài, cách dùng từ, cả cách xuống dòng.
+ĐỌC: Đừng tả giọng văn. Dán một bài bạn từng viết vào, rồi bảo nó viết theo đúng giọng đó.
+
+## sau
+CHỮ:
+> SAU
+5 câu ngắn, đúng nhịp bài mẫu
+không icon, không hashtag
+CLIP: 04-sau-chatgpt.png
+ĐỌC: Kết quả: năm câu ngắn, đúng nhịp của bài mẫu, ngày đầu, ngày hai, ngày ba. Không icon, không hashtag.
 
 ## lenh
 LỆNH: Đây là 1 bài tôi từng viết: """[dán bài của bạn]""". Hãy viết bài mới về [chủ đề] theo đúng giọng văn, độ dài và cách trình bày của bài trên. Không thêm biểu tượng cảm xúc nếu bài mẫu không có.
