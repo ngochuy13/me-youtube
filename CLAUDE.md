@@ -7,7 +7,7 @@
 **Kênh:** **AI Dùng Ngay** (dự kiến) — hiện là kênh cá nhân [Huy Pham · @HuyPham1989](https://www.youtube.com/@HuyPham1989), đổi tên kênh là việc của anh · **Chủ đề:** **Mẹo AI dùng ngay** · **Định dạng:** YouTube Shorts dọc 9:16
 **Khán giả:** người đi làm, sinh viên Việt Nam dùng AI (ChatGPT, Claude, Gemini, Copilot…) nhưng chưa khai thác hết; cần 1 mẹo làm theo được ngay trong 1 phút, miễn phí hoặc có bản free.
 **Thời gian giao việc:** 30 ngày, từ **15/12/2026** (kết thúc 13/01/2027)
-**Màu kênh:** nền tối `#0F172A`, chữ nhấn xanh ngọc `#22D3EE`, phụ vàng `#FACC15` · **Giọng đọc:** tiếng Việt, nữ, giọng Bắc
+**Màu kênh:** nền tối `#0F172A`, chữ nhấn xanh ngọc `#22D3EE`, phụ vàng `#FACC15` · **Giọng đọc:** **giọng anh tự thu** (xem `playbooks/thu-am-quay-man-hinh.md`); chỉ dùng giọng AI Piper khi anh chưa thu, và khi đó bật nhãn AI
 
 ### Chủ đề "Mẹo AI dùng ngay" — phạm vi
 - **Trong chủ đề:** câu lệnh (prompt) mẫu cho việc thật (email, Excel, CV, học, tóm tắt, dịch); tính năng ít người biết của công cụ AI phổ biến; công cụ AI miễn phí giải quyết 1 việc cụ thể; so sánh nhanh 2 cách làm.
@@ -65,6 +65,7 @@ Không bài nào được đăng chỉ để đủ số. Trước khi đăng, t�
 - **Kết bằng 1 câu hỏi thật** + nhắc "lưu lại để dùng". Không "nhớ like và sub".
 - **Tiêu đề** ≤ 60 ký tự, mẫu `[Việc cụ thể] trong [thời gian/kết quả] — [công cụ] miễn phí`. **Tránh** mẫu chung chung "3 mẹo ChatGPT…" (bão hoà, < 1K view). **Mô tả** 2–3 dòng + câu lệnh + 3 hashtag (có `#Shorts`).
 - **Không làm:** troll/meme AI, tin giật gân, "qua mặt AI detector".
+- **Có người thật, không rập khuôn** (YouTube đang lọc nội dung AI sản xuất hàng loạt): ưu tiên giọng anh thu + clip quay màn hình thật; đổi cách mở/bố cục giữa các bài, không để 2 bài liền nhau cùng khuôn. Không giấu việc dùng AI — giọng AI thì bật nhãn.
 - **Nhãn nội dung bị thay đổi/tổng hợp (altered or synthetic content):** bật khi video có giọng AI hoặc hình do AI tạo.
 - **Kỹ thuật:** 1080×1920, 9:16, chữ to theo màu kênh, giọng đọc TV chạy trên máy (miễn phí), nhạc nền nhỏ (≈ -20 dB so với giọng).
 
@@ -99,6 +100,7 @@ Không bài nào được đăng chỉ để đủ số. Trước khi đăng, t�
 | `docs/research.md` | Kết quả phân tích video top cùng chủ đề |
 | `docs/prompts.md` | Các câu lệnh mẫu anh dùng để giao việc |
 | `playbooks/upload-youtube.md` | Các bước đăng bài + cài OAuth |
+| `playbooks/thu-am-quay-man-hinh.md` | Anh thu giọng + quay màn hình cho từng bài |
 | `playbooks/daily-run.md` | Prompt cho lịch chạy hằng ngày 21:30 |
 | `tools/` | Công cụ dựng video, đăng bài |
 | `logs/journal.md` | Nhật ký hằng ngày |

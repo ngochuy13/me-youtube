@@ -21,3 +21,9 @@ __pycache__/
 
 # Piper voices (tải bằng tools/setup)
 tools/voices/
+
+# Bản thu giọng, clip quay màn hình, nhạc (nặng, giữ trên máy)
+content/voice/*
+content/clips/*
+content/music/*
+!content/*/.gitkeep

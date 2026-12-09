@@ -10,6 +10,7 @@
 Agent KHÔNG BAO GIỜ chạy `login`. Token hỏng → dừng, báo anh.
 """
 import datetime as dt
+import json
 import re
 import sys
 from pathlib import Path
@@ -113,6 +114,8 @@ def upload(script):
     if when <= dt.datetime.now(TZ) + dt.timedelta(minutes=15):
         die(f"giờ đăng {m.group(2)} đã qua/quá sát — báo anh chọn giờ mới.")
 
+    info_f = video.with_suffix(".json")
+    ai_voice = json.loads(info_f.read_text(encoding="utf-8")).get("ai_voice", True) if info_f.exists() else True
     prompt = next((s["prompt"] for s in scenes if s["prompt"]), "")
     title = meta["title"][:100]
     desc = meta.get("description", "")
@@ -129,7 +132,7 @@ def upload(script):
             "privacyStatus": "private",
             "publishAt": when.isoformat(),
             "selfDeclaredMadeForKids": False,
-            "containsSyntheticMedia": True,   # giọng đọc AI
+            "containsSyntheticMedia": ai_voice,   # giọng AI → bật nhãn; giọng anh thu → tắt
         },
     }
     try:
@@ -142,7 +145,7 @@ def upload(script):
         die(f"API lỗi {e.status_code}: {e.reason} — ghi nhật ký, không thử lại liên tục.")
     url = f"https://youtube.com/shorts/{resp['id']}"
     set_row(num, "đã hẹn giờ", url)
-    print(f"Đã hẹn giờ {m.group(2)}: {url}")
+    print(f"Đã hẹn giờ {m.group(2)}: {url} · nhãn AI: {'bật' if ai_voice else 'tắt'}")
 
 
 # ---------- số liệu & bình luận ----------

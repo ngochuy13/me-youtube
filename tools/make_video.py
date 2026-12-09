@@ -8,7 +8,14 @@ Ra:    output/01-prompt-4-phan.mp4 (+ thư mục output/01-prompt-4-phan/ chứa
   LỆNH:  câu lệnh mẫu, hiện trong khung (thay cho CHỮ).
   ĐỌC:   lời đọc (Piper TTS tiếng Việt, chạy trên máy).
   GIỮ:   số giây tối thiểu của cảnh (mặc định = độ dài lời đọc + 0.5s).
+  CLIP:  tên tệp quay màn hình trong content/clips/ → chiếu dưới chữ (chữ cảnh đó nên ≤ 3 dòng).
+Front-matter thêm `music: tên.mp3` (trong content/music/, nhạc YouTube Audio Library) → nhạc nền ≈ -20 dB.
+
+GIỌNG THẬT: đặt bản thu ở content/voice/<tên-kịch-bản>.m4a (hoặc .wav/.mp3…), đọc lần lượt
+các dòng ĐỌC:, nghỉ ~1,5 giây giữa các cảnh. Công cụ tự lọc ồn, cân âm lượng, cắt theo chỗ nghỉ.
+Không có bản thu → dùng giọng AI Piper và ghi ai_voice=true vào output/<tên>.json (upload.py gắn nhãn AI).
 """
+import json
 import os
 import re
 import subprocess
@@ -29,6 +36,10 @@ FONT_R = "C:/Windows/Fonts/arial.ttf"
 MARGIN = 90           # lề trái/phải
 SAFE_TOP, SAFE_BOTTOM = 260, 1450   # tránh vùng nút/chú thích của Shorts
 VOICE_SPEED = 1.0     # length_scale của Piper: <1 nhanh hơn
+VOICE_DIR, CLIP_DIR, MUSIC_DIR = ROOT / "content/voice", ROOT / "content/clips", ROOT / "content/music"
+AUDIO_EXT = (".m4a", ".wav", ".mp3", ".aac", ".ogg", ".opus", ".flac", ".webm", ".3gp", ".amr")
+CLIP_W, CLIP_H, CLIP_Y = 960, 820, 680   # khung clip quay màn hình
+MUSIC_VOL = 0.1       # ≈ -20 dB so với giọng
 
 
 def font(path, size):
@@ -47,7 +58,7 @@ def parse(md: str):
     scenes = []
     for block in re.split(r"^## ", body, flags=re.M)[1:]:
         name, *lines = block.strip().splitlines()
-        sc = {"name": name.strip(), "text": [], "prompt": "", "voice": "", "hold": 0.0}
+        sc = {"name": name.strip(), "text": [], "prompt": "", "voice": "", "hold": 0.0, "clip": ""}
         key = None
         for ln in lines:
             if ln.startswith("CHỮ:"):
@@ -59,6 +70,8 @@ def parse(md: str):
                 key, sc["prompt"] = None, ln[5:].strip()
             elif ln.startswith("ĐỌC:"):
                 key, sc["voice"] = None, ln[4:].strip()
+            elif ln.startswith("CLIP:"):
+                key, sc["clip"] = None, ln[5:].strip()
             elif ln.startswith("GIỮ:"):
                 key, sc["hold"] = None, float(ln[4:].strip())
             elif key == "text" and ln.strip():
@@ -106,7 +119,7 @@ def render_text(sc, idx, total, out):
             rows.append((part, f, c, int(f.size * 0.35)))
         rows[-1] = rows[-1][:3] + (int(f.size * 0.8),)
     total_h = sum(r[1].size + r[3] for r in rows)
-    y = SAFE_TOP + max(0, (SAFE_BOTTOM - SAFE_TOP - total_h) // 2)
+    y = SAFE_TOP + 40 if sc["clip"] else SAFE_TOP + max(0, (SAFE_BOTTOM - SAFE_TOP - total_h) // 2)
     for text, f, c, gap in rows:
         d.text((MARGIN, y), text, font=f, fill=c)
         y += f.size + gap
@@ -144,31 +157,124 @@ def tts(text, out):
         return w.getnframes() / w.getframerate()
 
 
+def ff(*args):
+    subprocess.run([FFMPEG, "-y", "-loglevel", "error", *map(str, args)], check=True)
+
+
+def ff_stderr(*args):
+    return subprocess.run([FFMPEG, *map(str, args)], capture_output=True, text=True,
+                          encoding="utf-8", errors="replace").stderr
+
+
+def probe_dur(path):
+    m = re.search(r"Duration: (\d+):(\d+):([\d.]+)", ff_stderr("-i", path))
+    return int(m[1]) * 3600 + int(m[2]) * 60 + float(m[3])
+
+
+def find_recording(name):
+    for ext in AUDIO_EXT:
+        p = VOICE_DIR / f"{name}{ext}"
+        if p.exists():
+            return p
+    return None
+
+
+def split_recording(rec, n, work):
+    """Cắt 1 bản thu thành n đoạn tại n-1 khoảng nghỉ dài nhất (anh nghỉ ~1,5s giữa các cảnh)."""
+    clean = work / "voice_clean.wav"
+    ff("-i", rec, "-af", "highpass=f=80,afftdn=nf=-25,loudnorm=I=-16:TP=-1.5:LRA=11",
+       "-ar", "44100", "-ac", "1", clean)
+    err = ff_stderr("-i", clean, "-af", "silencedetect=noise=-35dB:d=0.7", "-f", "null", "-")
+    starts = [float(x) for x in re.findall(r"silence_start: (-?[\d.]+)", err)]
+    ends = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", err)]
+    total = probe_dur(clean)
+    sil = list(zip(starts, ends + [total] * (len(starts) - len(ends))))
+    lead = next((e for s, e in sil if s <= 0.3), 0.0)
+    tail = next((s for s, e in sil if e >= total - 0.3 and s > lead), total)
+    gaps = [(e - s, s, e) for s, e in sil if s > lead and e < tail]
+    if len(gaps) < n - 1:
+        sys.exit(f"DỪNG: bản thu {rec.name} chỉ có {len(gaps)} chỗ nghỉ, cần {n - 1}. "
+                 "Đọc lại, nghỉ ~1,5 giây giữa các cảnh.")
+    cuts = sorted(sorted(gaps, reverse=True)[: n - 1], key=lambda g: g[1])
+    segs, prev = [], max(lead - 0.15, 0)
+    for _, s, e in cuts:
+        segs.append((prev, s + 0.15))
+        prev = e - 0.15
+    segs.append((prev, min(tail + 0.3, total)))
+    out = []
+    for i, (a, b) in enumerate(segs):
+        p = work / f"{i:02d}.wav"
+        ff("-i", clean, "-ss", f"{a:.3f}", "-to", f"{b:.3f}", "-ar", "44100", "-ac", "1", p)
+        out.append((p, b - a))
+    return out
+
+
+def scene_video(png, wav, dur, out, clip=None):
+    args = ["-loop", "1", "-i", png]
+    if clip:
+        args += ["-stream_loop", "-1", "-i", CLIP_DIR / clip]
+    args += ["-i", wav]
+    a_idx = 2 if clip else 1
+    if clip:
+        fc = (f"[1:v]scale={CLIP_W}:{CLIP_H}:force_original_aspect_ratio=decrease,setsar=1,fps=30[c];"
+              f"[0:v][c]overlay=(W-w)/2:{CLIP_Y}+({CLIP_H}-h)/2,format=yuv420p[v]")
+        args += ["-filter_complex", fc, "-map", "[v]", "-map", f"{a_idx}:a"]
+    else:
+        args += ["-tune", "stillimage", "-pix_fmt", "yuv420p"]
+    ff(*args, "-af", "apad", "-t", f"{dur:.2f}", "-r", "30", "-c:v", "libx264",
+       "-c:a", "aac", "-ar", "44100", "-ac", "2", out)
+
+
 def build(script_path: Path):
     meta, scenes = parse(script_path.read_text(encoding="utf-8"))
     name = script_path.stem
     work = ROOT / "output" / name
     work.mkdir(parents=True, exist_ok=True)
-    parts = []
+    rec = find_recording(name)
+    if rec:
+        voices = split_recording(rec, sum(1 for s in scenes if s["voice"]), work)
+        print(f"Giọng thật: {rec.name}")
+    else:
+        voices = None
+        print("CẢNH BÁO: chưa có bản thu content/voice/" + name + ".* → dùng giọng AI (phải gắn nhãn).")
+    for sc in scenes:
+        if sc["clip"] and not (CLIP_DIR / sc["clip"]).exists():
+            sys.exit(f"DỪNG: thiếu clip content/clips/{sc['clip']}")
+    parts, vi = [], 0
     for i, sc in enumerate(scenes):
-        png, wav, mp4 = work / f"{i:02d}.png", work / f"{i:02d}.wav", work / f"{i:02d}.mp4"
+        png, mp4 = work / f"{i:02d}.png", work / f"{i:02d}.mp4"
         (render_prompt if sc["prompt"] else render_text)(sc, i, len(scenes), png)
-        dur = tts(sc["voice"], wav) + 0.5 if sc["voice"] else 0
+        wav, dur = work / f"{i:02d}.wav", 0.0
+        if sc["voice"]:
+            if voices:
+                wav, dur = voices[vi]
+                dur += 0.2
+                vi += 1
+            else:
+                dur = tts(sc["voice"], wav) + 0.5
+        else:
+            ff("-f", "lavfi", "-i", "anullsrc=r=44100:cl=mono", "-t", "0.1", wav)
         dur = max(dur, sc["hold"], 1.5)
-        subprocess.run(
-            [FFMPEG, "-y", "-loglevel", "error", "-loop", "1", "-i", str(png), "-i", str(wav),
-             "-af", "apad", "-t", f"{dur:.2f}", "-r", "30", "-c:v", "libx264", "-tune", "stillimage",
-             "-pix_fmt", "yuv420p", "-c:a", "aac", "-ar", "44100", "-ac", "2", str(mp4)],
-            check=True,
-        )
+        scene_video(png, wav, dur, mp4, sc["clip"])
         parts.append((mp4, dur))
     lst = work / "list.txt"
     lst.write_text("".join(f"file '{p.as_posix()}'\n" for p, _ in parts), encoding="utf-8")
     final = ROOT / "output" / f"{name}.mp4"
-    subprocess.run([FFMPEG, "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst),
-                    "-c", "copy", str(final)], check=True)
     total = sum(d for _, d in parts)
-    print(f"{final}  {total:.1f}s  {len(parts)} cảnh")
+    music = meta.get("music")
+    if music:
+        joined = work / "joined.mp4"
+        ff("-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", joined)
+        fc = (f"[1:a]volume={MUSIC_VOL},afade=t=out:st={max(total - 1.5, 0):.2f}:d=1.5[m];"
+              "[0:a][m]amix=inputs=2:duration=first:normalize=0[a]")
+        ff("-i", joined, "-stream_loop", "-1", "-i", MUSIC_DIR / music, "-filter_complex", fc,
+           "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", final)
+    else:
+        ff("-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", final)
+    info = {"ai_voice": rec is None, "clips": sum(1 for s in scenes if s["clip"]),
+            "music": music or None, "duration": round(total, 1)}
+    final.with_suffix(".json").write_text(json.dumps(info, ensure_ascii=False), encoding="utf-8")
+    print(f"{final}  {total:.1f}s  {len(parts)} cảnh  {info}")
     if not 30 <= total <= 45:
         print("CẢNH BÁO: ngoài khung 30–45 giây")
     return final, meta, total
