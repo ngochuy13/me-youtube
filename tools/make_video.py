@@ -10,6 +10,8 @@ Ra:    output/01-prompt-4-phan.mp4 (+ thư mục output/01-prompt-4-phan/ chứa
   GIỮ:   số giây tối thiểu của cảnh (mặc định = độ dài lời đọc + 0.5s).
   CHƯƠNG: tên chương (video dài) → ghi mốc thời gian vào mô tả YouTube.
   CLIP:  tên tệp quay màn hình trong content/clips/ → chiếu dưới chữ (chữ cảnh đó nên ≤ 3 dòng).
+         Ảnh (.png) được đặt trong khung cửa sổ trình duyệt; mọi cảnh tĩnh có máy quay chậm (zoom/lia).
+Front-matter `theme: dem|giay|neon|chanh|rung|sang` chọn giao diện; bỏ trống → xoay vòng theo số bài.
 Front-matter `format: long` → video ngang 1920×1080 (video dài hằng tuần, 6–12 phút) + ảnh bìa thumb.png.
 Front-matter thêm `music: tên.mp3` (trong content/music/, nhạc YouTube Audio Library) → nhạc nền ≈ -20 dB.
 
@@ -26,15 +28,40 @@ import wave
 from pathlib import Path
 
 import imageio_ffmpeg
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageColor, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parent.parent
 VOICE = ROOT / "tools/voices/vi_VN-vais1000-medium.onnx"
 FFMPEG = imageio_ffmpeg.get_ffmpeg_exe()
 W, H = 1080, 1920
-BG, CYAN, YELLOW, WHITE, BOX = "#0F172A", "#22D3EE", "#FACC15", "#F8FAFC", "#1E293B"
-FONT_B = "C:/Windows/Fonts/arialbd.ttf"
-FONT_R = "C:/Windows/Fonts/arial.ttf"
+# Mỗi video 1 theme (màu, phông, căn chữ, kiểu đầu trang) — không để 2 bài liền nhau giống khuôn.
+# Kịch bản ghi `theme: <tên>` để chọn; không ghi → xoay vòng theo số bài (NN).
+THEMES = {
+    "dem":   dict(bg="#0F172A", bg2="#020617", a1="#22D3EE", a2="#FACC15", fg="#F8FAFC", box="#1E293B", boxfg="#F8FAFC",
+                  fb="arialbd.ttf", fr="arial.ttf", align="left", head="bar", dark=True),
+    "giay":  dict(bg="#FAF7F0", bg2="#ECE4D3", a1="#E11D48", a2="#1D4ED8", fg="#1F2937", box="#FFFFFF", boxfg="#111827",
+                  fb="cambriab.ttf", fr="cambria.ttc", align="left", head="pill", dark=False),
+    "neon":  dict(bg="#1A0B33", bg2="#05010D", a1="#C084FC", a2="#4ADE80", fg="#F5F3FF", box="#26123F", boxfg="#F5F3FF",
+                  fb="seguisb.ttf", fr="segoeui.ttf", align="center", head="line", dark=True),
+    "chanh": dict(bg="#FFE45C", bg2="#FFC91F", a1="#111827", a2="#B91C1C", fg="#111827", box="#111827", boxfg="#FFFFFF",
+                  fb="verdanab.ttf", fr="verdana.ttf", align="left", head="pill", dark=False),
+    "rung":  dict(bg="#07362F", bg2="#021815", a1="#34D399", a2="#FDE68A", fg="#ECFDF5", box="#0C443C", boxfg="#ECFDF5",
+                  fb="calibrib.ttf", fr="calibri.ttf", align="center", head="bar", dark=True),
+    "sang":  dict(bg="#EEF2FF", bg2="#D9E0FF", a1="#4338CA", a2="#DB2777", fg="#0F172A", box="#FFFFFF", boxfg="#0F172A",
+                  fb="tahomabd.ttf", fr="tahoma.ttf", align="center", head="line", dark=False),
+}
+T = dict(THEMES["dem"])
+
+
+def fpath(key):
+    return f"C:/Windows/Fonts/{T[key]}"
+
+
+def pick_theme(name, meta):
+    if meta.get("theme") in THEMES:
+        return meta["theme"]
+    m = re.match(r"(\d+)", name)
+    return list(THEMES)[(int(m[1]) - 1) % len(THEMES)] if m else "dem"
 MARGIN = 90           # lề trái/phải
 SAFE_TOP, SAFE_BOTTOM = 260, 1450   # tránh vùng nút/chú thích của Shorts
 VOICE_SPEED = 1.0     # length_scale của Piper: <1 nhanh hơn
@@ -102,57 +129,133 @@ def wrap(draw, text, fnt, max_w):
     return lines
 
 
+def background(seed):
+    """Nền chuyển màu dọc + 2 vòng tròn mờ (vị trí theo seed) cho có chiều sâu."""
+    import random
+    from PIL import ImageFilter
+    top, bot = Image.new("RGB", (W, H), T["bg"]), Image.new("RGB", (W, H), T["bg2"])
+    mask = Image.linear_gradient("L").resize((W, H))
+    img = Image.composite(bot, top, mask)
+    glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    g = ImageDraw.Draw(glow)
+    rnd = random.Random(seed)
+    for col in (T["a1"], T["a2"]):
+        r = rnd.randint(W // 3, W // 2)
+        cx, cy = rnd.choice([0, W]) + rnd.randint(-80, 80), rnd.randint(H // 5, H - H // 5)
+        rgb = ImageColor.getrgb(col)
+        g.ellipse([cx - r, cy - r, cx + r, cy + r], fill=rgb + (38 if T["dark"] else 30,))
+    glow = glow.filter(ImageFilter.GaussianBlur(120))
+    img.paste(glow, (0, 0), glow)
+    return img
+
+
+def text_x(d, s, f, box_w=None):
+    if T["align"] == "center":
+        return MARGIN + ((box_w or W - 2 * MARGIN) - d.textlength(s, font=f)) / 2
+    return MARGIN
+
+
 def brand(draw, idx, total):
-    draw.text((MARGIN, 150), "MẸO AI DÙNG NGAY", font=font(FONT_B, 40), fill=CYAN)
-    # thanh tiến độ theo cảnh
-    seg = (W - 2 * MARGIN) / total
-    for i in range(total):
-        x0 = MARGIN + i * seg
-        draw.rectangle([x0 + 4, 215, x0 + seg - 4, 223], fill=CYAN if i <= idx else BOX)
+    label, f = "MẸO AI DÙNG NGAY", font(fpath("fb"), 40)
+    head = T["head"]
+    if head == "pill":
+        tw = draw.textlength(label, font=f)
+        x = text_x(draw, label, f) - 28
+        draw.rounded_rectangle([x, 130, x + tw + 56, 200], radius=35, fill=T["a1"])
+        draw.text((x + 28, 142), label, font=f, fill=T["bg"])
+        for i in range(total):   # chấm tiến độ
+            cx = MARGIN + 12 + i * 34
+            draw.ellipse([cx - 9, 226, cx + 9, 244], fill=T["a2"] if i <= idx else T["box"])
+    elif head == "line":
+        draw.text((text_x(draw, label, f), 140), label, font=f, fill=T["a1"])
+        draw.rounded_rectangle([MARGIN, 214, W - MARGIN, 222], radius=4, fill=T["box"])
+        draw.rounded_rectangle([MARGIN, 214, MARGIN + (W - 2 * MARGIN) * (idx + 1) / total, 222], radius=4, fill=T["a1"])
+    else:
+        draw.text((MARGIN, 150), label, font=f, fill=T["a1"])
+        seg = (W - 2 * MARGIN) / total
+        for i in range(total):
+            x0 = MARGIN + i * seg
+            draw.rectangle([x0 + 4, 215, x0 + seg - 4, 223], fill=T["a1"] if i <= idx else T["box"])
 
 
-def render_text(sc, idx, total, out):
-    img = Image.new("RGB", (W, H), BG)
+def window(shot, w, h):
+    """Ảnh chụp màn hình trong khung cửa sổ trình duyệt có bóng đổ — nhìn như màn hình thật."""
+    from PIL import ImageFilter
+    bar = 54
+    s = shot.copy()
+    s.thumbnail((w - 8, h - bar - 8))
+    fw, fh = s.width + 8, s.height + bar + 8
+    out = Image.new("RGBA", (fw + 80, fh + 80), (0, 0, 0, 0))
+    sh = Image.new("RGBA", out.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle([40, 52, 40 + fw, 52 + fh], radius=26, fill=(0, 0, 0, 150 if T["dark"] else 70))
+    out = Image.alpha_composite(out, sh.filter(ImageFilter.GaussianBlur(22)))
+    d = ImageDraw.Draw(out)
+    chrome = "#2A2D36" if T["dark"] else "#E5E7EB"
+    d.rounded_rectangle([40, 40, 40 + fw, 40 + fh], radius=24, fill=chrome)
+    for i, c in enumerate(("#FF5F57", "#FEBC2E", "#28C840")):
+        d.ellipse([70 + i * 34, 40 + bar // 2 - 9, 88 + i * 34, 40 + bar // 2 + 9], fill=c)
+    out.paste(s.convert("RGB"), (44, 40 + bar))
+    return out, (fw, fh)
+
+
+def render_text(sc, idx, total, out, seed=""):
+    img = background(seed + str(idx))
     d = ImageDraw.Draw(img)
     brand(d, idx, total)
     rows = []  # (text, font, color, gap_after)
     for ln in sc["text"]:
         if ln.startswith("! "):
-            f, c, s = font(FONT_B, 92), YELLOW, ln[2:]
+            f, c, s = font(fpath("fb"), 92), T["a2"], ln[2:]
         elif ln.startswith("> "):
-            f, c, s = font(FONT_B, 110), CYAN, ln[2:]
+            f, c, s = font(fpath("fb"), 110), T["a1"], ln[2:]
         else:
-            f, c, s = font(FONT_B if not ln.startswith('"') else FONT_R, 64), WHITE, ln
+            f, c, s = font(fpath("fb") if not ln.startswith('"') else fpath("fr"), 64), T["fg"], ln
         tw = TEXT_W_CLIP if sc["clip"] and TEXT_W_CLIP else W - 2 * MARGIN
         for part in wrap(d, s, f, tw):
             rows.append((part, f, c, int(f.size * 0.35)))
         rows[-1] = rows[-1][:3] + (int(f.size * 0.8),)
     total_h = sum(r[1].size + r[3] for r in rows)
     y = SAFE_TOP + 40 if sc["clip"] else SAFE_TOP + max(0, (SAFE_BOTTOM - SAFE_TOP - total_h) // 2)
+    tw = TEXT_W_CLIP if sc["clip"] and TEXT_W_CLIP else None
     for text, f, c, gap in rows:
-        d.text((MARGIN, y), text, font=f, fill=c)
+        d.text((text_x(d, text, f, tw), y), text, font=f, fill=c)
         y += f.size + gap
+    if sc["clip"] and is_image(sc["clip"]):
+        win, (fw, fh) = window(Image.open(CLIP_DIR / sc["clip"]), CLIP_W, CLIP_H)
+        x = (CLIP_X + (CLIP_W - fw) // 2) if CLIP_X else (W - fw) // 2
+        top = max(CLIP_Y, y + 10)              # không đè lên chữ
+        if fh > CLIP_H + CLIP_Y - top:
+            win, (fw, fh) = window(Image.open(CLIP_DIR / sc["clip"]), CLIP_W, CLIP_H + CLIP_Y - top)
+            x = (CLIP_X + (CLIP_W - fw) // 2) if CLIP_X else (W - fw) // 2
+        img.paste(win, (x - 40, top + (CLIP_H + CLIP_Y - top - fh) // 2 - 40), win)
     img.save(out)
 
 
-def render_prompt(sc, idx, total, out):
-    img = Image.new("RGB", (W, H), BG)
+def render_prompt(sc, idx, total, out, seed=""):
+    img = background(seed + str(idx))
     d = ImageDraw.Draw(img)
     brand(d, idx, total)
-    d.text((MARGIN, SAFE_TOP + 20), "CÂU LỆNH MẪU · chụp lại", font=font(FONT_B, 52), fill=YELLOW)
-    f = font(FONT_R, 50)
+    lf = font(fpath("fb"), 52)
+    label = "CÂU LỆNH MẪU · chụp lại"
+    d.text((text_x(d, label, lf), SAFE_TOP + 20), label, font=lf, fill=T["a2"])
+    f = font(fpath("fr"), 50)
     pad = 50
     lines = []
     for para in sc["prompt"].split("\n"):
         lines += wrap(d, para, f, W - 2 * MARGIN - 2 * pad)
     box_h = len(lines) * 68 + 2 * pad
     top = SAFE_TOP + 120
-    d.rounded_rectangle([MARGIN, top, W - MARGIN, top + box_h], radius=28, fill=BOX, outline=CYAN, width=4)
+    d.rounded_rectangle([MARGIN + 10, top + 14, W - MARGIN + 10, top + box_h + 14], radius=28, fill=T["bg2"])
+    d.rounded_rectangle([MARGIN, top, W - MARGIN, top + box_h], radius=28, fill=T["box"], outline=T["a1"], width=4)
     y = top + pad
     for ln in lines:
-        d.text((MARGIN + pad, y), ln, font=f, fill=WHITE)
+        d.text((MARGIN + pad, y), ln, font=f, fill=T["boxfg"])
         y += 68
     img.save(out)
+
+
+def is_image(name):
+    return Path(name).suffix.lower() in (".png", ".jpg", ".jpeg", ".webp")
 
 
 def tts(text, out):
@@ -235,20 +338,27 @@ def split_recording(rec, n, work):
     return out
 
 
-def scene_video(png, wav, dur, out, clip=None):
-    args = ["-loop", "1", "-i", png]
-    if clip:
-        args += ["-stream_loop", "-1", "-i", CLIP_DIR / clip]
-    args += ["-i", wav]
-    a_idx = 2 if clip else 1
-    if clip:
+MOTIONS = (  # máy quay chậm trên ảnh tĩnh: đẩy vào / kéo ra / lia ngang — đỡ cảm giác "slide"
+    ("1+0.045*on/{n}", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),
+    ("1.045-0.045*on/{n}", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),
+    ("1.04", "(iw-iw/zoom)*on/{n}", "ih/2-(ih/zoom/2)"),
+)
+
+
+def scene_video(png, wav, dur, out, clip=None, motion=0):
+    if clip and not is_image(clip):
+        args = ["-loop", "1", "-i", png, "-stream_loop", "-1", "-i", CLIP_DIR / clip, "-i", wav]
         ox = f"{CLIP_X}+({CLIP_W}-w)/2" if CLIP_X else "(W-w)/2"
         fc = (f"[1:v]scale={CLIP_W}:{CLIP_H}:force_original_aspect_ratio=decrease,setsar=1,fps=30[c];"
               f"[0:v][c]overlay={ox}:{CLIP_Y}+({CLIP_H}-h)/2,format=yuv420p[v]")
-        args += ["-filter_complex", fc, "-map", "[v]", "-map", f"{a_idx}:a"]
+        args += ["-filter_complex", fc, "-map", "[v]", "-map", "2:a"]
     else:
-        args += ["-tune", "stillimage", "-pix_fmt", "yuv420p"]
-    ff(*args, "-af", "apad", "-t", f"{dur:.2f}", "-r", "30", "-c:v", "libx264",
+        n = max(int(dur * 30), 1)
+        z, x, y = (e.format(n=n) for e in MOTIONS[motion % len(MOTIONS)])
+        vf = (f"scale={W * 2}:{H * 2},zoompan=z='{z}':x='{x}':y='{y}':d={n}:s={W}x{H}:fps=30,"
+              "format=yuv420p")
+        args = ["-i", png, "-i", wav, "-filter_complex", f"[0:v]{vf}[v]", "-map", "[v]", "-map", "1:a"]
+    ff(*args, "-af", "apad", "-t", f"{dur:.2f}", "-r", "30", "-c:v", "libx264", "-preset", "veryfast",
        "-c:a", "aac", "-ar", "44100", "-ac", "2", out)
 
 
@@ -260,15 +370,19 @@ def use_long():
 
 
 def render_thumb(meta, out):
-    img = Image.new("RGB", (1280, 720), BG)
+    global W, H
+    W0, H0 = W, H
+    W, H = 1280, 720
+    img = background(meta.get("title", ""))
+    W, H = W0, H0
     d = ImageDraw.Draw(img)
-    d.rectangle([0, 0, 1280, 16], fill=CYAN)
-    f = font(FONT_B, 96)
+    d.rectangle([0, 0, 1280, 16], fill=T["a1"])
+    f = font(fpath("fb"), 96)
     lines = wrap(d, meta.get("thumb", meta["title"]).upper(), f, 1280 - 160)[:3]
     y = (720 - len(lines) * 115) // 2
     for i, ln in enumerate(lines):
-        d.text((80, y + i * 115), ln, font=f, fill=YELLOW if i == len(lines) - 1 else WHITE)
-    d.text((80, 640), "AI DÙNG NGAY", font=font(FONT_B, 40), fill=CYAN)
+        d.text((80, y + i * 115), ln, font=f, fill=T["a2"] if i == len(lines) - 1 else T["fg"])
+    d.text((80, 640), "AI DÙNG NGAY", font=font(fpath("fb"), 40), fill=T["a1"])
     img.save(out)
 
 
@@ -278,6 +392,10 @@ def build(script_path: Path):
     if long:
         use_long()
     name = script_path.stem
+    theme = pick_theme(name, meta)
+    T.clear()
+    T.update(THEMES[theme])
+    print(f"Theme: {theme}")
     work = ROOT / "output" / name
     work.mkdir(parents=True, exist_ok=True)
     rec = find_recording(name)
@@ -296,7 +414,7 @@ def build(script_path: Path):
     parts, vi, chapters = [], 0, []
     for i, sc in enumerate(scenes):
         png, mp4 = work / f"{i:02d}.png", work / f"{i:02d}.mp4"
-        (render_prompt if sc["prompt"] else render_text)(sc, i, len(scenes), png)
+        (render_prompt if sc["prompt"] else render_text)(sc, i, len(scenes), png, name)
         wav, dur = work / f"{i:02d}.wav", 0.0
         if sc["voice"]:
             if voices:
@@ -310,7 +428,7 @@ def build(script_path: Path):
         dur = max(dur, sc["hold"], 1.5)
         if sc["chapter"]:
             chapters.append((round(sum(d for _, d in parts)), sc["chapter"]))
-        scene_video(png, wav, dur, mp4, sc["clip"])
+        scene_video(png, wav, dur, mp4, sc["clip"], i)
         parts.append((mp4, dur))
     lst = work / "list.txt"
     lst.write_text("".join(f"file '{p.as_posix()}'\n" for p, _ in parts), encoding="utf-8")
@@ -327,7 +445,7 @@ def build(script_path: Path):
     else:
         ff("-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", final)
     info = {"ai_voice": rec is None, "voice": "thu" if rec else ("nhan-ban" if voices else "piper"), "clips": sum(1 for s in scenes if s["clip"]),
-            "music": music or None, "duration": round(total, 1), "long": long, "chapters": chapters}
+            "music": music or None, "theme": theme, "duration": round(total, 1), "long": long, "chapters": chapters}
     if long:
         render_thumb(meta, final.with_name(f"{name}-thumb.png"))
     final.with_suffix(".json").write_text(json.dumps(info, ensure_ascii=False), encoding="utf-8")
