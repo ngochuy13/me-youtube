@@ -38,3 +38,7 @@
 - 09/12 19:16 ⏭ Hẹn mkt_report lúc 19:16
 - 09/12 19:16 [1530909d] ▶ Bắt đầu (mkt_report)
 - 09/12 19:18 [1530909d] Viec 2/5 (So lieu) vong moi - BO QUA giao lai Marketing: brief.md muc So lieu vua cap nhat vong truoc cung ngay (bai 04 cao nhat 240 xem, bai 02/03 moi dang ~15:00 chua du 24h - moc 24h la 10/12 15:00), YouTube Analytics can 1-3 ngay moi co so thuc. Da co timer check_stats 11/12 09:00 va 17:55 de doc lai dung luc. Khong co gi can bao anh.
+- 09/12 19:18 [1530909d] ■ Xong:  vòng mới: **bỏ qua** giao lại Marketing — brief.md mục Số liệu vừa cập nhật ở vòng trước cùng ngày (09/12), bài 02/03 mới đăng ~15:00 nên chưa đủ 24h (mốc 24h là 10/12 15:00), YouTube Analytics cần 1
+- 09/12 19:18 ⏭ Hẹn mkt_comments lúc 19:18
+- 09/12 19:18 [0e1a2982] ▶ Bắt đầu (mkt_comments)
+- 09/12 19:20 [0e1a2982] Vong moi viec 3/5 (Binh luan): bo qua giao lai Marketing - kiem tra gan nhat moi xong 18:52 (26 phut truoc), 0 binh luan YouTube+FB bai 01-04, khong co video moi cong khai tu luc do nen khong the co binh luan moi. brief.md giu nguyen. Khong co gi can bao anh. Cho su kien ke (viec 4/5 hoac 5/5).
