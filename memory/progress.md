@@ -1,6 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 09/12 18:54 [f08eadfe] Vong PM viec 4/5 (San xuat): da giao Content lam bai 06 (som nhat chua hen gio, kich ban da co) - uu tien quay Gemini tieng Viet theo brief.md. Agent dang chay nen, cho ket qua.
 - 09/12 18:58 [f08eadfe] bai 06: da thu meo tren Gemini free (09/12/2026, tro chuyen tam thoi) - dung nhu kich ban: ban 1 co placeholder [X]/sao ngu, cham 6.5/10, chi ra 3 diem yeu, ban 2 co so lieu cu the (22% chot deal, 4.2 ty, 115% KPI), het [X]. Da luu 4 anh content/clips/06-*.png. Buoc tiep: cap nhat tested: trong script, them CLIP:, dung make_video.py.
 - 09/12 19:01 [f08eadfe] bai 06: dung video xong (Remotion, theme sang - khac bai 05 theme rung, 39.7s, 4 clip Gemini that). Qua 3 cau hoi chat luong. Buoc tiep: upload.py upload (hen gio 11/12 19:00).
 - 09/12 19:02 [f08eadfe] bai 06: da hen gio YouTube 11/12/2026 19:00 (https://youtube.com/shorts/3UH5W8RF-kM, nhan AI bat). calendar.md cap nhat 'da hen gio'. FB CHUA dang - theo dung quy uoc daily-run.md 3c (giong bai 05): chi dang Reel khi YouTube da cong khai (gio da qua), bai 06 con 2 ngay nua moi toi gio. Se dang FB o lan chay sau khi qua 11/12 19:00. Xong viec 4/5 PM giao.
@@ -80,3 +79,4 @@
 - 10/12 06:36 [c51121b2] Content: bai 09: tai dung 3 cau TTS da co (c00-c02.wav hop le, ~6-8.5s/cau), sua make_video.py clone_all() de bo qua TTS da co san; dang dung video Remotion theme neon (tu dong chon theo so bai 09, khac bai 07 dem/08 giay). Buoc tiep: cho render xong -> soat 3 cau hoi chat luong -> upload YouTube.
 - 10/12 06:38 [c51121b2] bài 09: đã hẹn giờ YouTube 10/12/2026 12:00 (https://youtube.com/shorts/E5by-1q91JY, nhãn AI bật). Bước tiếp: nén video cho FB (11.26MB ≥ 9.5MB) + hẹn Reel FB cùng giờ.
 - 10/12 06:44 [c51121b2] bài 09: đã hẹn giờ Reel FB 10/12/2026 12:00 cùng giờ YouTube (nhãn AI bật, caption có câu lệnh SUMIF). calendar.md -> đã hẹn giờ kèm cả 2 link. Bước tiếp: timer check_stats 2 ngày.
+- 10/12 06:44 [c51121b2] bài 09: xong toàn bộ (YouTube + FB hẹn 10/12 12:00, calendar.md cập nhật, commit 2dac1ff). Timer check_stats đặt 12/12 06:44. Không có việc dở.
