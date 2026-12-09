@@ -12,16 +12,23 @@ Làm theo bài [Building always-on agents](https://claude.com/fr/resources/artic
 | **Permissions**: chế độ auto, việc lớn thì hỏi anh | `claude -p --permission-mode auto` + luật ở mục 2 của CLAUDE.md. Việc ngoài quyền thì gọi `agent.py ask`, rồi dừng việc đó cho tới khi anh trả lời |
 | **Outbox**: gửi ít, có nhịp | Bảng `outbox`. Tin đến anh qua **thông báo Windows** và được ghi vào `logs/outbox.md`. Tối đa 3 tin/ngày. 23:00–07:00 im lặng, trừ tin khẩn |
 
-## Việc của agent: vòng 4 bước chạy mãi (anh giao 09/12/2026)
+## Việc của agent: PM quản 2 team, vòng 5 việc chạy mãi (anh giao 09/12/2026)
 
-| Bước | Sự kiện | Làm gì |
-|---|---|---|
-| 1 | `cycle_trend` | Tra xu hướng AI mới (có bản free ở VN), ghi `docs/research.md` |
-| 2 | `cycle_report` | Đọc số liệu các video đã đăng: tăng/giảm view, like, bình luận, sub so với lần trước |
-| 3 | `cycle_comments` | Trả lời mọi bình luận chưa trả lời |
-| 4 | `cycle_create` | Chỉnh ý tưởng theo trend + số liệu, làm video kế tiếp, đăng YouTube + Facebook |
+Agent là **PM**. Nó không tự làm, mà giao việc cho 2 team (subagent của dự án trong `.claude/agents/`), kiểm kết quả rồi ghi `memory/board.md`.
 
-Xong một bước thì **1 tiếng sau** chạy bước kế (`AGENT_GAP_MIN`, mặc định 60). Hết bước 4 quay lại bước 1. Mỗi lần Claude chỉ làm 1 bước nên phiên ngắn. Vòng bị mất (DB mới) thì tick tự bắt đầu lại từ bước 1. Nội dung từng bước nằm ở `CYCLE` trong `tools/agent.py`.
+| # | Sự kiện | Team | Việc |
+|---|---|---|---|
+| 1 | `mkt_trend` | Marketing | Tra xu hướng AI mới (có bản free ở VN) |
+| 2 | `mkt_report` | Marketing | Đọc số liệu video đã đăng (YouTube + Facebook): tăng/giảm tương tác, vì sao |
+| 3 | `mkt_comments` | Marketing | Trả lời bình luận, gom câu hỏi khán giả, chốt đề xuất |
+| 4 | `content_make` | Content | Theo bản tin, chỉnh ý tưởng và làm + đăng video kế tiếp |
+| 5 | `content_optimize` | Content | Tối ưu bài cũ liên quan: tiêu đề/mô tả (`upload.py meta`, ≤ 2 video/ngày), nối link bài liên quan |
+
+- **Marketing → Content** qua bản tin `memory/brief.md` (xu hướng, số liệu, câu hỏi khán giả, đề xuất).
+- Xong một việc thì **1 tiếng sau** tới việc kế (`AGENT_GAP_MIN`, mặc định 60). Hết việc 5 quay lại việc 1.
+- PM được chỉnh trọng tâm hoặc bỏ qua việc vô ích (ghi lý do vào board).
+- Mỗi lần Claude chỉ làm 1 việc nên phiên ngắn. Vòng bị mất (DB mới) thì tick tự bắt đầu lại từ việc 1.
+- Nội dung việc: `CYCLE` trong `tools/agent.py`. Cách làm của từng team: `.claude/agents/marketing.md`, `.claude/agents/content.md`.
 
 Lịch 21:30 của app Claude: anh tự tắt. Agent không cần nó.
 

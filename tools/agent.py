@@ -50,24 +50,22 @@ MODEL = os.environ.get("AGENT_MODEL", "sonnet")
 # Sự kiện nào đợi gom bao lâu trước khi đánh thức Claude (phút).
 BATCH_DELAY = {"user": 0, "answer": 0}
 
-# VÒNG CHẠY MÃI (anh giao 09/12/2026): 4 bước nối nhau, xong bước này 1 tiếng sau chạy bước kế, hết bước 4 quay lại bước 1.
-# Mỗi lần chạy chỉ làm 1 bước → phiên ngắn, đỡ tốn hạn mức, tắt máy thì nối lại đúng bước.
+# VÒNG CHẠY MÃI — agent là PM quản 2 team (anh giao 09/12/2026):
+#   team Marketing (.claude/agents/marketing.md): xu hướng, số liệu, bình luận → bản tin memory/brief.md
+#   team Content   (.claude/agents/content.md):   làm video theo bản tin, tối ưu bài liên quan
+# Mỗi lần chạy PM giao ĐÚNG 1 việc dưới đây; xong việc này 1 tiếng sau tới việc kế, hết thì quay lại đầu.
 CYCLE_GAP = int(os.environ.get("AGENT_GAP_MIN", "60"))
 CYCLE = [
-    ("cycle_trend", "BƯỚC 1/4 — XU HƯỚNG: tra nhanh (2–4 lần search, ưu tiên tin 7 ngày qua) tính năng AI mới có bản free ở "
-                    "Việt Nam, chủ đề AI người Việt đang tìm, dịp lễ/sự kiện sắp tới. Ghi gọn vào docs/research.md mục "
-                    "\"Trend\" (thêm ngày tra, nguồn). Cái đã ghi trong 24 giờ qua thì không tra lại."),
-    ("cycle_report", "BƯỚC 2/4 — SỐ LIỆU: `upload.py stats` (+ Data API views/likes/comments từng bài). So với lần đọc trước "
-                     "trong docs/research.md: bài nào tăng/giảm, tăng bao nhiêu từ lần trước, sub mới, bài nào giữ chân tốt. "
-                     "Ghi 1 dòng/bài vào bảng số liệu + 1–2 bài học. Có gì bất thường (tăng vọt, tụt mạnh) → `send` báo anh."),
-    ("cycle_comments", "BƯỚC 3/4 — BÌNH LUẬN: `upload.py comments 50` → trả lời TẤT CẢ bình luận chưa trả lời (đúng chủ đề, "
-                       "lịch sự, ngắn, tiếng Việt; trả lời câu hỏi cụ thể; bỏ spam/khiêu khích) bằng `upload.py reply`. "
-                       "Có thể xem bình luận Facebook Reels bằng Chrome nếu nhanh. Câu hỏi hay → ghi làm ý tưởng bài sau."),
-    ("cycle_create", "BƯỚC 4/4 — LÀM VIDEO TIẾP: dựa trend (bước 1) + số liệu (bước 2) + câu hỏi trong bình luận (bước 3): "
-                     "chỉnh các bài \"ý tưởng\" sắp tới trong content/calendar.md cho đúng trend (≤ 3 mục). Rồi làm bài SỚM "
-                     "NHẤT chưa \"đã hẹn giờ\" theo bước 3 trong khối ```steps``` của playbooks/daily-run.md (thử mẹo thật → "
-                     "kịch bản → dựng → đăng/hẹn giờ YouTube) và đăng Reel theo playbooks/dang-facebook.md. Bài đã đủ trước "
-                     "≥ 2 ngày thì chỉ viết sẵn kịch bản bài kế tiếp, không đăng thêm."),
+    ("mkt_trend", "Giao team MARKETING — việc 1 (Xu hướng): tra xu hướng AI mới, ghi docs/research.md mục Trend, "
+                  "cập nhật phần 'Xu hướng đáng làm' trong memory/brief.md."),
+    ("mkt_report", "Giao team MARKETING — việc 2 (Số liệu): đọc số liệu các video đã đăng (YouTube + Facebook), so với lần "
+                   "trước: bài nào tăng/giảm tương tác, vì sao; cập nhật phần 'Số liệu' trong memory/brief.md."),
+    ("mkt_comments", "Giao team MARKETING — việc 3 (Bình luận): trả lời mọi bình luận chưa trả lời (YouTube, Facebook nếu "
+                     "được); gom câu hỏi khán giả; chốt 'Đề xuất cho Content' trong memory/brief.md."),
+    ("content_make", "Giao team CONTENT — việc 4 (Sản xuất): theo memory/brief.md, chỉnh ý tưởng sắp tới trong lịch và làm "
+                     "+ đăng (YouTube + Facebook) bài sớm nhất chưa hẹn giờ."),
+    ("content_optimize", "Giao team CONTENT — việc 5 (Tối ưu): theo 'Bài cũ nên tối ưu' trong memory/brief.md, sửa tiêu đề/mô "
+                         "tả (≤ 2 video/ngày), nối link bài liên quan. Không có gì đáng sửa thì viết sẵn kịch bản bài kế."),
 ]
 CYCLE_TYPES = [t for t, _ in CYCLE]
 
@@ -185,11 +183,11 @@ RESUME_NOTE = """
 kết quả thật (tệp trong output/, video trên kênh) trước khi làm lại bất cứ bước nào. Tệp đang dựng dở thì dựng lại từ đầu.
 """
 
-PROMPT = """Em là agent LUÔN BẬT của kênh YouTube "Dev · AI Dùng Ngay" + trang Facebook "Dev . AI Dùng Ngay".
+PROMPT = """Em là PM — agent LUÔN BẬT quản team Marketing + team Content của kênh YouTube "Dev · AI Dùng Ngay" + trang Facebook "Dev . AI Dùng Ngay".
 Lần chạy này do bộ hẹn giờ/sự kiện đánh thức (anh KHÔNG ngồi xem). Thư mục: {root}.
 
 Bộ nhớ — đọc trước, theo thứ tự: CLAUDE.md (lời dặn của anh, luật an toàn), memory/README.md (chỉ mục),
-memory/sent.md (tin đã báo anh — đừng lặp lại). Chỉ mở tệp khác khi việc cần tới.
+memory/sent.md (tin đã báo anh — đừng lặp lại), memory/board.md (bảng việc PM). Chỉ mở tệp khác khi việc cần tới.
 
 SỔ TIẾN ĐỘ — 15 dòng cuối của memory/progress.md:
 {progress}
@@ -198,8 +196,14 @@ SỰ KIỆN CẦN XỬ LÝ (gom thành 1 lần chạy):
 {events}
 
 Cách xử lý từng loại:
-- cycle_*: làm ĐÚNG bước ghi trong sự kiện, chỉ bước đó (bước kế tiếp tự chạy sau 1 tiếng). Kết quả bước trước nằm trong sổ tiến độ/docs/research.md — dùng lại, đừng làm lại.
-- check_stats / follow-up tự đặt (vd. đăng Reel FB lúc bài YouTube lên): làm đúng ghi chú của hẹn giờ.
+- mkt_* / content_*: 1 việc của vòng. Em là PM, KHÔNG tự làm việc của team. Cách làm:
+  1. Đọc memory/board.md (bảng việc của em) + memory/brief.md (bản tin Marketing).
+  2. Quyết định: giao nguyên việc, chỉnh trọng tâm (vd. bài 07 kém → bảo Marketing tìm lý do), hoặc BỎ QUA nếu vô ích
+     (vd. Content chưa có bản tin mới, lịch đã đủ bài) — ghi lý do vào board.
+  3. Giao bằng công cụ Agent: subagent_type "marketing" hoặc "content"; prompt = việc cụ thể + bối cảnh cần thiết từ board/brief.
+  4. Kiểm kết quả thật (bản tin đã cập nhật, tệp/ID video, bình luận đã trả lời). Thiếu/sai → giao lại 1 lần, vẫn hỏng → ghi board.
+  5. Cập nhật memory/board.md (≤ 30 dòng, ghi đè): vòng hiện tại, team nào vừa làm gì, việc dở, quyết định cho việc kế.
+- check_stats: giao team marketing. Follow-up đăng bài/Reel (vd. publish_due): giao team content.
 - user: anh nhắn — làm theo (trong giới hạn CLAUDE.md). answer: anh trả lời câu em hỏi trước đó — làm tiếp.
 - auth_problem: KHÔNG đăng nhập; chỉ ghi nhật ký.
 

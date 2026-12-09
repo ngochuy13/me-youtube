@@ -7,6 +7,7 @@
   stats                       số liệu các bài đã đăng (lượt xem, chia sẻ, % xem, sub mới)
   comments [n]                bình luận mới chưa trả lời (mặc định 20)
   reply <comment_id> <nội dung>
+  meta <video_id> [title|desc <nội dung | @tệp>]   xem / sửa tiêu đề, mô tả video đã đăng (tối ưu bài cũ)
 
 Agent KHÔNG BAO GIỜ chạy `login`. Token hỏng → dừng, báo anh.
 """
@@ -230,11 +231,31 @@ def reply(cid, *words):
     print("Đã trả lời", cid)
 
 
+def meta(vid, field=None, *words):
+    v = yt().videos().list(part="snippet", id=vid).execute()["items"]
+    if not v:
+        die(f"Không thấy video {vid}")
+    sn = v[0]["snippet"]
+    if not field:
+        print(f"TIÊU ĐỀ: {sn['title']}" + chr(10) + "MÔ TẢ:" + chr(10) + sn['description'])
+        return
+    text = " ".join(words)
+    if text.startswith("@"):
+        text = Path(text[1:]).read_text(encoding="utf-8").strip()
+    key = {"title": "title", "desc": "description"}[field]
+    if key == "title" and len(text) > 100:
+        die("Tiêu đề > 100 ký tự")
+    sn[key] = text
+    keep = {k: sn[k] for k in ("title", "description", "categoryId", "tags", "defaultLanguage") if k in sn}
+    yt().videos().update(part="snippet", body={"id": vid, "snippet": keep}).execute()
+    print(f"Đã sửa {field} của {vid}")
+
+
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     cmd, *args = sys.argv[1:] or ["-h"]
     fn = {"login": login, "check": check, "upload": upload, "publish": publish, "stats": stats,
-          "comments": comments, "reply": reply}.get(cmd)
+          "comments": comments, "reply": reply, "meta": meta}.get(cmd)
     if not fn:
         sys.exit(__doc__)
     try:
