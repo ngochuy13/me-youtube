@@ -8,7 +8,7 @@
 **Khán giả:** người đi làm, sinh viên Việt Nam dùng AI (ChatGPT, Claude, Gemini, Copilot…) nhưng chưa khai thác hết; cần 1 mẹo làm theo được ngay trong 1 phút, miễn phí hoặc có bản free.
 **Thời gian giao việc:** 30 ngày, từ **15/12/2026** (kết thúc 13/01/2027)
 **Màu kênh:** nền tối `#0F172A`, chữ nhấn xanh ngọc `#22D3EE`, phụ vàng `#FACC15` · **Giọng đọc:** **giọng nhân bản của anh** (VieNeu-TTS, mẫu `content/voice/_ref.wav`, anh duyệt 09/12/2026) — `make_video.py` tự dùng; luôn bật nhãn AI. Bản thu tay `content/voice/NN-*.m4a` nếu có thì được ưu tiên.
-**Tự động từ đầu tới cuối:** em tự viết kịch bản → tự thử mẹo trên công cụ thật bằng Chrome → tự quay màn hình (`tools/record.py`) → dựng → đăng YouTube + Facebook Reels → đọc số liệu → tối ưu bài sau. Anh không phải thu hay quay gì.
+**Tự động từ đầu tới cuối:** em tự viết kịch bản → tự thử mẹo trên công cụ thật bằng Chrome → tự chụp cảnh màn hình thật bằng Chrome → dựng → đăng YouTube + Facebook Reels → đọc số liệu → tối ưu bài sau. Anh không phải thu hay quay gì.
 
 ### Chủ đề "Mẹo AI dùng ngay" — phạm vi
 - **Trong chủ đề:** câu lệnh (prompt) mẫu cho việc thật (email, Excel, CV, học, tóm tắt, dịch); tính năng ít người biết của công cụ AI phổ biến; công cụ AI miễn phí giải quyết 1 việc cụ thể; so sánh nhanh 2 cách làm.
@@ -95,6 +95,7 @@ Không bài nào được đăng chỉ để đủ số. Trước khi đăng, t�
 
 > Mỗi lần anh góp ý ("chữ to hơn", "đọc chậm lại"…), em ghi một dòng vào đây kèm ngày.
 
+- 09/12/2026: Cảnh màn hình: dùng **Gemini, chế độ trò chuyện tạm thời, thu gọn thanh bên** (ChatGPT của anh có cá nhân hoá xưng "tao", không đưa lên video; vẫn dùng ChatGPT để kiểm chứng). Không quay vùng màn hình máy (dính cửa sổ khác) — chụp ảnh tab bằng Chrome.
 - 09/12/2026: Repo phải **tự động từ đầu tới cuối** — anh không thu, không quay; dùng giọng nhân bản + tự quay màn hình, tự đăng, tự đọc số liệu để tối ưu.
 
 ## Bản đồ repo
@@ -107,7 +108,6 @@ Không bài nào được đăng chỉ để đủ số. Trước khi đăng, t�
 | `docs/prompts.md` | Các câu lệnh mẫu anh dùng để giao việc |
 | `playbooks/upload-youtube.md` | Các bước đăng bài + cài OAuth |
 | `playbooks/thu-am-quay-man-hinh.md` | (Dự phòng) anh tự thu giọng/quay tay |
-| `tools/record.py` | Em tự quay màn hình cửa sổ Chrome |
 | `tools/clone_tts.py` | Đọc lời bằng giọng nhân bản |
 | `playbooks/daily-run.md` | Prompt cho lịch chạy hằng ngày 21:30 |
 | `tools/` | Công cụ dựng video, đăng bài |
