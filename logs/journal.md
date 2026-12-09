@@ -40,3 +40,7 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 - Dựng (Remotion, theme rung, 43,6s) → hẹn giờ YouTube 10/12 19:00: https://youtube.com/shorts/Y9VphAuCy9o
 - FB Reel: chưa đăng (giờ hẹn YouTube chưa tới) → đặt timer publish_due 10/12 19:05 để đăng Reel cùng lúc YouTube lên.
 - Việc cần anh: không có.
+
+## 2026-12-09 — PM vòng Marketing+Content, việc 1 (Xu hướng)
+- Giao Marketing tra xu hướng → brief.md cập nhật: nổi bật "sửa ảnh bằng 1 câu" (Nano Banana 3, Gemini), Gemini Live luyện nói, ưu tiên Gemini/tiếng Việt. docs/research.md không sửa (dữ liệu <24h).
+- Việc cần anh: không có.
