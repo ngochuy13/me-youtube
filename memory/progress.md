@@ -29,3 +29,8 @@
 - 09/12 19:08 [102dbe2f] Content: bai 08: da thu meo tren Gemini free (09/12/2026, tro chuyen tam thoi) - cau lenh xoa nguoi + doi nen + giu mat dung nhu ky vong (Nano Banana 3). Luu 3 anh content/clips/08-truoc-gemini.png, 08-lenh-gemini.png, 08-sau-gemini.png. Buoc tiep: viet kich ban.
 - 09/12 19:08 [102dbe2f] Content: bai 08: viet kich ban xong tai content/scripts/08-xoa-nguoi-doi-nen.md (hook + truoc/lenh/sau + ket, dung cau lenh da thu that). Cap nhat calendar.md bai 08: y tuong -> kich ban xong. Buoc tiep: dung video + dang (lan chay sau, chua lam lan nay theo chi dao PM).
 - 09/12 19:09 [102dbe2f] Vong PM viec 5/5 (Toi uu) xong - bo sua bai cu (02/03 chua du 24-48h so lieu), giao Content viet kich ban bai 08 (trend Nano Banana 3/Gemini sua anh): da thu that tren Gemini free + 3 anh content/clips/08-*.png, calendar.md -> kich ban xong. Khong co gi can bao anh. Vong hien tai xong, nghi 1h roi vong moi tu viec 1 (Xu huong).
+- 09/12 19:10 [102dbe2f] ■ Xong: Xong vòng việc 5/5 — bài 02/03 chưa đủ 24–48h nên không sửa, thay vào đó giao Content viết kịch bản bài 08 (trend Nano Banana 3/Gemini sửa ảnh), đã thử mẹo thật và cập nhật calendar.md → "kịch bản xon
+- 09/12 19:10 ⏭ Hẹn mkt_trend lúc 20:10
+- 09/12 19:13 👆 Anh bấm chạy ngay: mkt_trend
+- 09/12 19:13 [948a5ed8] ▶ Bắt đầu (mkt_trend)
+- 09/12 19:14 [948a5ed8] Viec 1 (Xu huong) - BO QUA giao lai Marketing: docs/research.md muc Trend vua tra xong 09/12 18:20 (<1h truoc), brief.md da co 'Xu huong dang lam' day du, chinh brief.md da chot 'lap lai tra vao thu Hai toi'. Khong co gi moi de tim trong vong chua day 1h. Giu nguyen uu tien: Nano Banana 3/Gemini sua anh (dang lam bai 08), Gemini Live luyen noi (bai 17).

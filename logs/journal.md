@@ -54,3 +54,6 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 - Việc 4: giao Content làm bài 06 (sớm nhất chưa hẹn giờ) — thử mẹo trên Gemini free đúng y kịch bản, dựng theme "sang", đã hẹn giờ YouTube 11/12 19:00: https://youtube.com/shorts/3UH5W8RF-kM. FB Reel đặt timer đăng 11/12 19:05 (sau khi YouTube công khai).
 - Việc 5 (Tối ưu): bỏ sửa bài cũ (02/03 chưa đủ 24-48h số liệu) → giao Content viết kịch bản bài 08 (trend Nano Banana 3/Gemini), đã thử mẹo thật + 3 ảnh content/clips/08-*.png, calendar.md → "kịch bản xong".
 - Việc cần anh: không có. Vòng 5/5 xong, nghỉ 1h rồi vòng mới.
+
+## 2026-12-09 19:13 — anh bấm chạy ngay việc 1 (Xu hướng), vòng mới
+- Bỏ qua giao lại Marketing: docs/research.md mục Trend mới tra 18:20 (<1h), brief.md còn đúng, đã chốt lặp lại vào thứ Hai. Việc cần anh: không có.

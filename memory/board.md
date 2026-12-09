@@ -1,6 +1,6 @@
 # Bảng việc của PM
 
-Vòng hiện tại: việc 5/5 (Tối ưu) xong — vòng này hoàn tất, chờ nghỉ 1h rồi vòng mới (Xu hướng).
+Vòng hiện tại: việc 1/5 (Xu hướng) — anh bấm "chạy ngay" lúc 19:13 (sớm hơn hẹn 20:10). PM quyết định BỎ QUA giao lại cho Marketing: docs/research.md mục Trend mới tra xong 09/12 18:20 (<1h trước), brief.md mục "Xu hướng đáng làm" còn đầy đủ và đúng (ưu tiên 1: Nano Banana 3/Gemini sửa ảnh — đang làm bài 08; ưu tiên 2: Gemini Live luyện nói — bài 17); chính brief.md đã chốt "lặp lại tra vào thứ Hai tới". Không web search lại trong <24h là đúng luật tiết kiệm token. Chờ việc 2/5 (Số liệu) để kiểm bài 02/03 sau 24-48h.
 - Việc 1 (Xu hướng) xong 09/12 18:20: brief.md mục Xu hướng có nội dung thật. Nổi bật: "sửa ảnh bằng 1 câu" (Nano Banana 3, Gemini) — ưu tiên quay Gemini + tiếng Việt.
 - Việc 2 (Số liệu) xong: brief.md mục Số liệu đã có số thật. Bài 04 "ví dụ mẫu cho AI viết đúng giọng" đang cao nhất (240 xem) → đáng làm thêm bài tương tự/liên kết. Bài 02, 03 thấp nhưng mới đăng, chưa đủ để kết luận — đọc lại sau 24-48h. YouTube Analytics (%xem, chia sẻ) chưa có số (video quá mới, không phải lỗi).
 - Việc 3 (Bình luận) xong: 0 bình luận trên cả YouTube (bài 01-04, API) và Facebook Reels (bài 01-04, Chrome) — kênh còn quá mới, không phải lỗi/bỏ sót. brief.md mục "Khán giả hỏi gì" + "Đề xuất cho Content" đã chốt (thêm ý: mời tương tác rõ hơn cuối video vì chưa có ai bình luận để mồi). Không có gì cần báo anh.

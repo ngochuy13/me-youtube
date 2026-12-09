@@ -559,18 +559,26 @@ def do_action(act, run_id=None):
     return msg
 
 
-def web_state():
+def web_state(nr=5, nl=10):
+    """nr: số vòng gần nhất, nl: số lần chạy ngoài vòng gần nhất (trang bấm "Xem thêm" để tăng)."""
     c = db()
     lock = json.loads(LOCK.read_text()) if LOCK.exists() else None
     if lock and not pid_alive(lock.get("pid", 0)):
         lock = None
     sync_progress(c)
-    notes = [dict(r) for r in c.execute("SELECT ts,session,text FROM notes ORDER BY ts,id")]
-    runs = [dict(r) for r in c.execute("SELECT * FROM runs ORDER BY id")]
     latest = {}                       # lần chạy mới nhất của từng loại việc → chỉ lần đó mới có nút
-    for d in runs:
-        for k in (d["kinds"] or "").split(", "):
-            latest[k] = d["id"]
+    for r in c.execute("SELECT id,kinds FROM runs ORDER BY id"):
+        for k in (r["kinds"] or "").split(", "):
+            latest[k] = r["id"]
+    rounds = [dict(r) for r in c.execute("SELECT * FROM rounds ORDER BY id DESC LIMIT ?", (nr,))][::-1]
+    rids = [r["id"] for r in rounds] or [0]
+    runs = [dict(r) for r in c.execute(f"SELECT * FROM runs WHERE round IN ({','.join('?' * len(rids))}) "
+                                       "ORDER BY id", rids)]
+    runs += [dict(r) for r in c.execute("SELECT * FROM runs WHERE round IS NULL ORDER BY id DESC LIMIT ?",
+                                        (nl,))][::-1]
+    sids = [d["session"] for d in runs] or [""]
+    notes = [dict(r) for r in c.execute(f"SELECT ts,session,text FROM notes WHERE session IN "
+                                        f"({','.join('?' * len(sids))}) ORDER BY ts,id", sids)]
     for d in runs:
         d["running"] = bool(lock and lock.get("session", "")[:8] == d["session"] and d["ended"] is None)
         if d["ended"] is None and not d["running"]:
@@ -581,8 +589,9 @@ def web_state():
     return {
         "now": NOW().isoformat(), "gap": CYCLE_GAP,
         "stages": [{"type": t, "team": STAGE_LABEL[t][0], "name": STAGE_LABEL[t][1]} for t in CYCLE_TYPES],
-        "rounds": [dict(r) for r in c.execute("SELECT * FROM rounds ORDER BY id")],
-        "runs": runs, "running": lock,
+        "rounds": rounds, "runs": runs, "running": lock,
+        "total_rounds": c.execute("SELECT COUNT(*) FROM rounds").fetchone()[0],
+        "total_loose": c.execute("SELECT COUNT(*) FROM runs WHERE round IS NULL").fetchone()[0],
         "timers": [dict(r) for r in c.execute("SELECT type,kind,due,body FROM timers WHERE status='active' ORDER BY due")],
         "events": [dict(r) for r in c.execute("SELECT id,type,status,ready,tries FROM events "
                                               "WHERE status IN ('pending','running','failed') ORDER BY id")],
@@ -612,7 +621,10 @@ def serve(port):
                 if u.path == "/":
                     self.send(page.read_text(encoding="utf-8"), "text/html")
                 elif u.path == "/api/state":
-                    self.send(json.dumps(web_state(), ensure_ascii=False), "application/json")
+                    q = parse_qs(u.query)
+                    num = lambda k, d: max(1, min(int((q.get(k) or [d])[0] or d), 500))  # noqa: E731
+                    self.send(json.dumps(web_state(num("r", 5), num("l", 10)), ensure_ascii=False),
+                              "application/json")
                 elif u.path == "/api/file":
                     key = parse_qs(u.query).get("f", [""])[0]
                     if key not in WEB_FILES:   # chỉ cho xem đúng các tệp trong danh sách
