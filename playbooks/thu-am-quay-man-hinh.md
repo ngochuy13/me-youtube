@@ -21,3 +21,23 @@ $env:PYTHONUTF8=1; .venv\Scripts\python tools\make_video.py content\scripts\NN-t
 ```
 Báo "Giọng thật: …" là đã dùng giọng anh. Báo "DỪNG: … chỗ nghỉ" → đọc lại, nghỉ rõ hơn.
 Giọng thật → `upload.py` tự **tắt** nhãn nội dung tổng hợp; giọng AI → tự **bật**.
+
+## 4. Video dài Chủ nhật (8–10 phút, ~1 tiếng làm)
+
+Khác Short ở chỗ: dài, nhiều cảnh (~20–30 dòng `ĐỌC:`), chia **chương** (mỗi chương 1 mẹo). Làm theo thứ tự này:
+
+**Bước 1 — Quay màn hình trước (không cần nói):**
+1. Mỗi chương quay **1 clip**: dán câu lệnh → chờ AI trả lời → cuộn chậm qua kết quả. Mỗi clip **40–90 giây** (dài hơn đoạn đọc của chương; clip ngắn quá sẽ bị lặp lại).
+2. Phóng to trình duyệt `Ctrl +` 2–3 nấc, cửa sổ ngang toàn màn hình. Dùng 1 cuộc chat mới, che email/tên tài khoản.
+3. Đặt tên theo chương: `content/clips/31-c1-prompt-4-phan.mp4`, `31-c2-hoi-lai.mp4`… Kịch bản có sẵn dòng `CLIP:` trỏ đúng tên này.
+
+**Bước 2 — Thu giọng (1 tệp cho cả video):**
+1. Đọc lần lượt các dòng `ĐỌC:` từ trên xuống, **nghỉ ~1,5 giây giữa các cảnh** như Short.
+2. **Hết 1 chương thì bấm Tạm dừng** trên app ghi âm, uống nước, đọc lướt chương sau, rồi bấm Tiếp tục. Vẫn ra **1 tệp** duy nhất. Không cần đọc một mạch 10 phút.
+3. Đọc sai → nghỉ 1,5 giây, đọc lại **cả cảnh** đó, ghi lại số cảnh để báo em. Sai nhiều trong 1 chương → báo em, em tách chương đó ra thu lại.
+4. Giọng như đang chỉ cho bạn ngồi cạnh: chậm hơn Short một chút, được nói tự nhiên, sửa chữ cho hợp miệng.
+5. Lưu thành `content/voice/31-<tên-kịch-bản>.m4a`.
+
+**Bước 3 — Báo em:** "xong 31" + cảnh nào đọc lại (nếu có). Em dựng, nghe thử chỗ cắt, làm ảnh bìa và hẹn giờ.
+
+Mẹo: thu **sau** khi quay clip, vì lúc đó anh vừa thấy kết quả thật nên nói tự nhiên hơn. Thứ Sáu nhận kịch bản, thứ Bảy làm, em dựng tối thứ Bảy.
