@@ -48,6 +48,12 @@ Windows Task Scheduler có task **`AI-Dung-Ngay-Agent`**, chạy khi anh đăng 
 - Mỗi **việc**: các bước đã làm (ghi chú `note` theo giờ), kết quả cuối, đầu ra (commit, tệp đổi), số lượt, chi phí.
 - Bên phải: việc sắp tới và tài liệu của các team (bản tin Marketing, bảng việc PM, việc dở, lịch đăng, nghiên cứu).
 
+Nút trên trang (chỉ đụng hàng đợi của agent, rồi chạy 1 tick ngay — không chờ 15 phút):
+- **Chạy việc tiếp ngay** (khi đang nghỉ giữa vòng): bỏ thời gian nghỉ, chạy việc kế tiếp luôn.
+- Việc **✖ lỗi / ⚠ bị ngắt**: trang ghi agent sẽ tự làm gì (tự thử lại lúc mấy giờ, tự nối lại), kèm nút **Chạy lại ngay** và **Bỏ qua, đi tiếp** (vòng sang việc kế).
+- Mỗi lần bấm được ghi vào sổ tiến độ (`👆 Anh bấm …`). Trang chặn lệnh từ trang web khác (cần header riêng + đúng Host/Origin).
+
+Trang tự đồng bộ từ `memory/progress.md` mỗi lần mở, nên lần chạy chết giữa chừng vẫn hiện đúng kết quả.
 Dữ liệu nằm trong `state/agent.db` (bảng `rounds`, `runs`, `notes`). Mã: `serve()` trong `tools/agent.py` + `tools/dashboard.html`.
 
 ## Tắt máy / mở máy lại — làm tiếp từ chỗ dừng

@@ -65,12 +65,22 @@
   table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
   td { padding: 4px 6px 4px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
   .empty { color: var(--muted); padding: 16px; }
+  .stage.warn { border-color: rgba(250,204,21,.6); } .stage.warn .st { color: var(--yellow); }
+  .res-warn { color: var(--yellow); }
+  .acts { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-top: 10px; }
+  .btn { background: var(--cyan); color: #0F172A; border: 0; border-radius: 6px; padding: 5px 12px; font: inherit;
+         font-size: 13px; font-weight: 600; cursor: pointer; }
+  .btn.ghost { background: transparent; color: var(--text); border: 1px solid var(--line); }
+  .btn:disabled { opacity: .5; cursor: wait; }
+  #toast { position: fixed; right: 20px; bottom: 20px; background: var(--panel2); border: 1px solid var(--cyan);
+           border-radius: 8px; padding: 10px 14px; display: none; z-index: 5; }
 </style>
 </head>
 <body>
 <header>
   <h1>Agent PM · <span>Dev · AI Dùng Ngay</span></h1>
   <div id="status" class="pill">…</div>
+  <button class="btn" id="nextBtn" style="display:none">Chạy việc tiếp ngay</button>
   <div class="muted" id="tick"></div>
 </header>
 <main>
@@ -87,6 +97,7 @@
     </div>
   </aside>
 </main>
+<div id="toast"></div>
 <script>
 const FILE_NAMES = { brief: "Bản tin Marketing", board: "Bảng việc PM", tasks: "Việc dở", calendar: "Lịch đăng", research: "Nghiên cứu" };
 const LABEL = { check_stats: "Đọc số liệu (hẹn riêng)", publish_due: "Đăng bài (hẹn riêng)", user: "Anh giao việc", answer: "Anh trả lời" };
@@ -107,7 +118,7 @@ function runResult(r) {
   if (r.running) return ["res-run", "⟳ đang chạy"];
   if (r.ok === 1) return ["res-ok", "✓ xong"];
   if (r.ok === 0) return ["res-bad", "✖ lỗi"];
-  return ["muted", "— bị ngắt"];
+  return ["res-warn", "⚠ bị ngắt"];
 }
 
 function renderStep(r) {
@@ -132,6 +143,19 @@ function renderStep(r) {
   }
   const res = el("div", "box"); res.append(el("h4", null, "Kết quả"));
   res.append(el("div", "pre", r.summary || (r.running ? "Đang làm…" : "(không có báo cáo)")));
+  if (r.hint || (r.actions || []).length) {
+    const a = el("div", "acts");
+    if (r.hint) a.append(el("span", "muted", r.hint));
+    const NAMES = { retry: ["Chạy lại ngay", "btn", "Chạy lại việc này ngay bây giờ?"],
+                    skip: ["Bỏ qua, đi tiếp", "btn ghost", "Bỏ qua việc này và chuyển sang việc kế tiếp của vòng?"] };
+    (r.actions || []).forEach(k => {
+      const [label, cls, ask] = NAMES[k];
+      const b = el("button", cls, label);
+      b.onclick = () => act(k, r.id, ask, b);
+      a.append(b);
+    });
+    res.append(a);
+  }
   body.append(res);
   if (r.commits || r.files) {
     const o = el("div", "box"); o.append(el("h4", null, "Đầu ra (commit · tệp đổi)"));
@@ -157,9 +181,9 @@ function renderRound(rd, runs) {
     const pipe = el("div", "pipe");
     state.stages.forEach((sg, i) => {
       const r = [...runs].reverse().find(x => (x.kinds || "").split(", ").includes(sg.type));
-      const cls = !r ? "todo" : r.running ? "running" : r.ok === 1 ? "ok" : "bad";
+      const cls = !r ? "todo" : r.running ? "running" : r.ok === 1 ? "ok" : r.ok === 0 ? "bad" : "warn";
       const c = el("div", `stage ${sg.team} ${cls}`);
-      const st = el("span", "st", { todo: "○", running: "⟳", ok: "✓", bad: "✖" }[cls]);
+      const st = el("span", "st", { todo: "○", running: "⟳", ok: "✓", bad: "✖", warn: "⚠" }[cls]);
       c.append(st, el("div", "team", `${i + 1} · ${sg.team}`), el("div", null, sg.name));
       if (r) c.onclick = () => { const d = document.getElementById("run-" + r.id); d.open = true; d.scrollIntoView({ behavior: "smooth", block: "start" }); };
       pipe.append(c);
@@ -183,6 +207,8 @@ function render() {
     stat.className = "pill";
     stat.textContent = nxt ? `Đang nghỉ · vòng/việc tiếp lúc ${dmhm(nxt.due)}` : "Đang nghỉ";
   }
+  const nb = document.getElementById("nextBtn");
+  nb.style.display = !run && s.timers.some(t => s.stages.some(x => x.type === t.type)) ? "" : "none";
   document.getElementById("tick").textContent = s.last_tick ? "Tick cuối: " + s.last_tick.slice(0, 16) : "";
 
   const wrap = document.getElementById("rounds"); wrap.replaceChildren();
@@ -201,6 +227,24 @@ function render() {
   });
   if (!s.timers.length) tb.append(el("tr")).append(el("td", "muted", "Không có hẹn nào."));
 }
+
+function toast(msg) {
+  const t = document.getElementById("toast"); t.textContent = msg; t.style.display = "block";
+  clearTimeout(toast.h); toast.h = setTimeout(() => t.style.display = "none", 5000);
+}
+async function act(kind, run, ask, btn) {
+  if (!confirm(ask)) return;
+  if (btn) btn.disabled = true;
+  try {
+    const r = await fetch("/api/action", { method: "POST", headers: { "Content-Type": "application/json", "X-Agent": "1" },
+                                          body: JSON.stringify({ act: kind, run }) });
+    toast(r.ok ? (await r.json()).msg : "Không gửi được (" + r.status + ")");
+  } catch (e) { toast("Mất kết nối tới agent.py web"); }
+  if (btn) btn.disabled = false;
+  setTimeout(refresh, 1500);
+}
+document.getElementById("nextBtn").onclick = e =>
+  act("next", null, "Không chờ hết giờ nghỉ — chạy việc tiếp theo của vòng ngay bây giờ?", e.target);
 
 async function loadFile(k) {
   curFile = k;

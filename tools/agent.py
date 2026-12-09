@@ -91,8 +91,6 @@ def db():
         ended TEXT, ok INTEGER, summary TEXT, cost REAL, turns INTEGER, commits TEXT, files TEXT);
     CREATE TABLE IF NOT EXISTS notes(id INTEGER PRIMARY KEY, ts TEXT, session TEXT, text TEXT);
     """)
-    if not c.execute("SELECT 1 FROM runs").fetchone():
-        backfill(c)
     return c
 
 
@@ -193,8 +191,9 @@ def git(*args):
         return ""
 
 
-def backfill(c):
-    """DB cũ chưa có bảng runs: dựng lại lịch sử từ memory/progress.md + state/runs.log (1 lần)."""
+def sync_progress(c):
+    """Đồng bộ memory/progress.md + state/runs.log vào bảng rounds/runs/notes (chạy lại bao nhiêu lần cũng được).
+    Bù cho lần chạy bằng mã cũ hoặc tiến trình chết giữa chừng — những gì không kịp ghi vào DB."""
     year = NOW().year
     pat = re.compile(r"^- (\d\d/\d\d \d\d:\d\d)(?: \[(\w{8})\])? (.*)$")
     rows = []
@@ -207,10 +206,13 @@ def backfill(c):
     for ln in (RUN_LOG.read_text(encoding="utf-8").splitlines() if RUN_LOG.exists() else []):
         if ln[17:20] in ("OK ", "LỖI"):
             oks.append((ln[:16].replace(" ", "T") + ":00", ln[17:].split(" ", 1)[1] if " " in ln[17:] else ""))
-    cur = {}
     for ts, sid, text in rows:
-        c.execute("INSERT INTO notes(ts,session,text) VALUES(?,?,?)", (ts, sid, text))
-        if text.startswith("▶ Bắt đầu") and sid:
+        if not c.execute("SELECT 1 FROM notes WHERE session=? AND text=? AND substr(ts,1,16)=substr(?,1,16)",
+                         (sid, text, ts)).fetchone():
+            c.execute("INSERT INTO notes(ts,session,text) VALUES(?,?,?)", (ts, sid, text))
+        if not sid:
+            continue
+        if text.startswith("▶ Bắt đầu") and not c.execute("SELECT 1 FROM runs WHERE session=?", (sid,)).fetchone():
             kinds = text[text.find("(") + 1:text.find(")")]
             rnd = None
             if any(k in CYCLE_TYPES for k in kinds.split(", ")):
@@ -218,15 +220,20 @@ def backfill(c):
                     rnd = c.execute("INSERT INTO rounds(started) VALUES(?)", (ts,)).lastrowid
                 else:
                     rnd = c.execute("SELECT MAX(id) FROM rounds").fetchone()[0]
-            cur[sid] = c.execute("INSERT INTO runs(round,session,kinds,started) VALUES(?,?,?,?)",
-                                 (rnd, sid, kinds, ts)).lastrowid
-        elif text[:1] in ("■", "✖") and sid in cur:
-            full = next((s for t, s in oks if t >= ts[:16]), text[7:])
-            c.execute("UPDATE runs SET ended=?, ok=?, summary=? WHERE id=?",
-                      (ts, int(text[0] == "■"), full, cur[sid]))
-            if text[0] == "■" and CYCLE_TYPES[-1] in (c.execute("SELECT kinds FROM runs WHERE id=?",
-                                                                (cur[sid],)).fetchone()[0] or ""):
-                c.execute("UPDATE rounds SET ended=? WHERE id=(SELECT round FROM runs WHERE id=?)", (ts, cur[sid]))
+            c.execute("INSERT INTO runs(round,session,kinds,started) VALUES(?,?,?,?)", (rnd, sid, kinds, ts))
+        elif text[:1] in ("■", "✖", "⚠"):
+            r = c.execute("SELECT id,kinds,round FROM runs WHERE session=? AND ended IS NULL", (sid,)).fetchone()
+            if not r:
+                continue
+            if text[0] == "⚠":     # recover(): tiến trình chết → agent tự nối lại ở phiên sau
+                c.execute("UPDATE runs SET ended=?, ok=-1, summary=? WHERE id=?",
+                          (ts, "Bị ngắt (tắt máy/treo). Agent tự nối lại ở lần chạy sau.", r["id"]))
+                continue
+            full = next((m for t, m in oks if t >= ts[:16]), text[7:])
+            c.execute("UPDATE runs SET ended=?, ok=?, summary=COALESCE(summary,?) WHERE id=?",
+                      (ts, int(text[0] == "■"), full, r["id"]))
+            if text[0] == "■" and CYCLE_TYPES[-1] in (r["kinds"] or ""):
+                c.execute("UPDATE rounds SET ended=? WHERE id=?", (ts, r["round"]))
     c.commit()
 
 
@@ -470,31 +477,107 @@ WEB_FILES = {"brief": "memory/brief.md", "board": "memory/board.md", "tasks": "m
              "calendar": "content/calendar.md", "research": "docs/research.md"}
 
 
+def run_actions(c, d, latest, lock):
+    """Trả (lời giải thích, [nút]) cho 1 lần chạy lỗi/bị ngắt."""
+    if d["running"] or d["ok"] == 1:
+        return "", []
+    kinds = [k for k in (d["kinds"] or "").split(", ") if k]
+    if not kinds or any(latest.get(k) != d["id"] for k in kinds):
+        return "Đã có lần chạy sau thay thế.", []
+    marks = ",".join("?" * len(kinds))
+    ev = c.execute(f"SELECT * FROM events WHERE type IN ({marks}) AND status IN ('pending','running') "
+                   "ORDER BY id DESC", kinds).fetchone()
+    busy = bool(lock)
+    if ev and ev["status"] == "pending":
+        hint = f"Agent sẽ tự chạy lại lúc {ev['ready'][11:16]} (đã thử {ev['tries']}/3)."
+        return hint, ["retry", "skip"] if any(k in CYCLE_TYPES for k in kinds) else ["retry"]
+    if ev:   # 'running' mà không có worker → tick sau recover() sẽ nối lại
+        return "Agent sẽ tự nối lại ở lần tick tới (≤ 15 phút).", [] if busy else ["retry"]
+    nxt = c.execute("SELECT 1 FROM runs WHERE id>? AND round IS ? ", (d["id"], d["round"])).fetchone()
+    if nxt or (d["ok"] == 0 and any(k in CYCLE_TYPES for k in kinds)):
+        return "Đã bỏ qua sau 3 lần lỗi, vòng đi tiếp. Có thể chạy lại việc này.", ["retry"]
+    return "Không còn trong hàng đợi.", ["retry"]
+
+
+def kick_tick():
+    """Chạy 1 tick ngay (ngầm) thay vì chờ Task Scheduler ≤ 15 phút."""
+    pyw = PY.with_name("pythonw.exe")
+    subprocess.Popen([str(pyw if pyw.exists() else PY), "-X", "utf8", str(ROOT / "tools/agent.py"), "tick"],
+                     cwd=ROOT, creationflags=NOWIN | getattr(subprocess, "DETACHED_PROCESS", 0),
+                     stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+
+
+def do_action(act, run_id=None):
+    """Nút trên trang theo dõi. Chỉ đụng tới hàng đợi của agent, không làm gì ngoài máy."""
+    c = db()
+    lock = LOCK.exists() and pid_alive((json.loads(LOCK.read_text() or "{}") or {}).get("pid", 0))
+    if act == "next":                 # đang nghỉ giữa vòng → chạy việc kế tiếp ngay
+        marks = ",".join("?" * len(CYCLE_TYPES))
+        t = c.execute(f"SELECT id,type FROM timers WHERE status='active' AND type IN ({marks}) ORDER BY due",
+                      CYCLE_TYPES).fetchone()
+        if not t:
+            return "Không có việc nào đang chờ."
+        c.execute("UPDATE timers SET due=? WHERE id=?", (NOW().isoformat(), t["id"]))
+        c.commit()
+        note(f"👆 Anh bấm chạy ngay: {t['type']}")
+        msg = f"Đã đưa {STAGE_LABEL.get(t['type'], ('', t['type']))[1]} lên chạy ngay."
+    else:
+        r = c.execute("SELECT * FROM runs WHERE id=?", (run_id,)).fetchone()
+        if not r:
+            return "Không thấy lần chạy này."
+        kinds = [k for k in (r["kinds"] or "").split(", ") if k]
+        marks = ",".join("?" * len(kinds))
+        evs = c.execute(f"SELECT * FROM events WHERE type IN ({marks}) AND status IN ('pending','running')",
+                        kinds).fetchall()
+        if act == "retry":
+            if lock:
+                return "Agent đang chạy việc khác — chờ xong rồi bấm lại."
+            if evs:
+                c.execute(f"UPDATE events SET status='pending', ready=? WHERE id IN ({','.join('?' * len(evs))})",
+                          [NOW().isoformat()] + [e["id"] for e in evs])
+            else:
+                for k in kinds:
+                    body = dict(CYCLE).get(k) or (c.execute("SELECT body FROM events WHERE type=? ORDER BY id DESC",
+                                                            (k,)).fetchone() or [k])[0]
+                    add_event(c, k, body, delay=0)
+            c.commit()
+            note(f"👆 Anh bấm chạy lại: {', '.join(kinds)}")
+            msg = "Đã xếp chạy lại ngay."
+        elif act == "skip":
+            if not evs:
+                return "Việc này không còn trong hàng đợi."
+            c.execute(f"UPDATE events SET status='failed', done=? WHERE id IN ({','.join('?' * len(evs))})",
+                      [NOW().isoformat()] + [e["id"] for e in evs])
+            c.commit()
+            note(f"👆 Anh bấm bỏ qua: {', '.join(kinds)} — vòng đi tiếp")
+            advance_cycle(c, evs)
+            msg = "Đã bỏ qua, vòng đi tiếp sang việc kế."
+        else:
+            return "Nút không hợp lệ."
+    if not lock:
+        kick_tick()
+    return msg
+
+
 def web_state():
     c = db()
     lock = json.loads(LOCK.read_text()) if LOCK.exists() else None
     if lock and not pid_alive(lock.get("pid", 0)):
         lock = None
-    # lần chạy bằng mã cũ (không ghi bảng runs): lấy kết thúc từ ghi chú "■ Xong"/"✖ Lỗi" cùng phiên
-    for r in c.execute("SELECT id,session,kinds FROM runs WHERE ended IS NULL").fetchall():
-        if lock and lock.get("session", "")[:8] == r["session"]:
-            continue
-        n = c.execute("SELECT ts,text FROM notes WHERE session=? AND (text LIKE '■%' OR text LIKE '✖%') "
-                      "ORDER BY id DESC", (r["session"],)).fetchone()
-        if n:
-            c.execute("UPDATE runs SET ended=?, ok=?, summary=COALESCE(summary,?) WHERE id=?",
-                      (n["ts"], int(n["text"][0] == "■"), n["text"][7:], r["id"]))
-            if n["text"][0] == "■" and CYCLE_TYPES[-1] in (r["kinds"] or ""):
-                c.execute("UPDATE rounds SET ended=? WHERE id=(SELECT round FROM runs WHERE id=?)", (n["ts"], r["id"]))
-    c.commit()
-    notes = [dict(r) for r in c.execute("SELECT ts,session,text FROM notes ORDER BY id")]
-    runs = []
-    for r in c.execute("SELECT * FROM runs ORDER BY id"):
-        d = dict(r)
+    sync_progress(c)
+    notes = [dict(r) for r in c.execute("SELECT ts,session,text FROM notes ORDER BY ts,id")]
+    runs = [dict(r) for r in c.execute("SELECT * FROM runs ORDER BY id")]
+    latest = {}                       # lần chạy mới nhất của từng loại việc → chỉ lần đó mới có nút
+    for d in runs:
+        for k in (d["kinds"] or "").split(", "):
+            latest[k] = d["id"]
+    for d in runs:
         d["running"] = bool(lock and lock.get("session", "")[:8] == d["session"] and d["ended"] is None)
+        if d["ended"] is None and not d["running"]:
+            d["ok"] = -1              # không còn chạy mà không có kết quả → bị ngắt
         d["notes"] = [n for n in notes if n["session"] == d["session"]
-                      and not n["text"].startswith(("▶ Bắt đầu", "■ Xong", "✖ Lỗi"))]
-        runs.append(d)
+                      and not n["text"].startswith(("▶ Bắt đầu", "■ Xong", "✖ Lỗi", "⚠ Lần chạy"))]
+        d["hint"], d["actions"] = run_actions(c, d, latest, lock)
     return {
         "now": NOW().isoformat(), "gap": CYCLE_GAP,
         "stages": [{"type": t, "team": STAGE_LABEL[t][0], "name": STAGE_LABEL[t][1]} for t in CYCLE_TYPES],
@@ -540,6 +623,21 @@ def serve(port):
                     self.send_error(404)
             except Exception as e:  # noqa: BLE001
                 self.send_error(500, repr(e)[:200])
+
+        def do_POST(self):
+            u = urlparse(self.path)
+            host_ok = self.headers.get("Host", "") in (f"127.0.0.1:{port}", f"localhost:{port}")
+            origin = self.headers.get("Origin")
+            if (u.path != "/api/action" or self.headers.get("X-Agent") != "1" or not host_ok
+                    or origin not in (None, f"http://127.0.0.1:{port}", f"http://localhost:{port}")):
+                return self.send_error(403)
+            try:
+                n = min(int(self.headers.get("Content-Length") or 0), 4096)
+                body = json.loads(self.rfile.read(n) or "{}")
+                msg = do_action(str(body.get("act", "")), int(body["run"]) if body.get("run") else None)
+                self.send(json.dumps({"msg": msg}, ensure_ascii=False), "application/json")
+            except Exception as e:  # noqa: BLE001
+                self.send(json.dumps({"msg": f"Lỗi: {e}"}, ensure_ascii=False), "application/json")
 
         def log_message(self, *a):
             pass
