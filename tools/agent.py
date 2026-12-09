@@ -345,6 +345,56 @@ def recover(c):
     return False
 
 
+# Phiên claude -p gọn: chỉ nạp các tool agent dùng (bớt ~half ngữ cảnh nền mỗi lượt), không skill, không MCP khác.
+LEAN = ["--strict-mcp-config", "--disable-slash-commands", "--tools",
+        "Bash,PowerShell,Read,Edit,Write,Glob,Grep,Agent,WebSearch,WebFetch,ToolSearch"]
+# Bước của vòng cách lần chạy THẬT trước ít nhất bấy nhiêu giờ mới đáng mở phiên Claude (0 = chỉ theo điều kiện riêng).
+STAGE_MIN_H = {"mkt_trend": 20, "mkt_report": 6, "mkt_comments": 6, "content_make": 0, "content_optimize": 20}
+
+
+def hours_since_ok(c, typ):
+    r = c.execute("SELECT MAX(ended) FROM runs WHERE ok=1 AND (',' || REPLACE(kinds,' ','') || ',') LIKE ?",
+                  (f"%,{typ},%",)).fetchone()[0]
+    return (NOW() - dt.datetime.fromisoformat(r)).total_seconds() / 3600 if r else 1e9
+
+
+def calendar_ahead():
+    """(số bài đã hẹn giờ còn ở tương lai, trạng thái bài sớm nhất chưa hẹn giờ) — đọc content/calendar.md."""
+    ahead, nxt = 0, None
+    for ln in (ROOT / "content/calendar.md").read_text(encoding="utf-8").splitlines():
+        m = re.match(r"\|\s*\d+\s*\|\s*(\d\d)/(\d\d)/(\d{4})[^|]*\|[^|]*\|[^|]*\|\s*([^|]+?)\s*\|", ln)
+        if not m:
+            continue
+        day = dt.date(int(m[3]), int(m[2]), int(m[1]))
+        if m[4] == "đã hẹn giờ" and day >= NOW().date():
+            ahead += 1
+        elif m[4] not in ("đã hẹn giờ", "đã đăng") and nxt is None:
+            nxt = m[4]
+    return ahead, nxt
+
+
+def gate(c, typ):
+    """Kiểm bằng Python (0 token) xem bước vòng có việc thật không. Trả lý do bỏ qua, hoặc None = chạy Claude."""
+    h = hours_since_ok(c, typ)
+    try:
+        if typ == "content_make":
+            ahead, nxt = calendar_ahead()
+            if ahead >= 2 and nxt != "ý tưởng":
+                return f"lịch đã hẹn sẵn {ahead} bài, bài kế đã có kịch bản"
+            return None
+        if typ == "mkt_comments" and h < STAGE_MIN_H[typ]:
+            r = subprocess.run([str(PY), "-X", "utf8", "tools/upload.py", "comments", "50"], cwd=ROOT,
+                               capture_output=True, text=True, encoding="utf-8", timeout=120, creationflags=NOWIN)
+            if r.returncode == 0 and not r.stdout.strip():
+                return f"YouTube không có bình luận mới chưa trả lời (Facebook kiểm lại sau {STAGE_MIN_H[typ] - h:.0f} giờ)"
+            return None
+        if h < STAGE_MIN_H.get(typ, 0):
+            return f"vừa chạy {h:.0f} giờ trước (chạy lại sau {STAGE_MIN_H[typ]} giờ)"
+    except Exception as e:  # kiểm lỗi → cứ để Claude làm
+        log(f"gate {typ}: {e}")
+    return None
+
+
 def worker(c, force=False):
     if recover(c):
         return "đang có worker chạy"
@@ -352,6 +402,20 @@ def worker(c, force=False):
     evs = c.execute(q + " ORDER BY id", () if force else (NOW().isoformat(),)).fetchall()
     if not evs:
         return "không có việc"
+    forced = c.execute("DELETE FROM kv WHERE k='user_force' RETURNING v").fetchone()  # anh bấm nút → không chặn
+    c.commit()
+    if not forced and all(e["type"] in CYCLE_TYPES for e in evs):
+        why = {e["type"]: gate(c, e["type"]) for e in evs}
+        if all(why.values()):
+            ids = [e["id"] for e in evs]
+            c.execute(f"UPDATE events SET status='done', done=? WHERE id IN ({','.join('?' * len(ids))})",
+                      [NOW().isoformat()] + ids)
+            c.commit()
+            for t, w in why.items():
+                note(f"⏭ Bỏ qua {STAGE_LABEL.get(t, (t, t))[1]} — {w} (không mở Claude, 0 token)")
+            advance_cycle(c, evs)
+            c.commit()
+            return "bỏ qua: " + "; ".join(why.values())
     resume = (c.execute("SELECT v FROM kv WHERE k='resume_session'").fetchone() or [None])[0]
     sid = str(uuid.uuid4())
     LOCK.write_text(json.dumps({"pid": os.getpid(), "session": sid, "started": NOW().isoformat()}))
@@ -365,7 +429,7 @@ def worker(c, force=False):
     exe = shutil.which("claude") or str(Path.home() / ".local/bin/claude.exe")
     # Lời nhắc đi qua stdin (không qua dòng lệnh) để khỏi vỡ dấu ngoặc/xuống dòng trên Windows.
     # Nối lại phiên bị ngắt (giữ nguyên ngữ cảnh) nếu có; phiên mới luôn có id riêng để lần sau nối được.
-    cmd = [exe, "-p", "--permission-mode", "auto", "--model", MODEL, "--chrome", "--output-format", "json"]
+    cmd = [exe, "-p", "--permission-mode", "auto", "--model", MODEL, "--chrome", "--output-format", "json"] + LEAN
     cmd += ["--resume", resume, "--fork-session", "--session-id", sid] if resume else ["--session-id", sid]
     os.environ["AGENT_SESSION"] = sid
     kinds = ", ".join(sorted({e["type"] for e in evs}))
@@ -519,6 +583,7 @@ def do_action(act, run_id=None):
             return "Không có việc nào đang chờ."
         c.execute("UPDATE timers SET due=? WHERE id=?", (NOW().isoformat(), t["id"]))
         c.commit()
+        c.execute("INSERT OR REPLACE INTO kv VALUES('user_force','1')")
         note(f"👆 Anh bấm chạy ngay: {t['type']}")
         msg = f"Đã đưa {STAGE_LABEL.get(t['type'], ('', t['type']))[1]} lên chạy ngay."
     else:
@@ -532,6 +597,7 @@ def do_action(act, run_id=None):
         if act == "retry":
             if lock:
                 return "Agent đang chạy việc khác — chờ xong rồi bấm lại."
+            c.execute("INSERT OR REPLACE INTO kv VALUES('user_force','1')")
             if evs:
                 c.execute(f"UPDATE events SET status='pending', ready=? WHERE id IN ({','.join('?' * len(evs))})",
                           [NOW().isoformat()] + [e["id"] for e in evs])
