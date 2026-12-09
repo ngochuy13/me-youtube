@@ -19,6 +19,7 @@ Lệnh python: `$env:PYTHONUTF8=1; .venv\Scripts\python`
 3d. Nếu hôm nay là CHỦ NHẬT: `tools\upload.py stats` cả tuần → ghi 3 bài tốt/kém nhất (chia sẻ, % xem hết) vào `docs/research.md` mục "Bài học từ số liệu", sửa ý tưởng các bài tuần sau trong lịch theo đó (≤ 3 mục).
 4. `tools\upload.py comments 20` → trả lời tối đa 20 bình luận đúng chủ đề bằng `tools\upload.py reply <id> <nội dung>`; bỏ qua spam/khiêu khích.
 5. `tools\upload.py stats` → chép bảng vào nhật ký. API chưa có số (trễ 1–2 ngày) → đọc tab \"Mức độ tương tác\" trên YouTube Studio của bài mới nhất (xem, % ở lại/lướt qua, xem TB).
+5b. **Thứ Hai:** tra nhanh (1–2 lần search) tính năng AI mới có bản free ở VN + dịp lễ sắp tới → ghi vào docs/research.md mục Trend, đổi tối đa 2 bài "ý tưởng" của tuần tới sang trend (vẫn phải tự thử được). Bài nào có % ở lại cao nhất tuần → làm thêm "phần 2".
 6. Ghi logs/journal.md ≤ 8 dòng theo mẫu. Commit + push (không commit output/, token, client_secret).
 Gặp captcha, cảnh báo bản quyền, lỗi quota, lỗi lạ → dừng ngay, ghi nhật ký, báo anh. Không sửa quá 3 mục lịch mỗi lần chạy.
 Báo cáo cuối ≤ 10 dòng.

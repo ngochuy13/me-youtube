@@ -3,6 +3,8 @@
 Trạng thái: `ý tưởng → kịch bản xong → video xong → đã hẹn giờ → đã đăng`
 Giờ Việt Nam. Không trùng ý. Mỗi mẹo phải tự thử lại trên công cụ hiện tại trước khi viết kịch bản (ghi công cụ + ngày kiểm tra trong kịch bản).
 
+Cập nhật 09/12/2026 theo số liệu + trend (`docs/research.md` mục Trend): thêm Nano Banana 3, Gemini Live, Giáng sinh, cuối năm; nhiều bài làm trên **Gemini** hơn (Gemini đang tăng nhanh ở VN).
+
 Nhịp tuần: **T1** nền tảng câu lệnh · **T2** văn phòng · **T3** học tập & tiếng Anh · **T4** tính năng ít biết & đời sống · **2 ngày cuối** kiểm chứng + tổng kết.
 
 | # | Ngày đăng | Ý chính (1 ý) | Hook 2 giây | Trạng thái | Link / ghi chú |
@@ -14,28 +16,28 @@ Nhịp tuần: **T1** nền tảng câu lệnh · **T2** văn phòng · **T3** h
 | 05 | 10/12/2026 19:00 | Cài hướng dẫn tuỳ chỉnh / bộ nhớ 1 lần, dùng mãi | Gõ 1 lần, AI nhớ bạn là ai mãi mãi | kịch bản xong | |
 | 06 | 11/12/2026 19:00 | Bảo AI chấm điểm và tự sửa câu trả lời của chính nó | Câu trả lời đầu tiên của AI luôn chưa phải tốt nhất | kịch bản xong | |
 | 07 | 12/12/2026 19:00 | Yêu cầu trả về dạng bảng để dán thẳng vào Excel/Sheets | Đừng copy từng dòng — bảo AI trả về bảng | kịch bản xong | |
-| 08 | 13/12/2026 19:00 | Viết email từ chối / nhắc việc lịch sự trong 10 giây | Email khó nói nhất, AI viết trong 10 giây | ý tưởng | |
+| 08 | 13/12/2026 19:00 | TREND: sửa ảnh bằng câu tiếng Việt với Nano Banana 3 trong Gemini (ra 08/12): xoá người thừa, đổi nền, giữ mặt | Xoá người lạ khỏi ảnh chỉ bằng 1 câu — Gemini miễn phí | ý tưởng | thử trên Gemini free ở VN trước khi viết |
 | 09 | 14/12/2026 19:00 | Viết công thức Excel bằng tiếng Việt: mô tả → ra hàm | Không nhớ hàm Excel? Nói tiếng Việt là đủ | ý tưởng | |
 | 10 | 15/12/2026 19:00 | Sửa công thức Excel bị lỗi: dán công thức + lỗi + mẫu dữ liệu | #VALUE! lại hiện? Gửi AI đủ 3 thứ này | ý tưởng | |
 | 11 | 16/12/2026 19:00 | Biên bản họp từ ghi chú lộn xộn → việc, người, hạn | Ghi chú họp lộn xộn thành danh sách việc trong 5 giây | ý tưởng | |
 | 12 | 17/12/2026 19:00 | Tóm tắt file PDF dài thành 5 ý + câu hỏi cần làm rõ | PDF 40 trang, đọc trong 30 giây | ý tưởng | |
-| 13 | 18/12/2026 19:00 | Dàn ý slide 10 trang từ 1 đoạn mô tả | Sếp cần slide trong 1 tiếng? Bắt đầu từ câu này | ý tưởng | |
+| 13 | 18/12/2026 19:00 | Viết email từ chối / nhắc việc lịch sự trong 10 giây | Email khó nói nhất, AI viết trong 10 giây | ý tưởng | dời từ 08 |
 | 14 | 19/12/2026 19:00 | Viết lại tin nhắn cho sếp/khách cho chuyên nghiệp | Tin nhắn này gửi sếp được chưa? Hỏi AI trước | ý tưởng | |
 | 15 | 20/12/2026 19:00 | Giải thích khái niệm khó theo 3 mức: trẻ 10 tuổi → chuyên gia | Không hiểu bài? Bảo AI giải thích như cho trẻ 10 tuổi | ý tưởng | |
 | 16 | 21/12/2026 19:00 | Biến tài liệu thành 10 câu trắc nghiệm tự kiểm tra | Đọc xong nhớ được bao nhiêu? Để AI kiểm tra bạn | ý tưởng | |
-| 17 | 22/12/2026 19:00 | Luyện nói tiếng Anh với chế độ giọng nói miễn phí | Luyện nói tiếng Anh mỗi sáng, không cần gia sư | ý tưởng | |
+| 17 | 22/12/2026 19:00 | Luyện nói tiếng Anh với Gemini Live (bản 4, nhanh hơn, có giọng địa phương) — miễn phí | Luyện nói tiếng Anh mỗi sáng, không cần gia sư | ý tưởng | TREND: Gemini 4 Live ra 02/12; kiểm tra có ở VN |
 | 18 | 23/12/2026 19:00 | Sửa lỗi ngữ pháp tiếng Anh kèm giải thích ngắn | Đừng chỉ sửa câu — bắt AI chỉ lỗi bạn hay sai | ý tưởng | |
 | 19 | 24/12/2026 19:00 | Lập lộ trình học 30 ngày cho 1 kỹ năng | Muốn học kỹ năng mới? Xin AI lộ trình 30 ngày | ý tưởng | |
-| 20 | 25/12/2026 19:00 | Học từ video dài: dán transcript → tóm tắt + flashcard | Video 1 tiếng, học trong 3 phút | ý tưởng | |
-| 21 | 26/12/2026 19:00 | Phương pháp Feynman: tự giảng lại, AI chỉ lỗ hổng | Cách học nhớ lâu nhất: giảng lại cho AI nghe | ý tưởng | |
+| 20 | 25/12/2026 19:00 | GIÁNG SINH: tạo thiệp Noel có chữ tiếng Việt từ ảnh gia đình bằng Gemini | Thiệp Noel có ảnh cả nhà, làm trong 20 giây | ý tưởng | mùa lễ; đăng sớm 24/12 19:00 nếu kịp |
+| 21 | 26/12/2026 19:00 | Học từ video dài: dán transcript → tóm tắt + flashcard | Video 1 tiếng, học trong 3 phút | ý tưởng | dời từ 20 |
 | 22 | 27/12/2026 19:00 | Chụp ảnh hoá đơn/bảng → AI ra bảng số liệu | Chụp 1 tấm ảnh, ra ngay bảng Excel | ý tưởng | |
 | 23 | 28/12/2026 19:00 | NotebookLM: hỏi đáp trên chính tài liệu của bạn | AI chỉ trả lời từ tài liệu của bạn — không bịa | ý tưởng | |
 | 24 | 29/12/2026 19:00 | Tạo podcast tóm tắt tài liệu để nghe khi đi xe | Biến tài liệu thành podcast nghe trên đường đi làm | ý tưởng | |
 | 25 | 30/12/2026 19:00 | Viết CV theo đúng mô tả công việc | CV này trượt vì thiếu từ khoá — AI chỉ ra trong 10 giây | ý tưởng | |
-| 26 | 31/12/2026 19:00 | Luyện phỏng vấn: AI đóng vai nhà tuyển dụng | Phỏng vấn thử với AI trước khi gặp thật | ý tưởng | |
+| 26 | 31/12/2026 19:00 | CUỐI NĂM: AI giúp tổng kết 2026 + đặt 3 mục tiêu 2027 đo được | Tổng kết cả năm của bạn trong 1 câu lệnh | ý tưởng | mùa lễ |
 | 27 | 01/01/2027 19:00 | Lên thực đơn tuần + danh sách đi chợ theo ngân sách | Thực đơn 7 ngày, 500 nghìn, AI lo hết | ý tưởng | |
 | 28 | 02/01/2027 19:00 | Lên lịch trình du lịch theo ngân sách & sở thích | Lịch trình Đà Lạt 3 ngày trong 20 giây | ý tưởng | |
-| 29 | 03/01/2027 19:00 | Kiểm tra tin giả / ảnh AI: 3 câu hỏi nên hỏi | Ảnh này thật hay AI? Hỏi 3 câu này | ý tưởng | |
+| 29 | 03/01/2027 19:00 | Luyện phỏng vấn: AI đóng vai nhà tuyển dụng (mùa nhảy việc sau Tết) | Phỏng vấn thử với AI trước khi gặp thật | ý tưởng | dời từ 26 |
 | 30 | 04/01/2027 19:00 | Tổng kết: 1 câu lệnh 'trợ lý cá nhân' gom các mẹo 30 ngày | 30 ngày mẹo AI gom trong 1 câu lệnh — lưu lại | ý tưởng | |
 | 31 | 13/12/2026 10:00 | VIDEO DÀI tuần 1 (16:9, 8–10 phút): gom + làm mẫu kỹ bài 01–06, quay màn hình từng bước | Mở bằng kết quả trước/sau rõ nhất trong tuần | kịch bản xong | |
 | 32 | 20/12/2026 10:00 | VIDEO DÀI tuần 2: gom + làm mẫu kỹ bài 07–13 | Mở bằng mẹo được chia sẻ nhiều nhất tuần | ý tưởng | |

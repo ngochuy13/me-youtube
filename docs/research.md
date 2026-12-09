@@ -39,8 +39,19 @@ Nguồn: tìm trên YouTube (đã đăng nhập) với 3 truy vấn `mẹo chatg
 4. Kết: câu hỏi thật + nhắc "lưu lại để dùng". Có thể làm chuỗi "phần 1/2" cho chủ đề lớn (Excel, học tiếng Anh).
 5. Không làm troll/meme, không làm "qua mặt AI detector" (lừa dối, sai luật chất lượng).
 
+## Trend 12/2026 (tra 09/12/2026)
+
+- **Nano Banana 3** (ảnh trong Gemini, ra 08/12): sửa từng vật trong ảnh, phong cách riêng → mẹo "sửa ảnh bằng 1 câu" dễ lan. Bài 08, 20.
+- **Gemini 4 Live** (02/12): trò chuyện giọng nói nhanh gấp ~3 lần, thêm giọng địa phương → luyện nói tiếng Anh. Bài 17.
+- **Gemini tăng mạnh ở VN** (thị phần ~21%, +315%/năm; 89% câu lệnh bằng tiếng Việt, ~17% về học tập) → làm demo trên Gemini nhiều hơn, câu lệnh tiếng Việt, nhóm học tập.
+- **Mùa lễ:** Giáng sinh, tổng kết năm, mục tiêu năm mới, nhảy việc sau Tết → bài 20, 26, 29.
+- Không theo: tính năng chỉ có ở Mỹ (Tax Checkup, tìm suất chiếu), tin đồn model mới chưa kiểm chứng.
+- Nguồn: momenticmarketing.com/ai-updates, warigonganga.substack.com (tuần 30/11–04/12), vietnamnet.vn (thị phần Gemini), vietnamnet.vn (người Việt dùng Gemini làm gì).
+- **Lặp lại mỗi thứ Hai:** tra nhanh tính năng mới của ChatGPT/Gemini có bản free ở VN, đổi tối đa 2 bài "ý tưởng" trong tuần tới.
+
 ## Bài học từ số liệu
 
 | Ngày | Bài | Xem | Xem có chủ đích | Xem TB / dài | Ở lại / lướt qua | Thích·Chia sẻ·Sub | Nhận xét → làm gì |
 |---|---|---|---|---|---|---|---|
 | 09/12/2026 | 01 prompt 4 phần (chữ trên nền, giọng Piper) | 122 (100% từ nguồn cấp Shorts) | 25 | 0:14 / 0:31 | 23,4% / 76,6% | 0·0·0 | 3/4 người lướt qua ngay → hook yếu. Bài sau: 2 giây đầu hiện **kết quả trước/sau** trên màn hình thật (clip quay), chữ hook ≤ 6 từ, vào câu lệnh trước giây 8; giọng nhân bản thay Piper. |
+| 09/12/2026 tối | 01–04 (Data API, Analytics chưa có số ngày) | 01: 88 · 04: 46 · 03: 12 · 02: 1 (02 đăng muộn nhất) | – | – | – | 0 like·0 bình luận·2 sub kênh | Quá sớm để kết luận (Analytics trễ 1–2 ngày). Bài 04 (tiêu đề có **kết quả cụ thể** + clip trước/sau) được 46 view trong vài giờ, nhanh hơn 01 tính theo giờ. Giữ: mở bằng trước/sau. Xem lại %ở lại ngày 11/12. |
