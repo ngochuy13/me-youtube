@@ -44,3 +44,7 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 ## 2026-12-09 — PM vòng Marketing+Content, việc 1 (Xu hướng)
 - Giao Marketing tra xu hướng → brief.md cập nhật: nổi bật "sửa ảnh bằng 1 câu" (Nano Banana 3, Gemini), Gemini Live luyện nói, ưu tiên Gemini/tiếng Việt. docs/research.md không sửa (dữ liệu <24h).
 - Việc cần anh: không có.
+
+## 2026-12-09 19:21 — PM vòng Marketing+Content, việc 2 (Số liệu)
+- Giao Marketing đọc số liệu YouTube+Facebook → brief.md mục Số liệu cập nhật: bài 04 cao nhất (240 xem); bài 02/03 thấp nhưng mới đăng, đọc lại sau 24-48h; YouTube Analytics (%xem, chia sẻ) chưa có số (video quá mới, không phải lỗi API).
+- Việc cần anh: không có.

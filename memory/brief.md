@@ -1,4 +1,4 @@
-# Bản tin Marketing — 09/12 18:20
+# Bản tin Marketing — 09/12 19:00
 
 ## Xu hướng đáng làm (xếp theo ưu tiên)
 - Sửa ảnh bằng 1 câu (Nano Banana 3, Gemini, ra 08/12) — sửa từng vật trong ảnh, phong cách riêng → làm mẫu trước/sau trong 1 phút, dễ lan — Gemini free, tra 09/12 (docs/research.md)
@@ -9,7 +9,13 @@
 - Ghi chú: docs/research.md mục Trend mới cập nhật 09/12 (trong 24h) → lượt này không web search thêm, dùng lại dữ liệu cũ. Lặp lại tra vào các thứ Hai tới.
 
 ## Số liệu
-(Chưa làm trong lượt này — team Marketing cập nhật ở việc "Số liệu" của vòng sau.)
+- YouTube Analytics (shares, %xem, sub+) trả rows rỗng cho cả 5 bài — video quá mới, YouTube chưa xử lý xong (thường trễ 1–3 ngày). Dùng tạm lượt xem thô (Data API) để so sánh.
+- Tốt nhất tạm thời: bài 04 "Đưa 1 ví dụ mẫu để AI viết đúng giọng của bạn" — 240 xem, cao hẳn so với các bài còn lại cùng đăng hôm nay → hook cụ thể + demo giọng văn thật có thể là lý do.
+- Kém nhất tạm thời: bài 02 "Bắt AI hỏi lại bạn trước khi trả lời" — 1 xem; bài 03 — 16 xem. Cả hai mới đăng cùng ngày nên có thể chỉ do mới/ít thời gian lên hiển thị, chưa đủ để kết luận hook yếu — cần đọc lại sau 24–48h.
+- Bài 01 — 88 xem (sáng nay Studio ghi 122 xem, 23,4% xem hết, 0 chia sẻ); số giảm nhẹ nhiều khả năng do YouTube lọc lại view ảo, không phải tụt tương tác thật — %xem/chia sẻ bài 01 giữ nguyên từ lần đọc trước (chưa có số mới).
+- Bài 05 — 0 xem, đang ở chế độ riêng tư (đã hẹn giờ 10/12 19:00, chưa tới giờ công khai) — bình thường, không phải lỗi.
+- Facebook Reels (xem nhanh bằng Chrome, lưới "mới nhất trước"): 4 reel hiện 209 / 138 / 124 / 135 lượt xem — ứng với bài 04,03,02,01 (thứ tự ước lượng theo lưới, không chắc 100%). Reel bài 01 ~135 xem, tăng nhẹ so với 132 xem ghi nhận sáng nay → ổn định, không bất thường.
+- Tổng: kênh còn rất mới (bài đầu đăng hôm nay 09/12), chưa có đủ dữ liệu nhiều ngày để nói xu hướng tăng/giảm rõ; việc số liệu vòng sau nên đọc lại Analytics khi đã có %xem + chia sẻ thật cho bài 02–05.
 
 ## Khán giả hỏi gì (từ bình luận)
 (Chưa làm trong lượt này — team Marketing cập nhật ở việc "Bình luận" của vòng sau.)
@@ -17,4 +23,4 @@
 ## Đề xuất cho Content
 - Bài mới nên làm: mẹo "sửa ảnh bằng 1 câu" với Nano Banana 3 trên Gemini (trước/sau rõ, dễ chia sẻ) hoặc mẹo luyện nói tiếng Anh bằng Gemini Live.
 - Ưu tiên quay thao tác trên Gemini, câu lệnh tiếng Việt, nhóm sinh viên/học tập.
-- Bài cũ nên tối ưu: chưa có số liệu để đánh giá (xem mục Số liệu khi team Marketing làm xong việc đó).
+- Bài cũ nên tối ưu: bài 02 (1 xem) — nếu sau 24–48h vẫn thấp, thử đổi mô tả/thêm hashtag liên kết bài 01 (chủ đề gần); bài 01 — gắn "video liên quan" sang bài 04 (đang chạy tốt nhất) khi có bài dài tuần 1.
