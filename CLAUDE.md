@@ -62,7 +62,7 @@ Không bài nào được đăng chỉ để đủ số. Trước khi đăng, t�
 - **Hook 2 giây đầu:** nêu **việc cụ thể + kết quả đo được** ("Viết công thức Excel trong 3 giây"), chữ lớn ngay khung đầu. Không mở bằng "Xin chào các bạn".
 - **1 việc thật + 1 câu lệnh dán vào là chạy** mỗi video. Câu lệnh hiện **nguyên văn ≥ 3 giây** để người xem chụp lại; dán nguyên văn vào mô tả.
 - **Cảnh:** ưu tiên quay màn hình thao tác thật (ô chat, Excel, Docs), không chỉ chữ trên nền.
-- **Dài 30–45 giây.**
+- **Dài khoảng 30–45 giây, nhưng vượt cũng được** (anh duyệt 09/12/2026): không cắt lời/cảnh chỉ để ép vào 45s; nội dung cần thì cứ để dài (Shorts tối đa 3 phút).
 - **Kết bằng 1 câu hỏi thật** + nhắc "lưu lại để dùng". Không "nhớ like và sub".
 - **Tiêu đề** ≤ 60 ký tự, mẫu `[Việc cụ thể] trong [thời gian/kết quả] — [công cụ] miễn phí`. **Tránh** mẫu chung chung "3 mẹo ChatGPT…" (bão hoà, < 1K view). **Mô tả** 2–3 dòng + câu lệnh + 3 hashtag (có `#Shorts`).
 - **Không làm:** troll/meme AI, tin giật gân, "qua mặt AI detector".
@@ -96,6 +96,7 @@ Không bài nào được đăng chỉ để đủ số. Trước khi đăng, t�
 > Mỗi lần anh góp ý ("chữ to hơn", "đọc chậm lại"…), em ghi một dòng vào đây kèm ngày.
 
 - 09/12/2026: Cảnh màn hình: ChatGPT hoặc Gemini, **chế độ trò chuyện tạm thời, thu gọn thanh bên** (không lộ lịch sử chat). ChatGPT của anh xưng "tao/mày" — anh duyệt: **cứ để, như vậy mới thật**. Không quay vùng màn hình máy (dính cửa sổ khác) — chụp ảnh tab bằng Chrome.
+- 09/12/2026: **Video dài hơn 45 giây cũng không sao** — đừng cắt bớt nội dung chỉ để đủ khung 30–45s.
 - 09/12/2026: Repo phải **tự động từ đầu tới cuối** — anh không thu, không quay; dùng giọng nhân bản + tự quay màn hình, tự đăng, tự đọc số liệu để tối ưu.
 
 ## Bản đồ repo

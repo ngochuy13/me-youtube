@@ -12,7 +12,7 @@ Lệnh python: `$env:PYTHONUTF8=1; .venv\Scripts\python`
 3. Các bài SỚM NHẤT trong lịch chưa "đã hẹn giờ" (tối đa 2 bài/lần chạy, giữ trước ≥ 2 ngày):
    - chưa có kịch bản → viết content/scripts/NN-ten-ngan.md theo công thức mục 3 và mẫu 01-prompt-4-phan.md;
    - tự thử mẹo trên công cụ thật bằng Chrome (ChatGPT/Gemini bản free, phiên anh đã đăng nhập sẵn), chế độ trò chuyện tạm thời; thử cả câu lệnh thường lẫn câu lệnh mẹo để so sánh trước/sau; chụp cảnh bằng Chrome (`zoom` vùng khung chat, `save_to_disk`, scale 1) → `content/clips/NN-*.png`, cảnh ChatGPT hay Gemini đều được (ChatGPT xưng "tao/mày" là bình thường, anh đã duyệt). Đúng thì ghi `tested: <công cụ> <ngày> — <kết quả>`, thêm `CLIP:` vào cảnh hook + cảnh kết quả. Kết quả khác lời kịch bản → sửa kịch bản cho đúng; Không thử được (bị đăng xuất, captcha) → để `tested: CHƯA`, KHÔNG đăng, báo anh — KHÔNG bịa ngày thử;
-   - `tools\make_video.py <kịch bản>` (tự đọc bằng giọng nhân bản) → kiểm tra độ dài 30–45s;
+   - `tools\make_video.py <kịch bản>` (tự đọc bằng giọng nhân bản) → xem độ dài (khoảng 30–45s; dài hơn cũng được, không cắt nội dung chỉ để đủ khung);
    - qua 3 câu hỏi chất lượng → `tools\upload.py upload <kịch bản>` (tự hẹn giờ + cập nhật lịch).
 3b. Nếu hôm nay là THỨ NĂM: viết kịch bản video dài Chủ nhật này (bài 31–34, `format: long`, có `CHƯƠNG:`, mỗi mục 1 `CLIP:`). Thứ Sáu: tự chụp đủ cảnh cho từng chương. Thứ Bảy: dựng + hẹn giờ.
 3c. Đăng Facebook Reels bài hôm nay bằng Chrome (trang Dev . AI Dùng Ngay, bật nhãn AI) nếu chưa đăng.
