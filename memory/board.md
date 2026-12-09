@@ -1,12 +1,17 @@
 # Bảng việc của PM
 
-Vòng hiện tại (bắt đầu lại từ việc 1, kích hoạt 19:13 do anh bấm "chạy ngay"): việc 3/5 (Bình luận) chín lúc 19:18 — PM BỎ QUA giao lại Marketing: kiểm tra bình luận gần nhất mới xong lúc 18:52 (26 phút trước), kết quả 0 bình luận trên cả YouTube (bài 01-04, API) và Facebook Reels (4 reel, Chrome), kênh còn quá mới. Từ 18:52 đến giờ KHÔNG có video mới công khai (bài 05 hẹn 10/12 19:00, bài 06 hẹn 11/12 19:00 — cả 2 còn riêng tư) nên không có cách nào sinh bình luận mới trong 26 phút. Đọc lại ngay sẽ tốn API/token vô ích, ra kết quả giống nguyên. brief.md mục "Khán giả hỏi gì" + "Đề xuất cho Content" giữ nguyên (đã chốt từ 18:52).
-- Việc 1 (Xu hướng) xong 09/12 18:20 (brief.md có nội dung thật, ưu tiên #1: sửa ảnh 1 câu Nano Banana 3/Gemini). Vòng này (19:13) BỎ QUA vì research.md mới tra <1h.
-- Việc 2 (Số liệu) xong 09/12 (brief.md có số thật, bài 04 cao nhất 240 xem, bài 02/03 chưa đủ 24h). Vòng này (19:16) BỎ QUA vì vừa đọc cùng ngày, chưa qua mốc 24-48h; timer check_stats đã đặt 11/12 09:00 và 17:55.
-- Việc 3 (Bình luận) xong 09/12 18:52 (0 bình luận YouTube+FB, bài 01-04). Vòng này (19:18) BỎ QUA — xem lý do ở trên.
-- Việc 4 (Sản xuất) xong 09/12 19:02: giao Content làm bài 06 trên Gemini free, Remotion theme "sang", đã hẹn giờ YouTube 11/12/2026 19:00 (https://youtube.com/shorts/3UH5W8RF-kM), FB Reel đợi tới giờ công khai (timer publish_due 11/12 19:05).
-- Việc 5 (Tối ưu) xong 09/12: không sửa bài cũ (02/03 chưa đủ 24-48h); giao Content viết kịch bản bài 08 (trend Nano Banana 3/Gemini sửa ảnh) — đã tự thử thật trên Gemini free, lưu content/scripts/08-xoa-nguoi-doi-nen.md + 3 ảnh content/clips/08-*.png, calendar.md bài 08 → "kịch bản xong".
-- Việc dở: dựng + đăng bài 08 (hẹn 13/12 19:00); đọc lại số liệu 02/03 sau 24-48h; đăng FB Reel bài 06 khi qua giờ công khai 11/12 19:00 (timer đã đặt).
-- Việc 4/5 (Sản xuất) xong 09/12 19:2x: Content dựng + hẹn giờ bài 07 ("Yêu cầu trả về dạng bảng") — tự thử thật trên Gemini free (ghi vào script), theme Remotion "dem" (khác bài 06 "sang"), YouTube hẹn 12/12/2026 19:00 https://youtube.com/shorts/d8NH63RSONE, calendar.md → "đã hẹn giờ". Facebook Reel CHƯA đăng (đúng quy ước, chỉ đăng khi YouTube công khai) — đã đặt timer publish_due 12/12 19:05 và check_stats 11/12 19:26. Bài 08 vẫn "kịch bản xong", để vòng sau.
-- Việc 5/5 (Tối ưu) vòng mới (19:28): KHÔNG sửa bài cũ — bài 02/03 chưa đủ 24h (mốc 10/12 ~15:00), bài 01 cần video dài tuần 1 (bài 31) đăng trước nhưng bài 31 mới "kịch bản xong". Theo quy ước, giao Content viết kịch bản bài 09 (Excel bằng tiếng Việt) — đang chạy nền, chờ kết quả.
-- Chờ agent Content báo cáo (script + ảnh + calendar.md bài 09).
+Vòng vừa xong (kích hoạt lại 19:13 do anh bấm "chạy ngay"), cả 5 việc đã chạy:
+- Việc 1 (Xu hướng): BỎ QUA — research.md mới tra <1h.
+- Việc 2 (Số liệu): BỎ QUA — vừa đọc cùng ngày (09/12), bài 02/03 chưa đủ 24-48h.
+- Việc 3 (Bình luận): BỎ QUA — kiểm tra gần nhất 18:52 còn mới (26 phút), 0 bình luận, không có video mới công khai.
+- Việc 4 (Sản xuất): giao Content dựng + hẹn giờ bài 07 ("trả về dạng bảng Excel/Sheets"), Remotion theme "dem", YouTube hẹn 12/12/2026 19:00 (https://youtube.com/shorts/d8NH63RSONE), FB Reel chờ tới giờ công khai (timer publish_due 12/12 19:05).
+- Việc 5 (Tối ưu): KHÔNG sửa bài cũ (02/03 chưa đủ 24h — mốc 10/12 ~15:00; bài 01 cần video dài tuần 1/bài 31 đăng trước, bài 31 mới "kịch bản xong"). Giao Content viết kịch bản bài 09 ("Viết công thức Excel bằng tiếng Việt") — đã tự thử thật Gemini free + Google Sheets (09/12), lưu content/scripts/09-cong-thuc-excel.md + content/clips/09-*.png, calendar.md bài 09 → "kịch bản xong". Content đã commit+push (515135f).
+
+Việc dở (chờ timer/vòng sau):
+- Dựng + đăng bài 08 (kịch bản đã xong, hẹn 13/12 19:00).
+- Dựng bài 09 khi tới lượt Sản xuất (kịch bản đã xong, hẹn 14/12 19:00).
+- Đọc lại số liệu bài 02/03 sau mốc 24h (10/12 ~15:00) — timer check_stats đã đặt 11/12 09:00 và 17:55.
+- Đăng FB Reel bài 06 khi qua giờ công khai 11/12 19:00 (timer publish_due đã đặt).
+- Đăng FB Reel bài 07 khi qua giờ công khai 12/12 19:00 (timer publish_due 12/12 19:05 đã đặt).
+
+Vòng 5 việc hoàn tất → nghỉ 1 tiếng rồi chạy vòng mới (theo quy ước "nguyên một vòng cách nhau 1h").
