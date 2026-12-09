@@ -82,7 +82,8 @@ Nhật ký các lần chạy nằm ở `state/runs.log`. Tin agent gửi anh n�
 - **Cửa chặn 0 token** (`gate()` trong `tools/agent.py`): trước khi mở Claude, Python tự kiểm. Không có việc thật → ghi `⏭ Bỏ qua … (0 token)` và vòng đi tiếp.
   - Xu hướng: tối đa 1 lần/20 giờ · Số liệu: 1 lần/6 giờ · Tối ưu: 1 lần/20 giờ.
   - Bình luận: hỏi API YouTube; không có bình luận chưa trả lời và chưa tới 6 giờ (để xem Facebook) → bỏ qua.
-  - Sản xuất: lịch đã hẹn giờ sẵn ≥ 2 bài và bài kế đã có kịch bản → bỏ qua.
+  - Sản xuất (4 bài/ngày): bài chưa hẹn giờ sớm nhất còn xa hơn 36 giờ (`MAKE_AHEAD_H`) và đã có kịch bản → bỏ qua.
+  - Xu hướng chạy ngay (không chờ 20 giờ) khi lịch còn < 12 ý tưởng (`IDEAS_MIN`).
   - Anh bấm **Chạy lại ngay / Chạy việc tiếp ngay** trên trang theo dõi → không chặn lần đó.
 - **Phiên gọn** (`LEAN`): `--tools` chỉ những tool agent dùng, `--strict-mcp-config`, `--disable-slash-commands` → ngữ cảnh nền ~57K → ~37K (có Chrome).
 - Sửa ngưỡng: `STAGE_MIN_H` trong `tools/agent.py`.

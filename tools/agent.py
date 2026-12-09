@@ -359,18 +359,21 @@ def hours_since_ok(c, typ):
 
 
 def calendar_ahead():
-    """(số bài đã hẹn giờ còn ở tương lai, trạng thái bài sớm nhất chưa hẹn giờ) — đọc content/calendar.md."""
-    ahead, nxt = 0, None
+    """(giờ đăng của bài sớm nhất chưa hẹn giờ, trạng thái của nó, số dòng "ý tưởng" còn lại) — đọc content/calendar.md."""
+    first, ideas = None, 0
     for ln in (ROOT / "content/calendar.md").read_text(encoding="utf-8").splitlines():
-        m = re.match(r"\|\s*\d+\s*\|\s*(\d\d)/(\d\d)/(\d{4})[^|]*\|[^|]*\|[^|]*\|\s*([^|]+?)\s*\|", ln)
-        if not m:
+        m = re.match(r"\|\s*\d+\s*\|\s*(\d\d/\d\d/\d{4} \d\d:\d\d)[^|]*\|[^|]*\|[^|]*\|\s*([^|]+?)\s*\|", ln)
+        if not m or m[2] in ("đã hẹn giờ", "đã đăng"):
             continue
-        day = dt.date(int(m[3]), int(m[2]), int(m[1]))
-        if m[4] == "đã hẹn giờ" and day >= NOW().date():
-            ahead += 1
-        elif m[4] not in ("đã hẹn giờ", "đã đăng") and nxt is None:
-            nxt = m[4]
-    return ahead, nxt
+        ideas += m[2] == "ý tưởng"
+        when = dt.datetime.strptime(m[1], "%d/%m/%Y %H:%M")
+        if first is None or when < first[0]:
+            first = (when, m[2])
+    return (first or (None, None)) + (ideas,)
+
+
+IDEAS_MIN = 12          # 4 bài/ngày → luôn giữ ≥ 3 ngày ý tưởng phía trước
+MAKE_AHEAD_H = 36       # bài chưa hẹn giờ sớm nhất còn xa hơn bấy nhiêu giờ (và đã có kịch bản) → chưa cần làm
 
 
 def gate(c, typ):
@@ -378,10 +381,12 @@ def gate(c, typ):
     h = hours_since_ok(c, typ)
     try:
         if typ == "content_make":
-            ahead, nxt = calendar_ahead()
-            if ahead >= 2 and nxt != "ý tưởng":
-                return f"lịch đã hẹn sẵn {ahead} bài, bài kế đã có kịch bản"
+            when, st, _ = calendar_ahead()
+            if when and st != "ý tưởng" and when > NOW() + dt.timedelta(hours=MAKE_AHEAD_H):
+                return f"đã hẹn giờ đủ tới {when:%d/%m %H:%M}, bài kế đã có kịch bản"
             return None
+        if typ == "mkt_trend" and calendar_ahead()[2] < IDEAS_MIN:
+            return None   # lịch sắp hết ý tưởng → Marketing phải tìm thêm
         if typ == "mkt_comments" and h < STAGE_MIN_H[typ]:
             r = subprocess.run([str(PY), "-X", "utf8", "tools/upload.py", "comments", "50"], cwd=ROOT,
                                capture_output=True, text=True, encoding="utf-8", timeout=120, creationflags=NOWIN)

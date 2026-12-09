@@ -4,7 +4,7 @@
 > Cái gì anh muốn em nhớ lâu → em ghi vào đây (mục 6 – Bài học & góp ý).
 > Chỗ nào còn `[ĐIỀN]` là chưa chốt: hỏi anh trước khi làm việc liên quan.
 
-**Kênh:** [Dev · AI Dùng Ngay · @HuyPham1989](https://www.youtube.com/@HuyPham1989) (đổi tên lần 2 ngày 09/12/2026, hết lượt đổi tới 23/12) · **Facebook:** [Dev . AI Dùng Ngay](https://www.facebook.com/profile.php?id=100093430483860) (đổi tên 09/12/2026, khoá đổi 60 ngày) · **Chủ đề:** **Mẹo AI dùng ngay** · **Định dạng:** YouTube Shorts dọc 9:16 hằng ngày + **1 video dài ngang 16:9 mỗi Chủ nhật** (bài 31–34)
+**Kênh:** [Dev · AI Dùng Ngay · @HuyPham1989](https://www.youtube.com/@HuyPham1989) (đổi tên lần 2 ngày 09/12/2026, hết lượt đổi tới 23/12) · **Facebook:** [Dev . AI Dùng Ngay](https://www.facebook.com/profile.php?id=100093430483860) (đổi tên 09/12/2026, khoá đổi 60 ngày) · **Chủ đề:** **Mẹo AI dùng ngay** · **Định dạng:** YouTube Shorts dọc 9:16 **4 bài/ngày** (07:00 · 12:00 · 19:00 · 21:30) + **1 video dài ngang 16:9 mỗi Chủ nhật** (bài 31–34)
 **Khán giả:** người đi làm, sinh viên Việt Nam dùng AI (ChatGPT, Claude, Gemini, Copilot…) nhưng chưa khai thác hết; cần 1 mẹo làm theo được ngay trong 1 phút, miễn phí hoặc có bản free.
 **Thời gian giao việc:** từ **09/12/2026** (anh bảo đăng luôn, không hẹn xa), bài 30 ngày 04/01/2027
 **Màu kênh:** nền tối `#0F172A`, chữ nhấn xanh ngọc `#22D3EE`, phụ vàng `#FACC15` · **Giọng đọc:** **giọng nhân bản của anh** (VieNeu-TTS, mẫu `content/voice/_ref.wav`, anh duyệt 09/12/2026) — `make_video.py` tự dùng; luôn bật nhãn AI. Bản thu tay `content/voice/NN-*.m4a` nếu có thì được ưu tiên.
@@ -77,9 +77,11 @@ Không bài nào được đăng chỉ để đủ số. Trước khi đăng, t�
 
 ## 4. Lịch đăng
 
-- Bảng 30 ngày nằm ở **`content/calendar.md`**. Mỗi bài có trạng thái:
+- Lịch nằm ở **`content/calendar.md`**, sắp theo giờ đăng. Mỗi bài có trạng thái:
   `ý tưởng → kịch bản xong → video xong → đã hẹn giờ → đã đăng`
-- Giờ đăng mặc định: **19:00** (giờ Việt Nam).
+- **4 bài Shorts/ngày**, khung giờ cố định **07:00 · 12:00 · 19:00 · 21:30** (giờ Việt Nam); video dài Chủ nhật 10:00.
+- Luôn giữ ≥ 12 ý tưởng phía trước; thêm dòng ý tưởng mới (≤ 4 dòng/lần chạy) không tính vào giới hạn 3 thao tác sửa/xoá lịch.
+- Hạn mức YouTube API: 1 lần tải ≈ 1.600/10.000 đơn vị/ngày → 4 bài ≈ 6.400; hết hạn mức → dừng, để hôm sau.
 - Không trùng ý giữa các bài. Kịch bản lưu ở `content/scripts/NN-ten-ngan.md`.
 
 ## 5. Việc hằng ngày (chạy 1 lần/ngày, ví dụ 21:30)
@@ -104,6 +106,7 @@ Không bài nào được đăng chỉ để đủ số. Trước khi đăng, t�
 - 09/12/2026: **Agent luôn bật** (anh: "alway on chứ ko phải mỗi lần tao nói mới làm"): `tools/agent.py` tick 15 phút qua Windows Task Scheduler, tự bắt sự kiện (bài sắp tới giờ, bình luận, hẹn tự đặt), tự chạy Claude, báo anh ít và đúng lúc. Xem `playbooks/always-on.md`. Mỗi lần chạy: đọc `memory/README.md`, kết thúc thì cập nhật `memory/tasks.md`.
 - 09/12/2026: **Agent là PM quản 2 team** (anh giao): team Marketing (xu hướng, số liệu, trả lời bình luận → bản tin `memory/brief.md`) và team Content (làm video theo bản tin, tối ưu bài liên quan). Vòng 5 việc chạy liền nhau, xong vòng nghỉ 1 tiếng rồi chạy vòng mới (anh: "nguyên một vòng cách nhau 1h"). Lịch 21:30 anh tự tắt. Xem `playbooks/always-on.md`.
 - 09/12/2026: **Làm tới đâu ghi tới đó** (anh: tắt máy mở lại phải biết làm tiếp từ đâu): xong mỗi bước → `agent.py note "..."` vào `memory/progress.md`; mở máy agent tự nối lại phiên bị ngắt và làm tiếp, không làm lại bước đã xong, không đăng trùng.
+- 09/12/2026: **Đăng 4 bài/ngày** (anh: "1 ngày ít nhất cũng phải 4 bài") — khung 07:00 · 12:00 · 19:00 · 21:30. Bài 05–07 giữ giờ đã hẹn 19:00; các bài sau xếp vào khung trống từ 10/12. Vẫn giữ luật chất lượng 3 câu hỏi: thiếu bài tốt thì để trống khung, không đăng cho đủ số.
 - 09/12/2026: **Agent tốn token quá** (anh) → việc nào không có gì làm thì Python tự bỏ qua, không mở Claude; phiên Claude chỉ nạp tool cần dùng. Xem "Tiết kiệm token" trong `playbooks/always-on.md`.
 - 09/12/2026: Repo phải **tự động từ đầu tới cuối** — anh không thu, không quay; dùng giọng nhân bản + tự quay màn hình, tự đăng, tự đọc số liệu để tối ưu.
 
@@ -111,7 +114,7 @@ Không bài nào được đăng chỉ để đủ số. Trước khi đăng, t�
 
 | Đường dẫn | Dùng để |
 |---|---|
-| `content/calendar.md` | Lịch 30 ngày + trạng thái |
+| `content/calendar.md` | Lịch đăng (4 bài/ngày) + trạng thái |
 | `content/scripts/` | Kịch bản từng video |
 | `docs/research.md` | Kết quả phân tích video top cùng chủ đề |
 | `docs/prompts.md` | Các câu lệnh mẫu anh dùng để giao việc |

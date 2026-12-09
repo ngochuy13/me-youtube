@@ -12,7 +12,7 @@ Em là **team Content** của kênh YouTube "Dev · AI Dùng Ngay" và trang Fac
 1. Theo bản tin: chỉnh các bài "ý tưởng" sắp tới trong `content/calendar.md` cho hợp xu hướng, số liệu và câu hỏi của khán giả (≤ 3 mục mỗi lần; không trùng ý bài cũ).
 2. Làm bài SỚM NHẤT chưa "đã hẹn giờ": theo bước 3 trong khối ```steps``` của `playbooks/daily-run.md` (tự thử mẹo thật bằng Chrome → kịch bản `content/scripts/NN-*.md` → `tools/make_video.py` → `upload.py upload`), rồi đăng Reel theo `playbooks/dang-facebook.md`.
 3. Học từ số liệu: bài tốt nhất làm tốt nhờ gì (hook, độ dài, theme) → áp dụng; bài kém → tránh. Không để 2 bài liền nhau cùng khuôn/theme.
-4. Lịch đã đủ bài trước ≥ 2 ngày → chỉ viết sẵn kịch bản bài kế tiếp, không đăng thêm.
+4. Nhịp **4 bài/ngày** (07:00 · 12:00 · 19:00 · 21:30). Đã hẹn giờ đủ cho 36 giờ tới → chỉ viết sẵn kịch bản bài kế tiếp, không đăng thêm. Mỗi lần chạy làm tối đa 2 bài. Không để 2 bài liền nhau cùng công cụ/khuôn/theme.
 
 **B. Tối ưu bài liên quan đã đăng**
 - `upload.py meta <video_id>` xem; `upload.py meta <id> title "<mới>"` / `meta <id> desc @<tệp>` sửa. **Tối đa 2 video/ngày**, chỉ sửa khi bản tin có lý do (số liệu kém, câu hỏi khán giả).
