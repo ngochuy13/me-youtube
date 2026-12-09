@@ -1,4 +1,4 @@
-# Ý tưởng YouTube Shorts về mẹo AI - Kênh Huy Pham
+# Tổng hợp 8 ý tưởng YouTube Shorts về mẹo AI - Kênh Huy Pham
 
 ## 1. 3 câu lệnh giúp AI viết email công việc chuyên nghiệp trong 10 giây
 - **Nguồn cảm hứng:** Dựa trên chủ đề mẹo AI thực tế
@@ -19,3 +19,23 @@
 - **Nguồn cảm hứng:** Dựa trên xu hướng sáng tạo nội dung
 - **Tóm tắt:** Hiệu ứng biến đổi trước và sau trực quan rất hợp với định dạng Shorts để tạo ấn tượng thị giác mạnh.
 - **Gợi ý triển khai:** So sánh trực tiếp ảnh gốc và ảnh sau khi xử lý ngay đầu video để giữ chân người xem.
+
+## 5. Biến ghi chú lộn xộn sau cuộc họp thành bảng kế hoạch hành động
+- **Nguồn cảm hứng:** Dựa trên nhu cầu sắp xếp công việc
+- **Tóm tắt:** Giúp người xem giải quyết nhanh công việc sau mỗi buổi họp, rất dễ thu hút dân văn phòng.
+- **Gợi ý triển khai:** Quay cảnh dán một đoạn ghi chú dài vào AI và cho ra bảng việc cần làm gọn gàng ngay lập tức.
+
+## 6. Cách dùng AI luyện phản xạ giao tiếp ngoại ngữ hiệu quả mỗi ngày
+- **Nguồn cảm hứng:** Dựa trên xu hướng tự học bằng AI
+- **Tóm tắt:** Chủ đề tự học ngoại ngữ luôn có lượng người xem ổn định và dễ tạo thành chuỗi video nhiều phần.
+- **Gợi ý triển khai:** Minh họa một tình huống hội thoại ngắn và cách nhờ AI sửa lỗi phát âm hoặc ngữ pháp.
+
+## 7. 3 công cụ AI miễn phí giúp tạo slide thuyết trình đẹp trong vài phút
+- **Nguồn cảm hứng:** Dựa trên nhu cầu thiết kế nhanh
+- **Tóm tắt:** Đáp ứng đúng nhu cầu làm bài thuyết trình gấp của học sinh, sinh viên và người đi làm.
+- **Gợi ý triển khai:** Liệt kê nhanh từng công cụ kèm giao diện kết quả mẫu để giữ nhịp video nhanh và cuốn hút.
+
+## 8. Mẹo kiểm tra thông tin sai lệch khi dùng AI để tránh mất uy tín
+- **Nguồn cảm hứng:** Dựa trên trải nghiệm dùng AI an toàn
+- **Tóm tắt:** Mang lại góc nhìn thực tế và hữu ích, giúp kênh xây dựng được sự tin tưởng với người xem.
+- **Gợi ý triển khai:** Đưa ra một ví dụ AI trả lời sai và hướng dẫn cách kiểm chứng nhanh trước khi sử dụng.

@@ -98,7 +98,8 @@ Không bài nào được đăng chỉ để đủ số. Trước khi đăng, t�
 | `content/scripts/` | Kịch bản từng video |
 | `docs/research.md` | Kết quả phân tích video top cùng chủ đề |
 | `docs/prompts.md` | Các câu lệnh mẫu anh dùng để giao việc |
-| `playbooks/upload-youtube.md` | Các bước đăng bài (em tự viết sau lần đăng đầu) |
+| `playbooks/upload-youtube.md` | Các bước đăng bài + cài OAuth |
+| `playbooks/daily-run.md` | Prompt cho lịch chạy hằng ngày 21:30 |
 | `tools/` | Công cụ dựng video, đăng bài |
 | `logs/journal.md` | Nhật ký hằng ngày |
 | `output/` | Video đã dựng (không commit) |

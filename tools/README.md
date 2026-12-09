@@ -21,6 +21,6 @@ Ra `output/<tên-kịch-bản>.mp4` (1080×1920, 30 fps) + ảnh/âm từng cả
 Định dạng kịch bản: xem docstring đầu `make_video.py` hoặc `content/scripts/01-prompt-4-phan.md`.
 
 ## Chưa làm
-- `upload.py`: đăng + hẹn giờ qua YouTube Data API (bước ④, cần anh tạo OAuth client).
+- `upload.py`: xong — xem `playbooks/upload-youtube.md` (anh cần tạo OAuth client + chạy `login`).
 - Chèn đoạn quay màn hình thật vào cảnh (hiện mới là cảnh chữ trên nền màu kênh).
 - Nhạc nền (YouTube Audio Library, ≈ -20 dB).

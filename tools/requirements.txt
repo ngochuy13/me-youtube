@@ -1,3 +1,5 @@
 pillow
 imageio-ffmpeg
 piper-tts
+google-api-python-client
+google-auth-oauthlib
