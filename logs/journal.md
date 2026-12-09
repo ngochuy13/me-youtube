@@ -62,3 +62,8 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 - Việc 4 (Sản xuất): giao Content làm bài 07 (sớm nhất chưa hẹn giờ, "trả về dạng bảng") — thử thật trên Gemini free, theme "dem", đã hẹn giờ YouTube 12/12 19:00: https://youtube.com/shorts/d8NH63RSONE. FB Reel đặt timer đăng 12/12 19:05.
 - Việc 5 (Tối ưu): không sửa bài cũ (02/03 chưa đủ 24h, bài 01 chờ video dài tuần 1 chưa đăng) → giao Content viết kịch bản bài 09 ("công thức Excel tiếng Việt"), thử thật Gemini free + Google Sheets, calendar.md → "kịch bản xong". Vòng 5/5 xong, nghỉ 1h.
 - Việc cần anh: không có.
+
+## 2026-12-09 22:14 — sự kiện content_make (bài 08)
+- Soát lịch theo brief.md (bài 10-19): không cần sửa, trend chính đã có sẵn ở bài 08/17.
+- Giao Content dựng + hẹn giờ bài 08 ("xoá người đổi nền — Nano Banana 3/Gemini"), theme "giay", YouTube hẹn 10/12 07:00: https://youtube.com/shorts/0jS5AcRc8ds. FB Reel còn treo (xem ghi chú commit 8a3c641 đổi cách hẹn FB, chưa áp dụng lại cho bài 08).
+- Việc cần anh: không có.
