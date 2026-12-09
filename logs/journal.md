@@ -48,3 +48,8 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 ## 2026-12-09 19:21 — PM vòng Marketing+Content, việc 2 (Số liệu)
 - Giao Marketing đọc số liệu YouTube+Facebook → brief.md mục Số liệu cập nhật: bài 04 cao nhất (240 xem); bài 02/03 thấp nhưng mới đăng, đọc lại sau 24-48h; YouTube Analytics (%xem, chia sẻ) chưa có số (video quá mới, không phải lỗi API).
 - Việc cần anh: không có.
+
+## 2026-12-09 — PM vòng Marketing+Content, việc 3-4 (Bình luận, Sản xuất)
+- Việc 3: Marketing kiểm bình luận YouTube+Facebook bài 01-04 — 0 bình luận cả 2 nền tảng, kênh còn mới, không phải lỗi.
+- Việc 4: giao Content làm bài 06 (sớm nhất chưa hẹn giờ) — thử mẹo trên Gemini free đúng y kịch bản, dựng theme "sang", đã hẹn giờ YouTube 11/12 19:00: https://youtube.com/shorts/3UH5W8RF-kM. FB Reel đặt timer đăng 11/12 19:05 (sau khi YouTube công khai).
+- Việc cần anh: không có.
