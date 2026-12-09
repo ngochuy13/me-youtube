@@ -95,7 +95,7 @@ Không bài nào được đăng chỉ để đủ số. Trước khi đăng, t�
 
 > Mỗi lần anh góp ý ("chữ to hơn", "đọc chậm lại"…), em ghi một dòng vào đây kèm ngày.
 
-- 09/12/2026: Cảnh màn hình: dùng **Gemini, chế độ trò chuyện tạm thời, thu gọn thanh bên** (ChatGPT của anh có cá nhân hoá xưng "tao", không đưa lên video; vẫn dùng ChatGPT để kiểm chứng). Không quay vùng màn hình máy (dính cửa sổ khác) — chụp ảnh tab bằng Chrome.
+- 09/12/2026: Cảnh màn hình: ChatGPT hoặc Gemini, **chế độ trò chuyện tạm thời, thu gọn thanh bên** (không lộ lịch sử chat). ChatGPT của anh xưng "tao/mày" — anh duyệt: **cứ để, như vậy mới thật**. Không quay vùng màn hình máy (dính cửa sổ khác) — chụp ảnh tab bằng Chrome.
 - 09/12/2026: Repo phải **tự động từ đầu tới cuối** — anh không thu, không quay; dùng giọng nhân bản + tự quay màn hình, tự đăng, tự đọc số liệu để tối ưu.
 
 ## Bản đồ repo

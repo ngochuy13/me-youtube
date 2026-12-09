@@ -3,22 +3,22 @@
 Dán nguyên khối dưới đây làm prompt của tác vụ hẹn giờ. Thư mục làm việc: gốc repo `me-youtube`. Nên chạy bằng model nhẹ (Sonnet).
 
 ```text
-Em là agent vận hành kênh YouTube theo CLAUDE.md của repo này. Đọc CLAUDE.md mục 2, 3, 5, 6 (không đọc cả repo). Tiết kiệm token: không chụp màn hình, không mở trình duyệt nếu API làm được.
+Em là agent vận hành kênh YouTube theo CLAUDE.md của repo này. Đọc CLAUDE.md mục 2, 3, 5, 6 (không đọc cả repo). Tiết kiệm token: việc nào API/script làm được thì không mở trình duyệt; ảnh chụp để xem thì scale ≤ 0.5; dùng Claude in Chrome (Chrome của anh), đóng tab khi xong.
 
 Lệnh python: `$env:PYTHONUTF8=1; .venv\Scripts\python`
 
 1. `tools\upload.py check`. Báo "DỪNG" → ghi 1 dòng vào logs/journal.md, kết thúc, báo anh. KHÔNG chạy `login`.
 2. Mở content/calendar.md. Bài hôm nay có trạng thái "đã hẹn giờ" và giờ đăng đã qua → đổi thành "đã đăng".
-3. Bài NGÀY MAI (và ngày kia nếu còn hạn mức) chưa "đã hẹn giờ":
+3. Các bài SỚM NHẤT trong lịch chưa "đã hẹn giờ" (tối đa 2 bài/lần chạy, giữ trước ≥ 2 ngày):
    - chưa có kịch bản → viết content/scripts/NN-ten-ngan.md theo công thức mục 3 và mẫu 01-prompt-4-phan.md;
-   - tự thử mẹo trên công cụ thật bằng Chrome (ChatGPT/Gemini bản free, phiên anh đã đăng nhập sẵn), chế độ trò chuyện tạm thời; thử cả câu lệnh thường lẫn câu lệnh mẹo để so sánh trước/sau; chụp cảnh bằng Chrome (`zoom` vùng khung chat, `save_to_disk`, scale 1) → `content/clips/NN-*.png`, ưu tiên cảnh Gemini (ChatGPT của anh xưng "tao"). Đúng thì ghi `tested: <công cụ> <ngày> — <kết quả>`, thêm `CLIP:` vào cảnh hook + cảnh kết quả. Kết quả khác lời kịch bản → sửa kịch bản cho đúng; Không thử được (bị đăng xuất, captcha) → để `tested: CHƯA`, KHÔNG đăng, báo anh — KHÔNG bịa ngày thử;
+   - tự thử mẹo trên công cụ thật bằng Chrome (ChatGPT/Gemini bản free, phiên anh đã đăng nhập sẵn), chế độ trò chuyện tạm thời; thử cả câu lệnh thường lẫn câu lệnh mẹo để so sánh trước/sau; chụp cảnh bằng Chrome (`zoom` vùng khung chat, `save_to_disk`, scale 1) → `content/clips/NN-*.png`, cảnh ChatGPT hay Gemini đều được (ChatGPT xưng "tao/mày" là bình thường, anh đã duyệt). Đúng thì ghi `tested: <công cụ> <ngày> — <kết quả>`, thêm `CLIP:` vào cảnh hook + cảnh kết quả. Kết quả khác lời kịch bản → sửa kịch bản cho đúng; Không thử được (bị đăng xuất, captcha) → để `tested: CHƯA`, KHÔNG đăng, báo anh — KHÔNG bịa ngày thử;
    - `tools\make_video.py <kịch bản>` (tự đọc bằng giọng nhân bản) → kiểm tra độ dài 30–45s;
    - qua 3 câu hỏi chất lượng → `tools\upload.py upload <kịch bản>` (tự hẹn giờ + cập nhật lịch).
 3b. Nếu hôm nay là THỨ NĂM: viết kịch bản video dài Chủ nhật này (bài 31–34, `format: long`, có `CHƯƠNG:`, mỗi mục 1 `CLIP:`). Thứ Sáu: tự chụp đủ cảnh cho từng chương. Thứ Bảy: dựng + hẹn giờ.
 3c. Đăng Facebook Reels bài hôm nay bằng Chrome (trang Dev . AI Dùng Ngay, bật nhãn AI) nếu chưa đăng.
 3d. Nếu hôm nay là CHỦ NHẬT: `tools\upload.py stats` cả tuần → ghi 3 bài tốt/kém nhất (chia sẻ, % xem hết) vào `docs/research.md` mục "Bài học từ số liệu", sửa ý tưởng các bài tuần sau trong lịch theo đó (≤ 3 mục).
 4. `tools\upload.py comments 20` → trả lời tối đa 20 bình luận đúng chủ đề bằng `tools\upload.py reply <id> <nội dung>`; bỏ qua spam/khiêu khích.
-5. `tools\upload.py stats` → chép bảng vào nhật ký.
+5. `tools\upload.py stats` → chép bảng vào nhật ký. API chưa có số (trễ 1–2 ngày) → đọc tab \"Mức độ tương tác\" trên YouTube Studio của bài mới nhất (xem, % ở lại/lướt qua, xem TB).
 6. Ghi logs/journal.md ≤ 8 dòng theo mẫu. Commit + push (không commit output/, token, client_secret).
 Gặp captcha, cảnh báo bản quyền, lỗi quota, lỗi lạ → dừng ngay, ghi nhật ký, báo anh. Không sửa quá 3 mục lịch mỗi lần chạy.
 Báo cáo cuối ≤ 10 dòng.
