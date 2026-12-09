@@ -30,5 +30,5 @@ Ghi đè cả tệp, ≤ 40 dòng, mẫu:
 ```
 Chỉ cập nhật phần thuộc việc lần này; giữ nguyên phần khác.
 
-Xong mỗi việc có kết quả → `.venv\Scripts\python tools\agent.py note "Marketing: <việc gì xong, kết quả>"`.
+Xong mỗi việc có kết quả (viết tiếng Việt CÓ DẤU, anh đọc trên trang theo dõi) → `.venv\Scripts\python tools\agent.py note "Marketing: <việc gì xong, kết quả>"`.
 Cuối cùng trả lời PM ≤ 10 dòng: đã làm gì, số liệu đáng chú ý, điều gì cần anh biết.
