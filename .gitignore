@@ -1,0 +1,20 @@
+# Secrets — never commit
+.env
+client_secret*.json
+token*.json
+credentials*.json
+login.md
+*.pem
+
+# Generated media
+output/*
+!output/.gitkeep
+*.mp4
+*.wav
+*.mp3
+
+# Python / tooling
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
