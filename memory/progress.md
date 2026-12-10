@@ -1,11 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 09/12 19:34 [8eebed2d] Content: bai 09 xong viec 5/5 (Toi uu) PM giao - khong sua bai cu, da commit+push (515135f). Khong co gi can bao anh.
-- 09/12 19:34 [8eebed2d] Viec 5/5 (Toi uu) vong moi xong: KHONG sua bai cu (02/03 chua du 24h, bai 01 cho video dai tuan 1 chua dang). Giao Content viet kich ban bai 09 (cong thuc Excel tieng Viet) - da tu thu that tren Gemini free (09/12) + dan vao Google Sheets ra dung 24, luu content/scripts/09-cong-thuc-excel.md + 2 anh content/clips/09-*.png, calendar.md bai 09 -> kich ban xong. Content da tu commit+push (515135f). Vong 5 viec hoan tat, nghi 1 tieng truoc vong moi.
-- 09/12 19:35 [8eebed2d] ■ Xong: Việc 5/5 (Tối ưu) xong: không sửa bài cũ (02/03 chưa đủ 24h, bài 01 chờ video dài tuần 1 chưa đăng); giao Content viết kịch bản bài 09 ("công thức Excel bằng tiếng Việt") — đã tự thử thật trên Gemini 
-- 09/12 19:35 ⏭ Hẹn mkt_trend lúc 20:35
-- 09/12 20:46 ⏭ Bỏ qua Xu hướng — vừa chạy 1 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
-- 09/12 20:46 ⏭ Hẹn mkt_report lúc 20:46
 - 09/12 20:46 ⏭ Bỏ qua Số liệu — vừa chạy 1 giờ trước (chạy lại sau 6 giờ) (không mở Claude, 0 token)
 - 09/12 20:46 ⏭ Hẹn mkt_comments lúc 20:46
 - 09/12 20:46 ⏭ Bỏ qua Bình luận — YouTube không có bình luận mới chưa trả lời (Facebook kiểm lại sau 5 giờ) (không mở Claude, 0 token)
@@ -80,3 +74,9 @@
 - 10/12 09:33 [4a63eef6] Content: kiem tra gioi han upload YouTube bang bai 08 (upload.py upload content/scripts/08-xoa-nguoi-doi-nen.md now) -> VAN bi chan loi 'exceeded the number of videos they may upload' (giong 05/06/07/08/10 truoc). KHONG thu lai cac bai khac trong backlog (05/06/07/10/31) de tranh ton quota. Giu nguyen calendar.md 'video xong' cho 05/06/07/08/10/31. Chuyen qua lam bai 11 theo daily-run.md (khong dang YouTube lan nay).
 - 10/12 09:36 [4a63eef6] Content: bai 11: da tu thu that tren Gemini free (10/12/2026, tro chuyen tam thoi) - dan ghi chu hop lon xon that + lenh xin bang Viec-Nguoi phu trach-Han chot, quy tac khong ro thi ghi CHUA RO khong bia. Gemini tra dung bang 7 dong, 3 dong du nguoi+han, 3 dong dung la thieu thi ghi CHUA RO (khong bia). Luu 2 anh content/clips/11-ghi-chu-lon-xon.png (lenh), 11-bang-ket-qua.png (ket qua). Da viet kich ban content/scripts/11-bien-ban-hop.md (hook co CLIP ket qua bang, du 6 canh). calendar.md bai 11: y tuong -> kich ban xong. Buoc tiep: dung video bang make_video.py (theme tu dong se la 'rung', khac bai 10 chanh) nhung KHONG dang YouTube lan nay (gioi han upload van chan, theo chi dao PM).
 - 10/12 09:41 [4a63eef6] Content: bai 11: dung video xong (Remotion, theme rung - tu dong chon theo so 11, khac bai 10 chanh, 53.1s - dai hon 30-45s nhung CLAUDE.md cho phep khong cat noi dung). Khung 0 da kiem bang ffmpeg: co du CHU (hook 'Hop xong, ghi chu roi tung -> gon thanh bang viec trong 5 giay') + CLIP bang ket qua that, khong trong. Qua 3 cau hoi chat luong (lam theo duoc ngay, co ly do luu/chia se, dung su that - tested Gemini free 10/12). KHONG dang YouTube lan nay theo chi dao PM (gioi han upload van chan o bai 08). calendar.md bai 11 -> 'video xong', ghi chu cho YouTube mo lai, xep sau 05/06/07/08/10. Xong viec duoc giao lan nay.
+- 10/12 09:42 [4a63eef6] ■ Xong: Team Content báo xong: giới hạn upload YouTube vẫn chặn (dò lại qua bài 08, lỗi cũ) nên không đụng backlog 05/06/07/10/31; đã làm xong bài 11 (biên bản họp, kịch bản + dựng video, theme "rung") nhưng 
+- 10/12 09:42 ⏭ Hẹn content_optimize lúc 09:42
+- 10/12 09:42 ⏭ Bỏ qua Tối ưu — vừa chạy 14 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
+- 10/12 09:42 ⏭ Hẹn mkt_trend lúc 10:42
+- 10/12 10:01 [f6d853f9] ▶ Bắt đầu (redo_uploads)
+- 10/12 10:01 [f6d853f9] PM: su kien redo_uploads bo qua lan nay - bai 08 vua bi chan gioi han upload luc 09:33 cung vong nay (board.md), thu lai ngay se ton quota vo ich. Hen lai timer redo_uploads 10/12 12:01.
