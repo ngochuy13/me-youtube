@@ -1,14 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 09/12 20:46 ⏭ Bỏ qua Sản xuất — lịch đã hẹn sẵn 3 bài, bài kế đã có kịch bản (không mở Claude, 0 token)
-- 09/12 20:46 ⏭ Hẹn content_optimize lúc 20:46
-- 09/12 20:46 ⏭ Bỏ qua Tối ưu — vừa chạy 1 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
-- 09/12 20:46 ⏭ Hẹn mkt_trend lúc 21:46
-- 09/12 22:01 ⏭ Bỏ qua Xu hướng — vừa chạy 3 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
-- 09/12 22:01 ⏭ Hẹn mkt_report lúc 22:01
-- 09/12 22:01 ⏭ Bỏ qua Số liệu — vừa chạy 3 giờ trước (chạy lại sau 6 giờ) (không mở Claude, 0 token)
-- 09/12 22:01 ⏭ Hẹn mkt_comments lúc 22:01
-- 09/12 22:01 ⏭ Bỏ qua Bình luận — YouTube không có bình luận mới chưa trả lời (Facebook kiểm lại sau 3 giờ) (không mở Claude, 0 token)
 - 09/12 22:01 ⏭ Hẹn content_make lúc 22:01
 - 09/12 22:01 [984e76f0] ▶ Bắt đầu (content_make)
 - 09/12 22:08 [984e76f0] Content: bai 08: dung video xong (Remotion, theme giay - khac bai 07 dem/bai 06 sang, 45.5s, 4 clip Gemini that: truoc/lenh/sau). Qua 3 cau hoi chat luong. Buoc tiep: upload.py upload (hen gio 10/12 07:00).
@@ -80,3 +71,12 @@
 - 10/12 10:31 [11a3f880] ▶ Bắt đầu (redo_long31)
 - 10/12 10:32 [11a3f880] Content: bài 31 (video dài tuần 1): đăng lại YouTube lúc 10/12 10:3x vẫn bị chặn giới hạn upload (lỗi 400: exceeded the number of videos they may upload, giống 05/06/07/08/10). KHÔNG thử lại các bài khác lần này, KHÔNG đổi calendar.md (giữ 'video xong'). KHÔNG đụng FB (đã đăng 10/12, reel 1039510072528835, không sửa). Bước tiếp: chờ timer redo_uploads/redo_long31 lần sau.
 - 10/12 10:33 [11a3f880] PM: su kien redo_long31 - thu dang lai bai 31 (video dai) qua content, van bi chan gioi han upload YouTube (loi giong 05/06/07/08/10). Khong dung FB, khong doi calendar. Da hen lai timer redo_long31 10/12 12:33, cap nhat board + journal.
+- 10/12 10:33 [11a3f880] ■ Xong: Bài 31 (video dài) thử đăng lại YouTube — vẫn bị chặn giới hạn upload, giống các bài trước. Không đăng lại FB (giữ nguyên reel đã có), không thử bài khác lần này. Đã hẹn lại timer `redo_long31` 10/12 
+- 10/12 10:46 ⏭ Bỏ qua Xu hướng — vừa chạy 15 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
+- 10/12 10:46 ⏭ Hẹn mkt_report lúc 10:46
+- 10/12 10:46 ⏭ Bỏ qua Số liệu — vừa chạy 3 giờ trước (chạy lại sau 6 giờ) (không mở Claude, 0 token)
+- 10/12 10:46 ⏭ Hẹn mkt_comments lúc 10:46
+- 10/12 10:46 ⏭ Bỏ qua Bình luận — YouTube không có bình luận mới chưa trả lời (Facebook kiểm lại sau 3 giờ) (không mở Claude, 0 token)
+- 10/12 10:46 ⏭ Hẹn content_make lúc 10:46
+- 10/12 10:46 [0020d915] ▶ Bắt đầu (content_make)
+- 10/12 10:46 [0020d915] PM: su kien content_make - BO QUA lam bai moi (bai 12). Ly do: 6 bai 'video xong' (08/05/10/11/06/07) + bai 31 (video dai) dang bi chan gioi han upload YouTube tu sang nay, lam them bai 12 chi tang backlog vo ich, khong dang duoc. Giu lich bai 12 'y tuong', khong doi. Cho redo_uploads 12:01 / redo_long31 12:33 mo lai gioi han roi moi lam bai moi.

@@ -1,9 +1,10 @@
 # Bảng việc của PM
 
-Vòng vừa xong (sự kiện content_make 09:31):
-- Content thử đăng lại bài 08 để dò giới hạn upload YouTube: **vẫn bị chặn** (lỗi "exceeded the number of videos they may upload", giống cũ) → không đụng 05/06/07/10/31 (tiết kiệm quota), calendar.md giữ "video xong" cho cả 6 bài backlog.
-- Content chuyển sang làm **bài 11** (biên bản họp): tự thử thật trên Gemini free 10/12 (OK), kịch bản `content/scripts/11-bien-ban-hop.md`, dựng xong `output/11-bien-ban-hop.mp4` (Remotion, theme "rung", 53.1s, khung 0 đủ chữ+ảnh). Giữ "video xong", **chưa đăng** (đúng chỉ đạo, tránh dồn thêm backlog). Đã commit `1fb6cc7`.
-- Sự kiện `redo_uploads` đến sớm (ngay sau lần dò 09:33 cùng vòng) → PM bỏ qua, không thử lại ngay (tránh tốn quota vô ích). Đặt lại `timer redo_uploads` 10/12 12:01 — tới giờ thì dò lại bài 08; mở giới hạn thì đăng lần lượt 08→05→06→07→10→31→11 (Shorts trước, video dài 31 sau) kèm FB mỗi bài, theo hạn mức API (~1600đv/upload, dừng giữa chừng nếu gần hết 10000/ngày).
+Vòng vừa xong (sự kiện content_make 10:46):
+- PM **bỏ qua** việc "làm bài mới" (bài 12, sớm nhất chưa hẹn giờ) — backlog 7 bài (08/05/10/11/06/07 Shorts + 31 video dài) đã "video xong" vẫn đang bị chặn giới hạn upload YouTube từ sáng nay; làm thêm bài 12 chỉ tăng backlog, không đăng được. Không giao Content lần này. Giữ bài 12 ở "ý tưởng", không đổi lịch.
+- Chờ timer `redo_uploads` 12:01 / `redo_long31` 12:33 — khi giới hạn mở lại mới cho Content làm bài mới tiếp.
+
+Vòng trước (09:31–10:33): dò lại bài 08 và 31 → vẫn chặn giới hạn upload; làm xong bài 11 (kịch bản+video, chưa đăng); đặt lại timer redo_uploads 12:01, redo_long31 12:33.
 
 Backlog "video xong" chờ giới hạn upload mở (7 bài, theo khung giờ): 08, 05, 10, 06, 07 (Shorts) + 11 (Shorts) + 31 (video dài). Bài sớm nhất còn "ý tưởng" trong lịch: 12 (11/12 12:00) — KHÔNG làm thêm bài mới cho tới khi backlog giảm, để khỏi tăng rủi ro giới hạn upload.
 

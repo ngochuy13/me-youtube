@@ -82,3 +82,5 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 - Facebook: bản 720p 9,4 MB đăng ngay lên trang (dạng Reel ngang), nhãn AI bật, không Boost.
 - Việc cần anh: không.
 - 09:31 content_make: dò lại bài 08 — vẫn chặn upload, không đụng 05/06/07/10/31. Làm bài 11 (biên bản họp) tới "video xong", chưa đăng. Timer redo_uploads 15:41.
+- 10:3x: dò lại bài 31 (video dài) — vẫn chặn upload. Timer redo_uploads 12:01, redo_long31 12:33.
+- 10:46 content_make: bỏ qua làm bài mới (12) — backlog 7 bài đã "video xong" vẫn chặn upload, làm thêm chỉ tăng backlog.
