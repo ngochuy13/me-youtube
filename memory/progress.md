@@ -1,23 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 09/12 19:16 [948a5ed8] ■ Xong: ngay `mkt_trend` nhưng `docs/research.md` mục Trend mới tra xong lúc 18:20 (<1h), brief.md còn đúng nguyên — PM quyết định **bỏ qua** giao lại cho Marketing để không tốn token vô ích (đúng luật + kế h
-- 09/12 19:16 ⏭ Hẹn mkt_report lúc 19:16
-- 09/12 19:16 [1530909d] ▶ Bắt đầu (mkt_report)
-- 09/12 19:18 [1530909d] Viec 2/5 (So lieu) vong moi - BO QUA giao lai Marketing: brief.md muc So lieu vua cap nhat vong truoc cung ngay (bai 04 cao nhat 240 xem, bai 02/03 moi dang ~15:00 chua du 24h - moc 24h la 10/12 15:00), YouTube Analytics can 1-3 ngay moi co so thuc. Da co timer check_stats 11/12 09:00 va 17:55 de doc lai dung luc. Khong co gi can bao anh.
-- 09/12 19:18 [1530909d] ■ Xong:  vòng mới: **bỏ qua** giao lại Marketing — brief.md mục Số liệu vừa cập nhật ở vòng trước cùng ngày (09/12), bài 02/03 mới đăng ~15:00 nên chưa đủ 24h (mốc 24h là 10/12 15:00), YouTube Analytics cần 1
-- 09/12 19:18 ⏭ Hẹn mkt_comments lúc 19:18
-- 09/12 19:18 [0e1a2982] ▶ Bắt đầu (mkt_comments)
-- 09/12 19:20 [0e1a2982] Vong moi viec 3/5 (Binh luan): bo qua giao lai Marketing - kiem tra gan nhat moi xong 18:52 (26 phut truoc), 0 binh luan YouTube+FB bai 01-04, khong co video moi cong khai tu luc do nen khong the co binh luan moi. brief.md giu nguyen. Khong co gi can bao anh. Cho su kien ke (viec 4/5 hoac 5/5).
-- 09/12 19:20 [0e1a2982] ■ Xong: Việc 3/5 (Bình luận) vòng mới xong — bỏ qua giao Marketing vì lần kiểm gần nhất (18:52) mới 26 phút trước, 0 bình luận cả YouTube+FB và không có video mới công khai từ đó nên chắc chắn chưa có gì mới.
-- 09/12 19:20 ⏭ Hẹn content_make lúc 19:20
-- 09/12 19:20 [0a86dd6f] ▶ Bắt đầu (content_make)
-- 09/12 19:22 [0a86dd6f] bai 07: da thu meo tren Gemini free (09/12/2026, tro chuyen tam thoi) - cau lenh 'tra ve dang bang' dung nhu ky vong: dan ghi chu chi tieu lon xon, Gemini tra dung 4 cot Ngay|Khoan chi|So tien (VND)|Nhom, khong giai thich. Luu 2 anh content/clips/07-lenh-gemini.png, 07-bang-gemini.png. Buoc tiep: cap nhat tested: + CLIP: trong script, dung make_video.py.
-- 09/12 19:25 [0a86dd6f] bai 07: dung video xong (Remotion, theme dem - khac bai 06 theme sang, 37.3s, 2 clip Gemini that: lenh + bang ket qua). Qua 3 cau hoi chat luong. Buoc tiep: upload.py upload (hen gio 12/12 19:00).
-- 09/12 19:26 [0a86dd6f] bai 07: da hen gio YouTube 12/12/2026 19:00 (https://youtube.com/shorts/d8NH63RSONE, nhan AI bat). calendar.md tu cap nhat 'da hen gio'. FB CHUA dang - theo quy uoc daily-run.md 3c: chi dang Reel khi YouTube da cong khai (gio chua toi, con 3 ngay). Se dang FB sau khi qua 12/12 19:00. Dat timer check_stats + publish_due.
-- 09/12 19:26 [0a86dd6f] bai 07: da dat timer check_stats (11/12 19:26, 2 ngay tu luc dang) va publish_due (12/12 19:05, nhac dang FB Reel sau khi YouTube cong khai). FB Reel CHUA dang vi video con dang 'da hen gio', chua cong khai (giong quy uoc bai 06). Xong Viec 4/5 (San xuat) PM giao.
-- 09/12 19:27 [0a86dd6f] Bài 07 (bảng Excel/Sheets): tự thử Gemini free, dựng Remotion theme dem, đăng YouTube hẹn 12/12 19:00 (https://youtube.com/shorts/d8NH63RSONE), calendar.md -> đã hẹn giờ. FB Reel chờ tới giờ công khai (timer publish_due 12/12 19:05). Việc dở: đăng FB bài 07 khi tới giờ; bài 08 chờ vòng sau.
-- 09/12 19:28 [0a86dd6f] ■ Xong: Đã commit + push xong.  **Tóm tắt:** Việc 4/5 (Sản xuất) vòng mới — giao Content dựng + hẹn giờ bài 07 ("Yêu cầu AI trả về dạng bảng") trên YouTube 12/12 19:00 (https://youtube.com/shorts/d8NH63RSONE)
-- 09/12 19:28 ⏭ Hẹn content_optimize lúc 19:28
 - 09/12 19:28 [8eebed2d] ▶ Bắt đầu (content_optimize)
 - 09/12 19:32 [8eebed2d] Content: bai 09: da thu meo tren Gemini free (09/12/2026, tro chuyen tam thoi) - mo ta bang chi nhanh/doanh thu bang tieng Viet, xin cong thuc SUMIF, dan vao Google Sheets that, ra dung ket qua 24. Luu 2 anh content/clips/09-lenh-gemini.png, 09-ket-qua-sheets.png. Buoc tiep: viet kich ban.
 - 09/12 19:33 [8eebed2d] Content: bai 09: viet kich ban xong tai content/scripts/09-cong-thuc-excel.md (hook + van de + cach + lenh SUMIF that + dan ket qua + ket, theme mac dinh xoay vong = neon, khac bai 08 giay/bai 07 dem). Cap nhat calendar.md bai 09: y tuong -> kich ban xong, ghi chu duong dan script + tested Gemini free 09/12. Buoc tiep: dung video + dang (de vong San xuat sau, KHONG lam lan nay theo chi dao PM).
@@ -80,3 +62,21 @@
 - 10/12 08:04 [823f3a98] Marketing: Kiem tra binh luan 10/12 - YouTube (API, toan kenh): 0 binh luan chua tra loi. Facebook (4 reel bai 01-04 dang cong khai, Chrome): ca 4 deu 'No comments yet'. Khong co binh luan moi nao de tra loi; da cap nhat memory/brief.md muc Khan gia hoi gi.
 - 10/12 08:05 [823f3a98] Marketing: Da cap nhat memory/brief.md (10/12 08:04) - muc Khan gia hoi gi + De xuat cho Content, giu nguyen Xu huong va So lieu.
 - 10/12 08:06 [823f3a98] PM: mkt_comments xong - giao Marketing kiem 0 binh luan ca YouTube+FB (kenh con moi, bai 05-09 vua lam lai), FB chi 4 reel 01-04 cong khai view tang nhe. brief.md + board.md da cap nhat. Khong send anh.
+- 10/12 08:06 [823f3a98] ■ Xong: Xong vòng mkt_comments: Marketing kiểm tra toàn kênh YouTube + 4 reel Facebook (bài 01–04, đang công khai) — chưa có bình luận nào ở cả hai nền tảng nên không cần trả lời. brief.md và board.md đã cập 
+- 10/12 08:06 ⏭ Hẹn content_make lúc 08:06
+- 10/12 08:06 [9a145169] ▶ Bắt đầu (content_make)
+- 10/12 08:12 [9a145169] Content: bai 10: da tu thu that tren Google Sheets (locale VN, 10/12/2026) - tao loi #VALUE! that (=A2+B2, B2='chua co'), hoi Gemini free (tro chuyen tam thoi), Gemini tra =SUM(A2,B2) (hoac =N(A2)+N(B2)); phai doi dau , -> ; cho dung locale VN (=SUM(A2;B2)) moi het loi, ra dung 5000000. Luu 3 anh content/clips/10-truoc-loi.png, 10-lenh-gemini.png, 10-sau-dung.png. Buoc tiep: viet kich ban content/scripts/10-*.md.
+- 10/12 08:13 [9a145169] Content: bai 10: viet kich ban xong tai content/scripts/10-sua-loi-cong-thuc.md (hook moi: ket qua 'Het loi #VALUE! 10 giay' + CLIP 10-sau-dung.png, qua van-de/cach/lenh/sua/ket, cau hoi that o cuoi). calendar.md bai 10: y tuong -> kich ban xong, ghi duong dan script + tested. Buoc tiep: make_video.py dung Remotion (theme chanh - tu dong theo so 10, khac bai 09 neon/05 rung).
+- 10/12 08:17 [9a145169] Content: bai 10: dung video xong (Remotion, theme chanh - khac bai 09 neon/05 rung, 48.3s, 3 clip Gemini/Sheets that: loi truoc/lenh/ket qua sau). Khung 0 kiem tra bang ffmpeg: co du CHU+CLIP ket qua, khong trong. Qua 3 cau hoi chat luong. Upload YouTube bi chan DUNG loi giong 05/06/07/08: 'exceeded the number of videos they may upload' - KHONG thu lai, da cap nhat calendar.md bai 10 -> 'video xong', ghi chu 'cho YouTube mo lai gioi han upload'. FB CHUA hen (theo chi dao, cho YouTube len duoc truoc). Buoc tiep: cho timer redo_uploads (PM theo doi chung) roi upload lai bai 10 cung voi 05-08.
+- 10/12 08:18 [9a145169] ■ Xong: Đã giao team Content làm bài 10 (sửa công thức Excel lỗi, khung 10/12 21:30 — bài sớm nhất còn "ý tưởng") trong nền, kèm cảnh báo về giới hạn upload YouTube đang chặn 05–08. Em sẽ cập nhật board.md và
+- 10/12 08:18 ⏭ Hẹn content_optimize lúc 08:18
+- 10/12 08:18 ⏭ Bỏ qua Tối ưu — vừa chạy 13 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
+- 10/12 08:18 ⏭ Hẹn mkt_trend lúc 09:18
+- 10/12 09:02 Bài 31 video dài: FB đã đăng 10/12 (720p); YouTube bị chặn giới hạn tải lên, chờ đăng lại
+- 10/12 09:31 ⏭ Bỏ qua Xu hướng — vừa chạy 14 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
+- 10/12 09:31 ⏭ Hẹn mkt_report lúc 09:31
+- 10/12 09:31 ⏭ Bỏ qua Số liệu — vừa chạy 1 giờ trước (chạy lại sau 6 giờ) (không mở Claude, 0 token)
+- 10/12 09:31 ⏭ Hẹn mkt_comments lúc 09:31
+- 10/12 09:31 ⏭ Bỏ qua Bình luận — YouTube không có bình luận mới chưa trả lời (Facebook kiểm lại sau 5 giờ) (không mở Claude, 0 token)
+- 10/12 09:31 ⏭ Hẹn content_make lúc 09:31
+- 10/12 09:31 [4a63eef6] ▶ Bắt đầu (content_make)

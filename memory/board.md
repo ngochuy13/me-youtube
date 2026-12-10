@@ -1,13 +1,11 @@
 # Bảng việc của PM
 
-Vòng vừa xong (sự kiện mkt_comments 08:02):
-- Giao Marketing kiểm tra + trả lời bình luận YouTube + Facebook. Kết quả: 0 bình luận ở cả 2 nền tảng (kênh còn mới, bài 05–09 vừa làm lại sáng nay chưa kịp sinh tương tác) → không có gì để trả lời. FB: chỉ 4 reel (bài 01–04) đang công khai, view tăng nhẹ (213/139/134/137); bài 05–09 chưa thấy reel mới (đang chờ đăng lại/hẹn giờ). brief.md đã cập nhật mục "Khán giả hỏi gì" + "Đề xuất cho Content" (10/12 08:04).
-- Không cần `send` báo anh — không có gì bất thường, bài 09 FB hẹn 12:00 chưa tới giờ nên chưa lên là bình thường.
+Vòng hiện tại (sự kiện content_make 09:31):
+- Backlog "video xong" chờ do giới hạn upload YouTube: 08, 05, 10, 06, 07 (Shorts) + 31 (video dài). Bài sớm nhất "ý tưởng" trong lịch: 11 (11/12 07:00).
+- Đã giao Content (nền, agent a47d8fc79503e2407): (1) thử đăng lại bài 08 để kiểm tra giới hạn đã mở chưa — mở thì đăng nốt backlog 05/06/07/10/31 kèm FB; (2) nếu vẫn chặn thì KHÔNG thử các bài khác, chuyển sang làm bài 11 (kịch bản+dựng, KHÔNG đăng) để tránh dồn thêm backlog.
+- Chờ agent báo kết quả rồi mới cập nhật progress/calendar/commit tiếp.
 
 Việc dở (chờ timer/vòng sau):
-- Theo dõi redo_uploads (05/06/07/08 chờ đăng lại do giới hạn YouTube) — việc của Content.
-- Đọc số liệu đầy đủ (bài 01–04 + bài 09 mới, rồi 05/06/07/08 sau khi đăng lại) khi timer check_stats tới (12/12 06:44) hoặc đủ ~24h từ lúc đăng.
+- Đọc số liệu đầy đủ (bài 01–04 + bài 09, rồi 05/06/07/08/10 sau khi đăng lại) khi timer check_stats tới hoặc đủ ~24h từ lúc đăng.
 - Kiểm tra lại bài 09 FB (hẹn 12:00) đã lên Reel hay chưa ở vòng sau.
-- Bài 31 video dài tuần 1: dựng Remotion bản ngang (slot 13/12 10:00).
-
-Vòng việc hoàn tất → nghỉ theo quy ước, chờ sự kiện/timer kế tiếp.
+- Bài 31 video dài tuần 1: chờ đăng lại YouTube (FB đã đăng 10/12, 720p).
