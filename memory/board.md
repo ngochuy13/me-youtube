@@ -31,3 +31,8 @@ Vòng 14:44 (sự kiện content_make) — ĐANG CHẠY (nền, agent nội bộ
 - Giao Content 2 việc: (1) xoá/bỏ thư mục render dở, chạy lại tools/make_video.py cho bài 12 (theme "sang"), kiểm 3 câu hỏi chất lượng + khung 0, hẹn giờ YouTube đúng 11/12 12:00 (chưa tới hẹn, không cần đăng sớm), hẹn FB Reel (+IG) + TikTok cùng giờ. (2) Đăng TikTok backlog cho 01-11 (loại 31) theo playbooks/dang-tiktok.md, ghi "· TT dd/mm" vào lịch mỗi bài xong; dừng nếu gặp giới hạn, không ép hết 11 bài 1 lượt.
 - Không giao thêm ý tưởng mới — lịch đã đủ ≥12 dòng "ý tưởng" (13-34), không cần thêm.
 - Việc kế: chờ Content báo cáo (link bài 12, số bài TikTok đã đăng/11) → cập nhật calendar.md + board.md + commit. Nếu vòng content_make/content_optimize sau tới trước khi agent này xong, KIỂM TRA output/12-tom-tat-pdf và TikTok Studio thực tế trước, đừng giao trùng việc.
+
+Sự kiện [user] 14:5x — anh yêu cầu trực tiếp đăng bù TikTok, ĐANG CHẠY (nền, agent nội bộ ae125bd7bb64869ec):
+- Lịch: bài 01-04 đã có "· TT 10/12" (vòng content_make 14:44 vừa xong). Bài 05,06,07,09,10,11,31 (video dài) đã công khai YouTube+FB nhưng CHƯA có "· TT".
+- Giao Content: (1) xác minh thật trên TikTok Studio xem 01-04 đã có bài chưa, thiếu thì đăng bù trước; (2) đăng bù 05,06,07,09,10,11,31 (video dài đăng nguyên bản 16:9 lên TikTok luôn, không làm lại bản dọc); bỏ giới hạn 6 bài/lượt cho lần này (anh cho phép). Ghi "· TT dd/mm" vào calendar.md từng bài xong + note progress.
+- Việc kế: chờ Content báo cáo bài nào đăng được/bỏ qua (đã có sẵn)/lỗi → đối chiếu lại TikTok Studio nếu cần, cập nhật board + commit, không giao trùng nếu vòng khác tới trước.

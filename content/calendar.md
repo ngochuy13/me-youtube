@@ -9,21 +9,21 @@ Nhịp tuần: **T1** nền tảng câu lệnh · **T2** văn phòng · **T3** h
 
 | # | Ngày đăng | Ý chính (1 ý) | Hook 2 giây | Trạng thái | Link / ghi chú |
 |---|---|---|---|---|---|
-| 01 | 15/12/2026 19:00 | Công thức prompt 4 phần: vai trò – việc – bối cảnh – định dạng | Câu lệnh của bạn thiếu 1 trong 4 thứ này nên AI trả lời dở | đã đăng | https://youtube.com/shorts/xnYKx-WG20o · FB (đã có) |
-| 02 | 09/12/2026 15:05 | Bắt AI hỏi lại bạn trước khi trả lời | Thêm 1 câu này, AI hết trả lời lạc đề | đã đăng | https://youtube.com/shorts/JKrqD48XB4I · FB 09/12 |
-| 03 | 09/12/2026 14:57 | Bắt AI ghi nguồn và nói 'không biết' để bớt bịa | AI bịa số liệu? Dán câu này vào trước | đã đăng | https://youtube.com/shorts/2mPh5qWVQBg · FB 09/12 |
-| 04 | 09/12/2026 14:57 | Đưa 1 ví dụ mẫu để AI viết đúng giọng của bạn | Muốn AI viết giống bạn, đừng tả — hãy đưa 1 ví dụ | đã đăng | https://youtube.com/shorts/_9skVX5Xw9g · FB 09/12 |
+| 01 | 15/12/2026 19:00 | Công thức prompt 4 phần: vai trò – việc – bối cảnh – định dạng | Câu lệnh của bạn thiếu 1 trong 4 thứ này nên AI trả lời dở | đã đăng | https://youtube.com/shorts/xnYKx-WG20o · FB (đã có) · TT 10/12 |
+| 02 | 09/12/2026 15:05 | Bắt AI hỏi lại bạn trước khi trả lời | Thêm 1 câu này, AI hết trả lời lạc đề | đã đăng | https://youtube.com/shorts/JKrqD48XB4I · FB 09/12 · TT 10/12 |
+| 03 | 09/12/2026 14:57 | Bắt AI ghi nguồn và nói 'không biết' để bớt bịa | AI bịa số liệu? Dán câu này vào trước | đã đăng | https://youtube.com/shorts/2mPh5qWVQBg · FB 09/12 · TT 10/12 |
+| 04 | 09/12/2026 14:57 | Đưa 1 ví dụ mẫu để AI viết đúng giọng của bạn | Muốn AI viết giống bạn, đừng tả — hãy đưa 1 ví dụ | đã đăng | https://youtube.com/shorts/_9skVX5Xw9g · FB 09/12 · TT 10/12 |
 | 08 | 10/12/2026 12:48 | TREND: sửa ảnh bằng câu tiếng Việt với Nano Banana 3 trong Gemini (ra 08/12): xoá người thừa, đổi nền, giữ mặt | Xoá 1 người khỏi ảnh, đổi cả nền trong 10 giây — Gemini miễn phí | đã đăng | https://youtube.com/shorts/Vbn-bhdrN8A |
-| 09 | 10/12/2026 12:00 | Viết công thức Excel bằng tiếng Việt: mô tả → ra hàm | Không nhớ hàm Excel? Nói tiếng Việt là đủ | đã hẹn giờ | https://youtube.com/shorts/4WSTYDZKGXw · FB hẹn 10/12 12:00 |
-| 05 | 10/12/2026 12:49 | Cài hướng dẫn tuỳ chỉnh / bộ nhớ 1 lần, dùng mãi | Gõ 1 lần, AI nhớ bạn là ai mãi mãi | đã đăng | https://youtube.com/shorts/u3DEf9M6yLg · FB 10/12 12:51 |
+| 09 | 10/12/2026 12:00 | Viết công thức Excel bằng tiếng Việt: mô tả → ra hàm | Không nhớ hàm Excel? Nói tiếng Việt là đủ | đã hẹn giờ | https://youtube.com/shorts/4WSTYDZKGXw · FB hẹn 10/12 12:00 · TT 10/12 |
+| 05 | 10/12/2026 12:49 | Cài hướng dẫn tuỳ chỉnh / bộ nhớ 1 lần, dùng mãi | Gõ 1 lần, AI nhớ bạn là ai mãi mãi | đã đăng | https://youtube.com/shorts/u3DEf9M6yLg · FB 10/12 12:51 · TT 10/12 |
 | 10 | 10/12/2026 12:52 | Sửa công thức Excel bị lỗi: dán công thức + lỗi + mẫu dữ liệu | Hết lỗi #VALUE! trong Excel 10 giây | đã đăng | https://youtube.com/shorts/3PB__fYlXog · FB 10/12 ~13:0x |
 | 11 | 10/12/2026 12:57 | Biên bản họp từ ghi chú lộn xộn → việc, người, hạn | Ghi chú họp lộn xộn thành danh sách việc trong 5 giây | đã đăng | https://youtube.com/shorts/tAnxtjNS1Ec · FB 10/12 ~13:3x |
 | 12 | 11/12/2026 12:00 | Tóm tắt file PDF dài thành 5 ý + câu hỏi cần làm rõ | PDF 40 trang, đọc trong 30 giây | kịch bản xong | script: 12-tom-tat-pdf.md, tested Gemini free 10/12 |
-| 06 | 10/12/2026 12:54 | Bảo AI chấm điểm và tự sửa câu trả lời của chính nó | Câu trả lời đầu tiên của AI luôn chưa phải tốt nhất | đã đăng | https://youtube.com/shorts/EnTR7Bq-qmQ · FB 10/12 ~13:1x |
+| 06 | 10/12/2026 12:54 | Bảo AI chấm điểm và tự sửa câu trả lời của chính nó | Câu trả lời đầu tiên của AI luôn chưa phải tốt nhất | đã đăng | https://youtube.com/shorts/EnTR7Bq-qmQ · FB 10/12 ~13:1x · TT 10/12 |
 | 13 | 11/12/2026 21:30 | Viết email từ chối / nhắc việc lịch sự trong 10 giây | Email khó nói nhất, AI viết trong 10 giây | ý tưởng | dời từ 08 |
 | 14 | 12/12/2026 07:00 | Viết lại tin nhắn cho sếp/khách cho chuyên nghiệp | Tin nhắn này gửi sếp được chưa? Hỏi AI trước | ý tưởng | |
 | 15 | 12/12/2026 12:00 | Giải thích khái niệm khó theo 3 mức: trẻ 10 tuổi → chuyên gia | Không hiểu bài? Bảo AI giải thích như cho trẻ 10 tuổi | ý tưởng | |
-| 07 | 10/12/2026 12:55 | Yêu cầu trả về dạng bảng để dán thẳng vào Excel/Sheets | Đừng copy từng dòng — bảo AI trả về bảng | đã đăng | https://youtube.com/shorts/hVjJmQmX5UA · FB 10/12 ~13:2x |
+| 07 | 10/12/2026 12:55 | Yêu cầu trả về dạng bảng để dán thẳng vào Excel/Sheets | Đừng copy từng dòng — bảo AI trả về bảng | đã đăng | https://youtube.com/shorts/hVjJmQmX5UA · FB 10/12 ~13:2x · TT 10/12 |
 | 16 | 12/12/2026 21:30 | Biến tài liệu thành 10 câu trắc nghiệm tự kiểm tra | Đọc xong nhớ được bao nhiêu? Để AI kiểm tra bạn | ý tưởng | |
 | 17 | 13/12/2026 07:00 | Luyện nói tiếng Anh với Gemini Live (bản 4, nhanh hơn, có giọng địa phương) — miễn phí | Luyện nói tiếng Anh mỗi sáng, không cần gia sư | ý tưởng | TREND: Gemini 4 Live ra 02/12; kiểm tra có ở VN |
 | 18 | 13/12/2026 12:00 | Sửa lỗi ngữ pháp tiếng Anh kèm giải thích ngắn | Đừng chỉ sửa câu — bắt AI chỉ lỗi bạn hay sai | ý tưởng | |

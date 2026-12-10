@@ -1,24 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 10/12 09:31 [4a63eef6] ▶ Bắt đầu (content_make)
-- 10/12 09:33 [4a63eef6] Content: kiem tra gioi han upload YouTube bang bai 08 (upload.py upload content/scripts/08-xoa-nguoi-doi-nen.md now) -> VAN bi chan loi 'exceeded the number of videos they may upload' (giong 05/06/07/08/10 truoc). KHONG thu lai cac bai khac trong backlog (05/06/07/10/31) de tranh ton quota. Giu nguyen calendar.md 'video xong' cho 05/06/07/08/10/31. Chuyen qua lam bai 11 theo daily-run.md (khong dang YouTube lan nay).
-- 10/12 09:36 [4a63eef6] Content: bai 11: da tu thu that tren Gemini free (10/12/2026, tro chuyen tam thoi) - dan ghi chu hop lon xon that + lenh xin bang Viec-Nguoi phu trach-Han chot, quy tac khong ro thi ghi CHUA RO khong bia. Gemini tra dung bang 7 dong, 3 dong du nguoi+han, 3 dong dung la thieu thi ghi CHUA RO (khong bia). Luu 2 anh content/clips/11-ghi-chu-lon-xon.png (lenh), 11-bang-ket-qua.png (ket qua). Da viet kich ban content/scripts/11-bien-ban-hop.md (hook co CLIP ket qua bang, du 6 canh). calendar.md bai 11: y tuong -> kich ban xong. Buoc tiep: dung video bang make_video.py (theme tu dong se la 'rung', khac bai 10 chanh) nhung KHONG dang YouTube lan nay (gioi han upload van chan, theo chi dao PM).
-- 10/12 09:41 [4a63eef6] Content: bai 11: dung video xong (Remotion, theme rung - tu dong chon theo so 11, khac bai 10 chanh, 53.1s - dai hon 30-45s nhung CLAUDE.md cho phep khong cat noi dung). Khung 0 da kiem bang ffmpeg: co du CHU (hook 'Hop xong, ghi chu roi tung -> gon thanh bang viec trong 5 giay') + CLIP bang ket qua that, khong trong. Qua 3 cau hoi chat luong (lam theo duoc ngay, co ly do luu/chia se, dung su that - tested Gemini free 10/12). KHONG dang YouTube lan nay theo chi dao PM (gioi han upload van chan o bai 08). calendar.md bai 11 -> 'video xong', ghi chu cho YouTube mo lai, xep sau 05/06/07/08/10. Xong viec duoc giao lan nay.
-- 10/12 09:42 [4a63eef6] ■ Xong: Team Content báo xong: giới hạn upload YouTube vẫn chặn (dò lại qua bài 08, lỗi cũ) nên không đụng backlog 05/06/07/10/31; đã làm xong bài 11 (biên bản họp, kịch bản + dựng video, theme "rung") nhưng 
-- 10/12 09:42 ⏭ Hẹn content_optimize lúc 09:42
-- 10/12 09:42 ⏭ Bỏ qua Tối ưu — vừa chạy 14 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
-- 10/12 09:42 ⏭ Hẹn mkt_trend lúc 10:42
-- 10/12 10:01 [f6d853f9] ▶ Bắt đầu (redo_uploads)
-- 10/12 10:01 [f6d853f9] PM: su kien redo_uploads bo qua lan nay - bai 08 vua bi chan gioi han upload luc 09:33 cung vong nay (board.md), thu lai ngay se ton quota vo ich. Hen lai timer redo_uploads 10/12 12:01.
-- 10/12 10:02 [f6d853f9] ■ Xong: Bỏ qua sự kiện `redo_uploads` lần này — bài 08 vừa bị chặn giới hạn upload cách đây vài phút trong cùng vòng, thử lại ngay sẽ tốn quota vô ích. Đã hẹn lại timer sang 10/12 12:01, cập nhật board + prog
-- 10/12 10:31 [11a3f880] ▶ Bắt đầu (redo_long31)
-- 10/12 10:32 [11a3f880] Content: bài 31 (video dài tuần 1): đăng lại YouTube lúc 10/12 10:3x vẫn bị chặn giới hạn upload (lỗi 400: exceeded the number of videos they may upload, giống 05/06/07/08/10). KHÔNG thử lại các bài khác lần này, KHÔNG đổi calendar.md (giữ 'video xong'). KHÔNG đụng FB (đã đăng 10/12, reel 1039510072528835, không sửa). Bước tiếp: chờ timer redo_uploads/redo_long31 lần sau.
-- 10/12 10:33 [11a3f880] PM: su kien redo_long31 - thu dang lai bai 31 (video dai) qua content, van bi chan gioi han upload YouTube (loi giong 05/06/07/08/10). Khong dung FB, khong doi calendar. Da hen lai timer redo_long31 10/12 12:33, cap nhat board + journal.
-- 10/12 10:33 [11a3f880] ■ Xong: Bài 31 (video dài) thử đăng lại YouTube — vẫn bị chặn giới hạn upload, giống các bài trước. Không đăng lại FB (giữ nguyên reel đã có), không thử bài khác lần này. Đã hẹn lại timer `redo_long31` 10/12 
-- 10/12 10:46 ⏭ Bỏ qua Xu hướng — vừa chạy 15 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
-- 10/12 10:46 ⏭ Hẹn mkt_report lúc 10:46
-- 10/12 10:46 ⏭ Bỏ qua Số liệu — vừa chạy 3 giờ trước (chạy lại sau 6 giờ) (không mở Claude, 0 token)
-- 10/12 10:46 ⏭ Hẹn mkt_comments lúc 10:46
 - 10/12 10:46 ⏭ Bỏ qua Bình luận — YouTube không có bình luận mới chưa trả lời (Facebook kiểm lại sau 3 giờ) (không mở Claude, 0 token)
 - 10/12 10:46 ⏭ Hẹn content_make lúc 10:46
 - 10/12 10:46 [0020d915] ▶ Bắt đầu (content_make)
@@ -80,3 +61,22 @@
 - 10/12 14:44 ⏭ Hẹn content_make lúc 14:44
 - 10/12 14:44 [29992765] ▶ Bắt đầu (content_make)
 - 10/12 14:46 [29992765] PM: vong content_make 14:44 - kiem tra bai 12: render video bi treo (vong 13:16, output/12-tom-tat-pdf chi co .wav TTS + anh pub/, khong co mp4 cuoi, khong con process dang chay). Giao lai Content: (1) render lai + dang bai 12 (YouTube+FB/IG+TikTok cung gio), (2) dang TikTok backlog cho 01-11 (Marketing xac nhan TikTok Studio van 'chua co bai dang nao' du giao tu 13:16). Lich da du >=12 y tuong, khong can them bai moi.
+- 10/12 14:51 [29992765] Content: bai 01: da dang TikTok (dev.aidungngay) thanh cong - mo ta + LENH + AI label bat, kiem tra ban quyen nhac OK (Khong phat hien van de nao), dang 'Bay gio'. Dang 'xet duyet'. Buoc tiep: bai 02 TikTok backlog.
+- 10/12 14:53 [29992765] Content: bai 02: da dang TikTok thanh cong (02-hoi-lai-truoc.mp4, mo ta+LENH+AI label bat, kiem tra ban quyen nhac OK). Buoc tiep: bai 03.
+- 10/12 14:54 [29992765] Content: bai 03: da dang TikTok thanh cong (03-ghi-nguon.mp4). Buoc tiep: bai 04.
+- 10/12 14:56 [29992765] Content: bai 04: da dang TikTok thanh cong (ban nen output/fb/04-vi-du-mau.mp4, 6.17MB). Buoc tiep: bai 05.
+- 10/12 14:58 [29992765] ■ Xong: Đã giao team Content (chạy nền) xử lý vòng content_make 14:44: phát hiện render video bài 12 bị treo (vòng trước dừng giữa TTS, chưa ra file mp4) nên giao làm lại + đăng YouTube/FB/IG/TikTok, cùng lúc
+- 10/12 14:58 ⏭ Hẹn content_optimize lúc 14:58
+- 10/12 14:58 ⏭ Bỏ qua Tối ưu — vừa chạy 3 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
+- 10/12 14:58 ⏭ Hẹn mkt_trend lúc 15:58
+- 10/12 15:00 [301eb986] ▶ Bắt đầu (user)
+- 10/12 15:01 [301eb986] PM: nhan lenh anh 14:5x - giao Content dang bu TikTok cho bai 05,06,07,09,10,11 + video dai 31 (bo gioi han 6 bai/luot), truoc do xac minh 01-04 da thuc len TikTok Studio chua. Dang chay nen.
+- 10/12 15:06 [301eb986] Content: bai 05: da dang TikTok (dev.aidungngay) thanh cong - mo ta+LENH+AI label bat, kiem tra ban quyen nhac OK, dang Bay gio (dang xet duyet). calendar.md da them TT 10/12. Buoc tiep: bai 06.
+- 10/12 15:08 [301eb986] Content: bai 06: da dang TikTok thanh cong - mo ta+LENH+AI label bat, kiem tra ban quyen nhac OK, dang Bay gio. calendar.md da them TT 10/12. Buoc tiep: bai 07.
+- 10/12 15:09 [301eb986] Content: bai 07: da dang TikTok thanh cong - mo ta+LENH+AI label bat, kiem tra ban quyen nhac OK, dang Bay gio. calendar.md da them TT 10/12. Buoc tiep: bai 09.
+- 10/12 15:11 [301eb986] Content: bai 09: da dang TikTok thanh cong - mo ta+LENH+AI label bat, kiem tra ban quyen nhac OK, dang Bay gio (bai da cong khai YouTube tu lau, lich chua cap nhat status rieng). calendar.md da them TT 10/12. Buoc tiep: bai 10.
+- 10/12 15:11 [301eb986] ■ Xong: Đã giao team Content (agent nền) xử lý yêu cầu đăng bù TikTok cho bài 05, 06, 07, 09, 10, 11 và video dài 31, kèm xác minh lại 01–04 trên TikTok Studio trước. Đã cập nhật `memory/board.md` và ghi tiến
+- 10/12 15:16 ⏭ Bỏ qua Tối ưu — vừa chạy 3 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
+- 10/12 15:16 ⏭ Hẹn mkt_trend lúc 16:16
+- 10/12 15:46 [a77f4779] ▶ Bắt đầu (redo_uploads)
+- 10/12 15:46 [a77f4779] PM: sự kiện redo_uploads - doi chieu calendar.md xac nhan 08,05,06,07,10,31,11 deu da 'da dang' voi link day du (khop board.md vong redo_long31 truoc). Bo qua, khong thu upload lai, khong giao team.
