@@ -4,7 +4,7 @@
 > Cái gì anh muốn em nhớ lâu → em ghi vào đây (mục 6 – Bài học & góp ý).
 > Chỗ nào còn `[ĐIỀN]` là chưa chốt: hỏi anh trước khi làm việc liên quan.
 
-**Kênh:** [Dev · AI Dùng Ngay · @HuyPham1989](https://www.youtube.com/@HuyPham1989) (đổi tên lần 2 ngày 09/12/2026, hết lượt đổi tới 23/12) · **Facebook:** [Dev . AI Dùng Ngay](https://www.facebook.com/profile.php?id=100093430483860) (đổi tên 09/12/2026, khoá đổi 60 ngày) · **Chủ đề:** **Mẹo AI dùng ngay** · **Định dạng:** YouTube Shorts dọc 9:16 **4 bài/ngày** (07:00 · 12:00 · 19:00 · 21:30) + **1 video dài ngang 16:9 mỗi Chủ nhật** (bài 31–34)
+**Kênh:** [Dev · AI Dùng Ngay · @HuyPham1989](https://www.youtube.com/@HuyPham1989) (đổi tên lần 2 ngày 09/12/2026, hết lượt đổi tới 23/12) · **Facebook:** [Dev . AI Dùng Ngay](https://www.facebook.com/profile.php?id=100093430483860) (đổi tên 09/12/2026, khoá đổi 60 ngày) · **Instagram:** @ngochuy13 (đăng kèm Reel FB) · **TikTok:** [@dev.aidungngay](https://www.tiktok.com/@dev.aidungngay) · **Chủ đề:** **Mẹo AI dùng ngay** · **Định dạng:** YouTube Shorts dọc 9:16 **4 bài/ngày** (07:00 · 12:00 · 19:00 · 21:30) + **1 video dài ngang 16:9 mỗi Chủ nhật** (bài 31–34)
 **Khán giả:** người đi làm, sinh viên Việt Nam dùng AI (ChatGPT, Claude, Gemini, Copilot…) nhưng chưa khai thác hết; cần 1 mẹo làm theo được ngay trong 1 phút, miễn phí hoặc có bản free.
 **Thời gian giao việc:** từ **09/12/2026** (anh bảo đăng luôn, không hẹn xa), bài 30 ngày 04/01/2027
 **Màu kênh:** nền tối `#0F172A`, chữ nhấn xanh ngọc `#22D3EE`, phụ vàng `#FACC15` · **Giọng đọc:** **giọng nhân bản của anh** (VieNeu-TTS, mẫu `content/voice/_ref.wav`, anh duyệt 09/12/2026) — `make_video.py` tự dùng; luôn bật nhãn AI. Bản thu tay `content/voice/NN-*.m4a` nếu có thì được ưu tiên.
@@ -114,7 +114,8 @@ Không bài nào được đăng chỉ để đủ số. Trước khi đăng, t�
 - 09/12/2026: **Đăng 4 bài/ngày** (anh: "1 ngày ít nhất cũng phải 4 bài") — khung 07:00 · 12:00 · 19:00 · 21:30. Bài 05–07 giữ giờ đã hẹn 19:00; các bài sau xếp vào khung trống từ 10/12. Vẫn giữ luật chất lượng 3 câu hỏi: thiếu bài tốt thì để trống khung, không đăng cho đủ số.
 - 09/12/2026: **Agent tốn token quá** (anh) → việc nào không có gì làm thì Python tự bỏ qua, không mở Claude; phiên Claude chỉ nạp tool cần dùng. Xem "Tiết kiệm token" trong `playbooks/always-on.md`.
 - 10/12/2026: **Hook phải giữ chân ngay khung đầu** (anh: view lên nhưng chưa tốt, cao nhất ~200). Studio cho thấy bài 04 có 197 view nhưng 91,6% lướt qua (khung 0 trống vì chữ chờ bay vào); bài 01–03 lướt qua 76–79%; 0 sub từ video. Đã sửa bộ dựng (cảnh đầu hiện đủ ngay, chữ to) + bắt buộc hook có CLIP kết quả. Chỉ số chính để đánh giá bài: **"Ở lại xem" trên Trang Shorts** (mục tiêu ≥ 40%, tốt ≥ 60%), rồi mới tới view.
-- 10/12/2026: **Đăng kèm Instagram** (anh duyệt): mỗi Reel FB bật "Share to Instagram" → tài khoản @ngochuy13 đã nối với trang (`playbooks/dang-facebook.md` bước 5). Ghi chú lịch `· FB+IG …`. TikTok: chờ anh tự tạo tài khoản.
+- 10/12/2026: **Đăng kèm Instagram** (anh duyệt): mỗi Reel FB bật "Share to Instagram" → tài khoản @ngochuy13 đã nối với trang (`playbooks/dang-facebook.md` bước 5). Ghi chú lịch `· FB+IG …`. 
+- 10/12/2026: **Đăng kèm TikTok** (anh tạo tài khoản dev.aidungngay, đăng nhập sẵn trong Chrome): bài đã công khai trên YouTube → đăng "Bây giờ" lên TikTok, bật "Nội dung do AI tạo", ghi `· TT dd/mm` (`playbooks/dang-tiktok.md`). Hẹn giờ TikTok cần anh đồng ý điều khoản lưu video trước.
 - 09/12/2026: Repo phải **tự động từ đầu tới cuối** — anh không thu, không quay; dùng giọng nhân bản + tự quay màn hình, tự đăng, tự đọc số liệu để tối ưu.
 
 ## Bản đồ repo
@@ -129,7 +130,8 @@ Không bài nào được đăng chỉ để đủ số. Trước khi đăng, t�
 | `playbooks/thu-am-quay-man-hinh.md` | (Dự phòng) anh tự thu giọng/quay tay |
 | `tools/clone_tts.py` | Đọc lời bằng giọng nhân bản |
 | `playbooks/daily-run.md` | Các bước chuẩn bị/đăng 1 bài (khối ```steps```) |
-| `playbooks/dang-facebook.md` | Cách đăng Reel lên trang Facebook |
+| `playbooks/dang-facebook.md` | Cách đăng Reel lên trang Facebook (kèm Instagram) |
+| `playbooks/dang-tiktok.md` | Cách đăng lên TikTok dev.aidungngay |
 | `tools/agent.py` + `playbooks/always-on.md` | Agent luôn bật: hộp sự kiện, hẹn giờ, hộp thư đi (`state/` không commit) |
 | `memory/` | Bộ nhớ dài hạn của agent (ghi chú, việc dở, tin đã gửi, `board.md` của PM, `brief.md` bản tin Marketing) |
 | `.claude/agents/` | 2 team: `marketing.md`, `content.md` |
