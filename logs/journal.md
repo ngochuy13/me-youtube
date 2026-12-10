@@ -14,6 +14,9 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 
 ---
 
+## 2026-12-10
+- Bài 31 (video dài tuần 1): thử đăng lại YouTube lúc 10:3x (ưu tiên cao hơn 05–07) — vẫn bị chặn "exceeded the number of videos they may upload", giống 05/06/07/08/10. Không thử bài khác, không đụng FB (đã đăng 10/12, reel 1039510072528835). Hẹn lại timer redo_long31 12:33.
+
 ## 2026-12-09 — khảo sát kênh lần đầu
 - Đăng nhập: OK (Chrome của anh).
 - Kênh: Huy Pham · @HuyPham1989 · 2 người đăng ký · 0 video/Shorts · 0 bài đăng cộng đồng · 1 danh sách phát công khai "nhac Relax" (22 video, ngoài chủ đề).

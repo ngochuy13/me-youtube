@@ -1,9 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 09/12 20:46 ⏭ Bỏ qua Số liệu — vừa chạy 1 giờ trước (chạy lại sau 6 giờ) (không mở Claude, 0 token)
-- 09/12 20:46 ⏭ Hẹn mkt_comments lúc 20:46
-- 09/12 20:46 ⏭ Bỏ qua Bình luận — YouTube không có bình luận mới chưa trả lời (Facebook kiểm lại sau 5 giờ) (không mở Claude, 0 token)
-- 09/12 20:46 ⏭ Hẹn content_make lúc 20:46
 - 09/12 20:46 ⏭ Bỏ qua Sản xuất — lịch đã hẹn sẵn 3 bài, bài kế đã có kịch bản (không mở Claude, 0 token)
 - 09/12 20:46 ⏭ Hẹn content_optimize lúc 20:46
 - 09/12 20:46 ⏭ Bỏ qua Tối ưu — vừa chạy 1 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
@@ -80,3 +76,7 @@
 - 10/12 09:42 ⏭ Hẹn mkt_trend lúc 10:42
 - 10/12 10:01 [f6d853f9] ▶ Bắt đầu (redo_uploads)
 - 10/12 10:01 [f6d853f9] PM: su kien redo_uploads bo qua lan nay - bai 08 vua bi chan gioi han upload luc 09:33 cung vong nay (board.md), thu lai ngay se ton quota vo ich. Hen lai timer redo_uploads 10/12 12:01.
+- 10/12 10:02 [f6d853f9] ■ Xong: Bỏ qua sự kiện `redo_uploads` lần này — bài 08 vừa bị chặn giới hạn upload cách đây vài phút trong cùng vòng, thử lại ngay sẽ tốn quota vô ích. Đã hẹn lại timer sang 10/12 12:01, cập nhật board + prog
+- 10/12 10:31 [11a3f880] ▶ Bắt đầu (redo_long31)
+- 10/12 10:32 [11a3f880] Content: bài 31 (video dài tuần 1): đăng lại YouTube lúc 10/12 10:3x vẫn bị chặn giới hạn upload (lỗi 400: exceeded the number of videos they may upload, giống 05/06/07/08/10). KHÔNG thử lại các bài khác lần này, KHÔNG đổi calendar.md (giữ 'video xong'). KHÔNG đụng FB (đã đăng 10/12, reel 1039510072528835, không sửa). Bước tiếp: chờ timer redo_uploads/redo_long31 lần sau.
+- 10/12 10:33 [11a3f880] PM: su kien redo_long31 - thu dang lai bai 31 (video dai) qua content, van bi chan gioi han upload YouTube (loi giong 05/06/07/08/10). Khong dung FB, khong doi calendar. Da hen lai timer redo_long31 10/12 12:33, cap nhat board + journal.

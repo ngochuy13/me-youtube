@@ -10,4 +10,4 @@ Backlog "video xong" chờ giới hạn upload mở (7 bài, theo khung giờ): 
 Việc dở (chờ timer/vòng sau):
 - Đọc số liệu đầy đủ (bài 01–04 + bài 09, rồi 05/06/07/08/10/11 sau khi đăng lại) khi timer check_stats tới hoặc đủ ~24h từ lúc đăng.
 - Kiểm tra lại bài 09 FB (hẹn 12:00) đã lên Reel hay chưa ở vòng sau.
-- Bài 31 video dài tuần 1: chờ đăng lại YouTube (FB đã đăng 10/12, 720p).
+- Bài 31 video dài tuần 1: thử đăng lại YouTube lúc 10/12 10:3x (sự kiện redo_long31, ưu tiên cao hơn 05–07) — **vẫn bị chặn** lỗi "exceeded the number of videos they may upload" (giống 05/06/07/08/10). Không thử bài khác lần này, không đụng FB (đã đăng 10/12, reel 1039510072528835). Đặt lại timer `redo_long31` 10/12 12:31; nếu quá 24h từ lúc chặn (ước ~08:17 sáng nay) vẫn chưa mở thì báo anh.
