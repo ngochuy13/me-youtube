@@ -1,11 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 09/12 19:09 [102dbe2f] Vong PM viec 5/5 (Toi uu) xong - bo sua bai cu (02/03 chua du 24-48h so lieu), giao Content viet kich ban bai 08 (trend Nano Banana 3/Gemini sua anh): da thu that tren Gemini free + 3 anh content/clips/08-*.png, calendar.md -> kich ban xong. Khong co gi can bao anh. Vong hien tai xong, nghi 1h roi vong moi tu viec 1 (Xu huong).
-- 09/12 19:10 [102dbe2f] ■ Xong: Xong vòng việc 5/5 — bài 02/03 chưa đủ 24–48h nên không sửa, thay vào đó giao Content viết kịch bản bài 08 (trend Nano Banana 3/Gemini sửa ảnh), đã thử mẹo thật và cập nhật calendar.md → "kịch bản xon
-- 09/12 19:10 ⏭ Hẹn mkt_trend lúc 20:10
-- 09/12 19:13 👆 Anh bấm chạy ngay: mkt_trend
-- 09/12 19:13 [948a5ed8] ▶ Bắt đầu (mkt_trend)
-- 09/12 19:14 [948a5ed8] Viec 1 (Xu huong) - BO QUA giao lai Marketing: docs/research.md muc Trend vua tra xong 09/12 18:20 (<1h truoc), brief.md da co 'Xu huong dang lam' day du, chinh brief.md da chot 'lap lai tra vao thu Hai toi'. Khong co gi moi de tim trong vong chua day 1h. Giu nguyen uu tien: Nano Banana 3/Gemini sua anh (dang lam bai 08), Gemini Live luyen noi (bai 17).
 - 09/12 19:16 [948a5ed8] ■ Xong: ngay `mkt_trend` nhưng `docs/research.md` mục Trend mới tra xong lúc 18:20 (<1h), brief.md còn đúng nguyên — PM quyết định **bỏ qua** giao lại cho Marketing để không tốn token vô ích (đúng luật + kế h
 - 09/12 19:16 ⏭ Hẹn mkt_report lúc 19:16
 - 09/12 19:16 [1530909d] ▶ Bắt đầu (mkt_report)
@@ -80,3 +74,9 @@
 - 10/12 08:01 ⏭ Hẹn mkt_report lúc 08:01
 - 10/12 08:01 [10499c63] ▶ Bắt đầu (mkt_report)
 - 10/12 08:02 [10499c63] PM: bo qua mkt_report (so lieu) - doc gan nhat moi 07:26 (~35p truoc), bai 05-09 vua lam lai hoan toan 07:54-08:05 (bai 09 doi id) nen so sanh 'lan truoc' khong hop le; giu timer check_stats 12/12 06:44, can doc rieng cho 05-08 sau khi redo_uploads xong.
+- 10/12 08:02 [10499c63] ■ Xong: Đã xong, không cần `send` báo anh (việc bỏ qua, không có gì bất thường cần anh biết ngay). Commit `5be4bc0` đã push.  **Tóm tắt:** Bỏ qua mkt_report lần này (dữ liệu quá mới + bài 05–09 vừa làm lại nê
+- 10/12 08:02 ⏭ Hẹn mkt_comments lúc 08:02
+- 10/12 08:02 [823f3a98] ▶ Bắt đầu (mkt_comments)
+- 10/12 08:04 [823f3a98] Marketing: Kiem tra binh luan 10/12 - YouTube (API, toan kenh): 0 binh luan chua tra loi. Facebook (4 reel bai 01-04 dang cong khai, Chrome): ca 4 deu 'No comments yet'. Khong co binh luan moi nao de tra loi; da cap nhat memory/brief.md muc Khan gia hoi gi.
+- 10/12 08:05 [823f3a98] Marketing: Da cap nhat memory/brief.md (10/12 08:04) - muc Khan gia hoi gi + De xuat cho Content, giu nguyen Xu huong va So lieu.
+- 10/12 08:06 [823f3a98] PM: mkt_comments xong - giao Marketing kiem 0 binh luan ca YouTube+FB (kenh con moi, bai 05-09 vua lam lai), FB chi 4 reel 01-04 cong khai view tang nhe. brief.md + board.md da cap nhat. Khong send anh.

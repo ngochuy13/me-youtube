@@ -1,4 +1,4 @@
-# Bản tin Marketing — 09/12 19:00
+# Bản tin Marketing — 10/12 08:04
 
 ## Xu hướng đáng làm (xếp theo ưu tiên)
 - Sửa ảnh bằng 1 câu (Nano Banana 3, Gemini, ra 08/12) — sửa từng vật trong ảnh, phong cách riêng → làm mẫu trước/sau trong 1 phút, dễ lan — Gemini free, tra 09/12 (docs/research.md)
@@ -19,12 +19,12 @@
 - Tổng: kênh còn rất mới (bài đầu đăng hôm nay 09/12), chưa có đủ dữ liệu nhiều ngày để nói xu hướng tăng/giảm rõ; việc số liệu vòng sau nên đọc lại Analytics khi đã có %xem + chia sẻ thật cho bài 02–05.
 
 ## Khán giả hỏi gì (từ bình luận)
-- Đã kiểm tra: YouTube (`upload.py comments 50`, API) — không có bình luận chưa trả lời nào trên bài 01–04 (bài 05 còn riêng tư, bỏ qua) → thực ra kênh **chưa có bình luận nào** để trả lời, không phải bỏ sót.
-- Facebook Reels (xem bằng Chrome, mở lần lượt 4 reel bài 01–04): cả 4 đều "No comments yet" — chưa có bình luận.
-- Kết luận: chưa có câu hỏi khán giả nào để gom insight lượt này; kênh còn quá mới (bài đầu đăng hôm nay). Việc Bình luận vòng sau nên kiểm tra lại, đặc biệt sau khi bài 05 công khai và có thêm reach.
+- Kiểm tra lúc 10/12 08:04. YouTube (`upload.py comments 50`, API quét toàn kênh `allThreadsRelatedToChannelId`): **0 bình luận chưa trả lời** trên tất cả video (kể cả bài 09 mới `4WSTYDZKGXw`).
+- Facebook (Chrome, trang "Reels" của fanpage): chỉ có **4 reel đang công khai** (ứng với bài 01–04, lượt xem 213/139/134/137 — tăng nhẹ so với lần đọc trước); bài 05–09 chưa thấy reel mới nào lên (đang chờ đăng lại/hẹn giờ). Mở từng reel: cả 4 đều **"No comments yet"**. Có vài lượt thích mới (1–2 like/reel) nhưng không phải bình luận, không cần trả lời.
+- Kết luận: vẫn **chưa có bình luận nào** để trả lời ở cả 2 nền tảng — không phải bỏ sót, kênh còn rất mới và vừa làm lại bài 05–09 sáng nay nên chưa có thêm reach để sinh bình luận. Vòng sau nên kiểm tra lại sau khi bài 05–09 lên lại và bài 09 (FB) công khai.
 
 ## Đề xuất cho Content
 - Bài mới nên làm: mẹo "sửa ảnh bằng 1 câu" với Nano Banana 3 trên Gemini (trước/sau rõ, dễ chia sẻ) hoặc mẹo luyện nói tiếng Anh bằng Gemini Live.
 - Ưu tiên quay thao tác trên Gemini, câu lệnh tiếng Việt, nhóm sinh viên/học tập.
 - Bài cũ nên tối ưu: bài 02 (1 xem) — nếu sau 24–48h vẫn thấp, thử đổi mô tả/thêm hashtag liên kết bài 01 (chủ đề gần); bài 01 — gắn "video liên quan" sang bài 04 (đang chạy tốt nhất) khi có bài dài tuần 1.
-- Vì chưa có bình luận nào: cuối mỗi video nên nhắc rõ hơn câu hỏi kết ("Bạn hay dùng AI cho việc gì nhất?") để mời tương tác, có thể ghim/trả lời 1 bình luận mẫu của kênh để mồi.
+- Vì chưa có bình luận nào: cuối mỗi video nên nhắc rõ hơn câu hỏi kết ("Bạn hay dùng AI cho việc gì nhất?") để mời tương tác, có thể ghim/trả lời 1 bình luận mẫu của kênh để mồi. Ưu tiên đăng lại bài 05–09 sớm để có thêm dữ liệu bình luận/số liệu cho vòng sau.
