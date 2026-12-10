@@ -386,7 +386,7 @@ MAKE_AHEAD_H = 36       # bài chưa hẹn giờ sớm nhất còn xa hơn bấy
 
 # Ngân sách token (anh, 10/12/2026): hạn mức TUẦN của gói đặt lại 04:00 thứ Năm (giờ VN); hạn mức PHIÊN tính theo
 # khung 5 giờ, dùng chung với anh. Đo bằng cost ước tính của các phiên agent (đô API, chỉ để so tương đối).
-WEEK_USD = float(os.environ.get("AGENT_WEEK_USD", "90"))      # phần của agent trong 1 tuần hạn mức
+WEEK_USD = float(os.environ.get("AGENT_WEEK_USD", "60"))      # phần của agent trong 1 tuần hạn mức
 WINDOW_USD = float(os.environ.get("AGENT_5H_USD", "8"))       # tối đa trong 5 giờ gần nhất, chừa khung cho anh
 RESET_WD, RESET_H = 3, 4                                       # thứ Năm 04:00
 
