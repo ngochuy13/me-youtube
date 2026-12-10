@@ -384,26 +384,39 @@ IDEAS_MIN = 12          # 4 bài/ngày → luôn giữ ≥ 3 ngày ý tưởng p
 MAKE_AHEAD_H = 36       # bài chưa hẹn giờ sớm nhất còn xa hơn bấy nhiêu giờ (và đã có kịch bản) → chưa cần làm
 
 
-# Ngân sách token (anh: hạn mức TUẦN của gói Pro, thứ Năm đã 20%). Đo bằng cost ước tính của các phiên agent
-# (đô API, chỉ để so tương đối). Cửa sổ trượt 7 ngày, chừa phần lớn hạn mức cho anh dùng.
-WEEK_USD = float(os.environ.get("AGENT_WEEK_USD", "90"))
-DAY_USD = WEEK_USD / 7
+# Ngân sách token (anh, 10/12/2026): hạn mức TUẦN của gói đặt lại 04:00 thứ Năm (giờ VN); hạn mức PHIÊN tính theo
+# khung 5 giờ, dùng chung với anh. Đo bằng cost ước tính của các phiên agent (đô API, chỉ để so tương đối).
+WEEK_USD = float(os.environ.get("AGENT_WEEK_USD", "90"))      # phần của agent trong 1 tuần hạn mức
+WINDOW_USD = float(os.environ.get("AGENT_5H_USD", "8"))       # tối đa trong 5 giờ gần nhất, chừa khung cho anh
+RESET_WD, RESET_H = 3, 4                                       # thứ Năm 04:00
 
 
-def spent(c, days):
-    since = (NOW() - dt.timedelta(days=days)).isoformat() if days >= 1 else NOW().strftime("%Y-%m-%d")
-    return c.execute("SELECT COALESCE(SUM(cost),0) FROM runs WHERE started>=?", (since,)).fetchone()[0]
+def week_start():
+    n = NOW()
+    d = n.replace(hour=RESET_H, minute=0, second=0, microsecond=0) - dt.timedelta(days=(n.weekday() - RESET_WD) % 7)
+    return d if d <= n else d - dt.timedelta(days=7)
+
+
+def spent(c, since):
+    return c.execute("SELECT COALESCE(SUM(cost),0) FROM runs WHERE started>=?", (since.isoformat(),)).fetchone()[0]
 
 
 def budget_gate(c, typ):
-    """Hết ngân sách → lý do bỏ qua. Làm bài (content_make) được ưu tiên: chỉ dừng khi vượt gấp đôi mức ngày."""
-    week, today = spent(c, 7), spent(c, 0)
+    """Hết ngân sách → lý do bỏ qua. Mức ngày = phần tuần còn lại chia đều số ngày còn lại; làm bài (content_make)
+    được ưu tiên, chỉ dừng khi vượt gấp đôi mức ngày."""
+    ws, n = week_start(), NOW()
+    today0 = max(ws, n.replace(hour=0, minute=0, second=0, microsecond=0))
+    week, today, win = spent(c, ws), spent(c, today0), spent(c, n - dt.timedelta(hours=5))
+    days_left = max(1.0, (ws + dt.timedelta(days=7) - today0).total_seconds() / 86400)
+    day = max(0.0, WEEK_USD - (week - today)) / days_left
     why = None
     if week >= WEEK_USD:
-        why = f"hết ngân sách tuần (${week:.0f}/${WEEK_USD:.0f} trong 7 ngày)"
-    elif typ != "content_make" and today >= DAY_USD:
-        why = f"hôm nay đã tiêu ${today:.1f} (mức ngày ${DAY_USD:.0f}), để dành cho làm bài"
-    elif typ == "content_make" and today >= 2 * DAY_USD:
+        why = f"hết ngân sách tuần (${week:.0f}/${WEEK_USD:.0f}, đặt lại {ws + dt.timedelta(days=7):%d/%m %H:%M})"
+    elif win >= WINDOW_USD:
+        why = f"5 giờ qua đã tiêu ${win:.1f} (mức ${WINDOW_USD:.0f}), chừa khung giờ cho anh"
+    elif typ != "content_make" and today >= day:
+        why = f"hôm nay đã tiêu ${today:.1f} (mức ngày ${day:.0f}), để dành cho làm bài"
+    elif typ == "content_make" and today >= 2 * day:
         why = f"hôm nay đã tiêu ${today:.1f}, gấp đôi mức ngày — làm tiếp ngày mai"
     if why:
         queue_msg(c, "msg", "Agent đang tiết kiệm token: " + why.split(" (")[0] + ". Việc ít quan trọng tạm dừng; "
