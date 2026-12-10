@@ -72,3 +72,9 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 - Dựng lại 05–09: cảnh đầu có chữ kết quả + ảnh kết quả ngay khung 0; câu kết "Mẹo NN/30 · mai có mẹo tiếp".
 - Facebook: đã xoá 5 Reel hẹn giờ cũ (09 bị trùng 2 lần) + Reel 08 đã đăng 07:00. 09 mới hẹn 12:00.
 - YouTube: 09 mới 4WSTYDZKGXw hẹn 12:00, đã xoá 09 cũ E5by-1q91JY. Tải 08 thì bị chặn "exceeded the number of videos they may upload" (giới hạn của kênh) → 05/06/07 cũ chuyển riêng tư, 08 cũ 0jS5AcRc8ds tạm để công khai; timer `redo_uploads` 2h thử lại.
+
+## 10/12/2026 09:10 — thử video dài 31 sớm để lấy số liệu (anh bảo)
+- Dựng 31 (5:51, 16:9, 8 chương, ảnh thử thật Gemini 10/12 + bài 02–06). Ảnh bìa có.
+- YouTube: bị chặn "exceeded the number of videos they may upload" (giới hạn kênh) → chưa đăng; thử lại khi hết chặn: `upload.py upload content/scripts/31-tuan-1-cau-lenh.md now`.
+- Facebook: bản 720p 9,4 MB đăng ngay lên trang (dạng Reel ngang), nhãn AI bật, không Boost.
+- Việc cần anh: không.

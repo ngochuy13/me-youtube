@@ -16,7 +16,7 @@ Nhịp tuần: **T1** nền tảng câu lệnh · **T2** văn phòng · **T3** h
 | 08 | 10/12/2026 07:00 | TREND: sửa ảnh bằng câu tiếng Việt với Nano Banana 3 trong Gemini (ra 08/12): xoá người thừa, đổi nền, giữ mặt | Xoá 1 người khỏi ảnh, đổi cả nền trong 10 giây — Gemini miễn phí | video xong | chờ YouTube mở lại giới hạn upload · bản cũ 0jS5AcRc8ds còn công khai |
 | 09 | 10/12/2026 12:00 | Viết công thức Excel bằng tiếng Việt: mô tả → ra hàm | Không nhớ hàm Excel? Nói tiếng Việt là đủ | đã hẹn giờ | https://youtube.com/shorts/4WSTYDZKGXw · FB hẹn 10/12 12:00 |
 | 05 | 10/12/2026 19:00 | Cài hướng dẫn tuỳ chỉnh / bộ nhớ 1 lần, dùng mãi | Gõ 1 lần, AI nhớ bạn là ai mãi mãi | video xong | chờ YouTube mở lại giới hạn upload |
-| 10 | 10/12/2026 21:30 | Sửa công thức Excel bị lỗi: dán công thức + lỗi + mẫu dữ liệu | #VALUE! lại hiện? Gửi AI đủ 3 thứ này | ý tưởng | |
+| 10 | 10/12/2026 21:30 | Sửa công thức Excel bị lỗi: dán công thức + lỗi + mẫu dữ liệu | Hết lỗi #VALUE! trong Excel 10 giây | video xong | chờ YouTube mở lại giới hạn upload · output/10-sua-loi-cong-thuc.mp4 |
 | 11 | 11/12/2026 07:00 | Biên bản họp từ ghi chú lộn xộn → việc, người, hạn | Ghi chú họp lộn xộn thành danh sách việc trong 5 giây | ý tưởng | |
 | 12 | 11/12/2026 12:00 | Tóm tắt file PDF dài thành 5 ý + câu hỏi cần làm rõ | PDF 40 trang, đọc trong 30 giây | ý tưởng | |
 | 06 | 11/12/2026 19:00 | Bảo AI chấm điểm và tự sửa câu trả lời của chính nó | Câu trả lời đầu tiên của AI luôn chưa phải tốt nhất | video xong | chờ YouTube mở lại giới hạn upload |
@@ -39,7 +39,7 @@ Nhịp tuần: **T1** nền tảng câu lệnh · **T2** văn phòng · **T3** h
 | 30 | 15/12/2026 21:30 | Tổng kết: 1 câu lệnh 'trợ lý cá nhân' gom các mẹo 30 ngày | 30 ngày mẹo AI gom trong 1 câu lệnh — lưu lại | ý tưởng | |
 | 20 | 24/12/2026 12:00 | GIÁNG SINH: tạo thiệp Noel có chữ tiếng Việt từ ảnh gia đình bằng Gemini | Thiệp Noel có ảnh cả nhà, làm trong 20 giây | ý tưởng | mùa lễ; đăng sớm 24/12 19:00 nếu kịp |
 | 26 | 31/12/2026 12:00 | CUỐI NĂM: AI giúp tổng kết 2026 + đặt 3 mục tiêu 2027 đo được | Tổng kết cả năm của bạn trong 1 câu lệnh | ý tưởng | mùa lễ |
-| 31 | 13/12/2026 10:00 | VIDEO DÀI tuần 1 (16:9, 8–10 phút): gom + làm mẫu kỹ bài 01–06, quay màn hình từng bước | Mở bằng kết quả trước/sau rõ nhất trong tuần | kịch bản xong | |
+| 31 | 13/12/2026 10:00 | VIDEO DÀI tuần 1 (16:9, 8–10 phút): gom + làm mẫu kỹ bài 01–06, quay màn hình từng bước | Mở bằng kết quả trước/sau rõ nhất trong tuần | video xong | YouTube chặn (giới hạn tải lên của kênh) — đăng lại khi hết chặn · FB 10/12 (720p) |
 | 32 | 20/12/2026 10:00 | VIDEO DÀI tuần 2: gom + làm mẫu kỹ 5–7 mẹo được chia sẻ nhiều nhất tuần | Mở bằng mẹo được chia sẻ nhiều nhất tuần | ý tưởng | |
 | 33 | 27/12/2026 10:00 | VIDEO DÀI tuần 3: gom + làm mẫu kỹ 5–7 mẹo được chia sẻ nhiều nhất tuần | Mở bằng mẹo được chia sẻ nhiều nhất tuần | ý tưởng | |
 | 34 | 03/01/2027 10:00 | VIDEO DÀI tuần 4: gom + làm mẫu kỹ 5–7 mẹo được chia sẻ nhiều nhất tuần | Mở bằng mẹo được chia sẻ nhiều nhất tuần | ý tưởng | |
