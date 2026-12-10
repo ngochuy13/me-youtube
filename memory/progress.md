@@ -1,18 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 09/12 22:01 ⏭ Hẹn content_make lúc 22:01
-- 09/12 22:01 [984e76f0] ▶ Bắt đầu (content_make)
-- 09/12 22:08 [984e76f0] Content: bai 08: dung video xong (Remotion, theme giay - khac bai 07 dem/bai 06 sang, 45.5s, 4 clip Gemini that: truoc/lenh/sau). Qua 3 cau hoi chat luong. Buoc tiep: upload.py upload (hen gio 10/12 07:00).
-- 09/12 22:09 [984e76f0] Content: bai 08: da hen gio YouTube 10/12/2026 07:00 (https://youtube.com/shorts/0jS5AcRc8ds, nhan AI bat). calendar.md tu cap nhat 'da hen gio'. FB CHUA dang - theo quy uoc daily-run.md 3c: chi dang Reel khi YouTube da cong khai (gio chua toi, con ~9h nua). Se dang FB sau khi qua 10/12 07:00.
-- 09/12 22:09 [984e76f0] Content: bai 08: da dat timer publish_due (10/12 07:05, nhac dang FB Reel sau YouTube cong khai) va check_stats (11/12 22:09, 2 ngay). Xong viec PM giao (dung Remotion theme giay, hen gio YouTube, lich cap nhat). Khong sua calendar.md muc y tuong (doi chieu brief.md: Nano Banana/Gemini Live da co san bai 08/17, khong can sua).
-- 09/12 22:12 [984e76f0] ■ Xong: Xong việc 4 (Sản xuất): bài 08 ("xoá người đổi nền — Nano Banana 3/Gemini") đã dựng bằng Remotion (theme "giay") và hẹn giờ YouTube 10/12 07:00 (https://youtube.com/shorts/0jS5AcRc8ds); FB Reel còn tr
-- 09/12 22:12 ⏭ Hẹn content_optimize lúc 22:12
-- 09/12 22:12 ⏭ Bỏ qua Tối ưu — vừa chạy 3 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
-- 09/12 22:12 ⏭ Hẹn mkt_trend lúc 23:12
-- 09/12 22:16 PM (tay): bai 08 da hen FB Reel 10/12 07:00 (Scheduled). Huy timer publish_due bai 08. Tu nay content_make hen FB cung gio YouTube ngay sau upload.
-- 09/12 22:25 👆 Anh bấm chạy ngay: mkt_trend
-- 09/12 22:25 ⏭ Bỏ qua Xu hướng — vừa chạy 3 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
-- 09/12 22:25 ⏭ Hẹn mkt_report lúc 22:25
 - 09/12 22:25 ⏭ Bỏ qua Số liệu — vừa chạy 3 giờ trước (chạy lại sau 6 giờ) (không mở Claude, 0 token)
 - 09/12 22:25 ⏭ Hẹn mkt_comments lúc 22:25
 - 09/12 22:25 ⏭ Bỏ qua Bình luận — YouTube không có bình luận mới chưa trả lời (Facebook kiểm lại sau 3 giờ) (không mở Claude, 0 token)
@@ -80,3 +67,16 @@
 - 10/12 10:46 ⏭ Hẹn content_make lúc 10:46
 - 10/12 10:46 [0020d915] ▶ Bắt đầu (content_make)
 - 10/12 10:46 [0020d915] PM: su kien content_make - BO QUA lam bai moi (bai 12). Ly do: 6 bai 'video xong' (08/05/10/11/06/07) + bai 31 (video dai) dang bi chan gioi han upload YouTube tu sang nay, lam them bai 12 chi tang backlog vo ich, khong dang duoc. Giu lich bai 12 'y tuong', khong doi. Cho redo_uploads 12:01 / redo_long31 12:33 mo lai gioi han roi moi lam bai moi.
+- 10/12 10:47 [0020d915] ■ Xong: Đã bỏ qua sự kiện `content_make`: backlog 7 bài ("video xong") vẫn bị chặn giới hạn upload YouTube từ sáng nay, nên làm thêm bài 12 chỉ tăng backlog, không đăng được — không giao Content lần này. Giữ 
+- 10/12 10:47 ⏭ Hẹn content_optimize lúc 10:47
+- 10/12 10:47 ⏭ Bỏ qua Tối ưu — vừa chạy 15 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
+- 10/12 10:47 ⏭ Hẹn mkt_trend lúc 11:47
+- 10/12 12:01 ⏭ Bỏ qua Xu hướng — vừa chạy 17 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
+- 10/12 12:01 ⏭ Hẹn mkt_report lúc 12:01
+- 10/12 12:01 ⏭ Bỏ qua Số liệu — vừa chạy 4 giờ trước (chạy lại sau 6 giờ) (không mở Claude, 0 token)
+- 10/12 12:01 ⏭ Hẹn mkt_comments lúc 12:01
+- 10/12 12:01 ⏭ Bỏ qua Bình luận — YouTube không có bình luận mới chưa trả lời (Facebook kiểm lại sau 2 giờ) (không mở Claude, 0 token)
+- 10/12 12:01 ⏭ Hẹn content_make lúc 12:01
+- 10/12 12:01 [49a1eb9a] ▶ Bắt đầu (content_make)
+- 10/12 12:02 [49a1eb9a] PM: su kien content_make 12:01 - tiep tuc BO QUA lam bai moi (bai 12). Ly do: gioi han upload YouTube bi chan tu ~08:17 sang nay (loi 'exceeded number of videos'), day la gioi han hang ngay/24h chu khong phai 2h - 12:01 moi la ~3.5h sau, con qua xa moc reset. Backlog 7 bai 'video xong' (08/05/10/11/06/07 Shorts + 31 video dai) van cho. Khong giao Content lam bai moi lan nay de tranh tang backlog. Giu bai 12 'y tuong'. Cho redo_uploads/redo_long31 tu kiem tra lai (chi nen thu lai gan moc ~24h tu 08:17, tuc khoang 11/12 08:17), khong thu moi 2h mot vo ich.
+- 10/12 12:02 [49a1eb9a] PM: xong vong content_make 12:01 - khong giao Content, cap nhat board.md (de xuat gian timer redo_uploads/redo_long31 ve gan moc 24h ~11/12 08:17 thay vi 2h).
