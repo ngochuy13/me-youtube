@@ -67,3 +67,8 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 - Soát lịch theo brief.md (bài 10-19): không cần sửa, trend chính đã có sẵn ở bài 08/17.
 - Giao Content dựng + hẹn giờ bài 08 ("xoá người đổi nền — Nano Banana 3/Gemini"), theme "giay", YouTube hẹn 10/12 07:00: https://youtube.com/shorts/0jS5AcRc8ds. FB Reel còn treo (xem ghi chú commit 8a3c641 đổi cách hẹn FB, chưa áp dụng lại cho bài 08).
 - Việc cần anh: không có.
+
+## 10/12/2026 sáng — làm lại bài 05–09 theo luật hook mới (anh duyệt xoá 1 lần)
+- Dựng lại 05–09: cảnh đầu có chữ kết quả + ảnh kết quả ngay khung 0; câu kết "Mẹo NN/30 · mai có mẹo tiếp".
+- Facebook: đã xoá 5 Reel hẹn giờ cũ (09 bị trùng 2 lần) + Reel 08 đã đăng 07:00. 09 mới hẹn 12:00.
+- YouTube: 09 mới 4WSTYDZKGXw hẹn 12:00, đã xoá 09 cũ E5by-1q91JY. Tải 08 thì bị chặn "exceeded the number of videos they may upload" (giới hạn của kênh) → 05/06/07 cũ chuyển riêng tư, 08 cũ 0jS5AcRc8ds tạm để công khai; timer `redo_uploads` 2h thử lại.

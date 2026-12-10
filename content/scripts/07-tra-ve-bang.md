@@ -9,9 +9,10 @@ quay: Dán đoạn ghi chú chi tiêu lộn xộn → AI trả bảng → bấm 
 
 ## hook
 CHỮ:
-! Đừng copy từng dòng nữa
-Bảo AI trả về bảng
-ĐỌC: Đừng copy từng dòng từ AI sang Excel nữa. Bảo nó trả về bảng.
+! AI trả về bảng
+Dán vào Excel là xong
+CLIP: 07-bang-gemini.png
+ĐỌC: Bảo AI trả về bảng, dán vào Excel là xong.
 
 ## van-de
 CHỮ:
@@ -42,6 +43,7 @@ GIỮ: 9
 
 ## ket
 CHỮ:
+Mẹo 07/30 · mai có mẹo tiếp
 ! Lưu lại để dùng
 Bạn sẽ làm bảng gì đầu tiên?
 CLIP: 07-bang-gemini.png

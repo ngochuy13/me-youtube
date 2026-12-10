@@ -9,9 +9,10 @@ quay: Nhờ AI viết đoạn giới thiệu bản thân cho CV → dán câu t�
 
 ## hook
 CHỮ:
-! Đừng lấy câu trả lời đầu tiên
-Bản 2 luôn tốt hơn
-ĐỌC: Đừng lấy ngay câu trả lời đầu tiên của AI. Bản thứ hai gần như luôn tốt hơn.
+! Thêm 1 câu
+AI tự viết lại hay hơn hẳn
+CLIP: 06-ban2-gemini.png
+ĐỌC: Thêm đúng một câu, AI tự viết lại hay hơn hẳn.
 
 ## ban-1
 CHỮ:
@@ -45,6 +46,7 @@ GIỮ: 9
 
 ## ket
 CHỮ:
+Mẹo 06/30 · mai có mẹo tiếp
 ! Lưu lại để dùng
 Bản 1 hay bản 2, bạn chọn bản nào?
 ĐỌC: Lưu lại để dùng. Thử xong, bạn thấy bản một hay bản hai hay hơn?

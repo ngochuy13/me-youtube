@@ -9,11 +9,10 @@ quay: Mở ảnh có 2 người trong Gemini → dán câu lệnh xoá người 
 
 ## hook
 CHỮ:
-Xoá 1 người khỏi ảnh
-Đổi cả cái nền
-Chỉ trong 10 giây
+! Xoá người + đổi nền
+chỉ trong 10 giây
 CLIP: 08-sau-gemini.png
-ĐỌC: Ảnh có người lạ chen vào, hay nền xấu? Xoá người, đổi nền — chỉ trong mười giây, bằng đúng một câu.
+ĐỌC: Xoá người, đổi nền ảnh — mười giây, một câu lệnh.
 
 ## truoc
 CHỮ:
@@ -39,6 +38,7 @@ CLIP: 08-sau-gemini.png
 
 ## ket
 CHỮ:
+Mẹo 08/30 · mai có mẹo tiếp
 ! Lưu lại để dùng
 Bạn muốn xoá gì khỏi ảnh của mình trước?
 ĐỌC: Lưu lại để dùng cho ảnh của bạn. Bạn muốn xoá gì khỏi ảnh mình trước — người lạ, hay cái nền?

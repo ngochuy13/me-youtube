@@ -9,10 +9,10 @@ quay: Mô tả bảng dữ liệu bằng tiếng Việt trong Gemini → nhận 
 
 ## hook
 CHỮ:
-! Không nhớ hàm Excel?
-Nói tiếng Việt là đủ
-CLIP: 09-ket-qua-sheets.png
-ĐỌC: Không nhớ tên hàm Excel? Không sao — chỉ cần nói tiếng Việt, AI viết công thức giúp bạn.
+! Nói tiếng Việt
+→ ra công thức Excel
+CLIP: 09-ket-qua-zoom.png
+ĐỌC: Nói tiếng Việt thôi, AI viết đúng công thức Excel cho bạn.
 
 ## van-de
 CHỮ:
@@ -44,6 +44,7 @@ CLIP: 09-ket-qua-sheets.png
 
 ## ket
 CHỮ:
+Mẹo 09/30 · mai có mẹo tiếp
 ! Lưu lại để dùng
 Công thức Excel nào bạn hay quên nhất?
 ĐỌC: Lưu lại để dùng lần sau. Công thức Excel nào bạn hay quên nhất?

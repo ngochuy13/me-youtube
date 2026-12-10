@@ -9,9 +9,10 @@ quay: Gemini → bánh răng (góc dưới trái) → Trí thông minh cá nhân
 
 ## hook
 CHỮ:
-! Lần nào cũng phải giới thiệu
-"Tôi là kế toán, trả lời ngắn thôi…"?
-ĐỌC: Lần nào chat với AI cũng phải giới thiệu lại: tôi là kế toán, trả lời ngắn thôi?
+! Gõ 1 lần — AI nhớ bạn mãi
+Không phải giới thiệu lại nữa
+CLIP: 05-sau-gemini.png
+ĐỌC: Gõ một lần thôi, AI nhớ bạn là ai mãi mãi.
 
 ## giai-phap
 CHỮ:
@@ -41,6 +42,7 @@ GIỮ: 9
 
 ## ket
 CHỮ:
+Mẹo 05/30 · mai có mẹo tiếp
 ! Lưu lại để dùng
 Bạn muốn AI nhớ gì về bạn?
 CLIP: 05-sau-gemini.png

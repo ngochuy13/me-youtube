@@ -1,6 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 09/12 19:04 [f08eadfe] ■ Xong: ** Team Content thử mẹo bài 06 trên Gemini free, đúng y kịch bản (chỉ thêm clip thật + ghi `tested:`). Dựng xong (theme "sang", khác bài 05), đã hẹn giờ YouTube 11/12/2026 19:00: https://youtube.com/s
 - 09/12 19:04 ⏭ Hẹn content_optimize lúc 19:04
 - 09/12 19:04 [102dbe2f] ▶ Bắt đầu (content_optimize)
 - 09/12 19:08 [102dbe2f] Content: bai 08: da thu meo tren Gemini free (09/12/2026, tro chuyen tam thoi) - cau lenh xoa nguoi + doi nen + giu mat dung nhu ky vong (Nano Banana 3). Luu 3 anh content/clips/08-truoc-gemini.png, 08-lenh-gemini.png, 08-sau-gemini.png. Buoc tiep: viet kich ban.
@@ -80,3 +79,4 @@
 - 10/12 06:45 ⏭ Hẹn content_optimize lúc 06:45
 - 10/12 06:45 ⏭ Bỏ qua Tối ưu — vừa chạy 11 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
 - 10/12 06:45 ⏭ Hẹn mkt_trend lúc 07:45
+- 10/12 07:54 10/12 08:05: làm lại 05–09 hook mới. 09 mới 4WSTYDZKGXw hẹn 12:00 + FB hẹn 12:00, đã xoá 09 cũ. Xoá hết Reel FB cũ 05–09. YouTube chặn upload (giới hạn số video/ngày) → 08/05/06/07 chờ, bản cũ 05–07 để riêng tư, 08 cũ còn công khai. Đã hẹn timer redo_uploads 2h.
