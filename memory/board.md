@@ -1,11 +1,13 @@
 # Bảng việc của PM
 
-Vòng hiện tại (sự kiện content_make 09:31):
-- Backlog "video xong" chờ do giới hạn upload YouTube: 08, 05, 10, 06, 07 (Shorts) + 31 (video dài). Bài sớm nhất "ý tưởng" trong lịch: 11 (11/12 07:00).
-- Đã giao Content (nền, agent a47d8fc79503e2407): (1) thử đăng lại bài 08 để kiểm tra giới hạn đã mở chưa — mở thì đăng nốt backlog 05/06/07/10/31 kèm FB; (2) nếu vẫn chặn thì KHÔNG thử các bài khác, chuyển sang làm bài 11 (kịch bản+dựng, KHÔNG đăng) để tránh dồn thêm backlog.
-- Chờ agent báo kết quả rồi mới cập nhật progress/calendar/commit tiếp.
+Vòng vừa xong (sự kiện content_make 09:31):
+- Content thử đăng lại bài 08 để dò giới hạn upload YouTube: **vẫn bị chặn** (lỗi "exceeded the number of videos they may upload", giống cũ) → không đụng 05/06/07/10/31 (tiết kiệm quota), calendar.md giữ "video xong" cho cả 6 bài backlog.
+- Content chuyển sang làm **bài 11** (biên bản họp): tự thử thật trên Gemini free 10/12 (OK), kịch bản `content/scripts/11-bien-ban-hop.md`, dựng xong `output/11-bien-ban-hop.mp4` (Remotion, theme "rung", 53.1s, khung 0 đủ chữ+ảnh). Giữ "video xong", **chưa đăng** (đúng chỉ đạo, tránh dồn thêm backlog). Đã commit `1fb6cc7`.
+- Đã đặt `timer redo_uploads` 10/12 15:41 — tới giờ thì dò lại bài 08; mở giới hạn thì đăng lần lượt 08→05→06→07→10→31→11 (Shorts trước, video dài 31 sau) kèm FB mỗi bài, theo hạn mức API (~1600đv/upload, dừng giữa chừng nếu gần hết 10000/ngày).
+
+Backlog "video xong" chờ giới hạn upload mở (7 bài, theo khung giờ): 08, 05, 10, 06, 07 (Shorts) + 11 (Shorts) + 31 (video dài). Bài sớm nhất còn "ý tưởng" trong lịch: 12 (11/12 12:00) — KHÔNG làm thêm bài mới cho tới khi backlog giảm, để khỏi tăng rủi ro giới hạn upload.
 
 Việc dở (chờ timer/vòng sau):
-- Đọc số liệu đầy đủ (bài 01–04 + bài 09, rồi 05/06/07/08/10 sau khi đăng lại) khi timer check_stats tới hoặc đủ ~24h từ lúc đăng.
+- Đọc số liệu đầy đủ (bài 01–04 + bài 09, rồi 05/06/07/08/10/11 sau khi đăng lại) khi timer check_stats tới hoặc đủ ~24h từ lúc đăng.
 - Kiểm tra lại bài 09 FB (hẹn 12:00) đã lên Reel hay chưa ở vòng sau.
 - Bài 31 video dài tuần 1: chờ đăng lại YouTube (FB đã đăng 10/12, 720p).

@@ -78,3 +78,4 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 - YouTube: bị chặn "exceeded the number of videos they may upload" (giới hạn kênh) → chưa đăng; thử lại khi hết chặn: `upload.py upload content/scripts/31-tuan-1-cau-lenh.md now`.
 - Facebook: bản 720p 9,4 MB đăng ngay lên trang (dạng Reel ngang), nhãn AI bật, không Boost.
 - Việc cần anh: không.
+- 09:31 content_make: dò lại bài 08 — vẫn chặn upload, không đụng 05/06/07/10/31. Làm bài 11 (biên bản họp) tới "video xong", chưa đăng. Timer redo_uploads 15:41.
