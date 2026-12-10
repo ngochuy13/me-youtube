@@ -1,9 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 09/12 19:04 ⏭ Hẹn content_optimize lúc 19:04
-- 09/12 19:04 [102dbe2f] ▶ Bắt đầu (content_optimize)
-- 09/12 19:08 [102dbe2f] Content: bai 08: da thu meo tren Gemini free (09/12/2026, tro chuyen tam thoi) - cau lenh xoa nguoi + doi nen + giu mat dung nhu ky vong (Nano Banana 3). Luu 3 anh content/clips/08-truoc-gemini.png, 08-lenh-gemini.png, 08-sau-gemini.png. Buoc tiep: viet kich ban.
-- 09/12 19:08 [102dbe2f] Content: bai 08: viet kich ban xong tai content/scripts/08-xoa-nguoi-doi-nen.md (hook + truoc/lenh/sau + ket, dung cau lenh da thu that). Cap nhat calendar.md bai 08: y tuong -> kich ban xong. Buoc tiep: dung video + dang (lan chay sau, chua lam lan nay theo chi dao PM).
 - 09/12 19:09 [102dbe2f] Vong PM viec 5/5 (Toi uu) xong - bo sua bai cu (02/03 chua du 24-48h so lieu), giao Content viet kich ban bai 08 (trend Nano Banana 3/Gemini sua anh): da thu that tren Gemini free + 3 anh content/clips/08-*.png, calendar.md -> kich ban xong. Khong co gi can bao anh. Vong hien tai xong, nghi 1h roi vong moi tu viec 1 (Xu huong).
 - 09/12 19:10 [102dbe2f] ■ Xong: Xong vòng việc 5/5 — bài 02/03 chưa đủ 24–48h nên không sửa, thay vào đó giao Content viết kịch bản bài 08 (trend Nano Banana 3/Gemini sửa ảnh), đã thử mẹo thật và cập nhật calendar.md → "kịch bản xon
 - 09/12 19:10 ⏭ Hẹn mkt_trend lúc 20:10
@@ -80,3 +76,7 @@
 - 10/12 06:45 ⏭ Bỏ qua Tối ưu — vừa chạy 11 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
 - 10/12 06:45 ⏭ Hẹn mkt_trend lúc 07:45
 - 10/12 07:54 10/12 08:05: làm lại 05–09 hook mới. 09 mới 4WSTYDZKGXw hẹn 12:00 + FB hẹn 12:00, đã xoá 09 cũ. Xoá hết Reel FB cũ 05–09. YouTube chặn upload (giới hạn số video/ngày) → 08/05/06/07 chờ, bản cũ 05–07 để riêng tư, 08 cũ còn công khai. Đã hẹn timer redo_uploads 2h.
+- 10/12 08:01 ⏭ Bỏ qua Xu hướng — vừa chạy 13 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
+- 10/12 08:01 ⏭ Hẹn mkt_report lúc 08:01
+- 10/12 08:01 [10499c63] ▶ Bắt đầu (mkt_report)
+- 10/12 08:02 [10499c63] PM: bo qua mkt_report (so lieu) - doc gan nhat moi 07:26 (~35p truoc), bai 05-09 vua lam lai hoan toan 07:54-08:05 (bai 09 doi id) nen so sanh 'lan truoc' khong hop le; giu timer check_stats 12/12 06:44, can doc rieng cho 05-08 sau khi redo_uploads xong.

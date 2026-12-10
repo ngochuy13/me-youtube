@@ -1,12 +1,12 @@
 # Bảng việc của PM
 
-Vòng vừa xong (sự kiện content_make 22:25, phiên bị ngắt 06:32 rồi nối lại 3 bước):
-- Bài 08: FB Reel đã hẹn giờ 10/12 07:00 (PM tự tay, note 22:16). Xong.
-- Bài 09 ("Viết công thức Excel bằng tiếng Việt", slot 10/12 12:00): dựng Remotion theme "neon" (khác bài 07 dem/08 giay), qua 3 câu hỏi chất lượng. YouTube hẹn giờ 10/12 12:00: https://youtube.com/shorts/E5by-1q91JY (nhãn AI bật). FB Reel hẹn cùng giờ (nén 11.26→8.26 MB bằng fb_video.py; lần đầu bấm Schedule bị rớt do chuyển trang sớm, đã làm lại + đối chiếu Scheduled, không trùng). calendar.md → "đã hẹn giờ". Commit 2dac1ff. Timer check_stats đặt 12/12 06:44.
+Vòng vừa xong (sự kiện mkt_report 08:01):
+- QUYẾT ĐỊNH: BỎ QUA, không giao Marketing đọc số liệu lần này. Lý do: (1) lần đọc gần nhất mới 07:26 (~35 phút trước), YouTube/FB chưa kịp đổi số liệu đáng kể; (2) bài 05–09 vừa bị xoá và làm lại hoàn toàn lúc 07:54–08:05 (hook mới, bài 09 đổi sang id 4WSTYDZKGXw) → số liệu "lần trước" trong brief.md (đọc cho bản cũ) không còn khớp đối tượng so sánh; (3) 08/05/06/07 còn đang chờ đăng lại (bị YouTube chặn giới hạn upload/ngày, timer redo_uploads ~2h). Đọc số liệu lúc này sẽ lẫn dữ liệu cũ/mới, không dùng được.
+- Giữ nguyên timer check_stats (12/12 06:44) làm mốc đọc số liệu kế tiếp cho bài 09 mới; sau khi redo_uploads xong (05/06/07/08 đăng lại), cần đặt thêm 1 lần đọc số liệu riêng cho các bài đó (không trộn với bài 01–04 cũ).
 
 Việc dở (chờ timer/vòng sau):
-- Đọc lại số liệu bài 02/03 sau mốc 24h (~10/12 15:00) — timer check_stats đã đặt.
+- Theo dõi redo_uploads (05/06/07/08 chờ đăng lại do giới hạn YouTube) — việc của Content, không phải Marketing.
+- Đọc số liệu đầy đủ (bài 01–04 + bài 09 mới, rồi 05/06/07/08 sau khi đăng lại) khi timer check_stats tới hoặc đủ thời gian (~24h từ lúc đăng).
 - Bài 31 video dài tuần 1: dựng Remotion bản ngang (slot 13/12 10:00).
-- Nhắc vòng sau: make_video.py đã sửa (bỏ qua TTS có sẵn khi resume) — theo dõi không ảnh hưởng bài 10+.
 
 Vòng việc hoàn tất → nghỉ theo quy ước, chờ sự kiện/timer kế tiếp.
