@@ -114,6 +114,13 @@ def ensure_cycle(c):
         log("vòng: bắt đầu từ bước 1")
 
 
+def new_round(c, ts):
+    """Mở vòng mới; vòng cũ nào còn để ngỏ (tiến trình chết, mã cũ) thì đóng theo bước cuối của nó."""
+    c.execute("UPDATE rounds SET ended=COALESCE((SELECT MAX(ended) FROM runs WHERE round=rounds.id), ?) "
+              "WHERE ended IS NULL", (ts,))
+    return c.execute("INSERT INTO rounds(started) VALUES(?)", (ts,)).lastrowid
+
+
 def advance_cycle(c, evs):
     """Gọi sau 1 lần chạy: bước nào xong hẳn (done/failed) → hẹn bước kế tiếp sau CYCLE_GAP phút."""
     for e in evs:
@@ -217,7 +224,7 @@ def sync_progress(c):
             rnd = None
             if any(k in CYCLE_TYPES for k in kinds.split(", ")):
                 if CYCLE_TYPES[0] in kinds or not c.execute("SELECT 1 FROM rounds").fetchone():
-                    rnd = c.execute("INSERT INTO rounds(started) VALUES(?)", (ts,)).lastrowid
+                    rnd = new_round(c, ts)
                 else:
                     rnd = c.execute("SELECT MAX(id) FROM rounds").fetchone()[0]
             c.execute("INSERT INTO runs(round,session,kinds,started) VALUES(?,?,?,?)", (rnd, sid, kinds, ts))
@@ -422,7 +429,7 @@ def worker(c, force=False):
             if any(e["type"] == CYCLE_TYPES[-1] for e in evs):
                 c.execute("UPDATE rounds SET ended=? WHERE id=(SELECT MAX(id) FROM rounds)", (NOW().isoformat(),))
             if any(e["type"] == CYCLE_TYPES[0] for e in evs):
-                c.execute("INSERT INTO rounds(started) VALUES(?)", (NOW().isoformat(),))
+                new_round(c, NOW().isoformat())
             advance_cycle(c, evs)
             c.commit()
             return "bỏ qua: " + "; ".join(why.values())
@@ -447,7 +454,7 @@ def worker(c, force=False):
     rnd = None
     if any(e["type"] in CYCLE_TYPES for e in evs):
         if any(e["type"] == CYCLE_TYPES[0] for e in evs) or not c.execute("SELECT 1 FROM rounds").fetchone():
-            rnd = c.execute("INSERT INTO rounds(started) VALUES(?)", (NOW().isoformat(),)).lastrowid
+            rnd = new_round(c, NOW().isoformat())
         else:
             rnd = c.execute("SELECT MAX(id) FROM rounds").fetchone()[0]
     head0 = git("rev-parse", "HEAD")
