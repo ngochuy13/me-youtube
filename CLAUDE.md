@@ -102,7 +102,7 @@ Không bài nào được đăng chỉ để đủ số. Trước khi đăng, t�
 > Mỗi lần anh góp ý ("chữ to hơn", "đọc chậm lại"…), em ghi một dòng vào đây kèm ngày.
 
 - 09/12/2026: Cảnh màn hình: ChatGPT hoặc Gemini, **chế độ trò chuyện tạm thời, thu gọn thanh bên** (không lộ lịch sử chat). ChatGPT của anh xưng "tao/mày" — anh duyệt: **cứ để, như vậy mới thật**. Không quay vùng màn hình máy (dính cửa sổ khác) — chụp ảnh tab bằng Chrome.
-- 09/12/2026: **Đăng YouTube là đăng cả Facebook** — mỗi bài lên YouTube (đăng ngay hoặc tới giờ hẹn) thì đăng Reel lên trang Dev . AI Dùng Ngay cùng lúc (hoặc hẹn giờ Reel cùng giờ); ghi `· FB dd/mm` vào cột ghi chú của lịch.
+- 09/12/2026: **Đăng YouTube là đăng cả Facebook** — mỗi bài lên YouTube (đăng ngay hoặc tới giờ hẹn) thì đăng Reel lên trang Dev . AI Dùng Ngay (kèm Instagram) cùng lúc (hoặc hẹn giờ Reel cùng giờ); ghi `· FB dd/mm` vào cột ghi chú của lịch.
 - 09/12/2026: **FB phải có lịch hẹn giống YouTube** (anh: Scheduled bên FB trống) — upload YouTube xong là hẹn giờ Reel FB cùng giờ ngay (`playbooks/dang-facebook.md`), không chờ timer `publish_due`. Tệp ≥ 9,5 MB → `tools/fb_video.py` nén bản riêng. Bài 05–07 đã hẹn bù.
 - 09/12/2026: **Đăng luôn, đừng hẹn xa** — bài 03, 04 công khai ngay; lịch dời lên mỗi ngày từ 10/12. Bài xong mà giờ trong lịch đã qua → đăng ngay (`upload.py upload <kb> now`).
 - 09/12/2026: **Video dài hơn 45 giây cũng không sao** — đừng cắt bớt nội dung chỉ để đủ khung 30–45s.
@@ -114,6 +114,7 @@ Không bài nào được đăng chỉ để đủ số. Trước khi đăng, t�
 - 09/12/2026: **Đăng 4 bài/ngày** (anh: "1 ngày ít nhất cũng phải 4 bài") — khung 07:00 · 12:00 · 19:00 · 21:30. Bài 05–07 giữ giờ đã hẹn 19:00; các bài sau xếp vào khung trống từ 10/12. Vẫn giữ luật chất lượng 3 câu hỏi: thiếu bài tốt thì để trống khung, không đăng cho đủ số.
 - 09/12/2026: **Agent tốn token quá** (anh) → việc nào không có gì làm thì Python tự bỏ qua, không mở Claude; phiên Claude chỉ nạp tool cần dùng. Xem "Tiết kiệm token" trong `playbooks/always-on.md`.
 - 10/12/2026: **Hook phải giữ chân ngay khung đầu** (anh: view lên nhưng chưa tốt, cao nhất ~200). Studio cho thấy bài 04 có 197 view nhưng 91,6% lướt qua (khung 0 trống vì chữ chờ bay vào); bài 01–03 lướt qua 76–79%; 0 sub từ video. Đã sửa bộ dựng (cảnh đầu hiện đủ ngay, chữ to) + bắt buộc hook có CLIP kết quả. Chỉ số chính để đánh giá bài: **"Ở lại xem" trên Trang Shorts** (mục tiêu ≥ 40%, tốt ≥ 60%), rồi mới tới view.
+- 10/12/2026: **Đăng kèm Instagram** (anh duyệt): mỗi Reel FB bật "Share to Instagram" → tài khoản @ngochuy13 đã nối với trang (`playbooks/dang-facebook.md` bước 5). Ghi chú lịch `· FB+IG …`. TikTok: chờ anh tự tạo tài khoản.
 - 09/12/2026: Repo phải **tự động từ đầu tới cuối** — anh không thu, không quay; dùng giọng nhân bản + tự quay màn hình, tự đăng, tự đọc số liệu để tối ưu.
 
 ## Bản đồ repo

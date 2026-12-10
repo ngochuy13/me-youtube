@@ -1,6 +1,6 @@
 # Hẹn giờ Reel lên trang Facebook "Dev . AI Dùng Ngay"
 
-Đăng YouTube là đăng cả Facebook. **Vừa `upload.py upload` xong bài nào (YouTube hẹn giờ) thì hẹn giờ Reel FB cùng giờ ngay trong lần chạy đó**, để bài nằm sẵn ở Content Library › Scheduled (anh xem được giống YouTube). Không đặt timer `publish_due` để đăng sau nữa.
+Đăng YouTube là đăng cả Facebook **và Instagram** (Reel FB bật "Share to Instagram" → @ngochuy13). **Vừa `upload.py upload` xong bài nào (YouTube hẹn giờ) thì hẹn giờ Reel FB cùng giờ ngay trong lần chạy đó**, để bài nằm sẵn ở Content Library › Scheduled (anh xem được giống YouTube). Không đặt timer `publish_due` để đăng sau nữa.
 Bài đăng ngay (`upload ... now`) thì chọn "Publish now" thay vì hẹn giờ. Cột ghi chú trong `content/calendar.md` đã có `FB` = đã hẹn/đã đăng, không làm lại.
 
 Dùng Chrome của anh (Claude in Chrome), 1 tab, đóng tab khi xong.
@@ -13,11 +13,12 @@ Dùng Chrome của anh (Claude in Chrome), 1 tab, đóng tab khi xong.
    - "Đã thử trên <công cụ> bản miễn phí. Lưu lại để dùng nhé!";
    - `#MeoAI #ChatGPT #AI ` (có dấu cách cuối), rồi bấm Escape để đóng gợi ý hashtag.
 4. Đợi dòng dưới cùng báo "Your reel is safe to publish" (kiểm tra bản quyền, ~20 giây) → Next.
-5. Bật **Add AI label**. Bấm **Schedule** (cạnh nút Post):
+5. Bật **Add AI label**. Bấm **Share to Instagram** (đang "Off") → bật công tắc cạnh tài khoản **ngochuy13** (anh duyệt 10/12/2026) → đóng hộp; dòng đó phải thành "On". Chỉ bật công tắc, không bấm "Linked accounts" hay đổi liên kết.
+   Bấm **Schedule** (cạnh nút Post):
    - "Schedule for later" → ô Date mở lịch, bấm đúng ngày;
    - ô Time mở danh sách → `find` option đúng giờ (vd. "7:00 PM", "9:30 PM", "7:00 AM", "12:00 PM") → `scroll_to` rồi bấm;
    - `zoom` kiểm tra lại ngày + giờ (múi giờ trang là Asia/Saigon) → Done → nút dưới cùng thành "Schedule post" → bấm.
-6. Mở https://www.facebook.com/professional_dashboard/content/content_library/?filter=SCHEDULED&post_type=ALL_CONTENT → `get_page_text` thấy bài kèm đúng ngày giờ (có thể chậm ~20 giây, tải lại 1 lần). Có rồi thì ghi `· FB hẹn dd/mm HH:MM` vào cột ghi chú của lịch, và `agent.py note "bài NN: đã hẹn FB dd/mm HH:MM"`.
+6. Mở https://www.facebook.com/professional_dashboard/content/content_library/?filter=SCHEDULED&post_type=ALL_CONTENT → `get_page_text` thấy bài kèm đúng ngày giờ (có thể chậm ~20 giây, tải lại 1 lần). Có rồi thì ghi `· FB+IG hẹn dd/mm HH:MM` (lỡ quên bật Instagram thì ghi `· FB hẹn …` như cũ, không đăng lại) vào cột ghi chú của lịch, và `agent.py note "bài NN: đã hẹn FB dd/mm HH:MM"`.
 
 Không bấm Boost. Không đổi cài đặt trang. Gặp captcha, cảnh báo bản quyền hoặc bị đăng xuất thì dừng lại và báo anh.
 Business Suite (`business.facebook.com/latest/reels_composer`) không mở được với trang này — dùng facebook.com như trên.
