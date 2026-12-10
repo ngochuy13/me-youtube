@@ -39,7 +39,7 @@ Nhịp tuần: **T1** nền tảng câu lệnh · **T2** văn phòng · **T3** h
 | 30 | 15/12/2026 21:30 | Tổng kết: 1 câu lệnh 'trợ lý cá nhân' gom các mẹo 30 ngày | 30 ngày mẹo AI gom trong 1 câu lệnh — lưu lại | ý tưởng | |
 | 20 | 24/12/2026 12:00 | GIÁNG SINH: tạo thiệp Noel có chữ tiếng Việt từ ảnh gia đình bằng Gemini | Thiệp Noel có ảnh cả nhà, làm trong 20 giây | ý tưởng | mùa lễ; đăng sớm 24/12 19:00 nếu kịp |
 | 26 | 31/12/2026 12:00 | CUỐI NĂM: AI giúp tổng kết 2026 + đặt 3 mục tiêu 2027 đo được | Tổng kết cả năm của bạn trong 1 câu lệnh | ý tưởng | mùa lễ |
-| 31 | 13/12/2026 10:00 | VIDEO DÀI tuần 1 (16:9, 8–10 phút): gom + làm mẫu kỹ bài 01–06, quay màn hình từng bước | Mở bằng kết quả trước/sau rõ nhất trong tuần | video xong | YouTube chặn (giới hạn tải lên của kênh) — đăng lại khi hết chặn · FB 10/12 (720p) |
+| 31 | 13/12/2026 10:00 | VIDEO DÀI tuần 1 (16:9, 8–10 phút): gom + làm mẫu kỹ bài 01–06, quay màn hình từng bước | Mở bằng kết quả trước/sau rõ nhất trong tuần | video xong | YouTube chặn (giới hạn tải lên của kênh) — đăng lại khi hết chặn · FB 10/12 (720p) facebook.com/reel/1039510072528835 |
 | 32 | 20/12/2026 10:00 | VIDEO DÀI tuần 2: gom + làm mẫu kỹ 5–7 mẹo được chia sẻ nhiều nhất tuần | Mở bằng mẹo được chia sẻ nhiều nhất tuần | ý tưởng | |
 | 33 | 27/12/2026 10:00 | VIDEO DÀI tuần 3: gom + làm mẫu kỹ 5–7 mẹo được chia sẻ nhiều nhất tuần | Mở bằng mẹo được chia sẻ nhiều nhất tuần | ý tưởng | |
 | 34 | 03/01/2027 10:00 | VIDEO DÀI tuần 4: gom + làm mẫu kỹ 5–7 mẹo được chia sẻ nhiều nhất tuần | Mở bằng mẹo được chia sẻ nhiều nhất tuần | ý tưởng | |
