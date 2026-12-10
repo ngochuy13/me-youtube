@@ -78,6 +78,8 @@ Nhật ký các lần chạy nằm ở `state/runs.log`. Tin agent gửi anh n�
 
 ## Tiết kiệm token (09/12/2026)
 
+- **Ngân sách tuần (10/12/2026, anh: thứ Năm đã dùng 20% hạn mức tuần):** agent cộng `cost` các phiên trong 7 ngày gần nhất. Vượt `AGENT_WEEK_USD` (mặc định 90) thì dừng mọi bước của vòng. Trong ngày, vượt mức ngày (tuần/7 ≈ 13) thì chỉ còn làm bài (`content_make`); vượt gấp đôi mức ngày thì dừng luôn tới hôm sau. Mỗi ngày nhắn anh 1 lần khi bắt đầu tiết kiệm. Việc anh giao (`say`) và hẹn giờ không bị chặn. Số liệu và bình luận chạy cách nhau 12 giờ (trước là 6).
+
 Đo vòng 2: 5 việc tốn ≈ $4 (giá API), mỗi phiên mở ra đã nặng sẵn ~57K token (khung hệ thống + toàn bộ tool), mà phần lớn việc trong vòng không có gì làm (0 bình luận, lịch đủ bài, xu hướng vừa xem 1 tiếng trước).
 - **Cửa chặn 0 token** (`gate()` trong `tools/agent.py`): trước khi mở Claude, Python tự kiểm. Không có việc thật → ghi `⏭ Bỏ qua … (0 token)` và vòng đi tiếp.
   - Xu hướng: tối đa 1 lần/20 giờ · Số liệu: 1 lần/6 giờ · Tối ưu: 1 lần/20 giờ.

@@ -357,7 +357,7 @@ def recover(c):
 LEAN = ["--strict-mcp-config", "--disable-slash-commands", "--tools",
         "Bash,PowerShell,Read,Edit,Write,Glob,Grep,Agent,WebSearch,WebFetch,ToolSearch"]
 # Bước của vòng cách lần chạy THẬT trước ít nhất bấy nhiêu giờ mới đáng mở phiên Claude (0 = chỉ theo điều kiện riêng).
-STAGE_MIN_H = {"mkt_trend": 20, "mkt_report": 6, "mkt_comments": 6, "content_make": 0, "content_optimize": 20}
+STAGE_MIN_H = {"mkt_trend": 20, "mkt_report": 12, "mkt_comments": 12, "content_make": 0, "content_optimize": 20}
 
 
 def hours_since_ok(c, typ):
@@ -384,10 +384,39 @@ IDEAS_MIN = 12          # 4 bài/ngày → luôn giữ ≥ 3 ngày ý tưởng p
 MAKE_AHEAD_H = 36       # bài chưa hẹn giờ sớm nhất còn xa hơn bấy nhiêu giờ (và đã có kịch bản) → chưa cần làm
 
 
+# Ngân sách token (anh: hạn mức TUẦN của gói Pro, thứ Năm đã 20%). Đo bằng cost ước tính của các phiên agent
+# (đô API, chỉ để so tương đối). Cửa sổ trượt 7 ngày, chừa phần lớn hạn mức cho anh dùng.
+WEEK_USD = float(os.environ.get("AGENT_WEEK_USD", "90"))
+DAY_USD = WEEK_USD / 7
+
+
+def spent(c, days):
+    since = (NOW() - dt.timedelta(days=days)).isoformat() if days >= 1 else NOW().strftime("%Y-%m-%d")
+    return c.execute("SELECT COALESCE(SUM(cost),0) FROM runs WHERE started>=?", (since,)).fetchone()[0]
+
+
+def budget_gate(c, typ):
+    """Hết ngân sách → lý do bỏ qua. Làm bài (content_make) được ưu tiên: chỉ dừng khi vượt gấp đôi mức ngày."""
+    week, today = spent(c, 7), spent(c, 0)
+    why = None
+    if week >= WEEK_USD:
+        why = f"hết ngân sách tuần (${week:.0f}/${WEEK_USD:.0f} trong 7 ngày)"
+    elif typ != "content_make" and today >= DAY_USD:
+        why = f"hôm nay đã tiêu ${today:.1f} (mức ngày ${DAY_USD:.0f}), để dành cho làm bài"
+    elif typ == "content_make" and today >= 2 * DAY_USD:
+        why = f"hôm nay đã tiêu ${today:.1f}, gấp đôi mức ngày — làm tiếp ngày mai"
+    if why:
+        queue_msg(c, "msg", "Agent đang tiết kiệm token: " + why.split(" (")[0] + ". Việc ít quan trọng tạm dừng; "
+                  "bài đã hẹn giờ vẫn lên bình thường.", src_day=True)
+    return why
+
+
 def gate(c, typ):
     """Kiểm bằng Python (0 token) xem bước vòng có việc thật không. Trả lý do bỏ qua, hoặc None = chạy Claude."""
     h = hours_since_ok(c, typ)
     try:
+        if (b := budget_gate(c, typ)):
+            return b
         if typ == "content_make":
             when, st, _ = calendar_ahead()
             if when and st != "ý tưởng" and when > NOW() + dt.timedelta(hours=MAKE_AHEAD_H):
