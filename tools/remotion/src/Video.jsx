@@ -72,8 +72,14 @@ const Header = ({ t, brand, starts, total, long }) => {
 };
 
 // ---------- hiệu ứng vào ----------
-const useEnter = (delay, anim) => {
+// first = cảnh mở đầu: KHÔNG được trống ở khung 0 (người lướt Shorts quyết định trong ~1 giây,
+// khung đầu trống làm 91,6% lướt qua — bài 04, 10/12/2026). Hiện đủ ngay, chỉ "đập" nhẹ cho có chuyển động.
+const useEnter = (delay, anim, first) => {
   const f = useCurrentFrame();
+  if (first) {
+    const k = interpolate(f, [0, 8, 16], [1.06, 0.98, 1], clamp);
+    return { opacity: 1, transform: `scale(${k})` };
+  }
   const s = spring({ frame: f - delay, fps: FPS, config: { damping: 14, mass: 0.7 } });
   const o = interpolate(f - delay, [0, 6], [0, 1], clamp);
   const tr = anim === "left" ? `translateX(${(1 - s) * -80}px)`
@@ -82,11 +88,12 @@ const useEnter = (delay, anim) => {
   return { opacity: o, transform: tr };
 };
 
-const Line = ({ ln, i, t, anim }) => {
-  const st = useEnter(4 + i * 5, anim);
+const Line = ({ ln, i, t, anim, first }) => {
+  const st = useEnter(4 + i * 5, anim, first);
   let size = 64, color = t.fg, weight = 700, s = ln;
   if (ln.startsWith("! ")) { size = 92; color = t.a2; s = ln.slice(2); }
   else if (ln.startsWith("> ")) { size = 110; color = t.a1; s = ln.slice(2); }
+  if (first) size = Math.round(size * 1.3); // hook: chữ to chiếm nửa trên màn hình
   else if (ln.startsWith('"')) weight = 400;
   return (
     <div style={{ ...st, fontFamily: t.font, fontWeight: weight, fontSize: size, color, lineHeight: 1.22,
@@ -95,9 +102,9 @@ const Line = ({ ln, i, t, anim }) => {
 };
 
 // ---------- cửa sổ trình duyệt chứa ảnh/clip màn hình ----------
-const Window = ({ t, clip, isImage, anim, maxW, maxH }) => {
+const Window = ({ t, clip, isImage, anim, maxW, maxH, first }) => {
   const f = useCurrentFrame();
-  const st = useEnter(10, anim === "scale" ? "scale" : "up");
+  const st = useEnter(10, anim === "scale" ? "scale" : "up", first);
   const zoom = isImage ? interpolate(f, [0, 300], [1, 1.07], clamp) : 1;
   const chrome = t.dark ? "#2A2D36" : "#E5E7EB";
   return (
@@ -164,7 +171,8 @@ const Captions = ({ t, voice, speech, long }) => {
   const f = useCurrentFrame();
   const sec = f / FPS;
   const groups = chunks(voice, speech);
-  const g = groups.find((c) => sec >= c[0].s && sec < c[c.length - 1].e + 0.05);
+  // trước câu đầu (0–0,15 s) vẫn hiện sẵn cụm phụ đề đầu, không để trống
+  const g = groups.find((c) => sec >= c[0].s && sec < c[c.length - 1].e + 0.05) || (sec < groups[0]?.[0].s ? groups[0] : null);
   if (!g) return null;
   const pop = spring({ frame: f - Math.round(g[0].s * FPS), fps: FPS, config: { damping: 12 } });
   return (
@@ -184,7 +192,7 @@ const Captions = ({ t, voice, speech, long }) => {
 };
 
 // ---------- 1 cảnh ----------
-const Scene = ({ sc, t, anim, long }) => {
+const Scene = ({ sc, t, anim, long, first }) => {
   const { width: W, height: H } = useVideoConfig();
   const M = 90;
   const top = long ? 190 : 300;
@@ -200,11 +208,11 @@ const Scene = ({ sc, t, anim, long }) => {
           <Prompt t={t} text={sc.prompt} anim={anim} dur={sc.dur} />
         ) : (
           <div style={{ flex: side ? "0 0 44%" : "0 0 auto" }}>
-            {sc.text.map((ln, i) => <Line key={i} ln={ln} i={i} t={t} anim={anim} />)}
+            {sc.text.map((ln, i) => <Line key={i} ln={ln} i={i} t={t} anim={anim} first={first} />)}
           </div>
         )}
         {hasClip ? (
-          <Window t={t} clip={sc.clip} isImage={sc.clipIsImage} anim={anim}
+          <Window t={t} clip={sc.clip} isImage={sc.clipIsImage} anim={anim} first={first}
             maxW={side ? W * 0.5 : W - 2 * M} maxH={side ? H - 360 : H - 1000} />
         ) : null}
       </div>
@@ -225,7 +233,7 @@ export const Video = (p) => {
       <Series>
         {p.scenes.map((sc, i) => (
           <Series.Sequence key={i} durationInFrames={frames[i]}>
-            <Scene sc={sc} t={t} anim={p.anim} long={p.long} />
+            <Scene sc={sc} t={t} anim={p.anim} long={p.long} first={i === 0 && !p.long} />
           </Series.Sequence>
         ))}
       </Series>

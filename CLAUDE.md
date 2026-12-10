@@ -59,7 +59,11 @@ Không bài nào được đăng chỉ để đủ số. Trước khi đăng, t�
 
 > Cập nhật 09/12/2026 theo `docs/research.md`.
 
-- **Hook 2 giây đầu:** nêu **việc cụ thể + kết quả đo được** ("Viết công thức Excel trong 3 giây"), chữ lớn ngay khung đầu. Không mở bằng "Xin chào các bạn".
+- **Hook 2 giây đầu (quan trọng nhất — số liệu 10/12: 76–92% người xem lướt qua ngay):**
+  - **Khung 0 không được trống**: cảnh `## hook` bắt buộc có `CHỮ:` + `CLIP:` (ảnh KẾT QUẢ hoặc trước/sau). Bộ dựng hiện cảnh đầu đủ ngay từ khung 0, chữ to ×1,3; thiếu CLIP thì `make_video.py` dừng.
+  - Câu hook nêu **kết quả người xem sẽ có**, không nêu vấn đề: ✅ "Xoá người khỏi ảnh trong 10 giây" / ❌ "Câu lệnh AI thiếu 4 thứ này". Tối đa 2 dòng chữ, ≤ 8 chữ/dòng.
+  - Câu đọc đầu tiên ≤ 2 giây, vào thẳng kết quả. Không mở bằng "Xin chào", không giới thiệu kênh.
+- **Giữ người xem tới cuối:** nhắm 25–40 giây (dài hơn chỉ khi nội dung thật sự cần); câu kết nối lại được với câu mở để video tự lặp; gắn "Mẹo NN/30" trong câu kết và hứa mẹo tiếp theo (lý do để đăng ký).
 - **1 việc thật + 1 câu lệnh dán vào là chạy** mỗi video. Câu lệnh hiện **nguyên văn ≥ 3 giây** để người xem chụp lại; dán nguyên văn vào mô tả.
 - **Cảnh:** ưu tiên quay màn hình thao tác thật (ô chat, Excel, Docs), không chỉ chữ trên nền.
 - **Dài khoảng 30–45 giây, nhưng vượt cũng được** (anh duyệt 09/12/2026): không cắt lời/cảnh chỉ để ép vào 45s; nội dung cần thì cứ để dài (Shorts tối đa 3 phút).
@@ -90,7 +94,7 @@ Không bài nào được đăng chỉ để đủ số. Trước khi đăng, t�
 2. **Bài hôm nay đã lên chưa?** Đối chiếu `content/calendar.md` với kênh. Cập nhật trạng thái.
 3. **Chuẩn bị bài ngày mai** nếu chưa "đã hẹn giờ" (theo đúng `playbooks/upload-youtube.md`).
 4. **Trả lời bình luận** mới (tối đa ~20 bình luận/lần, bỏ qua spam, không tranh cãi).
-5. **Ghi số liệu:** lượt xem, **lượt chia sẻ**, thời lượng xem trung bình, người đăng ký mới. Chỉ số chính là **chia sẻ và tỉ lệ xem hết**, không phải like.
+5. **Ghi số liệu:** **% Ở lại xem (so với Bỏ qua) trên Trang Shorts**, lượt xem, lượt chia sẻ, thời lượng xem trung bình, người đăng ký mới. Chỉ số chính là **% ở lại xem, chia sẻ và tỉ lệ xem hết**, không phải like hay view thô (Shorts tính view ngay khi lướt tới).
 6. **Ghi nhật ký** vào `logs/journal.md` theo mẫu có sẵn.
 
 ## 6. Bài học & góp ý của anh
@@ -109,6 +113,7 @@ Không bài nào được đăng chỉ để đủ số. Trước khi đăng, t�
 - 09/12/2026: **Làm tới đâu ghi tới đó** (anh: tắt máy mở lại phải biết làm tiếp từ đâu): xong mỗi bước → `agent.py note "..."` vào `memory/progress.md`; mở máy agent tự nối lại phiên bị ngắt và làm tiếp, không làm lại bước đã xong, không đăng trùng.
 - 09/12/2026: **Đăng 4 bài/ngày** (anh: "1 ngày ít nhất cũng phải 4 bài") — khung 07:00 · 12:00 · 19:00 · 21:30. Bài 05–07 giữ giờ đã hẹn 19:00; các bài sau xếp vào khung trống từ 10/12. Vẫn giữ luật chất lượng 3 câu hỏi: thiếu bài tốt thì để trống khung, không đăng cho đủ số.
 - 09/12/2026: **Agent tốn token quá** (anh) → việc nào không có gì làm thì Python tự bỏ qua, không mở Claude; phiên Claude chỉ nạp tool cần dùng. Xem "Tiết kiệm token" trong `playbooks/always-on.md`.
+- 10/12/2026: **Hook phải giữ chân ngay khung đầu** (anh: view lên nhưng chưa tốt, cao nhất ~200). Studio cho thấy bài 04 có 197 view nhưng 91,6% lướt qua (khung 0 trống vì chữ chờ bay vào); bài 01–03 lướt qua 76–79%; 0 sub từ video. Đã sửa bộ dựng (cảnh đầu hiện đủ ngay, chữ to) + bắt buộc hook có CLIP kết quả. Chỉ số chính để đánh giá bài: **"Ở lại xem" trên Trang Shorts** (mục tiêu ≥ 40%, tốt ≥ 60%), rồi mới tới view.
 - 09/12/2026: Repo phải **tự động từ đầu tới cuối** — anh không thu, không quay; dùng giọng nhân bản + tự quay màn hình, tự đăng, tự đọc số liệu để tối ưu.
 
 ## Bản đồ repo

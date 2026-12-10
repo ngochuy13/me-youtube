@@ -451,6 +451,11 @@ def build(script_path: Path):
     if long:
         use_long()
     name = script_path.stem
+    if not long:
+        h = scenes[0] if scenes else {}
+        if not (h.get("clip") and h.get("text")):
+            sys.exit("DỪNG: cảnh đầu (## hook) phải có CHỮ (câu nêu KẾT QUẢ) + CLIP (ảnh kết quả/trước-sau). "
+                     "Khung 0 trống hoặc chỉ có chữ → người xem lướt qua (xem CLAUDE.md mục 3 · Hook).")
     theme = pick_theme(name, meta)
     T.clear()
     T.update(THEMES[theme])

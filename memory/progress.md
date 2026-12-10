@@ -1,9 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 09/12 18:58 [f08eadfe] bai 06: da thu meo tren Gemini free (09/12/2026, tro chuyen tam thoi) - dung nhu kich ban: ban 1 co placeholder [X]/sao ngu, cham 6.5/10, chi ra 3 diem yeu, ban 2 co so lieu cu the (22% chot deal, 4.2 ty, 115% KPI), het [X]. Da luu 4 anh content/clips/06-*.png. Buoc tiep: cap nhat tested: trong script, them CLIP:, dung make_video.py.
-- 09/12 19:01 [f08eadfe] bai 06: dung video xong (Remotion, theme sang - khac bai 05 theme rung, 39.7s, 4 clip Gemini that). Qua 3 cau hoi chat luong. Buoc tiep: upload.py upload (hen gio 11/12 19:00).
-- 09/12 19:02 [f08eadfe] bai 06: da hen gio YouTube 11/12/2026 19:00 (https://youtube.com/shorts/3UH5W8RF-kM, nhan AI bat). calendar.md cap nhat 'da hen gio'. FB CHUA dang - theo dung quy uoc daily-run.md 3c (giong bai 05): chi dang Reel khi YouTube da cong khai (gio da qua), bai 06 con 2 ngay nua moi toi gio. Se dang FB o lan chay sau khi qua 11/12 19:00. Xong viec 4/5 PM giao.
-- 09/12 19:03 [f08eadfe] Vong PM viec 4/5 (San xuat) xong - Content lam bai 06: thu meo tren Gemini dung nhu kich ban (them tested: + 4 clip thuc), dung Remotion theme sang (khac bai 05 theme rung), da hen gio YouTube 11/12 19:00 (https://youtube.com/shorts/3UH5W8RF-kM), calendar.md cap nhat. FB Reel chua dang (dung quy uoc, cho YouTube cong khai) - da dat timer publish_due 11/12 19:05. Khong co viec can bao anh. Cho su kien viec 5/5 (content_optimize).
 - 09/12 19:04 [f08eadfe] ■ Xong: ** Team Content thử mẹo bài 06 trên Gemini free, đúng y kịch bản (chỉ thêm clip thật + ghi `tested:`). Dựng xong (theme "sang", khác bài 05), đã hẹn giờ YouTube 11/12/2026 19:00: https://youtube.com/s
 - 09/12 19:04 ⏭ Hẹn content_optimize lúc 19:04
 - 09/12 19:04 [102dbe2f] ▶ Bắt đầu (content_optimize)
@@ -80,3 +76,7 @@
 - 10/12 06:38 [c51121b2] bài 09: đã hẹn giờ YouTube 10/12/2026 12:00 (https://youtube.com/shorts/E5by-1q91JY, nhãn AI bật). Bước tiếp: nén video cho FB (11.26MB ≥ 9.5MB) + hẹn Reel FB cùng giờ.
 - 10/12 06:44 [c51121b2] bài 09: đã hẹn giờ Reel FB 10/12/2026 12:00 cùng giờ YouTube (nhãn AI bật, caption có câu lệnh SUMIF). calendar.md -> đã hẹn giờ kèm cả 2 link. Bước tiếp: timer check_stats 2 ngày.
 - 10/12 06:44 [c51121b2] bài 09: xong toàn bộ (YouTube + FB hẹn 10/12 12:00, calendar.md cập nhật, commit 2dac1ff). Timer check_stats đặt 12/12 06:44. Không có việc dở.
+- 10/12 06:45 [c51121b2] ■ Xong: Bài 09 đã xong và đăng xong: YouTube + Facebook Reel hẹn giờ 10/12 12:00 (theme "neon", qua đủ 3 câu hỏi chất lượng), đã xác minh thực tế (lịch + git log khớp), cập nhật `board.md` và push (89ef2f2). 
+- 10/12 06:45 ⏭ Hẹn content_optimize lúc 06:45
+- 10/12 06:45 ⏭ Bỏ qua Tối ưu — vừa chạy 11 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
+- 10/12 06:45 ⏭ Hẹn mkt_trend lúc 07:45

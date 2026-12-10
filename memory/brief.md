@@ -9,6 +9,7 @@
 - Ghi chú: docs/research.md mục Trend mới cập nhật 09/12 (trong 24h) → lượt này không web search thêm, dùng lại dữ liệu cũ. Lặp lại tra vào các thứ Hai tới.
 
 ## Số liệu
+- **Studio 10/12 07:26 (đọc tay):** % Ở lại xem — 04: 8,4% (197 xem, khung đầu trống), 01: 23,9%, 03: 21,1%, 02: 1/2. 0 sub từ video, 96% view từ Trang Shorts. ⇒ View cao của bài 04 KHÔNG phải bài tốt; vấn đề chung là hook khung đầu. Từ bài 10: hook = chữ kết quả + ảnh kết quả ngay khung 0 (CLAUDE.md mục 3).
 - YouTube Analytics (shares, %xem, sub+) trả rows rỗng cho cả 5 bài — video quá mới, YouTube chưa xử lý xong (thường trễ 1–3 ngày). Dùng tạm lượt xem thô (Data API) để so sánh.
 - Tốt nhất tạm thời: bài 04 "Đưa 1 ví dụ mẫu để AI viết đúng giọng của bạn" — 240 xem, cao hẳn so với các bài còn lại cùng đăng hôm nay → hook cụ thể + demo giọng văn thật có thể là lý do.
 - Kém nhất tạm thời: bài 02 "Bắt AI hỏi lại bạn trước khi trả lời" — 1 xem; bài 03 — 16 xem. Cả hai mới đăng cùng ngày nên có thể chỉ do mới/ít thời gian lên hiển thị, chưa đủ để kết luận hook yếu — cần đọc lại sau 24–48h.
