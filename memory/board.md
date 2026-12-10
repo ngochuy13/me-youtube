@@ -1,8 +1,9 @@
 # Bảng việc của PM
 
-Vòng vừa xong (sự kiện content_make 12:01):
-- PM **tiếp tục bỏ qua** việc "làm bài mới" (bài 12) — lý do mới nhận ra: giới hạn upload YouTube chặn từ ~08:17 sáng nay là giới hạn **hằng ngày/24h**, không phải cứ 2h là tự mở; 12:01 mới ~3,5h sau, còn quá xa mốc reset thật (~11/12 08:17). Backlog 7 bài vẫn còn nguyên (08/05/10/11/06/07 + 31). Không giao Content làm bài mới lần này.
-- **Đề xuất cho vòng sau:** `redo_uploads`/`redo_long31` nên giãn ra gần mốc ~24h (≈ 11/12 08:17) thay vì thử lại mỗi 2h — thử sớm chỉ tốn quota API vô ích vì limit theo ngày. PM không tự đổi timer này (ngoài sự kiện được giao lần này); để vòng xử lý redo_uploads/redo_long31 kế tiếp tự quyết.
+Vòng vừa xong (sự kiện content_optimize + redo_uploads, 12:03):
+- **redo_uploads: bỏ qua**, KHÔNG thử API lần này — giới hạn upload là theo ngày/24h từ ~08:17 sáng nay, 12:03 mới ~4h sau, còn quá xa mốc reset. Đã tự đổi timer `redo_uploads` → 11/12 08:20 (gần mốc 24h thật), không còn thử mỗi 2h vô ích. `redo_long31` (timer riêng, 12:33) không đụng tới lần này.
+- **content_optimize: bỏ qua** — ứng viên duy nhất trong brief (bài 02, 1 xem) mới đăng 09/12 15:05, tới giờ chỉ ~21h, brief tự ghi rõ cần chờ 24–48h mới đủ dữ liệu kết luận hook yếu. Tối ưu lúc này là vội. Đặt lại timer `content_optimize` → 10/12 15:10 (khi bài 02 qua mốc 24h) để kiểm lại.
+- Backlog "video xong" chờ giới hạn upload mở (7 bài): 08, 05, 10, 06, 07, 11 (Shorts) + 31 (video dài). Không đổi gì.
 
 Vòng trước (09:31–10:33): dò lại bài 08 và 31 → vẫn chặn giới hạn upload; làm xong bài 11 (kịch bản+video, chưa đăng); đặt lại timer redo_uploads 12:01, redo_long31 12:33.
 

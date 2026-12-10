@@ -1,10 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 09/12 22:25 ⏭ Bỏ qua Số liệu — vừa chạy 3 giờ trước (chạy lại sau 6 giờ) (không mở Claude, 0 token)
-- 09/12 22:25 ⏭ Hẹn mkt_comments lúc 22:25
-- 09/12 22:25 ⏭ Bỏ qua Bình luận — YouTube không có bình luận mới chưa trả lời (Facebook kiểm lại sau 3 giờ) (không mở Claude, 0 token)
-- 09/12 22:25 ⏭ Hẹn content_make lúc 22:25
-- 09/12 22:25 [32cde328] ▶ Bắt đầu (content_make)
 - 10/12 06:32 [32cde328] ⚠ Lần chạy trước bị ngắt (tắt máy/treo) — sẽ làm tiếp từ bước ghi cuối.
 - 10/12 06:32 [c51121b2] ▶ Bắt đầu (content_make) — nối lại phiên 32cde328
 - 10/12 06:33 [c51121b2] PM: phien truoc (32cde328) bi ngat khi dang dung bai 09 - da tao xong 3 file TTS (output/09-cong-thuc-excel/*.wav) nhung chua dung video/dang. Giao lai Content tiep tuc (khong tao lai TTS), du kien xong dung+upload YouTube+FB bai 09 slot 10/12 12:00.
@@ -80,3 +75,8 @@
 - 10/12 12:01 [49a1eb9a] ▶ Bắt đầu (content_make)
 - 10/12 12:02 [49a1eb9a] PM: su kien content_make 12:01 - tiep tuc BO QUA lam bai moi (bai 12). Ly do: gioi han upload YouTube bi chan tu ~08:17 sang nay (loi 'exceeded number of videos'), day la gioi han hang ngay/24h chu khong phai 2h - 12:01 moi la ~3.5h sau, con qua xa moc reset. Backlog 7 bai 'video xong' (08/05/10/11/06/07 Shorts + 31 video dai) van cho. Khong giao Content lam bai moi lan nay de tranh tang backlog. Giu bai 12 'y tuong'. Cho redo_uploads/redo_long31 tu kiem tra lai (chi nen thu lai gan moc ~24h tu 08:17, tuc khoang 11/12 08:17), khong thu moi 2h mot vo ich.
 - 10/12 12:02 [49a1eb9a] PM: xong vong content_make 12:01 - khong giao Content, cap nhat board.md (de xuat gian timer redo_uploads/redo_long31 ve gan moc 24h ~11/12 08:17 thay vi 2h).
+- 10/12 12:03 [49a1eb9a] ■ Xong: Vòng content_make 12:01: tiếp tục **bỏ qua** làm bài 12 mới — giới hạn upload YouTube là theo ngày (chặn từ ~08:17 sáng nay), chưa tới mốc reset nên backlog 7 bài vẫn đứng yên, không giao Content lần 
+- 10/12 12:03 ⏭ Hẹn content_optimize lúc 12:03
+- 10/12 12:03 [4c5f5a90] ▶ Bắt đầu (content_optimize, redo_uploads)
+- 10/12 12:04 [4c5f5a90] PM: vong content_optimize+redo_uploads 12:03 - BO QUA ca 2. redo_uploads: gioi han upload YouTube theo ngay tu ~08:17 sang nay, 12:03 con qua xa moc reset ~11/12 08:17, khong thu lai API; da doi timer -> 11/12 08:20. content_optimize: bai 02 (1 xem) moi ~21h tu luc dang (09/12 15:05), brief ghi can doi 24-48h moi du lieu, chua toi uu; doi timer -> 10/12 15:10. board.md da cap nhat.
+- 10/12 12:04 [4c5f5a90] ■ Xong: Vong 12:03 bo qua ca redo_uploads (chua toi moc reset gioi han upload ~24h, con ~20h nua) va content_optimize (bai 02 moi 21h, can doi toi 24h theo brief). Da gian 2 timer hop ly hon (redo_uploads->11/12 08:20, content_optimize->10/12 15:10), cap nhat board.md. Khong send anh (khong co gi bat thuong).
