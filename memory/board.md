@@ -9,4 +9,8 @@ Vòng vừa xong (sự kiện redo_long31, 12:46–12:58) — **giới hạn upl
 Việc dở (chờ timer/vòng sau):
 - Đọc số liệu: bài 01–04, 09 (check_stats 09:00, 09:30 FB long31, 17:55, 19:26, 22:09, 06:44 — theo đúng giờ hẹn); thêm bài 05/06/07/08/10/11/31 vào vòng check_stats kế tiếp (mới đăng 10/12 12:5x, chưa đủ ~24h, đừng vội tối ưu).
 - content_optimize bài 02 (1 xem) — timer 15:10 khi đủ 24h mới xét.
-- Có thể giao Content làm bài 12 (mới) ở vòng tới, vì backlog đã giải quyết xong.
+
+Vòng 13:16 (sự kiện content_make) — đã giao Content 2 việc, ĐANG CHẠY (nền):
+1) Làm + đăng bài 12 ("Tóm tắt PDF dài → 5 ý", ý tưởng gần nhất chưa hẹn giờ) — giữ nguyên ý, không đổi theo brief (trend Nano Banana/Gemini Live đã có lịch riêng, không trùng).
+2) Đăng TikTok backlog — CHƯA bài nào có "· TT" trong lịch; giao đăng 01,02,03,04,08,09,05,10,06,07,11 (bỏ bài 31 vì là video dài 16:9, không hợp TikTok dọc), tối đa 6 bài/lượt rồi hẹn timer 2h tiếp tục phần còn lại.
+Chờ kết quả Content để cập nhật board + calendar.
