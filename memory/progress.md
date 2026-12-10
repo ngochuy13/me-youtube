@@ -1,10 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 10/12 08:18 ⏭ Bỏ qua Tối ưu — vừa chạy 13 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
-- 10/12 08:18 ⏭ Hẹn mkt_trend lúc 09:18
-- 10/12 09:02 Bài 31 video dài: FB đã đăng 10/12 (720p); YouTube bị chặn giới hạn tải lên, chờ đăng lại
-- 10/12 09:31 ⏭ Bỏ qua Xu hướng — vừa chạy 14 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
-- 10/12 09:31 ⏭ Hẹn mkt_report lúc 09:31
 - 10/12 09:31 ⏭ Bỏ qua Số liệu — vừa chạy 1 giờ trước (chạy lại sau 6 giờ) (không mở Claude, 0 token)
 - 10/12 09:31 ⏭ Hẹn mkt_comments lúc 09:31
 - 10/12 09:31 ⏭ Bỏ qua Bình luận — YouTube không có bình luận mới chưa trả lời (Facebook kiểm lại sau 5 giờ) (không mở Claude, 0 token)
@@ -80,3 +75,8 @@
 - 10/12 14:31 [ad3a0b34] ▶ Bắt đầu (mkt_report)
 - 10/12 14:38 [ad3a0b34] Marketing: xong việc Số liệu (vòng mkt_report 14:31). Đọc Studio % ở lại xem cho 11 bài Shorts + bài dài 31 (Data API + YouTube Studio). Bài 04 vẫn thấp nhất 8,4% (không đổi 24h), bài 08/09 (hook đã sửa) lên 13,2%/18,8% - đỡ hơn nhưng chưa đạt 40%. Bài 05-07,10,11 quá mới (0-5 xem). FB: bài 09 ảo 226 xem nhưng chỉ 24 qua giây thứ 3. Phát hiện bất thường: Instagram 0 bài viết dù đã đăng 11 Reel FB (cross-post có vẻ hỏng); TikTok Studio chưa có bài nào (khớp lịch, Content chưa đăng TT). Đã cập nhật memory/brief.md mục Số liệu.
 - 10/12 14:39 [ad3a0b34] PM: giao Marketing doc so lieu (vong mkt_report 14:31) - xong, cap nhat brief.md: bai 04 xac nhan hook yeu (8,4%, khong doi), bai 08/09 do hon (13-19%) nhung chua dat 40%; phat hien Instagram @ngochuy13 0 bai viet du da dang 11 Reel FB -> da send bao anh kiem tra lai noi tai khoan. Buoc tiep: cho ket qua Content (bai 12 + TikTok backlog dang chay nen).
+- 10/12 14:40 [ad3a0b34] ■ Xong:  đã đăng, xác nhận bài 04 hook yếu thật (8,4%, không đổi sau 24h), bài 08/09 (hook đã sửa) đỡ hơn nhưng chưa đạt ngưỡng tốt 40%. Phát hiện Instagram @ngochuy13 không nhận cross-post dù 11 Reel FB đã đ
+- 10/12 14:40 ⏭ Hẹn mkt_comments lúc 14:40
+- 10/12 14:40 [e3bef358] ▶ Bắt đầu (mkt_comments)
+- 10/12 14:43 [e3bef358] Marketing: kiem tra lai binh luan 10/12 14:40 (sau khi dang bai 05-11+31) - van 0 binh luan moi tren YouTube, Facebook, Instagram (Meta Business Suite to-do list sach); TikTok chua co bai dang nen cung chua co binh luan. Khong co gi de tra loi. Da cap nhat memory/brief.md muc Khan gia hoi gi + De xuat cho Content, luu y TikTok/Instagram chua dang duoc du bai can PM/Content kiem tra lai.
+- 10/12 14:44 [e3bef358] PM: vong mkt_comments 14:40 - Marketing xac nhan van 0 binh luan moi ca 4 nen tang (YouTube/FB/IG sach, TikTok chua co bai dang). Cap nhat brief.md. Khong send anh (khong bat thuong moi). Viec ke: xac nhan trang thai TikTok backlog voi Content.

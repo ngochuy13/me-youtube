@@ -18,12 +18,13 @@
 - Tổng: bài 01–04 ổn định (không tăng không giảm thêm), bài 08–09 (hook mới) có % ở lại xem khá hơn bài 04 nhưng vẫn dưới ngưỡng tốt; bài 05–07,10,11 quá mới để đánh giá, đọc lại vòng sau (tối nay/mai).
 
 ## Khán giả hỏi gì (từ bình luận)
-- Kiểm tra lúc 10/12 08:04. YouTube (`upload.py comments 50`, API quét toàn kênh `allThreadsRelatedToChannelId`): **0 bình luận chưa trả lời** trên tất cả video (kể cả bài 09 mới `4WSTYDZKGXw`).
-- Facebook (Chrome, trang "Reels" của fanpage): chỉ có **4 reel đang công khai** (ứng với bài 01–04, lượt xem 213/139/134/137 — tăng nhẹ so với lần đọc trước); bài 05–09 chưa thấy reel mới nào lên (đang chờ đăng lại/hẹn giờ). Mở từng reel: cả 4 đều **"No comments yet"**. Có vài lượt thích mới (1–2 like/reel) nhưng không phải bình luận, không cần trả lời.
-- Kết luận: vẫn **chưa có bình luận nào** để trả lời ở cả 2 nền tảng — không phải bỏ sót, kênh còn rất mới và vừa làm lại bài 05–09 sáng nay nên chưa có thêm reach để sinh bình luận. Vòng sau nên kiểm tra lại sau khi bài 05–09 lên lại và bài 09 (FB) công khai.
+- Kiểm tra lại lúc **10/12 14:40** (sau khi bài 05–11 + bài dài 31 đã đăng, FB bài 09 lên tới 226 view). YouTube (`upload.py comments 50`, quét toàn kênh): **vẫn 0 bình luận chưa trả lời** trên mọi video.
+- Facebook + Instagram (Meta Business Suite, to-do list gộp cả 2 tài khoản): **"You're up to date on your to-do list"** — không có bình luận/tin nhắn chưa đọc.
+- TikTok Studio › Bình luận: **"Chưa có bình luận nào"** (khớp với "Chưa có bài đăng nào" — TikTok chưa có video nào được đăng thật, dù lịch ghi · TT).
+- Kết luận: **0 bình luận mới** ở cả 4 nền tảng, không có gì để trả lời (không bịa). View tăng (FB bài 09 lên 226) nhưng chưa sinh ra tương tác dạng bình luận — kênh/trang còn quá mới (2 follower FB).
 
 ## Đề xuất cho Content
 - Bài mới nên làm: mẹo "sửa ảnh bằng 1 câu" với Nano Banana 3 trên Gemini (trước/sau rõ, dễ chia sẻ) hoặc mẹo luyện nói tiếng Anh bằng Gemini Live.
 - Ưu tiên quay thao tác trên Gemini, câu lệnh tiếng Việt, nhóm sinh viên/học tập.
-- Bài cũ nên tối ưu: bài 02 (1 xem) — nếu sau 24–48h vẫn thấp, thử đổi mô tả/thêm hashtag liên kết bài 01 (chủ đề gần); bài 01 — gắn "video liên quan" sang bài 04 (đang chạy tốt nhất) khi có bài dài tuần 1.
-- Vì chưa có bình luận nào: cuối mỗi video nên nhắc rõ hơn câu hỏi kết ("Bạn hay dùng AI cho việc gì nhất?") để mời tương tác, có thể ghim/trả lời 1 bình luận mẫu của kênh để mồi. Ưu tiên đăng lại bài 05–09 sớm để có thêm dữ liệu bình luận/số liệu cho vòng sau.
+- Bài cũ nên tối ưu: bài 04 — hook vẫn yếu nhất (8,4% ở lại xem) dù 197 xem, cần làm lại hook theo mẫu bài 08; bài 01 — gắn "video liên quan" sang bài 04/08 khi có bài dài tuần 1.
+- **Việc kỹ thuật cần Content/PM xử lý trước (ưu tiên hơn chờ bình luận):** TikTok chưa có video nào đăng thật (Studio báo "Chưa có bài đăng nào") — kiểm tra lại bước hẹn giờ TikTok cho bài 05–11; Instagram vẫn chưa thấy bài tự đăng qua cross-post từ FB. Có bình luận mới thì nền tảng mới có người xem để hỏi — nên đăng đủ 4 kênh trước, bình luận sẽ tới.

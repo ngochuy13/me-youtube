@@ -20,3 +20,8 @@ Vòng 14:31 (sự kiện mkt_report) — giao Marketing đọc số liệu toàn
 - FB bài 09: view cao (226) nhưng xem trung bình chỉ 2s → view ảo, không phải tín hiệu tốt.
 - **Phát hiện cần anh xử lý**: Instagram @ngochuy13 đang 0 bài viết dù 11 Reel FB đã đăng — Share-to-Instagram có thể không chạy. Đã `send` báo anh (ngoài quyền PM/Content, đụng tới liên kết tài khoản — CLAUDE.md cấm agent tự đổi).
 - Việc kế: khi content_optimize tới, cân nhắc giao Content cải thiện thêm hook các bài hook còn dưới 40% (không phải bài 04 — hook đã chốt, đăng rồi); vòng check_stats tới đọc số liệu 05-07,10,11,12 khi đủ 24h.
+
+Vòng 14:40 (sự kiện mkt_comments) — giao Marketing trả lời bình luận YouTube/FB/IG/TikTok, XONG:
+- Vẫn **0 bình luận mới** ở cả 4 nền tảng (YouTube API sạch, Meta Business Suite to-do list sạch, TikTok chưa có bài đăng nên chưa có bình luận) — không trả lời gì, không bịa. brief.md mục "Khán giả hỏi gì"/"Đề xuất cho Content" đã cập nhật.
+- Xác nhận lại việc đã biết: TikTok vẫn chưa có bài nào đăng thật (khớp lịch "Studio: Chưa có bài đăng nào") — việc "đăng TikTok backlog" giao Content ở vòng 13:16 có vẻ chưa chạy xong/chưa tới lượt (vòng 13:16 chỉ thấy tiến độ bài 12, không thấy xác nhận TikTok). Việc kế: khi content_make/content_optimize tới, hỏi Content xác nhận trạng thái TikTok backlog, đừng giao trùng nếu đang chạy.
+- Không cần `send` anh — chưa phải bất thường mới, đã nằm trong việc dở đã biết (Instagram cross-post + TikTok backlog).

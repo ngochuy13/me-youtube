@@ -87,3 +87,6 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 - 10:3x: dò lại bài 31 (video dài) — vẫn chặn upload. Timer redo_uploads 12:01, redo_long31 12:33.
 - 10:46 content_make: bỏ qua làm bài mới (12) — backlog 7 bài đã "video xong" vẫn chặn upload, làm thêm chỉ tăng backlog.
 - 12:03 bỏ qua redo_uploads (còn ~20h tới mốc reset 24h, timer dời 11/12 08:20) và content_optimize (bài 02 mới 21h, chưa đủ 24h để tối ưu, timer dời 15:10).
+- 12:46 redo_long31: giới hạn upload MỞ LẠI sớm hơn dự kiến — bài 31 + bài 08 lên YouTube; giao Content đăng tiếp 05/10/06/07/11 → cả 7 bài backlog lên YouTube+Facebook. 13:16 giao Content làm bài 12 (tóm tắt PDF) + đăng TikTok backlog 11 bài.
+- 14:31 mkt_report: bài 04 xác nhận hook yếu (8,4% ở lại xem, không đổi 24h); bài 08/09 (hook sửa) đỡ hơn (13,2%/18,8%) nhưng chưa đạt 40%. Phát hiện Instagram @ngochuy13 0 bài viết dù 11 Reel FB đã đăng (cross-post có vẻ hỏng) → đã `send` báo anh.
+- 14:40 mkt_comments: vẫn 0 bình luận mới cả 4 nền tảng. TikTok Studio vẫn "chưa có bài đăng nào" — việc đăng TikTok backlog (giao 13:16) chưa xác nhận xong, theo dõi tiếp vòng content_make/optimize kế.

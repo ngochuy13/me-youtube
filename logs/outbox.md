@@ -1,1 +1,2 @@
 - 10/12 13:00 [msg] Giới hạn upload YouTube đã mở lại (sớm hơn dự kiến). Đã đăng bài 31 (video dài) + bài 08 (Shorts) thành công. Đang giao Content đăng tiếp 5 bài Shorts tồn đọng (05,10,06,07,11) lên YouTube+Facebook.
+- 10/12 14:40 [msg] Số liệu 14:31: bài 04 vẫn kém nhất (8,4% ở lại xem, không đổi sau 24h) - hook yếu thật. Bài 08/09 (hook đã sửa) đỡ hơn (13-19%) nhưng chưa đạt 40%. Phát hiện: Instagram @ngochuy13 đang 0 bài viết dù đã đăng 11 Reel FB - cross-post Share-to-Instagram có thể không chạy, anh kiểm tra lại nối tài khoản giúp.
