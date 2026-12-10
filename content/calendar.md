@@ -17,7 +17,7 @@ Nhịp tuần: **T1** nền tảng câu lệnh · **T2** văn phòng · **T3** h
 | 09 | 10/12/2026 12:00 | Viết công thức Excel bằng tiếng Việt: mô tả → ra hàm | Không nhớ hàm Excel? Nói tiếng Việt là đủ | đã hẹn giờ | https://youtube.com/shorts/4WSTYDZKGXw · FB hẹn 10/12 12:00 |
 | 05 | 10/12/2026 19:00 | Cài hướng dẫn tuỳ chỉnh / bộ nhớ 1 lần, dùng mãi | Gõ 1 lần, AI nhớ bạn là ai mãi mãi | video xong | chờ YouTube mở lại giới hạn upload |
 | 10 | 10/12/2026 21:30 | Sửa công thức Excel bị lỗi: dán công thức + lỗi + mẫu dữ liệu | Hết lỗi #VALUE! trong Excel 10 giây | video xong | chờ YouTube mở lại giới hạn upload · output/10-sua-loi-cong-thuc.mp4 |
-| 11 | 11/12/2026 07:00 | Biên bản họp từ ghi chú lộn xộn → việc, người, hạn | Ghi chú họp lộn xộn thành danh sách việc trong 5 giây | ý tưởng | |
+| 11 | 11/12/2026 07:00 | Biên bản họp từ ghi chú lộn xộn → việc, người, hạn | Ghi chú họp lộn xộn thành danh sách việc trong 5 giây | video xong | output/11-bien-ban-hop.mp4 (theme rung) · chờ YouTube mở lại giới hạn upload, xếp sau 05/06/07/08/10 |
 | 12 | 11/12/2026 12:00 | Tóm tắt file PDF dài thành 5 ý + câu hỏi cần làm rõ | PDF 40 trang, đọc trong 30 giây | ý tưởng | |
 | 06 | 11/12/2026 19:00 | Bảo AI chấm điểm và tự sửa câu trả lời của chính nó | Câu trả lời đầu tiên của AI luôn chưa phải tốt nhất | video xong | chờ YouTube mở lại giới hạn upload |
 | 13 | 11/12/2026 21:30 | Viết email từ chối / nhắc việc lịch sự trong 10 giây | Email khó nói nhất, AI viết trong 10 giây | ý tưởng | dời từ 08 |
