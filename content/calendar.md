@@ -13,17 +13,17 @@ Nhịp tuần: **T1** nền tảng câu lệnh · **T2** văn phòng · **T3** h
 | 02 | 09/12/2026 15:05 | Bắt AI hỏi lại bạn trước khi trả lời | Thêm 1 câu này, AI hết trả lời lạc đề | đã đăng | https://youtube.com/shorts/JKrqD48XB4I · FB 09/12 |
 | 03 | 09/12/2026 14:57 | Bắt AI ghi nguồn và nói 'không biết' để bớt bịa | AI bịa số liệu? Dán câu này vào trước | đã đăng | https://youtube.com/shorts/2mPh5qWVQBg · FB 09/12 |
 | 04 | 09/12/2026 14:57 | Đưa 1 ví dụ mẫu để AI viết đúng giọng của bạn | Muốn AI viết giống bạn, đừng tả — hãy đưa 1 ví dụ | đã đăng | https://youtube.com/shorts/_9skVX5Xw9g · FB 09/12 |
-| 08 | 10/12/2026 07:00 | TREND: sửa ảnh bằng câu tiếng Việt với Nano Banana 3 trong Gemini (ra 08/12): xoá người thừa, đổi nền, giữ mặt | Xoá 1 người khỏi ảnh, đổi cả nền trong 10 giây — Gemini miễn phí | video xong | chờ YouTube mở lại giới hạn upload · bản cũ 0jS5AcRc8ds còn công khai |
+| 08 | 10/12/2026 12:48 | TREND: sửa ảnh bằng câu tiếng Việt với Nano Banana 3 trong Gemini (ra 08/12): xoá người thừa, đổi nền, giữ mặt | Xoá 1 người khỏi ảnh, đổi cả nền trong 10 giây — Gemini miễn phí | đã đăng | https://youtube.com/shorts/Vbn-bhdrN8A |
 | 09 | 10/12/2026 12:00 | Viết công thức Excel bằng tiếng Việt: mô tả → ra hàm | Không nhớ hàm Excel? Nói tiếng Việt là đủ | đã hẹn giờ | https://youtube.com/shorts/4WSTYDZKGXw · FB hẹn 10/12 12:00 |
-| 05 | 10/12/2026 19:00 | Cài hướng dẫn tuỳ chỉnh / bộ nhớ 1 lần, dùng mãi | Gõ 1 lần, AI nhớ bạn là ai mãi mãi | video xong | chờ YouTube mở lại giới hạn upload |
-| 10 | 10/12/2026 21:30 | Sửa công thức Excel bị lỗi: dán công thức + lỗi + mẫu dữ liệu | Hết lỗi #VALUE! trong Excel 10 giây | video xong | chờ YouTube mở lại giới hạn upload · output/10-sua-loi-cong-thuc.mp4 |
-| 11 | 11/12/2026 07:00 | Biên bản họp từ ghi chú lộn xộn → việc, người, hạn | Ghi chú họp lộn xộn thành danh sách việc trong 5 giây | video xong | output/11-bien-ban-hop.mp4 (theme rung) · chờ YouTube mở lại giới hạn upload, xếp sau 05/06/07/08/10 |
+| 05 | 10/12/2026 12:49 | Cài hướng dẫn tuỳ chỉnh / bộ nhớ 1 lần, dùng mãi | Gõ 1 lần, AI nhớ bạn là ai mãi mãi | đã đăng | https://youtube.com/shorts/u3DEf9M6yLg · FB 10/12 12:51 |
+| 10 | 10/12/2026 12:52 | Sửa công thức Excel bị lỗi: dán công thức + lỗi + mẫu dữ liệu | Hết lỗi #VALUE! trong Excel 10 giây | đã đăng | https://youtube.com/shorts/3PB__fYlXog · FB 10/12 ~13:0x |
+| 11 | 10/12/2026 12:57 | Biên bản họp từ ghi chú lộn xộn → việc, người, hạn | Ghi chú họp lộn xộn thành danh sách việc trong 5 giây | đã đăng | https://youtube.com/shorts/tAnxtjNS1Ec · FB 10/12 ~13:3x |
 | 12 | 11/12/2026 12:00 | Tóm tắt file PDF dài thành 5 ý + câu hỏi cần làm rõ | PDF 40 trang, đọc trong 30 giây | ý tưởng | |
-| 06 | 11/12/2026 19:00 | Bảo AI chấm điểm và tự sửa câu trả lời của chính nó | Câu trả lời đầu tiên của AI luôn chưa phải tốt nhất | video xong | chờ YouTube mở lại giới hạn upload |
+| 06 | 10/12/2026 12:54 | Bảo AI chấm điểm và tự sửa câu trả lời của chính nó | Câu trả lời đầu tiên của AI luôn chưa phải tốt nhất | đã đăng | https://youtube.com/shorts/EnTR7Bq-qmQ · FB 10/12 ~13:1x |
 | 13 | 11/12/2026 21:30 | Viết email từ chối / nhắc việc lịch sự trong 10 giây | Email khó nói nhất, AI viết trong 10 giây | ý tưởng | dời từ 08 |
 | 14 | 12/12/2026 07:00 | Viết lại tin nhắn cho sếp/khách cho chuyên nghiệp | Tin nhắn này gửi sếp được chưa? Hỏi AI trước | ý tưởng | |
 | 15 | 12/12/2026 12:00 | Giải thích khái niệm khó theo 3 mức: trẻ 10 tuổi → chuyên gia | Không hiểu bài? Bảo AI giải thích như cho trẻ 10 tuổi | ý tưởng | |
-| 07 | 12/12/2026 19:00 | Yêu cầu trả về dạng bảng để dán thẳng vào Excel/Sheets | Đừng copy từng dòng — bảo AI trả về bảng | video xong | chờ YouTube mở lại giới hạn upload |
+| 07 | 10/12/2026 12:55 | Yêu cầu trả về dạng bảng để dán thẳng vào Excel/Sheets | Đừng copy từng dòng — bảo AI trả về bảng | đã đăng | https://youtube.com/shorts/hVjJmQmX5UA · FB 10/12 ~13:2x |
 | 16 | 12/12/2026 21:30 | Biến tài liệu thành 10 câu trắc nghiệm tự kiểm tra | Đọc xong nhớ được bao nhiêu? Để AI kiểm tra bạn | ý tưởng | |
 | 17 | 13/12/2026 07:00 | Luyện nói tiếng Anh với Gemini Live (bản 4, nhanh hơn, có giọng địa phương) — miễn phí | Luyện nói tiếng Anh mỗi sáng, không cần gia sư | ý tưởng | TREND: Gemini 4 Live ra 02/12; kiểm tra có ở VN |
 | 18 | 13/12/2026 12:00 | Sửa lỗi ngữ pháp tiếng Anh kèm giải thích ngắn | Đừng chỉ sửa câu — bắt AI chỉ lỗi bạn hay sai | ý tưởng | |
@@ -39,7 +39,7 @@ Nhịp tuần: **T1** nền tảng câu lệnh · **T2** văn phòng · **T3** h
 | 30 | 15/12/2026 21:30 | Tổng kết: 1 câu lệnh 'trợ lý cá nhân' gom các mẹo 30 ngày | 30 ngày mẹo AI gom trong 1 câu lệnh — lưu lại | ý tưởng | |
 | 20 | 24/12/2026 12:00 | GIÁNG SINH: tạo thiệp Noel có chữ tiếng Việt từ ảnh gia đình bằng Gemini | Thiệp Noel có ảnh cả nhà, làm trong 20 giây | ý tưởng | mùa lễ; đăng sớm 24/12 19:00 nếu kịp |
 | 26 | 31/12/2026 12:00 | CUỐI NĂM: AI giúp tổng kết 2026 + đặt 3 mục tiêu 2027 đo được | Tổng kết cả năm của bạn trong 1 câu lệnh | ý tưởng | mùa lễ |
-| 31 | 13/12/2026 10:00 | VIDEO DÀI tuần 1 (16:9, 8–10 phút): gom + làm mẫu kỹ bài 01–06, quay màn hình từng bước | Mở bằng kết quả trước/sau rõ nhất trong tuần | video xong | YouTube chặn (giới hạn tải lên của kênh) — đăng lại khi hết chặn · FB 10/12 (720p) facebook.com/reel/1039510072528835 |
+| 31 | 10/12/2026 12:46 | VIDEO DÀI tuần 1 (16:9, 8–10 phút): gom + làm mẫu kỹ bài 01–06, quay màn hình từng bước | Mở bằng kết quả trước/sau rõ nhất trong tuần | đã đăng | https://youtube.com/watch?v=Y3Btx0SleGE · FB 10/12 (720p) facebook.com/reel/1039510072528835 |
 | 32 | 20/12/2026 10:00 | VIDEO DÀI tuần 2: gom + làm mẫu kỹ 5–7 mẹo được chia sẻ nhiều nhất tuần | Mở bằng mẹo được chia sẻ nhiều nhất tuần | ý tưởng | |
 | 33 | 27/12/2026 10:00 | VIDEO DÀI tuần 3: gom + làm mẫu kỹ 5–7 mẹo được chia sẻ nhiều nhất tuần | Mở bằng mẹo được chia sẻ nhiều nhất tuần | ý tưởng | |
 | 34 | 03/01/2027 10:00 | VIDEO DÀI tuần 4: gom + làm mẫu kỹ 5–7 mẹo được chia sẻ nhiều nhất tuần | Mở bằng mẹo được chia sẻ nhiều nhất tuần | ý tưởng | |

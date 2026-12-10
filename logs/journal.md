@@ -17,6 +17,7 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 ## 2026-12-10
 - Bài 31 (video dài tuần 1): thử đăng lại YouTube lúc 10:3x (ưu tiên cao hơn 05–07) — vẫn bị chặn "exceeded the number of videos they may upload", giống 05/06/07/08/10. Không thử bài khác, không đụng FB (đã đăng 10/12, reel 1039510072528835). Hẹn lại timer redo_long31 12:33.
 - 12:01 content_make: tiếp tục bỏ qua làm bài 12 mới — nhận ra giới hạn upload là theo ngày/24h (chặn từ ~08:17), không phải cứ 2h lại mở; backlog 7 bài vẫn chờ. Đề xuất vòng sau giãn redo_uploads/redo_long31 về gần mốc 24h (~11/12 08:17) cho đỡ tốn quota thử sớm vô ích.
+- 12:46 redo_long31: giới hạn upload MỞ LẠI sớm hơn dự kiến. Bài 31 + bài 08 đăng YouTube thành công; giao Content đăng tiếp 05/10/06/07/11 — cả 5 bài lên YouTube + Facebook Reel (Publish now, nhãn AI) không gặp chặn lại. Backlog "video xong" chờ upload nay đã TRỐNG.
 
 ## 2026-12-09 — khảo sát kênh lần đầu
 - Đăng nhập: OK (Chrome của anh).

@@ -1,15 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 10/12 06:32 [32cde328] ⚠ Lần chạy trước bị ngắt (tắt máy/treo) — sẽ làm tiếp từ bước ghi cuối.
-- 10/12 06:32 [c51121b2] ▶ Bắt đầu (content_make) — nối lại phiên 32cde328
-- 10/12 06:33 [c51121b2] PM: phien truoc (32cde328) bi ngat khi dang dung bai 09 - da tao xong 3 file TTS (output/09-cong-thuc-excel/*.wav) nhung chua dung video/dang. Giao lai Content tiep tuc (khong tao lai TTS), du kien xong dung+upload YouTube+FB bai 09 slot 10/12 12:00.
-- 10/12 06:36 [c51121b2] Content: bai 09: tai dung 3 cau TTS da co (c00-c02.wav hop le, ~6-8.5s/cau), sua make_video.py clone_all() de bo qua TTS da co san; dang dung video Remotion theme neon (tu dong chon theo so bai 09, khac bai 07 dem/08 giay). Buoc tiep: cho render xong -> soat 3 cau hoi chat luong -> upload YouTube.
-- 10/12 06:38 [c51121b2] bài 09: đã hẹn giờ YouTube 10/12/2026 12:00 (https://youtube.com/shorts/E5by-1q91JY, nhãn AI bật). Bước tiếp: nén video cho FB (11.26MB ≥ 9.5MB) + hẹn Reel FB cùng giờ.
-- 10/12 06:44 [c51121b2] bài 09: đã hẹn giờ Reel FB 10/12/2026 12:00 cùng giờ YouTube (nhãn AI bật, caption có câu lệnh SUMIF). calendar.md -> đã hẹn giờ kèm cả 2 link. Bước tiếp: timer check_stats 2 ngày.
-- 10/12 06:44 [c51121b2] bài 09: xong toàn bộ (YouTube + FB hẹn 10/12 12:00, calendar.md cập nhật, commit 2dac1ff). Timer check_stats đặt 12/12 06:44. Không có việc dở.
-- 10/12 06:45 [c51121b2] ■ Xong: Bài 09 đã xong và đăng xong: YouTube + Facebook Reel hẹn giờ 10/12 12:00 (theme "neon", qua đủ 3 câu hỏi chất lượng), đã xác minh thực tế (lịch + git log khớp), cập nhật `board.md` và push (89ef2f2). 
-- 10/12 06:45 ⏭ Hẹn content_optimize lúc 06:45
-- 10/12 06:45 ⏭ Bỏ qua Tối ưu — vừa chạy 11 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
 - 10/12 06:45 ⏭ Hẹn mkt_trend lúc 07:45
 - 10/12 07:54 10/12 08:05: làm lại 05–09 hook mới. 09 mới 4WSTYDZKGXw hẹn 12:00 + FB hẹn 12:00, đã xoá 09 cũ. Xoá hết Reel FB cũ 05–09. YouTube chặn upload (giới hạn số video/ngày) → 08/05/06/07 chờ, bản cũ 05–07 để riêng tư, 08 cũ còn công khai. Đã hẹn timer redo_uploads 2h.
 - 10/12 08:01 ⏭ Bỏ qua Xu hướng — vừa chạy 13 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
@@ -80,3 +70,13 @@
 - 10/12 12:03 [4c5f5a90] ▶ Bắt đầu (content_optimize, redo_uploads)
 - 10/12 12:04 [4c5f5a90] PM: vong content_optimize+redo_uploads 12:03 - BO QUA ca 2. redo_uploads: gioi han upload YouTube theo ngay tu ~08:17 sang nay, 12:03 con qua xa moc reset ~11/12 08:17, khong thu lai API; da doi timer -> 11/12 08:20. content_optimize: bai 02 (1 xem) moi ~21h tu luc dang (09/12 15:05), brief ghi can doi 24-48h moi du lieu, chua toi uu; doi timer -> 10/12 15:10. board.md da cap nhat.
 - 10/12 12:04 [4c5f5a90] ■ Xong: Vong 12:03 bo qua ca redo_uploads (chua toi moc reset gioi han upload ~24h, con ~20h nua) va content_optimize (bai 02 moi 21h, can doi toi 24h theo brief). Da gian 2 timer hop ly hon (redo_uploads->11/12 08:20, content_optimize->10/12 15:10), cap nhat board.md. Khong send anh (khong co gi bat thuong).
+- 10/12 12:04 [4c5f5a90] ■ Xong: Vòng 12:03 xong: bỏ qua cả `redo_uploads` (chưa tới mốc reset giới hạn upload ~24h, còn ~20h) và `content_optimize` (bài 02 mới ~21h, chưa đủ 24h theo brief để đánh giá). Đã dời timer hợp lý hơn — `re
+- 10/12 12:04 ⏭ Hẹn mkt_trend lúc 13:04
+- 10/12 12:46 [13552808] ▶ Bắt đầu (redo_long31)
+- 10/12 12:48 [13552808] Bai 31 (video dai tuan 1): da dang YouTube thanh cong luc 12:0x (su kien redo_long31) - https://youtube.com/watch?v=Y3Btx0SleGE - gioi han upload da MO LAI, som hon du kien (~08:17 sang + ~4h, khong phai 24h). FB reel da dang truoc do 10/12. Dang thu backlog Shorts con lai.
+- 10/12 12:49 [13552808] redo_long31 12:46: bai 31 + bai 08 dang YouTube THANH CONG - gioi han upload da MO LAI som hon du kien. Da giao Content dang tiep backlog Shorts con lai (05,10,06,07,11) len YouTube+FB, tuan tu, dung ngay neu bi chan lai.
+- 10/12 12:52 [13552808] Content: bai 05: da dang YouTube https://youtube.com/shorts/u3DEf9M6yLg + FB Reel https://www.facebook.com (Published hom nay 12:51 PM, AI label bat). calendar.md cap nhat FB 10/12 12:51. Buoc tiep: bai 10.
+- 10/12 12:54 [13552808] Content: bai 10: da dang YouTube https://youtube.com/shorts/3PB__fYlXog + FB Reel (Post, AI label bat). calendar.md cap nhat. Buoc tiep: bai 06.
+- 10/12 12:55 [13552808] Content: bai 06: da dang YouTube https://youtube.com/shorts/EnTR7Bq-qmQ + FB Reel (Post, AI label bat). calendar.md cap nhat. Buoc tiep: bai 07.
+- 10/12 12:57 [13552808] Content: bai 07: da dang YouTube https://youtube.com/shorts/hVjJmQmX5UA + FB Reel (Post, AI label bat). calendar.md cap nhat. Buoc tiep: bai 11 (cuoi cung trong backlog PM giao).
+- 10/12 12:58 [13552808] Content: bai 11: da dang YouTube https://youtube.com/shorts/tAnxtjNS1Ec + FB Reel (Post, AI label bat). calendar.md cap nhat. Hoan thanh toan bo backlog PM giao (05,10,06,07,11) - gioi han upload YouTube da mo lai tu ~12:46, khong gap loi lai lan nao trong 5 bai. Khong con bai nao trong backlog cho upload.
