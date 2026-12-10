@@ -418,6 +418,11 @@ def worker(c, force=False):
             c.commit()
             for t, w in why.items():
                 note(f"⏭ Bỏ qua {STAGE_LABEL.get(t, (t, t))[1]} — {w} (không mở Claude, 0 token)")
+            # Bước bị bỏ qua vẫn mở/đóng vòng — không thì vòng cũ "chạy mãi" khi bước 1 hoặc 5 không có việc.
+            if any(e["type"] == CYCLE_TYPES[-1] for e in evs):
+                c.execute("UPDATE rounds SET ended=? WHERE id=(SELECT MAX(id) FROM rounds)", (NOW().isoformat(),))
+            if any(e["type"] == CYCLE_TYPES[0] for e in evs):
+                c.execute("INSERT INTO rounds(started) VALUES(?)", (NOW().isoformat(),))
             advance_cycle(c, evs)
             c.commit()
             return "bỏ qua: " + "; ".join(why.values())
