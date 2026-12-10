@@ -60,12 +60,13 @@ CYCLE_GAP = int(os.environ.get("AGENT_GAP_MIN", "60"))
 CYCLE = [
     ("mkt_trend", "Giao team MARKETING — việc 1 (Xu hướng): tra xu hướng AI mới, ghi docs/research.md mục Trend, "
                   "cập nhật phần 'Xu hướng đáng làm' trong memory/brief.md."),
-    ("mkt_report", "Giao team MARKETING — việc 2 (Số liệu): đọc số liệu các video đã đăng (YouTube + Facebook), so với lần "
+    ("mkt_report", "Giao team MARKETING — việc 2 (Số liệu): đọc số liệu các video đã đăng (YouTube + Facebook + Instagram + TikTok), so với lần "
                    "trước: bài nào tăng/giảm tương tác, vì sao; cập nhật phần 'Số liệu' trong memory/brief.md."),
-    ("mkt_comments", "Giao team MARKETING — việc 3 (Bình luận): trả lời mọi bình luận chưa trả lời (YouTube, Facebook nếu "
-                     "được); gom câu hỏi khán giả; chốt 'Đề xuất cho Content' trong memory/brief.md."),
+    ("mkt_comments", "Giao team MARKETING — việc 3 (Bình luận): trả lời mọi bình luận chưa trả lời (YouTube; Facebook, "
+                     "Instagram, TikTok nếu được); gom câu hỏi khán giả; chốt 'Đề xuất cho Content' trong memory/brief.md."),
     ("content_make", "Giao team CONTENT — việc 4 (Sản xuất): theo memory/brief.md, chỉnh ý tưởng sắp tới trong lịch và làm "
-                     "+ đăng (YouTube + Facebook) bài sớm nhất chưa hẹn giờ."),
+                     "+ đăng (YouTube + Reel FB kèm Instagram) bài sớm nhất chưa hẹn giờ; bài đã công khai mà chưa lên "
+                     "TikTok thì đăng TikTok (playbooks/dang-tiktok.md)."),
     ("content_optimize", "Giao team CONTENT — việc 5 (Tối ưu): theo 'Bài cũ nên tối ưu' trong memory/brief.md, sửa tiêu đề/mô "
                          "tả (≤ 2 video/ngày), nối link bài liên quan. Không có gì đáng sửa thì viết sẵn kịch bản bài kế."),
 ]
@@ -250,7 +251,7 @@ RESUME_NOTE = """
 kết quả thật (tệp trong output/, video trên kênh) trước khi làm lại bất cứ bước nào. Tệp đang dựng dở thì dựng lại từ đầu.
 """
 
-PROMPT = """Em là PM — agent LUÔN BẬT quản team Marketing + team Content của kênh YouTube "Dev · AI Dùng Ngay" + trang Facebook "Dev . AI Dùng Ngay".
+PROMPT = """Em là PM — agent LUÔN BẬT quản team Marketing + team Content của kênh YouTube "Dev · AI Dùng Ngay" + trang Facebook "Dev . AI Dùng Ngay" + Instagram @ngochuy13 + TikTok @dev.aidungngay.
 Lần chạy này do bộ hẹn giờ/sự kiện đánh thức (anh KHÔNG ngồi xem). Thư mục: {root}.
 
 Bộ nhớ — đọc trước, theo thứ tự: CLAUDE.md (lời dặn của anh, luật an toàn), memory/README.md (chỉ mục),
@@ -281,7 +282,7 @@ Công cụ của agent (chạy bằng {py} tools\\agent.py ...):
 
 GHI TIẾN ĐỘ (bắt buộc — anh có thể tắt máy bất cứ lúc nào):
 - Ghi chú viết **tiếng Việt CÓ DẤU** (anh đọc trên trang theo dõi http://127.0.0.1:8765), 1 dòng, nêu kết quả cụ thể (tệp, link, số).
-- Xong MỖI bước có kết quả (thử mẹo, chụp cảnh, viết kịch bản, dựng video, đăng YouTube kèm id, đăng Facebook, trả lời bình luận…)
+- Xong MỖI bước có kết quả (thử mẹo, chụp cảnh, viết kịch bản, dựng video, đăng YouTube kèm id, đăng Facebook/Instagram, đăng TikTok, trả lời bình luận…)
   → chạy ngay `{py} tools\\agent.py note "<bài NN: bước gì xong, tệp/ID ở đâu, bước tiếp>"`.
 - Trước khi làm 1 bước, xem sổ tiến độ: bước đã ghi xong thì KHÔNG làm lại. Trước khi đăng: kiểm tra kênh/lịch xem bài đã lên chưa
   (`upload.py stats` hoặc cột ghi chú lịch) để không bao giờ đăng trùng.

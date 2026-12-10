@@ -8,7 +8,7 @@
 **Khán giả:** người đi làm, sinh viên Việt Nam dùng AI (ChatGPT, Claude, Gemini, Copilot…) nhưng chưa khai thác hết; cần 1 mẹo làm theo được ngay trong 1 phút, miễn phí hoặc có bản free.
 **Thời gian giao việc:** từ **09/12/2026** (anh bảo đăng luôn, không hẹn xa), bài 30 ngày 04/01/2027
 **Màu kênh:** nền tối `#0F172A`, chữ nhấn xanh ngọc `#22D3EE`, phụ vàng `#FACC15` · **Giọng đọc:** **giọng nhân bản của anh** (VieNeu-TTS, mẫu `content/voice/_ref.wav`, anh duyệt 09/12/2026) — `make_video.py` tự dùng; luôn bật nhãn AI. Bản thu tay `content/voice/NN-*.m4a` nếu có thì được ưu tiên.
-**Tự động từ đầu tới cuối:** em tự viết kịch bản → tự thử mẹo trên công cụ thật bằng Chrome → tự chụp cảnh màn hình thật bằng Chrome → dựng → đăng YouTube + Facebook Reels → đọc số liệu → tối ưu bài sau. Anh không phải thu hay quay gì.
+**Tự động từ đầu tới cuối:** em tự viết kịch bản → tự thử mẹo trên công cụ thật bằng Chrome → tự chụp cảnh màn hình thật bằng Chrome → dựng → đăng YouTube + Facebook Reels (kèm Instagram) + TikTok → đọc số liệu → tối ưu bài sau. Anh không phải thu hay quay gì.
 
 ### Chủ đề "Mẹo AI dùng ngay" — phạm vi
 - **Trong chủ đề:** câu lệnh (prompt) mẫu cho việc thật (email, Excel, CV, học, tóm tắt, dịch); tính năng ít người biết của công cụ AI phổ biến; công cụ AI miễn phí giải quyết 1 việc cụ thể; so sánh nhanh 2 cách làm.
