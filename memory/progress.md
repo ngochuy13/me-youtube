@@ -1,25 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 10/12 06:45 ⏭ Hẹn mkt_trend lúc 07:45
-- 10/12 07:54 10/12 08:05: làm lại 05–09 hook mới. 09 mới 4WSTYDZKGXw hẹn 12:00 + FB hẹn 12:00, đã xoá 09 cũ. Xoá hết Reel FB cũ 05–09. YouTube chặn upload (giới hạn số video/ngày) → 08/05/06/07 chờ, bản cũ 05–07 để riêng tư, 08 cũ còn công khai. Đã hẹn timer redo_uploads 2h.
-- 10/12 08:01 ⏭ Bỏ qua Xu hướng — vừa chạy 13 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
-- 10/12 08:01 ⏭ Hẹn mkt_report lúc 08:01
-- 10/12 08:01 [10499c63] ▶ Bắt đầu (mkt_report)
-- 10/12 08:02 [10499c63] PM: bo qua mkt_report (so lieu) - doc gan nhat moi 07:26 (~35p truoc), bai 05-09 vua lam lai hoan toan 07:54-08:05 (bai 09 doi id) nen so sanh 'lan truoc' khong hop le; giu timer check_stats 12/12 06:44, can doc rieng cho 05-08 sau khi redo_uploads xong.
-- 10/12 08:02 [10499c63] ■ Xong: Đã xong, không cần `send` báo anh (việc bỏ qua, không có gì bất thường cần anh biết ngay). Commit `5be4bc0` đã push.  **Tóm tắt:** Bỏ qua mkt_report lần này (dữ liệu quá mới + bài 05–09 vừa làm lại nê
-- 10/12 08:02 ⏭ Hẹn mkt_comments lúc 08:02
-- 10/12 08:02 [823f3a98] ▶ Bắt đầu (mkt_comments)
-- 10/12 08:04 [823f3a98] Marketing: Kiem tra binh luan 10/12 - YouTube (API, toan kenh): 0 binh luan chua tra loi. Facebook (4 reel bai 01-04 dang cong khai, Chrome): ca 4 deu 'No comments yet'. Khong co binh luan moi nao de tra loi; da cap nhat memory/brief.md muc Khan gia hoi gi.
-- 10/12 08:05 [823f3a98] Marketing: Da cap nhat memory/brief.md (10/12 08:04) - muc Khan gia hoi gi + De xuat cho Content, giu nguyen Xu huong va So lieu.
-- 10/12 08:06 [823f3a98] PM: mkt_comments xong - giao Marketing kiem 0 binh luan ca YouTube+FB (kenh con moi, bai 05-09 vua lam lai), FB chi 4 reel 01-04 cong khai view tang nhe. brief.md + board.md da cap nhat. Khong send anh.
-- 10/12 08:06 [823f3a98] ■ Xong: Xong vòng mkt_comments: Marketing kiểm tra toàn kênh YouTube + 4 reel Facebook (bài 01–04, đang công khai) — chưa có bình luận nào ở cả hai nền tảng nên không cần trả lời. brief.md và board.md đã cập 
-- 10/12 08:06 ⏭ Hẹn content_make lúc 08:06
-- 10/12 08:06 [9a145169] ▶ Bắt đầu (content_make)
-- 10/12 08:12 [9a145169] Content: bai 10: da tu thu that tren Google Sheets (locale VN, 10/12/2026) - tao loi #VALUE! that (=A2+B2, B2='chua co'), hoi Gemini free (tro chuyen tam thoi), Gemini tra =SUM(A2,B2) (hoac =N(A2)+N(B2)); phai doi dau , -> ; cho dung locale VN (=SUM(A2;B2)) moi het loi, ra dung 5000000. Luu 3 anh content/clips/10-truoc-loi.png, 10-lenh-gemini.png, 10-sau-dung.png. Buoc tiep: viet kich ban content/scripts/10-*.md.
-- 10/12 08:13 [9a145169] Content: bai 10: viet kich ban xong tai content/scripts/10-sua-loi-cong-thuc.md (hook moi: ket qua 'Het loi #VALUE! 10 giay' + CLIP 10-sau-dung.png, qua van-de/cach/lenh/sua/ket, cau hoi that o cuoi). calendar.md bai 10: y tuong -> kich ban xong, ghi duong dan script + tested. Buoc tiep: make_video.py dung Remotion (theme chanh - tu dong theo so 10, khac bai 09 neon/05 rung).
-- 10/12 08:17 [9a145169] Content: bai 10: dung video xong (Remotion, theme chanh - khac bai 09 neon/05 rung, 48.3s, 3 clip Gemini/Sheets that: loi truoc/lenh/ket qua sau). Khung 0 kiem tra bang ffmpeg: co du CHU+CLIP ket qua, khong trong. Qua 3 cau hoi chat luong. Upload YouTube bi chan DUNG loi giong 05/06/07/08: 'exceeded the number of videos they may upload' - KHONG thu lai, da cap nhat calendar.md bai 10 -> 'video xong', ghi chu 'cho YouTube mo lai gioi han upload'. FB CHUA hen (theo chi dao, cho YouTube len duoc truoc). Buoc tiep: cho timer redo_uploads (PM theo doi chung) roi upload lai bai 10 cung voi 05-08.
-- 10/12 08:18 [9a145169] ■ Xong: Đã giao team Content làm bài 10 (sửa công thức Excel lỗi, khung 10/12 21:30 — bài sớm nhất còn "ý tưởng") trong nền, kèm cảnh báo về giới hạn upload YouTube đang chặn 05–08. Em sẽ cập nhật board.md và
-- 10/12 08:18 ⏭ Hẹn content_optimize lúc 08:18
 - 10/12 08:18 ⏭ Bỏ qua Tối ưu — vừa chạy 13 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
 - 10/12 08:18 ⏭ Hẹn mkt_trend lúc 09:18
 - 10/12 09:02 Bài 31 video dài: FB đã đăng 10/12 (720p); YouTube bị chặn giới hạn tải lên, chờ đăng lại
@@ -80,3 +60,23 @@
 - 10/12 12:55 [13552808] Content: bai 06: da dang YouTube https://youtube.com/shorts/EnTR7Bq-qmQ + FB Reel (Post, AI label bat). calendar.md cap nhat. Buoc tiep: bai 07.
 - 10/12 12:57 [13552808] Content: bai 07: da dang YouTube https://youtube.com/shorts/hVjJmQmX5UA + FB Reel (Post, AI label bat). calendar.md cap nhat. Buoc tiep: bai 11 (cuoi cung trong backlog PM giao).
 - 10/12 12:58 [13552808] Content: bai 11: da dang YouTube https://youtube.com/shorts/tAnxtjNS1Ec + FB Reel (Post, AI label bat). calendar.md cap nhat. Hoan thanh toan bo backlog PM giao (05,10,06,07,11) - gioi han upload YouTube da mo lai tu ~12:46, khong gap loi lai lan nao trong 5 bai. Khong con bai nao trong backlog cho upload.
+- 10/12 13:00 [13552808] Vong redo_long31 12:46 HOAN TAT: 7/7 bai backlog (31,08,05,10,06,07,11) da len YouTube+Facebook. calendar.md, board.md, journal.md da cap nhat + commit+push (ab64bd2). Khong con viec dang cho upload; vong toi co the giao Content lam bai 12 moi.
+- 10/12 13:00 [13552808] ■ Xong: Toàn bộ backlog 7 bài (31, 08, 05, 10, 06, 07, 11) đã đăng xong lên YouTube + Facebook Reel sau khi giới hạn upload mở lại. `calendar.md`, `board.md`, `journal.md`, `progress.md` đã cập nhật và push (
+- 10/12 13:16 ⏭ Bỏ qua Xu hướng — vừa chạy 18 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
+- 10/12 13:16 ⏭ Hẹn mkt_report lúc 13:16
+- 10/12 13:16 ⏭ Bỏ qua Số liệu — vừa chạy 5 giờ trước (chạy lại sau 6 giờ) (không mở Claude, 0 token)
+- 10/12 13:16 ⏭ Hẹn mkt_comments lúc 13:16
+- 10/12 13:16 ⏭ Bỏ qua Bình luận — YouTube không có bình luận mới chưa trả lời (Facebook kiểm lại sau 1 giờ) (không mở Claude, 0 token)
+- 10/12 13:16 ⏭ Hẹn content_make lúc 13:16
+- 10/12 13:16 [15e49a1e] ▶ Bắt đầu (content_make)
+- 10/12 13:22 [15e49a1e] Content: bai 12: da tu thu that tren Gemini free (10/12/2026, tro chuyen tam thoi) - tai 1 PDF catalogue xe that (tu may, khong commit PDF goc) len Gemini, xin tom tat 5 y chinh + cau hoi can lam ro, dan 'khong bia thong tin ngoai tai lieu'. Gemini tra dung 5 y (phien ban, van hanh, tien nghi, an toan, mau sac) + 5 cau hoi can lam ro (gia, bao hanh, cac o loi trong bang thong so - KHONG bia, chi hoi lai dung nhu dan). Luu 2 anh content/clips/12-ket-qua-5y.png, 12-cau-hoi.png. Buoc tiep: viet kich ban content/scripts/12-tom-tat-pdf.md.
+- 10/12 13:23 [15e49a1e] Content: bai 12: viet kich ban xong tai content/scripts/12-tom-tat-pdf.md (hook ket qua 'PDF 40 trang doc xong trong 30 giay' + CLIP 12-ket-qua-5y.png, qua van-de/cach/lenh/ket-qua/ket, cau hoi that o cuoi, dan khong bia o lenh). calendar.md bai 12: y tuong -> kich ban xong. Buoc tiep: tools/make_video.py (theme tu dong 'sang', khac bai 11 rung).
+- 10/12 13:26 [15e49a1e] ■ Xong: Đang theo dõi tiến trình dựng video bài 12 (chạy nền), sẽ được báo khi xong hoặc hết 10 phút để tiếp tục giao Content đăng bài.
+- 10/12 13:26 ⏭ Hẹn content_optimize lúc 13:26
+- 10/12 13:26 ⏭ Bỏ qua Tối ưu — vừa chạy 1 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
+- 10/12 13:26 ⏭ Hẹn mkt_trend lúc 14:26
+- 10/12 14:31 ⏭ Bỏ qua Xu hướng — vừa chạy 19 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
+- 10/12 14:31 ⏭ Hẹn mkt_report lúc 14:31
+- 10/12 14:31 [ad3a0b34] ▶ Bắt đầu (mkt_report)
+- 10/12 14:38 [ad3a0b34] Marketing: xong việc Số liệu (vòng mkt_report 14:31). Đọc Studio % ở lại xem cho 11 bài Shorts + bài dài 31 (Data API + YouTube Studio). Bài 04 vẫn thấp nhất 8,4% (không đổi 24h), bài 08/09 (hook đã sửa) lên 13,2%/18,8% - đỡ hơn nhưng chưa đạt 40%. Bài 05-07,10,11 quá mới (0-5 xem). FB: bài 09 ảo 226 xem nhưng chỉ 24 qua giây thứ 3. Phát hiện bất thường: Instagram 0 bài viết dù đã đăng 11 Reel FB (cross-post có vẻ hỏng); TikTok Studio chưa có bài nào (khớp lịch, Content chưa đăng TT). Đã cập nhật memory/brief.md mục Số liệu.
+- 10/12 14:39 [ad3a0b34] PM: giao Marketing doc so lieu (vong mkt_report 14:31) - xong, cap nhat brief.md: bai 04 xac nhan hook yeu (8,4%, khong doi), bai 08/09 do hon (13-19%) nhung chua dat 40%; phat hien Instagram @ngochuy13 0 bai viet du da dang 11 Reel FB -> da send bao anh kiem tra lai noi tai khoan. Buoc tiep: cho ket qua Content (bai 12 + TikTok backlog dang chay nen).

@@ -1,0 +1,1 @@
+- 10/12 13:00 [msg] Giới hạn upload YouTube đã mở lại (sớm hơn dự kiến). Đã đăng bài 31 (video dài) + bài 08 (Shorts) thành công. Đang giao Content đăng tiếp 5 bài Shorts tồn đọng (05,10,06,07,11) lên YouTube+Facebook.

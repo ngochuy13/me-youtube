@@ -9,14 +9,13 @@
 - Ghi chú: docs/research.md mục Trend mới cập nhật 09/12 (trong 24h) → lượt này không web search thêm, dùng lại dữ liệu cũ. Lặp lại tra vào các thứ Hai tới.
 
 ## Số liệu
-- **Studio 10/12 07:26 (đọc tay):** % Ở lại xem — 04: 8,4% (197 xem, khung đầu trống), 01: 23,9%, 03: 21,1%, 02: 1/2. 0 sub từ video, 96% view từ Trang Shorts. ⇒ View cao của bài 04 KHÔNG phải bài tốt; vấn đề chung là hook khung đầu. Từ bài 10: hook = chữ kết quả + ảnh kết quả ngay khung 0 (CLAUDE.md mục 3).
-- YouTube Analytics (shares, %xem, sub+) trả rows rỗng cho cả 5 bài — video quá mới, YouTube chưa xử lý xong (thường trễ 1–3 ngày). Dùng tạm lượt xem thô (Data API) để so sánh.
-- Tốt nhất tạm thời: bài 04 "Đưa 1 ví dụ mẫu để AI viết đúng giọng của bạn" — 240 xem, cao hẳn so với các bài còn lại cùng đăng hôm nay → hook cụ thể + demo giọng văn thật có thể là lý do.
-- Kém nhất tạm thời: bài 02 "Bắt AI hỏi lại bạn trước khi trả lời" — 1 xem; bài 03 — 16 xem. Cả hai mới đăng cùng ngày nên có thể chỉ do mới/ít thời gian lên hiển thị, chưa đủ để kết luận hook yếu — cần đọc lại sau 24–48h.
-- Bài 01 — 88 xem (sáng nay Studio ghi 122 xem, 23,4% xem hết, 0 chia sẻ); số giảm nhẹ nhiều khả năng do YouTube lọc lại view ảo, không phải tụt tương tác thật — %xem/chia sẻ bài 01 giữ nguyên từ lần đọc trước (chưa có số mới).
-- Bài 05 — 0 xem, đang ở chế độ riêng tư (đã hẹn giờ 10/12 19:00, chưa tới giờ công khai) — bình thường, không phải lỗi.
-- Facebook Reels (xem nhanh bằng Chrome, lưới "mới nhất trước"): 4 reel hiện 209 / 138 / 124 / 135 lượt xem — ứng với bài 04,03,02,01 (thứ tự ước lượng theo lưới, không chắc 100%). Reel bài 01 ~135 xem, tăng nhẹ so với 132 xem ghi nhận sáng nay → ổn định, không bất thường.
-- Tổng: kênh còn rất mới (bài đầu đăng hôm nay 09/12), chưa có đủ dữ liệu nhiều ngày để nói xu hướng tăng/giảm rõ; việc số liệu vòng sau nên đọc lại Analytics khi đã có %xem + chia sẻ thật cho bài 02–05.
+- **Lần trước (08:04):** 04 8,4% ở lại xem (197 xem, hook khung đầu trống) = kém nhất; 01 23,9%; 03 21,1%; 02 ~50%(1/2, mẫu quá nhỏ). Chưa có Analytics (shares/%xem), chỉ có view thô.
+- **Studio 10/12 14:3x (đọc tay từng bài, % Ở lại xem):** 01: 23,9% (77 xem) — **y hệt sáng nay, không đổi**. 02: 50,0% (3 xem, n=2 — mẫu quá nhỏ). 03: 21,1% (18 xem) — không đổi. 04: 8,4% (197 xem Studio / 240 Data API) — **vẫn thấp nhất, không cải thiện dù 24h trôi qua** → xác nhận hook bài 04 yếu thật, không phải do mới. 08 (hook đã sửa, trend Nano Banana): 13,2% (51 xem) — **đỡ hơn 04 nhưng vẫn < 40%**. 09 (Excel tiếng Việt): 18,8% (18 xem). 11: 0% (chỉ 4 xem, mẫu quá nhỏ). 05,06,07,10: 0–1 xem (mới đăng ~12:5x, chưa đủ dữ liệu, đọc lại vòng sau). 31 (video dài): 0 xem, 90 lượt hiển thị, CTR 0% — có hiển thị nhưng chưa ai bấm xem.
+- ⇒ **Hook sửa từ bài 08 có tác dụng một phần** (13–19% so với 8,4% của bài 04) nhưng vẫn chưa đạt ngưỡng 40% — cần hook mạnh hơn nữa, không chỉ dừng ở "có ảnh kết quả khung đầu".
+- Kênh: **2 subscriber, 336 view, 13 video** (Data API, tổng kênh).
+- Facebook Reels (Content Library, cột Views/3-second views, "Hôm nay"): 09 (12:01) **226 xem / 213 viewer nhưng chỉ 24 xem qua giây thứ 3** (thời lượng xem TB 2s) → view cao do đếm sớm, giữ chân rất kém thực tế; 05 (12:51) 5 xem; 10 (12:54) 1 xem; 06 (12:55) 2 xem; 07 (12:57) 0 xem; 11 (12:59) 0 xem. Chưa kéo lại được 01–04/08 trong phiên này (giới hạn cuộn danh sách ảo của Facebook) — số cũ xem lần trước: 209/138/124/135 xem.
+- **Bất thường cần Content/PM lưu ý:** Instagram @ngochuy13 hiện **"0 bài viết"** (cả tab chính lẫn /reels/) dù đã đăng 11 Reel FB — cross-post "Share to Instagram" có vẻ KHÔNG hoạt động cho các bài gần đây, cần kiểm tra lại cài đặt nối tài khoản. TikTok Studio **"Chưa có bài đăng nào"** — khớp với lịch (chưa bài nào ghi chú "· TT", team Content chưa đăng TikTok cho bài 05–11).
+- Tổng: bài 01–04 ổn định (không tăng không giảm thêm), bài 08–09 (hook mới) có % ở lại xem khá hơn bài 04 nhưng vẫn dưới ngưỡng tốt; bài 05–07,10,11 quá mới để đánh giá, đọc lại vòng sau (tối nay/mai).
 
 ## Khán giả hỏi gì (từ bình luận)
 - Kiểm tra lúc 10/12 08:04. YouTube (`upload.py comments 50`, API quét toàn kênh `allThreadsRelatedToChannelId`): **0 bình luận chưa trả lời** trên tất cả video (kể cả bài 09 mới `4WSTYDZKGXw`).

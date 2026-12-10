@@ -14,3 +14,9 @@ Vòng 13:16 (sự kiện content_make) — đã giao Content 2 việc, ĐANG CH�
 1) Làm + đăng bài 12 ("Tóm tắt PDF dài → 5 ý", ý tưởng gần nhất chưa hẹn giờ) — giữ nguyên ý, không đổi theo brief (trend Nano Banana/Gemini Live đã có lịch riêng, không trùng).
 2) Đăng TikTok backlog — CHƯA bài nào có "· TT" trong lịch; giao đăng 01,02,03,04,08,09,05,10,06,07,11 (bỏ bài 31 vì là video dài 16:9, không hợp TikTok dọc), tối đa 6 bài/lượt rồi hẹn timer 2h tiếp tục phần còn lại.
 Chờ kết quả Content để cập nhật board + calendar.
+
+Vòng 14:31 (sự kiện mkt_report) — giao Marketing đọc số liệu toàn bộ 01-11+31, XONG:
+- brief.md mục Số liệu đã cập nhật. Bài 01-03 ổn định. **Bài 04 xác nhận hook yếu thật** (8,4% ở lại xem, không đổi sau 24h). Bài 08/09 (hook đã sửa từ bài 08) đỡ hơn (13,2%/18,8%) nhưng chưa đạt ngưỡng tốt 40% — hook mới có tác dụng 1 phần, cần cải thiện thêm. Bài 05-07,10,11 còn quá mới, đọc lại vòng check_stats sau.
+- FB bài 09: view cao (226) nhưng xem trung bình chỉ 2s → view ảo, không phải tín hiệu tốt.
+- **Phát hiện cần anh xử lý**: Instagram @ngochuy13 đang 0 bài viết dù 11 Reel FB đã đăng — Share-to-Instagram có thể không chạy. Đã `send` báo anh (ngoài quyền PM/Content, đụng tới liên kết tài khoản — CLAUDE.md cấm agent tự đổi).
+- Việc kế: khi content_optimize tới, cân nhắc giao Content cải thiện thêm hook các bài hook còn dưới 40% (không phải bài 04 — hook đã chốt, đăng rồi); vòng check_stats tới đọc số liệu 05-07,10,11,12 khi đủ 24h.
