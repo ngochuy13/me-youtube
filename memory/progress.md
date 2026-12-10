@@ -1,9 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 10/12 09:31 ⏭ Bỏ qua Số liệu — vừa chạy 1 giờ trước (chạy lại sau 6 giờ) (không mở Claude, 0 token)
-- 10/12 09:31 ⏭ Hẹn mkt_comments lúc 09:31
-- 10/12 09:31 ⏭ Bỏ qua Bình luận — YouTube không có bình luận mới chưa trả lời (Facebook kiểm lại sau 5 giờ) (không mở Claude, 0 token)
-- 10/12 09:31 ⏭ Hẹn content_make lúc 09:31
 - 10/12 09:31 [4a63eef6] ▶ Bắt đầu (content_make)
 - 10/12 09:33 [4a63eef6] Content: kiem tra gioi han upload YouTube bang bai 08 (upload.py upload content/scripts/08-xoa-nguoi-doi-nen.md now) -> VAN bi chan loi 'exceeded the number of videos they may upload' (giong 05/06/07/08/10 truoc). KHONG thu lai cac bai khac trong backlog (05/06/07/10/31) de tranh ton quota. Giu nguyen calendar.md 'video xong' cho 05/06/07/08/10/31. Chuyen qua lam bai 11 theo daily-run.md (khong dang YouTube lan nay).
 - 10/12 09:36 [4a63eef6] Content: bai 11: da tu thu that tren Gemini free (10/12/2026, tro chuyen tam thoi) - dan ghi chu hop lon xon that + lenh xin bang Viec-Nguoi phu trach-Han chot, quy tac khong ro thi ghi CHUA RO khong bia. Gemini tra dung bang 7 dong, 3 dong du nguoi+han, 3 dong dung la thieu thi ghi CHUA RO (khong bia). Luu 2 anh content/clips/11-ghi-chu-lon-xon.png (lenh), 11-bang-ket-qua.png (ket qua). Da viet kich ban content/scripts/11-bien-ban-hop.md (hook co CLIP ket qua bang, du 6 canh). calendar.md bai 11: y tuong -> kich ban xong. Buoc tiep: dung video bang make_video.py (theme tu dong se la 'rung', khac bai 10 chanh) nhung KHONG dang YouTube lan nay (gioi han upload van chan, theo chi dao PM).
@@ -80,3 +76,7 @@
 - 10/12 14:40 [e3bef358] ▶ Bắt đầu (mkt_comments)
 - 10/12 14:43 [e3bef358] Marketing: kiem tra lai binh luan 10/12 14:40 (sau khi dang bai 05-11+31) - van 0 binh luan moi tren YouTube, Facebook, Instagram (Meta Business Suite to-do list sach); TikTok chua co bai dang nen cung chua co binh luan. Khong co gi de tra loi. Da cap nhat memory/brief.md muc Khan gia hoi gi + De xuat cho Content, luu y TikTok/Instagram chua dang duoc du bai can PM/Content kiem tra lai.
 - 10/12 14:44 [e3bef358] PM: vong mkt_comments 14:40 - Marketing xac nhan van 0 binh luan moi ca 4 nen tang (YouTube/FB/IG sach, TikTok chua co bai dang). Cap nhat brief.md. Khong send anh (khong bat thuong moi). Viec ke: xac nhan trang thai TikTok backlog voi Content.
+- 10/12 14:44 [e3bef358] ■ Xong: Vòng mkt_comments 14:40 xong: vẫn 0 bình luận mới ở cả 4 nền tảng (không có gì để trả lời). Xác nhận lại việc đã biết — TikTok vẫn chưa đăng được bài nào thật, cần theo dõi ở vòng content tới. Đã cập 
+- 10/12 14:44 ⏭ Hẹn content_make lúc 14:44
+- 10/12 14:44 [29992765] ▶ Bắt đầu (content_make)
+- 10/12 14:46 [29992765] PM: vong content_make 14:44 - kiem tra bai 12: render video bi treo (vong 13:16, output/12-tom-tat-pdf chi co .wav TTS + anh pub/, khong co mp4 cuoi, khong con process dang chay). Giao lai Content: (1) render lai + dang bai 12 (YouTube+FB/IG+TikTok cung gio), (2) dang TikTok backlog cho 01-11 (Marketing xac nhan TikTok Studio van 'chua co bai dang nao' du giao tu 13:16). Lich da du >=12 y tuong, khong can them bai moi.

@@ -25,3 +25,9 @@ Vòng 14:40 (sự kiện mkt_comments) — giao Marketing trả lời bình lu�
 - Vẫn **0 bình luận mới** ở cả 4 nền tảng (YouTube API sạch, Meta Business Suite to-do list sạch, TikTok chưa có bài đăng nên chưa có bình luận) — không trả lời gì, không bịa. brief.md mục "Khán giả hỏi gì"/"Đề xuất cho Content" đã cập nhật.
 - Xác nhận lại việc đã biết: TikTok vẫn chưa có bài nào đăng thật (khớp lịch "Studio: Chưa có bài đăng nào") — việc "đăng TikTok backlog" giao Content ở vòng 13:16 có vẻ chưa chạy xong/chưa tới lượt (vòng 13:16 chỉ thấy tiến độ bài 12, không thấy xác nhận TikTok). Việc kế: khi content_make/content_optimize tới, hỏi Content xác nhận trạng thái TikTok backlog, đừng giao trùng nếu đang chạy.
 - Không cần `send` anh — chưa phải bất thường mới, đã nằm trong việc dở đã biết (Instagram cross-post + TikTok backlog).
+
+Vòng 14:44 (sự kiện content_make) — ĐANG CHẠY (nền, agent nội bộ ad948c6a):
+- PM tự kiểm tra trước khi giao: render video bài 12 (vòng 13:16) **bị treo** — output/12-tom-tat-pdf/ chỉ có .wav TTS + ảnh pub/, không có .mp4/.json cuối; Get-Process xác nhận không còn process render nào chạy (chết/timeout). KHÔNG phải do giới hạn upload — chưa tới bước upload.
+- Giao Content 2 việc: (1) xoá/bỏ thư mục render dở, chạy lại tools/make_video.py cho bài 12 (theme "sang"), kiểm 3 câu hỏi chất lượng + khung 0, hẹn giờ YouTube đúng 11/12 12:00 (chưa tới hẹn, không cần đăng sớm), hẹn FB Reel (+IG) + TikTok cùng giờ. (2) Đăng TikTok backlog cho 01-11 (loại 31) theo playbooks/dang-tiktok.md, ghi "· TT dd/mm" vào lịch mỗi bài xong; dừng nếu gặp giới hạn, không ép hết 11 bài 1 lượt.
+- Không giao thêm ý tưởng mới — lịch đã đủ ≥12 dòng "ý tưởng" (13-34), không cần thêm.
+- Việc kế: chờ Content báo cáo (link bài 12, số bài TikTok đã đăng/11) → cập nhật calendar.md + board.md + commit. Nếu vòng content_make/content_optimize sau tới trước khi agent này xong, KIỂM TRA output/12-tom-tat-pdf và TikTok Studio thực tế trước, đừng giao trùng việc.
