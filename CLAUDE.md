@@ -115,7 +115,7 @@ Không bài nào được đăng chỉ để đủ số. Trước khi đăng, t�
 - 09/12/2026: **Agent tốn token quá** (anh) → việc nào không có gì làm thì Python tự bỏ qua, không mở Claude; phiên Claude chỉ nạp tool cần dùng. Xem "Tiết kiệm token" trong `playbooks/always-on.md`.
 - 10/12/2026: **Hook phải giữ chân ngay khung đầu** (anh: view lên nhưng chưa tốt, cao nhất ~200). Studio cho thấy bài 04 có 197 view nhưng 91,6% lướt qua (khung 0 trống vì chữ chờ bay vào); bài 01–03 lướt qua 76–79%; 0 sub từ video. Đã sửa bộ dựng (cảnh đầu hiện đủ ngay, chữ to) + bắt buộc hook có CLIP kết quả. Chỉ số chính để đánh giá bài: **"Ở lại xem" trên Trang Shorts** (mục tiêu ≥ 40%, tốt ≥ 60%), rồi mới tới view.
 - 10/12/2026: **Đăng kèm Instagram** (anh duyệt): mỗi Reel FB bật "Share to Instagram" → tài khoản @ngochuy13 đã nối với trang (`playbooks/dang-facebook.md` bước 5). Ghi chú lịch `· FB+IG …`. 
-- 10/12/2026: **Đăng kèm TikTok** (anh tạo tài khoản dev.aidungngay, đăng nhập sẵn trong Chrome): bài đã công khai trên YouTube → đăng "Bây giờ" lên TikTok, bật "Nội dung do AI tạo", ghi `· TT dd/mm` (`playbooks/dang-tiktok.md`). Hẹn giờ TikTok cần anh đồng ý điều khoản lưu video trước.
+- 10/12/2026: **Đăng kèm TikTok** (anh tạo tài khoản dev.aidungngay, đăng nhập sẵn trong Chrome): upload YouTube xong → hẹn giờ TikTok cùng giờ (anh cho phép TikTok lưu video để đăng theo lịch, 10/12/2026); bài đã công khai mà chưa lên TikTok → đăng ngay. Bật "Nội dung do AI tạo", ghi `· TT …` (`playbooks/dang-tiktok.md`).
 - 09/12/2026: Repo phải **tự động từ đầu tới cuối** — anh không thu, không quay; dùng giọng nhân bản + tự quay màn hình, tự đăng, tự đọc số liệu để tối ưu.
 
 ## Bản đồ repo
