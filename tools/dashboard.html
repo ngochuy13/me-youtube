@@ -57,6 +57,9 @@
   .stage.warn { border-color: rgba(250,204,21,.6); } .stage.warn .st { color: var(--yellow); }
   .stage.running { border-color: var(--run); } .stage.running .st { color: var(--run); }
   .stage.todo { opacity: .5; cursor: default; }
+  .stage.skip { opacity: .6; cursor: default; } .stage .why { font-size: 11px; color: var(--muted); margin-top: 2px; }
+  .dot.skip { opacity: .55; }
+  details.round.rest { opacity: .55; } details.round.rest > summary b { font-weight: 500; color: var(--muted); }
 
   /* từng việc */
   details.step { border-top: 1px solid var(--line); }
@@ -200,7 +203,7 @@ function runResult(r) {
   return ["res-warn", "⚠ bị ngắt"];
 }
 const stCls = r => !r ? "todo" : r.running ? "running" : r.ok === 1 ? "ok" : r.ok === 0 ? "bad" : "warn";
-const ICON = { todo: "○", running: "⟳", ok: "✓", bad: "✖", warn: "⚠" };
+const ICON = { todo: "○", running: "⟳", ok: "✓", bad: "✖", warn: "⚠", skip: "⏭" };
 
 function renderStep(r) {
   const st = stageOf(r.kinds);
@@ -254,9 +257,11 @@ function roundBody(rd, runs) {
   const pipe = el("div", "pipe");
   state.stages.forEach((sg, i) => {
     const r = [...runs].reverse().find(x => (x.kinds || "").split(", ").includes(sg.type));
-    const cls = stCls(r);
+    const why = !r && rd.skips && rd.skips[sg.type];
+    const cls = why ? "skip" : stCls(r);
     const c = el("div", `stage ${sg.team} ${cls}`);
     c.append(el("span", "st", ICON[cls]), el("div", "team", `${i + 1} · ${sg.team}`), el("div", null, sg.name));
+    if (why) { c.append(el("div", "why", "Bỏ qua: " + why)); c.title = why; }
     if (r) c.onclick = () => { const d = document.getElementById("run-" + r.id); d.open = true; d.scrollIntoView({ behavior: "smooth", block: "center" }); };
     pipe.append(c);
   });
@@ -266,15 +271,17 @@ function roundBody(rd, runs) {
 }
 
 function roundCard(rd, runs, openDefault) {
-  const d = el("details", "card round");
+  const d = el("details", "card round" + (rd.rest ? " rest" : ""));
   if (openDefault) d.open = true;
   remember(d, "round" + rd.id);
   const s = el("summary");
-  s.append(el("b", null, `Vòng ${rd.id}`));
+  s.append(el("b", null, rd.rest ? "Vòng nghỉ — không có việc" : `Vòng ${rd.n}`));
   const dots = el("div", "dots");
   state.stages.forEach(sg => {
     const r = [...runs].reverse().find(x => (x.kinds || "").split(", ").includes(sg.type));
-    const c = stCls(r); const dot = el("span", "dot " + c, ICON[c]); dot.title = `${sg.team} · ${sg.name}`; dots.append(dot);
+    const why = !r && rd.skips && rd.skips[sg.type];
+    const c = why ? "skip" : stCls(r); const dot = el("span", "dot " + c, ICON[c]);
+    dot.title = `${sg.team} · ${sg.name}` + (why ? ` — bỏ qua: ${why}` : ""); dots.append(dot);
   });
   s.append(dots);
   const cost = runs.reduce((a, r) => a + (r.cost || 0), 0);

@@ -652,6 +652,19 @@ def web_state(nr=5, nl=10):
                                        "ORDER BY id", rids)]
     runs += [dict(r) for r in c.execute("SELECT * FROM runs WHERE round IS NULL ORDER BY id DESC LIMIT ?",
                                         (nl,))][::-1]
+    # Vòng nghỉ = vòng đã xong mà không mở Claude lần nào (mọi bước bị bỏ qua vì chưa có việc) → không đánh số.
+    # Số vòng chỉ đếm vòng có làm việc thật. Bước bị bỏ qua lấy từ ghi chú "⏭ Bỏ qua <tên> — <lý do>".
+    by_name = {v[1]: k for k, v in STAGE_LABEL.items()}
+    for rd in rounds:
+        rd["n"] = c.execute("SELECT COUNT(*) FROM rounds r WHERE r.id<=? AND EXISTS "
+                            "(SELECT 1 FROM runs WHERE round=r.id)", (rd["id"],)).fetchone()[0]
+        rd["rest"] = bool(rd["ended"]) and not any(d["round"] == rd["id"] for d in runs)
+        rd["skips"] = {}
+        for n in c.execute("SELECT text FROM notes WHERE session='' AND text LIKE '⏭ Bỏ qua %' AND ts>=? AND ts<=?",
+                           (rd["started"][:16], (rd["ended"] or NOW().isoformat())[:16] + ":59")):
+            name, _, why = n["text"][len("⏭ Bỏ qua "):].partition(" — ")
+            if name in by_name:
+                rd["skips"][by_name[name]] = why.replace(" (không mở Claude, 0 token)", "")
     sids = [d["session"] for d in runs] or [""]
     notes = [dict(r) for r in c.execute(f"SELECT ts,session,text FROM notes WHERE session IN "
                                         f"({','.join('?' * len(sids))}) ORDER BY ts,id", sids)]
@@ -667,6 +680,8 @@ def web_state(nr=5, nl=10):
         "stages": [{"type": t, "team": STAGE_LABEL[t][0], "name": STAGE_LABEL[t][1]} for t in CYCLE_TYPES],
         "rounds": rounds, "runs": runs, "running": lock,
         "total_rounds": c.execute("SELECT COUNT(*) FROM rounds").fetchone()[0],
+        "work_rounds": c.execute("SELECT COUNT(*) FROM rounds r WHERE EXISTS (SELECT 1 FROM runs WHERE round=r.id)"
+                                 ).fetchone()[0],
         "total_loose": c.execute("SELECT COUNT(*) FROM runs WHERE round IS NULL").fetchone()[0],
         "timers": [dict(r) for r in c.execute("SELECT type,kind,due,body FROM timers WHERE status='active' ORDER BY due")],
         "events": [dict(r) for r in c.execute("SELECT id,type,status,ready,tries FROM events "
