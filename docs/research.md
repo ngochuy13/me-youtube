@@ -55,3 +55,11 @@ Nguồn: tìm trên YouTube (đã đăng nhập) với 3 truy vấn `mẹo chatg
 |---|---|---|---|---|---|---|---|
 | 09/12/2026 | 01 prompt 4 phần (chữ trên nền, giọng Piper) | 122 (100% từ nguồn cấp Shorts) | 25 | 0:14 / 0:31 | 23,4% / 76,6% | 0·0·0 | 3/4 người lướt qua ngay → hook yếu. Bài sau: 2 giây đầu hiện **kết quả trước/sau** trên màn hình thật (clip quay), chữ hook ≤ 6 từ, vào câu lệnh trước giây 8; giọng nhân bản thay Piper. |
 | 09/12/2026 tối | 01–04 (Data API, Analytics chưa có số ngày) | 01: 88 · 04: 46 · 03: 12 · 02: 1 (02 đăng muộn nhất) | – | – | – | 0 like·0 bình luận·2 sub kênh | Quá sớm để kết luận (Analytics trễ 1–2 ngày). Bài 04 (tiêu đề có **kết quả cụ thể** + clip trước/sau) được 46 view trong vài giờ, nhanh hơn 01 tính theo giờ. Giữ: mở bằng trước/sau. Xem lại %ở lại ngày 11/12. |
+
+## Tối ưu (ghi mỗi lần sửa tiêu đề/mô tả bài cũ, để Marketing đo lại)
+
+| Ngày | Bài | Trường | Cũ → Mới | Lý do (theo brief.md) |
+|---|---|---|---|---|
+| 11/12/2026 | 04 (_9skVX5Xw9g) | title | "AI viết đúng giọng bạn: đưa 1 bài mẫu — ChatGPT miễn phí #Shorts" → "AI viết đúng giọng bạn trong 10 giây — ChatGPT miễn phí" | Hook yếu nhất kênh, chỉ 8,4% ở lại xem (197 view), xác nhận ổn định qua 3 lần đọc số liệu (brief 10–11/12). Tiêu đề cũ không nêu kết quả/thời gian cụ thể. Đổi theo mẫu bài 08 (nêu kết quả + thời gian ngay đầu, "— công cụ miễn phí" ở cuối, bỏ #Shorts khỏi tiêu đề để giữ ≤ 60 ký tự). |
+| 11/12/2026 | 04 (_9skVX5Xw9g) | description | (không có dòng liên kết) → thêm dòng "Xem tiếp: https://youtube.com/shorts/Vbn-bhdrN8A (xoá người khỏi ảnh, đổi nền 10 giây — Gemini)" trước hashtag | Nối sang bài 08 (hook + % ở lại xem tốt hơn hẳn) để kéo người xem đang xem bài yếu sang bài mạnh hơn, theo đề xuất CLAUDE.md mục B. |
+| 11/12/2026 | 01 (xnYKx-WG20o) | description | (không có dòng liên kết) → thêm dòng "Xem tiếp: https://youtube.com/shorts/_9skVX5Xw9g (AI viết đúng giọng bạn) · https://youtube.com/shorts/Vbn-bhdrN8A (xoá người khỏi ảnh — Gemini)" trước hashtag | Dùng mô tả làm "video liên quan" thủ công nối bài 01 → 04 → 08 (cùng chủ đề câu lệnh/công cụ AI). Không gắn Related Video thật qua Studio UI được cho Shorts (không có trường cards/end-screen tương đương) — cần anh làm tay nếu muốn gắn thật trong Studio. Tiêu đề bài 01 đã đúng mẫu (nêu vấn đề cụ thể), không sửa. |
