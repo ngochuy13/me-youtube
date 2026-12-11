@@ -1,82 +1,82 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 11/12 08:11 ⏭ Hẹn mkt_report lúc 08:11
-- 11/12 08:11 ⏭ Hẹn mkt_report lúc 08:11
-- 11/12 08:11 [07cc0b7e] ▶ Bắt đầu (mkt_report)
-- 11/12 08:19 [07cc0b7e] Marketing: da doc lai so lieu 11/12 08:1x (YouTube Studio 13 bai, FB Content Library co so 3 giay, Instagram, TikTok), cap nhat brief.md muc So lieu. Noi bat: bai 09 cai thien ro (18,8%->27,8% o lai xem); bai 04,11 van kem nhat xac nhan lai; FB bai 09/05 view cao nhung chi 10-18% qua giay 3; TikTok da co 10 bai that (bai 05 bi dang trung 2 lan); Instagram van 0 bai viet du 44 follower.
-- 11/12 08:20 [07cc0b7e] Marketing xong mkt_report: cap nhat brief.md so lieu (bai 09 tang ro nhat 18,8%->27,8% o lai xem; bai 04,11 van kem nhat on dinh lan 3; FB view cao nhung % qua giay 3 thap). Phat hien TikTok bai 05 dang trung 2 lan - khong tu xoa, da hoi anh.
-- 11/12 08:20 [07cc0b7e] ■ Xong: Đã xong vòng mkt_report: Marketing cập nhật số liệu (bài 09 cải thiện rõ nhất, bài 04/11 vẫn kém, FB view cao nhưng giữ chân thấp), phát hiện TikTok bài 05 đăng trùng 2 lần nên đã hỏi anh qua `ask` (k
-- 11/12 08:20 ⏭ Hẹn mkt_comments lúc 08:20
-- 11/12 08:20 ⏭ Hẹn mkt_comments lúc 08:20
-- 11/12 08:20 [fe05618e] ▶ Bắt đầu (mkt_comments, redo_uploads)
-- 11/12 08:21 [fe05618e] 11/12 08:2x PM: su kien redo_uploads (backlog 7 bai 08/05/10/11/06/07+31) - BO QUA, da doi chieu content/calendar.md: ca 7 bai deu da 'da dang' voi link YouTube + ghi chu FB/TT day du. Trung voi su kien da xu ly truoc do (commit 84d2bb2). Khong giao Content.
-- 11/12 08:23 [fe05618e] Marketing: kiem tra binh luan 4 nen tang (YouTube, Facebook, Instagram, TikTok) - 0 binh luan chua tra loi o ca 4 noi, khong co gi de tra loi. Xac nhan Instagram van 0 bai viet (loi cross-post chua sua), TikTok da co 10 bai thuc nhung 0 tuong tac. Cap nhat memory/brief.md muc 'Khan gia hoi gi' va 'De xuat cho Content'.
-- 11/12 08:24 [fe05618e] 11/12 ~09:0x Marketing xong mkt_comments: 0 binh luan chua tra loi o ca 4 nen tang (YouTube, FB, IG, TikTok) - khong doi so voi lan truoc 10/12 14:40. brief.md cap nhat muc Khan gia hoi gi + De xuat cho Content (chot: TikTok bai 05 trung 2 lan cho anh duyet, Instagram van 0 bai dang du cross-post FB).
-- 11/12 08:24 [fe05618e] ■ Xong: Vòng này xong, đã commit + push (487a8c6).  **Tóm tắt:** `redo_uploads` bỏ qua (backlog 7 bài đã "đã đăng" từ hôm trước, khớp calendar.md); giao Marketing xử lý `mkt_comments` — vẫn 0 bình luận mới ở 
-- 11/12 08:24 ⏭ Hẹn content_make lúc 08:24
-- 11/12 08:24 ⏭ Hẹn content_make lúc 08:24
-- 11/12 08:24 [640aa52b] ▶ Bắt đầu (content_make)
-- 11/12 08:25 [640aa52b] PM: giao Content lam bai 13 (email tu choi/nhac viec lich su, hen 11/12 21:30, dang 'y tuong') - bai gan nhat chua hen gio trong lich; nhac kem: TikTok bai 05 trung cho anh duyet (khong tu xoa), Instagram van loi cross-post can kiem lai cai dat khi co phien
-- 11/12 08:28 [640aa52b] Content: bai 13: da thu meo that tren Gemini free (11/12, tro chuyen tam thoi) - email tu choi hop lich su, ket qua dung chuan. Da chup 2 clip (13-lenh-gemini.png, 13-ket-qua-email.png) + viet kich ban content/scripts/13-email-tu-choi.md (theme dem tu dong, khac bai 12 theme sang). Buoc tiep: make_video.py.
-- 11/12 08:33 [640aa52b] Content: bai 13: da dung video xong (output/13-email-tu-choi.mp4, 49.2s, theme dem, giong nhan ban AI). Da xem khung 0 - khong trong, hien ro hook + anh ket qua email. Buoc tiep: upload.py stats/check roi upload YouTube (hen 21:30 vi chua toi gio).
-- 11/12 08:33 [640aa52b] Content: bai 13: da hen gio YouTube 11/12/2026 21:30 - https://youtube.com/shorts/n1fB0LfMmsY (nhan AI bat). calendar.md da tu dong cap nhat. Buoc tiep: hen Reel FB(+IG) cung gio qua Chrome, roi hen TikTok cung gio.
-- 11/12 08:36 [640aa52b] ■ Xong: Đã giao Content làm bài 13, cập nhật bảng việc PM, commit + push (d0bc280). Agent Content đang chạy nền — sẽ kiểm kết quả khi nó báo xong.
-- 11/12 08:36 ⏭ Hẹn content_optimize lúc 08:36
-- 11/12 08:36 ⏭ Hẹn content_optimize lúc 08:36
-- 11/12 08:36 [a844b6e5] ▶ Bắt đầu (content_optimize)
-- 11/12 08:37 [a844b6e5] PM: giao Content toi uu bai 04 (hook yeu nhat 8,4% o lai xem, sua tieu de/mo ta theo mau bai 08) + bai 01 (noi link mo ta sang bai 04/08) - dung 2 video, gop 2 su kien content_optimize trung thanh 1 lan giao viec
-- 11/12 08:40 [a844b6e5] Content toi uu: bai 04 (_9skVX5Xw9g) sua tieu de 'AI viet dung giong ban: dua 1 bai mau - ChatGPT mien phi #Shorts' -> 'AI viet dung giong ban trong 10 giay - ChatGPT mien phi' (hook yeu nhat kenh, 8,4% o lai xem theo brief 10-11/12) + mo ta them dong Xem tiep noi sang bai 08 (Vbn-bhdrN8A). Bai 01 (xnYKx-WG20o) giu tieu de (da dung mau), mo ta them dong Xem tiep noi sang bai 04 va bai 08. Da ghi chi tiet cu->moi + ly do vao docs/research.md muc Toi uu. Khong gan duoc Related Video thuc qua Studio UI cho Shorts (khong co truong cards/end-screen) - can anh lam tay neu muon. Dung dung 2 video theo gioi han. Buoc tiep: khong co, cho Marketing do lai so lieu bai 04 sau vai ngay.
-- 11/12 08:41 [a844b6e5] PM: xac nhan Content xong content_optimize (commit e4ca7a7) - bai 04 sua tieu de 'AI viet dung giong ban trong 10 giay - ChatGPT mien phi' + noi link sang bai 08; bai 01 noi link sang bai 04/08. Khong gan duoc Related Video thuc qua Studio UI cho Shorts, chi link trong mo ta. Cap nhat board, viec ke: doc lai % o lai xem bai 04 sau vai ngay
-- 11/12 08:41 [a844b6e5] ■ Xong: Content đã xong việc tối ưu: bài 04 đổi tiêu đề thành "AI viết đúng giọng bạn trong 10 giây — ChatGPT miễn phí" (nêu kết quả cụ thể, theo mẫu bài 08 vì hook cũ yếu nhất kênh) và nối link mô tả sang bà
-- 11/12 08:41 ⏭ Hẹn mkt_trend lúc 09:41
-- 11/12 08:41 ⏭ Hẹn mkt_trend lúc 09:41
-- 11/12 09:01 [3fe5f35b] ▶ Bắt đầu (check_stats)
-- 11/12 09:01 [3fe5f35b] PM: nhan su kien check_stats - giao Marketing doc Analytics bai 01-04 (retention, share) de danh gia tieu de moi bai 04 + xac nhan FB/IG/TikTok bai 13 da hen theo YouTube chua
-- 11/12 09:06 [3fe5f35b] ⚠ Lần chạy trước bị ngắt (tắt máy/treo) — sẽ làm tiếp từ bước ghi cuối.
-- 11/12 09:06 [1e9c556f] ▶ Bắt đầu (check_stats) — nối lại phiên 3fe5f35b
-- 11/12 09:08 [1e9c556f] PM: xac nhan Marketing xong check_stats bai 01-04 (du lieu da ghi docs/research.md tu phien truoc bi ngat, da kiem tra du) - bai 01 on dinh 23,7%, bai 02 mau qua nho, bai 03 yeu 21,1%, bai 04 van 8,3% nhung con qua som (so Studio la lifetime, video moi ~42h). Da hen timer check_stats 13/12 09:00 doc lai bai 01+04. Cap nhat board, viec ke: xac nhan FB/IG/TikTok bai 13 (giao Content vong sau).
-- 11/12 09:09 [1e9c556f] ■ Xong: ểm tra): số liệu Analytics bài 01–04 đã có sẵn trong `docs/research.md` từ phiên trước. Kết quả — bài 01 ổn định (23,7% ở lại xem), bài 03 yếu (21,1%), bài 02 mẫu quá nhỏ chưa đánh giá được; bài 04 sa
-- 11/12 09:31 [8db4e64c] ▶ Bắt đầu (fb_long31_stats)
-- 11/12 09:32 [8db4e64c] PM: nhan su kien fb_long31_stats - giao Marketing mo Facebook Insights doc so lieu video dai bai 31 (reel 1039510072528835, dang ~10/12 09:10-12:46, da qua ~24h) - luot phat, thoi luong xem TB, % xem toi phut 1/het, follower moi, tuong tac; so sanh voi Reel ngan. Dang chay nen.
-- 11/12 09:33 [8db4e64c] Marketing: doc Facebook Insights bai 31 (video dai) sau 24h - 146 luot phat, 25 qua giay 3 (17,1%), TB xem 4s/xem het 1%, 0 binh luan/chia se/follow moi. Da ghi brief.md + journal.md, da gui tom tat qua agent.py send.
-- 11/12 09:34 [8db4e64c] PM: xac nhan Marketing xong fb_long31_stats - FB bai 31 (video dai) sau 24h: 146 luot phat, 25 qua giay3 (17,1%, ngang Reel ngan) nhung TB xem chi 4s, xem het TB 1%, 0 binh luan/chia se/follow moi - FB phat video dai nhu Reel ngan nen it ai o lai. Ket luan: video dai tap trung YouTube, FB chi hop Reel ngan. Cap nhat board.md + sent.md. Viec ke: video dai tuan 2 (CN) can doi cach dang FB hoac bo qua FB cho video dai.
-- 11/12 09:34 [8db4e64c] ■ Xong: ng thời gian xem TB chỉ 4 giây, xem hết TB 1%, 0 tương tác/follow mới. Facebook phát video dài 8-10 phút như Reel ngắn trong feed Reels nên gần không ai ở lại xem.  **Kết luận:** video dài nên tập tru
-- 11/12 09:46 ⏭ Bỏ qua Xu hướng — hôm nay đã tiêu $6.6 (mức ngày $5), để dành cho làm bài (không mở Claude, 0 token)
-- 11/12 09:46 ⏭ Hẹn mkt_report lúc 09:46
-- 11/12 09:46 ⏭ Hẹn mkt_report lúc 09:46
-- 11/12 09:46 ⏭ Bỏ qua Số liệu — hôm nay đã tiêu $6.6 (mức ngày $5), để dành cho làm bài (không mở Claude, 0 token)
-- 11/12 09:46 ⏭ Hẹn mkt_comments lúc 09:46
-- 11/12 09:46 ⏭ Hẹn mkt_comments lúc 09:46
-- 11/12 09:46 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $6.6 (mức ngày $5), để dành cho làm bài (không mở Claude, 0 token)
-- 11/12 09:46 ⏭ Hẹn content_make lúc 09:46
-- 11/12 09:46 ⏭ Hẹn content_make lúc 09:46
-- 11/12 09:46 [db864089] ▶ Bắt đầu (content_make)
-- 11/12 09:50 [db864089] Content: bai 13: xac nhan FB da hen gio 11/12 21:30 (tu truoc, Content Library Scheduled) - IG khong bat duoc vi dung Schedule for later (gioi han that cua FB, da biet). Da hen gio TikTok 11/12 21:30 (truoc do chua co), bat Noi dung do AI tao + kiem tra ban quyen nhac OK. Buoc tiep: cap nhat calendar.md ghi chu bai 13 FB/TT, roi lam bai 14.
-- 11/12 09:53 [db864089] Content: bai 14: da thu meo that tren Gemini free (11/12, tro chuyen tam thoi) - viet lai tin nhan xin nghi gui sep, ket qua giu dung y + xung ho phu hop. Da chup content/clips/14-lenh-gemini.png + 14-ket-qua-tin-nhan.png, viet kich ban content/scripts/14-tin-nhan-sep.md (theme tu dong xoay vong = giay, khac bai 13 theme dem). Buoc tiep: make_video.py.
-- 11/12 09:58 [db864089] Content: bai 14: da dung video xong (output/14-tin-nhan-sep.mp4, 48.3s, theme giay, giong nhan ban AI). Xem khung 0 - khong trong, hien ro hook + anh ket qua tin nhan. Qua 3 cau hoi chat luong. Buoc tiep: upload.py upload de hen gio YouTube 12/12 07:00.
-- 11/12 09:58 [db864089] Content: bai 14: da hen gio YouTube 12/12/2026 07:00 - https://youtube.com/shorts/kGqjUsIoHXQ (nhan AI bat). calendar.md da tu dong cap nhat. Buoc tiep: hen Reel FB(+IG) cung gio qua Chrome, roi hen TikTok cung gio.
-- 11/12 10:05 [db864089] Content: bai 14: da hen gio Facebook Reel 12/12 07:00 (Planner xac nhan). Share to Instagram hien On truoc khi chon Schedule, nhung sau khi bam Schedule post thi tu dong ve Off (giong bug da ghi voi bai 12/13 - xac nhan lai, khong phai loi moi). Buoc tiep: hen gio TikTok 12/12 07:00 bang output/fb/14-tin-nhan-sep.mp4.
-- 11/12 10:07 [db864089] Content: bai 14: da hen gio TikTok 12/12 07:00 SA (GMT+7), xac nhan qua tiktokstudio/content listing. Nhu vay bai 14 da hen du 3 nen tang (YouTube, Facebook, TikTok); Instagram khong len duoc do bug cu (Share to Instagram tu bat ve Off khi chon Lich). Buoc tiep: cap nhat calendar.md dong 14.
-- 11/12 10:08 [db864089] Content: bai 14 hoan tat vong nay - calendar.md dong 14 da cap nhat ghi chu FB/TT. Bai 13 xac nhan du 4 nen tang (YouTube+FB+TT hen gio, IG loi cu da biet). Dong phien, bao cao PM.
-- 11/12 10:08 [db864089] PM: xac nhan Content xong ca 2 viec (content_make) - bai 13 du 3/4 nen tang (YouTube da dang, FB+TikTok da hen 21:30 11/12), IG van 0 bai do bug toggle Share-to-Instagram tu tat khi bam Schedule post (xac nhan lai dung bug cu, khong phai loi moi). Bai 14 (tin nhan gui sep) lam xong toan bo: kich ban content/scripts/14-tin-nhan-sep.md, video output/14-tin-nhan-sep.mp4 (theme giay), YouTube hen 12/12 07:00 (kGqjUsIoHXQ), FB+TikTok hen cung gio, calendar.md da cap nhat. Quyet dinh: chap nhan han che IG hien tai (khong dao sau them, da bao anh 10/12), de y tuong dung agent.py timer tu dang FB dung gio (thay bo hen gio FB) de giu toggle IG cho lan sau.
-- 11/12 10:10 [db864089] ■ Xong: Xong vòng: bài 13 đủ 3/4 nền tảng (YouTube đã đăng, FB+TikTok hẹn 21:30 hôm nay), bài 14 (mẹo viết lại tin nhắn gửi sếp bằng Gemini) đã làm xong và hẹn giờ cả YouTube/FB/TikTok cho 12/12 07:00. Instag
-- 11/12 10:10 ⏭ Hẹn content_optimize lúc 10:10
-- 11/12 10:10 ⏭ Hẹn content_optimize lúc 10:10
-- 11/12 10:10 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $12.2 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 11/12 10:10 ⏭ Hẹn mkt_trend lúc 11:10
-- 11/12 10:10 ⏭ Hẹn mkt_trend lúc 11:10
-- 11/12 11:16 ⏭ Bỏ qua Xu hướng — 5 giờ qua đã tiêu $12.2 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 11/12 11:16 ⏭ Hẹn mkt_report lúc 11:16
-- 11/12 11:16 ⏭ Hẹn mkt_report lúc 11:16
-- 11/12 11:16 ⏭ Bỏ qua Số liệu — 5 giờ qua đã tiêu $12.2 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 11/12 11:16 ⏭ Hẹn mkt_comments lúc 11:16
-- 11/12 11:16 ⏭ Hẹn mkt_comments lúc 11:16
-- 11/12 11:16 ⏭ Bỏ qua Bình luận — 5 giờ qua đã tiêu $12.2 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 11/12 11:16 ⏭ Hẹn content_make lúc 11:16
-- 11/12 11:16 ⏭ Hẹn content_make lúc 11:16
-- 11/12 11:16 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $12.2 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 11/12 11:16 ⏭ Hẹn content_optimize lúc 11:16
-- 11/12 11:16 ⏭ Hẹn content_optimize lúc 11:16
-- 11/12 11:16 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $12.2 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 11/12 11:16 ⏭ Hẹn mkt_trend lúc 12:16
-- 11/12 11:16 ⏭ Hẹn mkt_trend lúc 12:16
+- 11/12 12:31 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $12.2 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 11/12 12:31 ⏭ Hẹn mkt_trend lúc 13:31
+- 11/12 12:31 ⏭ Hẹn mkt_trend lúc 13:31
+- 11/12 13:31 ⏭ Bỏ qua Xu hướng — hôm nay đã tiêu $12.2 (mức ngày $5), để dành cho làm bài (không mở Claude, 0 token)
+- 11/12 13:31 ⏭ Hẹn mkt_report lúc 13:31
+- 11/12 13:31 ⏭ Hẹn mkt_report lúc 13:31
+- 11/12 13:31 ⏭ Bỏ qua Số liệu — hôm nay đã tiêu $12.2 (mức ngày $5), để dành cho làm bài (không mở Claude, 0 token)
+- 11/12 13:31 ⏭ Hẹn mkt_comments lúc 13:31
+- 11/12 13:31 ⏭ Hẹn mkt_comments lúc 13:31
+- 11/12 13:31 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $12.2 (mức ngày $5), để dành cho làm bài (không mở Claude, 0 token)
+- 11/12 13:31 ⏭ Hẹn content_make lúc 13:31
+- 11/12 13:31 ⏭ Hẹn content_make lúc 13:31
+- 11/12 13:31 ⏭ Bỏ qua Sản xuất — hôm nay đã tiêu $12.2, gấp đôi mức ngày — làm tiếp ngày mai (không mở Claude, 0 token)
+- 11/12 13:31 ⏭ Hẹn content_optimize lúc 13:31
+- 11/12 13:31 ⏭ Hẹn content_optimize lúc 13:31
+- 11/12 13:31 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $12.2 (mức ngày $5), để dành cho làm bài (không mở Claude, 0 token)
+- 11/12 13:31 ⏭ Hẹn mkt_trend lúc 14:31
+- 11/12 13:31 ⏭ Hẹn mkt_trend lúc 14:31
+- 11/12 14:31 ⏭ Bỏ qua Xu hướng — hôm nay đã tiêu $12.2 (mức ngày $5), để dành cho làm bài (không mở Claude, 0 token)
+- 11/12 14:31 ⏭ Hẹn mkt_report lúc 14:31
+- 11/12 14:31 ⏭ Hẹn mkt_report lúc 14:31
+- 11/12 14:31 ⏭ Bỏ qua Số liệu — hôm nay đã tiêu $12.2 (mức ngày $5), để dành cho làm bài (không mở Claude, 0 token)
+- 11/12 14:31 ⏭ Hẹn mkt_comments lúc 14:31
+- 11/12 14:31 ⏭ Hẹn mkt_comments lúc 14:31
+- 11/12 14:31 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $12.2 (mức ngày $5), để dành cho làm bài (không mở Claude, 0 token)
+- 11/12 14:31 ⏭ Hẹn content_make lúc 14:31
+- 11/12 14:31 ⏭ Hẹn content_make lúc 14:31
+- 11/12 14:31 ⏭ Bỏ qua Sản xuất — hôm nay đã tiêu $12.2, gấp đôi mức ngày — làm tiếp ngày mai (không mở Claude, 0 token)
+- 11/12 14:31 ⏭ Hẹn content_optimize lúc 14:31
+- 11/12 14:31 ⏭ Hẹn content_optimize lúc 14:31
+- 11/12 14:31 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $12.2 (mức ngày $5), để dành cho làm bài (không mở Claude, 0 token)
+- 11/12 14:31 ⏭ Hẹn mkt_trend lúc 15:31
+- 11/12 14:31 ⏭ Hẹn mkt_trend lúc 15:31
+- 11/12 15:31 ⏭ Bỏ qua Xu hướng — hôm nay đã tiêu $12.2 (mức ngày $5), để dành cho làm bài (không mở Claude, 0 token)
+- 11/12 15:31 ⏭ Hẹn mkt_report lúc 15:31
+- 11/12 15:31 ⏭ Hẹn mkt_report lúc 15:31
+- 11/12 15:31 ⏭ Bỏ qua Số liệu — hôm nay đã tiêu $12.2 (mức ngày $5), để dành cho làm bài (không mở Claude, 0 token)
+- 11/12 15:31 ⏭ Hẹn mkt_comments lúc 15:31
+- 11/12 15:31 ⏭ Hẹn mkt_comments lúc 15:31
+- 11/12 15:31 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $12.2 (mức ngày $5), để dành cho làm bài (không mở Claude, 0 token)
+- 11/12 15:31 ⏭ Hẹn content_make lúc 15:31
+- 11/12 15:31 ⏭ Hẹn content_make lúc 15:31
+- 11/12 15:31 ⏭ Bỏ qua Sản xuất — hôm nay đã tiêu $12.2, gấp đôi mức ngày — làm tiếp ngày mai (không mở Claude, 0 token)
+- 11/12 15:31 ⏭ Hẹn content_optimize lúc 15:31
+- 11/12 15:31 ⏭ Hẹn content_optimize lúc 15:31
+- 11/12 15:31 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $12.2 (mức ngày $5), để dành cho làm bài (không mở Claude, 0 token)
+- 11/12 15:31 ⏭ Hẹn mkt_trend lúc 16:31
+- 11/12 15:31 ⏭ Hẹn mkt_trend lúc 16:31
+- 11/12 16:31 ⏭ Bỏ qua Xu hướng — hôm nay đã tiêu $12.2 (mức ngày $5), để dành cho làm bài (không mở Claude, 0 token)
+- 11/12 16:31 ⏭ Hẹn mkt_report lúc 16:31
+- 11/12 16:31 ⏭ Hẹn mkt_report lúc 16:31
+- 11/12 16:31 ⏭ Bỏ qua Số liệu — hôm nay đã tiêu $12.2 (mức ngày $5), để dành cho làm bài (không mở Claude, 0 token)
+- 11/12 16:31 ⏭ Hẹn mkt_comments lúc 16:31
+- 11/12 16:31 ⏭ Hẹn mkt_comments lúc 16:31
+- 11/12 16:31 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $12.2 (mức ngày $5), để dành cho làm bài (không mở Claude, 0 token)
+- 11/12 16:31 ⏭ Hẹn content_make lúc 16:31
+- 11/12 16:31 ⏭ Hẹn content_make lúc 16:31
+- 11/12 16:31 ⏭ Bỏ qua Sản xuất — hôm nay đã tiêu $12.2, gấp đôi mức ngày — làm tiếp ngày mai (không mở Claude, 0 token)
+- 11/12 16:31 ⏭ Hẹn content_optimize lúc 16:31
+- 11/12 16:31 ⏭ Hẹn content_optimize lúc 16:31
+- 11/12 16:31 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $12.2 (mức ngày $5), để dành cho làm bài (không mở Claude, 0 token)
+- 11/12 16:31 ⏭ Hẹn mkt_trend lúc 17:31
+- 11/12 16:31 ⏭ Hẹn mkt_trend lúc 17:31
+- 11/12 17:31 ⏭ Bỏ qua Xu hướng — hôm nay đã tiêu $12.2 (mức ngày $5), để dành cho làm bài (không mở Claude, 0 token)
+- 11/12 17:31 ⏭ Hẹn mkt_report lúc 17:31
+- 11/12 17:31 ⏭ Hẹn mkt_report lúc 17:31
+- 11/12 17:31 ⏭ Bỏ qua Số liệu — hôm nay đã tiêu $12.2 (mức ngày $5), để dành cho làm bài (không mở Claude, 0 token)
+- 11/12 17:31 ⏭ Hẹn mkt_comments lúc 17:31
+- 11/12 17:31 ⏭ Hẹn mkt_comments lúc 17:31
+- 11/12 17:31 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $12.2 (mức ngày $5), để dành cho làm bài (không mở Claude, 0 token)
+- 11/12 17:31 ⏭ Hẹn content_make lúc 17:31
+- 11/12 17:31 ⏭ Hẹn content_make lúc 17:31
+- 11/12 17:31 ⏭ Bỏ qua Sản xuất — hôm nay đã tiêu $12.2, gấp đôi mức ngày — làm tiếp ngày mai (không mở Claude, 0 token)
+- 11/12 17:31 ⏭ Hẹn content_optimize lúc 17:31
+- 11/12 17:31 ⏭ Hẹn content_optimize lúc 17:31
+- 11/12 17:31 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $12.2 (mức ngày $5), để dành cho làm bài (không mở Claude, 0 token)
+- 11/12 17:31 ⏭ Hẹn mkt_trend lúc 18:31
+- 11/12 17:31 ⏭ Hẹn mkt_trend lúc 18:31
+- 11/12 18:01 [a37b4fec] ▶ Bắt đầu (check_stats)
+- 11/12 18:03 [a37b4fec] Marketing: doc Studio bai 05 (u3DEf9M6yLg) - chi 2 xem tu khi dang, mau qua nho nen Studio hien 'Khong du du lieu' cho % o lai xem va muc do tuong tac -> KHONG co so chia se/% xem het rieng cho bai nay (Studio chua tinh, khong phai 0). 0 like, 0 sub moi. Da ghi vao memory/brief.md.

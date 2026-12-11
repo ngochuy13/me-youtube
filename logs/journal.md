@@ -24,6 +24,7 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 - redo_uploads (sự kiện cũ, nay lỗi thời): đối chiếu calendar.md — cả 7 bài (08/05/10/11/06/07/31) đã "đã đăng" từ hôm trước — bỏ qua, không giao team.
 - mkt_comments: giao Marketing kiểm tra lại 4 nền tảng — vẫn 0 bình luận chưa trả lời (không đổi so với 10/12 14:40). brief.md cập nhật mục Khán giả hỏi gì + Đề xuất cho Content.
 - content_make: giao Content xác nhận bài 13 (FB+TikTok hẹn 21:30, YouTube đã đăng) và sản xuất bài 14 (tin nhắn gửi sếp, Gemini) — YouTube+FB+TikTok hẹn 12/12 07:00. Instagram bài 13/14 vẫn 0 do toggle Share-to-Instagram tự tắt khi hẹn giờ Reel (xác nhận nguyên nhân, chấp nhận hạn chế, không đào sâu thêm).
+- 18:0x check_stats bài 05: YouTube Studio chỉ 2 xem từ khi đăng → "Không đủ dữ liệu" cho % ở lại xem/chia sẻ/% xem hết (chưa phải 0, chỉ chưa đủ mẫu); đọc lại sau khi view tăng. Ngân sách hôm nay đã $12.2 (2,4x mức ngày) — dừng phiên, không mở thêm việc khác.
 
 ## 2026-12-10
 - Bài 31 (video dài tuần 1): thử đăng lại YouTube lúc 10:3x (ưu tiên cao hơn 05–07) — vẫn bị chặn "exceeded the number of videos they may upload", giống 05/06/07/08/10. Không thử bài khác, không đụng FB (đã đăng 10/12, reel 1039510072528835). Hẹn lại timer redo_long31 12:33.

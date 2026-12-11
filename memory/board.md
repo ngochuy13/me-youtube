@@ -7,3 +7,4 @@ Trạng thái 11/12 (content_make xong — bài 13 xác nhận + bài 14 sản x
 - Việc dở (không đổi từ vòng trước): chờ anh trả lời về TikTok bài 05 bị đăng trùng 2 lần (đã `ask`, chưa có trả lời) — không tự xoá; 13/12 đọc lại % ở lại xem bài 01+04 (timer đã đặt); video dài tuần 2 (20/12 CN) cân nhắc không đăng FB dạng Reel (theo kết luận fb_long31_stats) hoặc đổi cách đăng.
 
 Việc kế (vòng sau): Content làm bài 15 (12/12 12:00, ý tưởng "giải thích khái niệm khó theo 3 mức") khi tới lượt; Marketing đọc lại số liệu bài 09/01/04 theo timer đã đặt (13/12); theo dõi bài 14 lên đúng giờ 12/12 07:00 (không cần làm gì thêm nếu lịch hẹn giữ nguyên).
+- check_stats bài 05 (18:0x 11/12): YouTube chỉ 2 xem từ khi đăng → Studio "Không đủ dữ liệu" cho % ở lại xem/chia sẻ/% xem hết, không phải 0. Đọc lại khi view tăng. Ngân sách hôm nay $12.2 (2,4x mức ngày) — dừng phiên, không giao thêm việc.
