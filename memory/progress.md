@@ -1,10 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 10/12 14:56 [29992765] Content: bai 04: da dang TikTok thanh cong (ban nen output/fb/04-vi-du-mau.mp4, 6.17MB). Buoc tiep: bai 05.
-- 10/12 14:58 [29992765] ■ Xong: Đã giao team Content (chạy nền) xử lý vòng content_make 14:44: phát hiện render video bài 12 bị treo (vòng trước dừng giữa TTS, chưa ra file mp4) nên giao làm lại + đăng YouTube/FB/IG/TikTok, cùng lúc
-- 10/12 14:58 ⏭ Hẹn content_optimize lúc 14:58
-- 10/12 14:58 ⏭ Bỏ qua Tối ưu — vừa chạy 3 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
-- 10/12 14:58 ⏭ Hẹn mkt_trend lúc 15:58
 - 10/12 15:00 [301eb986] ▶ Bắt đầu (user)
 - 10/12 15:01 [301eb986] PM: nhan lenh anh 14:5x - giao Content dang bu TikTok cho bai 05,06,07,09,10,11 + video dai 31 (bo gioi han 6 bai/luot), truoc do xac minh 01-04 da thuc len TikTok Studio chua. Dang chay nen.
 - 10/12 15:06 [301eb986] Content: bai 05: da dang TikTok (dev.aidungngay) thanh cong - mo ta+LENH+AI label bat, kiem tra ban quyen nhac OK, dang Bay gio (dang xet duyet). calendar.md da them TT 10/12. Buoc tiep: bai 06.
@@ -80,3 +75,8 @@
 - 11/12 08:21 [fe05618e] 11/12 08:2x PM: su kien redo_uploads (backlog 7 bai 08/05/10/11/06/07+31) - BO QUA, da doi chieu content/calendar.md: ca 7 bai deu da 'da dang' voi link YouTube + ghi chu FB/TT day du. Trung voi su kien da xu ly truoc do (commit 84d2bb2). Khong giao Content.
 - 11/12 08:23 [fe05618e] Marketing: kiem tra binh luan 4 nen tang (YouTube, Facebook, Instagram, TikTok) - 0 binh luan chua tra loi o ca 4 noi, khong co gi de tra loi. Xac nhan Instagram van 0 bai viet (loi cross-post chua sua), TikTok da co 10 bai thuc nhung 0 tuong tac. Cap nhat memory/brief.md muc 'Khan gia hoi gi' va 'De xuat cho Content'.
 - 11/12 08:24 [fe05618e] 11/12 ~09:0x Marketing xong mkt_comments: 0 binh luan chua tra loi o ca 4 nen tang (YouTube, FB, IG, TikTok) - khong doi so voi lan truoc 10/12 14:40. brief.md cap nhat muc Khan gia hoi gi + De xuat cho Content (chot: TikTok bai 05 trung 2 lan cho anh duyet, Instagram van 0 bai dang du cross-post FB).
+- 11/12 08:24 [fe05618e] ■ Xong: Vòng này xong, đã commit + push (487a8c6).  **Tóm tắt:** `redo_uploads` bỏ qua (backlog 7 bài đã "đã đăng" từ hôm trước, khớp calendar.md); giao Marketing xử lý `mkt_comments` — vẫn 0 bình luận mới ở 
+- 11/12 08:24 ⏭ Hẹn content_make lúc 08:24
+- 11/12 08:24 ⏭ Hẹn content_make lúc 08:24
+- 11/12 08:24 [640aa52b] ▶ Bắt đầu (content_make)
+- 11/12 08:25 [640aa52b] PM: giao Content lam bai 13 (email tu choi/nhac viec lich su, hen 11/12 21:30, dang 'y tuong') - bai gan nhat chua hen gio trong lich; nhac kem: TikTok bai 05 trung cho anh duyet (khong tu xoa), Instagram van loi cross-post can kiem lai cai dat khi co phien
