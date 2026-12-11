@@ -4,3 +4,4 @@
 - 11/12 08:11 [msg] Agent đang tiết kiệm token: hôm nay đã tiêu $25.4. Việc ít quan trọng tạm dừng; bài đã hẹn giờ vẫn lên bình thường.
 - 11/12 08:11 [msg] Agent đang tiết kiệm token: hôm nay đã tiêu $29.1. Việc ít quan trọng tạm dừng; bài đã hẹn giờ vẫn lên bình thường.
 - 11/12 08:11 [msg] Agent đang tiết kiệm token: hôm nay đã tiêu $29.1, gấp đôi mức ngày — làm tiếp ngày mai. Việc ít quan trọng tạm dừng; bài đã hẹn giờ vẫn lên bình thường.
+- 11/12 08:20 [ask] TikTok bai 05 bi dang trung 2 lan (10/12 2:59 CH va 3:06 CH, Studio xac nhan). Em khong tu xoa video da dang (luat an toan). Anh muon xoa ban trung, hay de nguyen, hay em dat 1 ban o che do rieng tu?  → trả lời: `python tools\agent.py answer 7 "..."`

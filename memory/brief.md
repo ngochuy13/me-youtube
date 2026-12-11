@@ -16,13 +16,13 @@
 - Tổng kết: bài 09 cải thiện rõ nhất qua 2 lần đọc; bài 04 và 11 vẫn kém nhất, ổn định qua nhiều lần đọc (không phải do mẫu nhỏ); view Facebook cao (09, 05) nhưng % qua giây 3 rất thấp (10–18%) — view FB không phản ánh chất lượng, phải nhìn số 3 giây.
 
 ## Khán giả hỏi gì (từ bình luận)
-- Kiểm tra lại lúc **10/12 14:40** (sau khi bài 05–11 + bài dài 31 đã đăng, FB bài 09 lên tới 226 view). YouTube (`upload.py comments 50`, quét toàn kênh): **vẫn 0 bình luận chưa trả lời** trên mọi video.
-- Facebook + Instagram (Meta Business Suite, to-do list gộp cả 2 tài khoản): **"You're up to date on your to-do list"** — không có bình luận/tin nhắn chưa đọc.
-- TikTok Studio › Bình luận: **"Chưa có bình luận nào"** (khớp với "Chưa có bài đăng nào" — TikTok chưa có video nào được đăng thật, dù lịch ghi · TT).
-- Kết luận: **0 bình luận mới** ở cả 4 nền tảng, không có gì để trả lời (không bịa). View tăng (FB bài 09 lên 226) nhưng chưa sinh ra tương tác dạng bình luận — kênh/trang còn quá mới (2 follower FB).
+- Kiểm tra lại lúc **11/12 ~09:00** (sau 18h, FB bài 09 lên 235 view, YouTube bài 09 ở lại xem 18,8%→27,8%, TikTok đã có 10 bài thật). YouTube (`upload.py comments 50`, quét toàn kênh): **0 bình luận chưa trả lời**.
+- Facebook (Meta Business Suite › Facebook comments): **"No comments"**. Instagram (Meta Business Suite › Instagram comments): **"No comments"**.
+- TikTok Studio › Bình luận: **"Chưa có bình luận nào"** — dù nay đã có 10 bài thật (01–10), 0 xem/thích nên chưa ai bình luận.
+- Kết luận: **0 bình luận mới** ở cả 4 nền tảng lần này nữa, không có gì để trả lời (không bịa). View FB/YouTube tăng nhưng chưa sinh tương tác dạng bình luận — trang/kênh còn quá mới.
 
 ## Đề xuất cho Content
 - Bài mới nên làm: mẹo "sửa ảnh bằng 1 câu" với Nano Banana 3 trên Gemini (trước/sau rõ, dễ chia sẻ) hoặc mẹo luyện nói tiếng Anh bằng Gemini Live.
 - Ưu tiên quay thao tác trên Gemini, câu lệnh tiếng Việt, nhóm sinh viên/học tập.
 - Bài cũ nên tối ưu: bài 04 — hook vẫn yếu nhất (8,4% ở lại xem) dù 197 xem, cần làm lại hook theo mẫu bài 08; bài 01 — gắn "video liên quan" sang bài 04/08 khi có bài dài tuần 1.
-- **Việc kỹ thuật cần Content/PM xử lý trước (ưu tiên hơn chờ bình luận):** TikTok chưa có video nào đăng thật (Studio báo "Chưa có bài đăng nào") — kiểm tra lại bước hẹn giờ TikTok cho bài 05–11; Instagram vẫn chưa thấy bài tự đăng qua cross-post từ FB. Có bình luận mới thì nền tảng mới có người xem để hỏi — nên đăng đủ 4 kênh trước, bình luận sẽ tới.
+- **Việc kỹ thuật đã kiểm tra lại 11/12:** TikTok **đã hết** vấn đề "chưa có bài đăng" — nay có 10 bài thật (01–10), nhưng phát hiện bài 05 đăng trùng 2 lần (xem mục Số liệu) — Content/PM nên xoá 1 bản; bài 11, 12, video dài 31 vẫn chưa thấy trên TikTok, cần hẹn/đăng tiếp. Instagram **vẫn còn lỗi**: xác nhận lại 11/12, trang @ngochuy13 vẫn **0 bài viết** dù 44 follower — cross-post từ FB chưa ra bài thật ở cả bài đăng ngay và hẹn giờ; cần Content/PM kiểm tra cài đặt nối tài khoản (Share to Instagram) trong Meta Business Suite, đây là việc ưu tiên vì chưa có bài thì không ai bình luận được trên IG.

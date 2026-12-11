@@ -20,6 +20,8 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 - Phát hiện TikTok bài 05 đăng trùng 2 lần — không tự xoá (luật an toàn), đã hỏi anh qua `ask`.
 - Bất thường chưa giải quyết: Instagram @ngochuy13 vẫn 0 bài viết dù 44 follower + bài FB đăng ngay (không hẹn giờ) — cross-post vẫn lỗi, cần kiểm lại khi có phiên content.
 - Việc cần anh: quyết TikTok bài 05 trùng (xoá/giữ/riêng tư).
+- redo_uploads (sự kiện cũ, nay lỗi thời): đối chiếu calendar.md — cả 7 bài (08/05/10/11/06/07/31) đã "đã đăng" từ hôm trước — bỏ qua, không giao team.
+- mkt_comments: giao Marketing kiểm tra lại 4 nền tảng — vẫn 0 bình luận chưa trả lời (không đổi so với 10/12 14:40). brief.md cập nhật mục Khán giả hỏi gì + Đề xuất cho Content.
 
 ## 2026-12-10
 - Bài 31 (video dài tuần 1): thử đăng lại YouTube lúc 10:3x (ưu tiên cao hơn 05–07) — vẫn bị chặn "exceeded the number of videos they may upload", giống 05/06/07/08/10. Không thử bài khác, không đụng FB (đã đăng 10/12, reel 1039510072528835). Hẹn lại timer redo_long31 12:33.

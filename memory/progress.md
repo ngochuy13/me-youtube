@@ -1,12 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 10/12 14:44 [e3bef358] ■ Xong: Vòng mkt_comments 14:40 xong: vẫn 0 bình luận mới ở cả 4 nền tảng (không có gì để trả lời). Xác nhận lại việc đã biết — TikTok vẫn chưa đăng được bài nào thật, cần theo dõi ở vòng content tới. Đã cập 
-- 10/12 14:44 ⏭ Hẹn content_make lúc 14:44
-- 10/12 14:44 [29992765] ▶ Bắt đầu (content_make)
-- 10/12 14:46 [29992765] PM: vong content_make 14:44 - kiem tra bai 12: render video bi treo (vong 13:16, output/12-tom-tat-pdf chi co .wav TTS + anh pub/, khong co mp4 cuoi, khong con process dang chay). Giao lai Content: (1) render lai + dang bai 12 (YouTube+FB/IG+TikTok cung gio), (2) dang TikTok backlog cho 01-11 (Marketing xac nhan TikTok Studio van 'chua co bai dang nao' du giao tu 13:16). Lich da du >=12 y tuong, khong can them bai moi.
-- 10/12 14:51 [29992765] Content: bai 01: da dang TikTok (dev.aidungngay) thanh cong - mo ta + LENH + AI label bat, kiem tra ban quyen nhac OK (Khong phat hien van de nao), dang 'Bay gio'. Dang 'xet duyet'. Buoc tiep: bai 02 TikTok backlog.
-- 10/12 14:53 [29992765] Content: bai 02: da dang TikTok thanh cong (02-hoi-lai-truoc.mp4, mo ta+LENH+AI label bat, kiem tra ban quyen nhac OK). Buoc tiep: bai 03.
-- 10/12 14:54 [29992765] Content: bai 03: da dang TikTok thanh cong (03-ghi-nguon.mp4). Buoc tiep: bai 04.
 - 10/12 14:56 [29992765] Content: bai 04: da dang TikTok thanh cong (ban nen output/fb/04-vi-du-mau.mp4, 6.17MB). Buoc tiep: bai 05.
 - 10/12 14:58 [29992765] ■ Xong: Đã giao team Content (chạy nền) xử lý vòng content_make 14:44: phát hiện render video bài 12 bị treo (vòng trước dừng giữa TTS, chưa ra file mp4) nên giao làm lại + đăng YouTube/FB/IG/TikTok, cùng lúc
 - 10/12 14:58 ⏭ Hẹn content_optimize lúc 14:58
@@ -80,3 +73,10 @@
 - 11/12 08:11 [07cc0b7e] ▶ Bắt đầu (mkt_report)
 - 11/12 08:19 [07cc0b7e] Marketing: da doc lai so lieu 11/12 08:1x (YouTube Studio 13 bai, FB Content Library co so 3 giay, Instagram, TikTok), cap nhat brief.md muc So lieu. Noi bat: bai 09 cai thien ro (18,8%->27,8% o lai xem); bai 04,11 van kem nhat xac nhan lai; FB bai 09/05 view cao nhung chi 10-18% qua giay 3; TikTok da co 10 bai that (bai 05 bi dang trung 2 lan); Instagram van 0 bai viet du 44 follower.
 - 11/12 08:20 [07cc0b7e] Marketing xong mkt_report: cap nhat brief.md so lieu (bai 09 tang ro nhat 18,8%->27,8% o lai xem; bai 04,11 van kem nhat on dinh lan 3; FB view cao nhung % qua giay 3 thap). Phat hien TikTok bai 05 dang trung 2 lan - khong tu xoa, da hoi anh.
+- 11/12 08:20 [07cc0b7e] ■ Xong: Đã xong vòng mkt_report: Marketing cập nhật số liệu (bài 09 cải thiện rõ nhất, bài 04/11 vẫn kém, FB view cao nhưng giữ chân thấp), phát hiện TikTok bài 05 đăng trùng 2 lần nên đã hỏi anh qua `ask` (k
+- 11/12 08:20 ⏭ Hẹn mkt_comments lúc 08:20
+- 11/12 08:20 ⏭ Hẹn mkt_comments lúc 08:20
+- 11/12 08:20 [fe05618e] ▶ Bắt đầu (mkt_comments, redo_uploads)
+- 11/12 08:21 [fe05618e] 11/12 08:2x PM: su kien redo_uploads (backlog 7 bai 08/05/10/11/06/07+31) - BO QUA, da doi chieu content/calendar.md: ca 7 bai deu da 'da dang' voi link YouTube + ghi chu FB/TT day du. Trung voi su kien da xu ly truoc do (commit 84d2bb2). Khong giao Content.
+- 11/12 08:23 [fe05618e] Marketing: kiem tra binh luan 4 nen tang (YouTube, Facebook, Instagram, TikTok) - 0 binh luan chua tra loi o ca 4 noi, khong co gi de tra loi. Xac nhan Instagram van 0 bai viet (loi cross-post chua sua), TikTok da co 10 bai thuc nhung 0 tuong tac. Cap nhat memory/brief.md muc 'Khan gia hoi gi' va 'De xuat cho Content'.
+- 11/12 08:24 [fe05618e] 11/12 ~09:0x Marketing xong mkt_comments: 0 binh luan chua tra loi o ca 4 nen tang (YouTube, FB, IG, TikTok) - khong doi so voi lan truoc 10/12 14:40. brief.md cap nhat muc Khan gia hoi gi + De xuat cho Content (chot: TikTok bai 05 trung 2 lan cho anh duyet, Instagram van 0 bai dang du cross-post FB).
