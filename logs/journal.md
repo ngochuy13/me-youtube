@@ -105,3 +105,4 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 ## 2026-12-11
 - 08:08 mkt_trend: phiên bắt đầu nhưng không ghi "xong" (có thể bị ngắt) — board.md/brief.md không đổi gì từ phiên đó.
 - mkt_trend (2 sự kiện trùng): BỎ QUA — research.md mới tra 09/12 (2 ngày), lịch lặp lại là thứ Hai (15/12), tra lại ngay trùng việc tốn token. Việc dở còn lại: xác nhận TikTok bài 10/11/31/12.
+- 09:06 check_stats (phiên trước bị ngắt, nối lại): bài 04 sau đổi tiêu đề vẫn 8,3% (số lifetime, video mới ~42h) — còn quá sớm, hẹn đọc lại 13/12. Bài 01 ổn định 23,7%, bài 03 yếu 21,1%, bài 02 mẫu quá nhỏ.

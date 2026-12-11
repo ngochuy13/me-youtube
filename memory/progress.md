@@ -1,13 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 10/12 15:46 [a77f4779] PM: sự kiện redo_uploads - doi chieu calendar.md xac nhan 08,05,06,07,10,31,11 deu da 'da dang' voi link day du (khop board.md vong redo_long31 truoc). Bo qua, khong thu upload lai, khong giao team.
-- 10/12 15:47 [a77f4779] ■ Xong: Đã xử lý xong sự kiện `redo_uploads`: đối chiếu `content/calendar.md` xác nhận cả 7 bài (08, 05, 06, 07, 10, 31, 11) đều đã **"đã đăng"** với link đầy đủ — khớp với ghi chú trước trong `board.md` rằng
-- 10/12 16:01 ⏭ Bỏ qua Xu hướng — hôm nay đã tiêu $25.4 (mức ngày $13), để dành cho làm bài (không mở Claude, 0 token)
-- 10/12 16:01 ⏭ Hẹn mkt_report lúc 16:01
-- 10/12 16:01 ⏭ Bỏ qua Số liệu — hôm nay đã tiêu $25.4 (mức ngày $13), để dành cho làm bài (không mở Claude, 0 token)
-- 10/12 16:01 ⏭ Hẹn mkt_comments lúc 16:01
-- 10/12 16:01 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $25.4 (mức ngày $13), để dành cho làm bài (không mở Claude, 0 token)
-- 10/12 16:01 ⏭ Hẹn content_make lúc 16:01
 - 10/12 16:01 [6d0f8be8] ▶ Bắt đầu (content_make)
 - 10/12 16:01 [6d0f8be8] ✖ Lỗi: You've hit your session limit · resets 5pm (Asia/Ho_Chi_Minh)
 - 10/12 16:16 ⏭ Bỏ qua Xu hướng — hôm nay đã tiêu $25.4 (mức ngày $13), để dành cho làm bài (không mở Claude, 0 token)
@@ -80,3 +72,11 @@
 - 11/12 08:37 [a844b6e5] PM: giao Content toi uu bai 04 (hook yeu nhat 8,4% o lai xem, sua tieu de/mo ta theo mau bai 08) + bai 01 (noi link mo ta sang bai 04/08) - dung 2 video, gop 2 su kien content_optimize trung thanh 1 lan giao viec
 - 11/12 08:40 [a844b6e5] Content toi uu: bai 04 (_9skVX5Xw9g) sua tieu de 'AI viet dung giong ban: dua 1 bai mau - ChatGPT mien phi #Shorts' -> 'AI viet dung giong ban trong 10 giay - ChatGPT mien phi' (hook yeu nhat kenh, 8,4% o lai xem theo brief 10-11/12) + mo ta them dong Xem tiep noi sang bai 08 (Vbn-bhdrN8A). Bai 01 (xnYKx-WG20o) giu tieu de (da dung mau), mo ta them dong Xem tiep noi sang bai 04 va bai 08. Da ghi chi tiet cu->moi + ly do vao docs/research.md muc Toi uu. Khong gan duoc Related Video thuc qua Studio UI cho Shorts (khong co truong cards/end-screen) - can anh lam tay neu muon. Dung dung 2 video theo gioi han. Buoc tiep: khong co, cho Marketing do lai so lieu bai 04 sau vai ngay.
 - 11/12 08:41 [a844b6e5] PM: xac nhan Content xong content_optimize (commit e4ca7a7) - bai 04 sua tieu de 'AI viet dung giong ban trong 10 giay - ChatGPT mien phi' + noi link sang bai 08; bai 01 noi link sang bai 04/08. Khong gan duoc Related Video thuc qua Studio UI cho Shorts, chi link trong mo ta. Cap nhat board, viec ke: doc lai % o lai xem bai 04 sau vai ngay
+- 11/12 08:41 [a844b6e5] ■ Xong: Content đã xong việc tối ưu: bài 04 đổi tiêu đề thành "AI viết đúng giọng bạn trong 10 giây — ChatGPT miễn phí" (nêu kết quả cụ thể, theo mẫu bài 08 vì hook cũ yếu nhất kênh) và nối link mô tả sang bà
+- 11/12 08:41 ⏭ Hẹn mkt_trend lúc 09:41
+- 11/12 08:41 ⏭ Hẹn mkt_trend lúc 09:41
+- 11/12 09:01 [3fe5f35b] ▶ Bắt đầu (check_stats)
+- 11/12 09:01 [3fe5f35b] PM: nhan su kien check_stats - giao Marketing doc Analytics bai 01-04 (retention, share) de danh gia tieu de moi bai 04 + xac nhan FB/IG/TikTok bai 13 da hen theo YouTube chua
+- 11/12 09:06 [3fe5f35b] ⚠ Lần chạy trước bị ngắt (tắt máy/treo) — sẽ làm tiếp từ bước ghi cuối.
+- 11/12 09:06 [1e9c556f] ▶ Bắt đầu (check_stats) — nối lại phiên 3fe5f35b
+- 11/12 09:08 [1e9c556f] PM: xac nhan Marketing xong check_stats bai 01-04 (du lieu da ghi docs/research.md tu phien truoc bi ngat, da kiem tra du) - bai 01 on dinh 23,7%, bai 02 mau qua nho, bai 03 yeu 21,1%, bai 04 van 8,3% nhung con qua som (so Studio la lifetime, video moi ~42h). Da hen timer check_stats 13/12 09:00 doc lai bai 01+04. Cap nhat board, viec ke: xac nhan FB/IG/TikTok bai 13 (giao Content vong sau).
