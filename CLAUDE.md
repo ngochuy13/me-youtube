@@ -68,6 +68,8 @@ Không bài nào được đăng chỉ để đủ số. Trước khi đăng, t�
 - **Cảnh:** ưu tiên quay màn hình thao tác thật (ô chat, Excel, Docs), không chỉ chữ trên nền.
 - **Dài khoảng 30–45 giây, nhưng vượt cũng được** (anh duyệt 09/12/2026): không cắt lời/cảnh chỉ để ép vào 45s; nội dung cần thì cứ để dài (Shorts tối đa 3 phút).
 - **Kết bằng 1 câu hỏi thật** + nhắc "lưu lại để dùng". Không "nhớ like và sub".
+- **Xen kẽ lời rủ bình luận 1 từ** (khoảng 1/3 số bài, từ 11/12/2026): "Bình luận **PDF** để mình gửi bộ câu lệnh đầy đủ" — nói ở câu kết + ghi ở dòng đầu mô tả/chú thích FB. Phải có thứ thật để gửi (bản câu lệnh dài hơn, 2–3 biến thể) ghi sẵn trong kịch bản mục `GỬI:`; ai bình luận đúng từ → trả lời bằng nội dung đó (`upload.py reply`, FB trả lời bình luận). Không hứa thứ không có.
+- **Hook gắn với thứ người xem muốn có**: thời gian tiết kiệm, tiền, điểm số, việc làm — ✅ "Báo cáo 2 tiếng còn 5 phút" hơn ✅ "Tóm tắt PDF bằng Gemini". Vẫn phải đúng sự thật, không hứa "kiếm tiền tự động", "triệu view".
 - **Tiêu đề** ≤ 60 ký tự, mẫu `[Việc cụ thể] trong [thời gian/kết quả] — [công cụ] miễn phí`. **Tránh** mẫu chung chung "3 mẹo ChatGPT…" (bão hoà, < 1K view). **Mô tả** 2–3 dòng + câu lệnh + 3 hashtag (có `#Shorts`).
 - **Không làm:** troll/meme AI, tin giật gân, "qua mặt AI detector".
 - **Không rập khuôn** (YouTube đang lọc nội dung AI sản xuất hàng loạt): giọng nhân bản của anh + clip quay màn hình thao tác thật; đổi cách mở/bố cục giữa các bài, không để 2 bài liền nhau cùng khuôn. Không giấu việc dùng AI — giọng AI thì bật nhãn.
@@ -116,6 +118,7 @@ Không bài nào được đăng chỉ để đủ số. Trước khi đăng, t�
 - 10/12/2026: **Hook phải giữ chân ngay khung đầu** (anh: view lên nhưng chưa tốt, cao nhất ~200). Studio cho thấy bài 04 có 197 view nhưng 91,6% lướt qua (khung 0 trống vì chữ chờ bay vào); bài 01–03 lướt qua 76–79%; 0 sub từ video. Đã sửa bộ dựng (cảnh đầu hiện đủ ngay, chữ to) + bắt buộc hook có CLIP kết quả. Chỉ số chính để đánh giá bài: **"Ở lại xem" trên Trang Shorts** (mục tiêu ≥ 40%, tốt ≥ 60%), rồi mới tới view.
 - 10/12/2026: **Đăng kèm Instagram** (anh duyệt): mỗi Reel FB bật "Share to Instagram" → tài khoản @ngochuy13 đã nối với trang (`playbooks/dang-facebook.md` bước 5). Ghi chú lịch `· FB+IG …`. 
 - 10/12/2026: **Đăng kèm TikTok** (anh tạo tài khoản dev.aidungngay, đăng nhập sẵn trong Chrome): upload YouTube xong → hẹn giờ TikTok cùng giờ (anh cho phép TikTok lưu video để đăng theo lịch, 10/12/2026); bài đã công khai mà chưa lên TikTok → đăng ngay. Bật "Nội dung do AI tạo", ghi `· TT …` (`playbooks/dang-tiktok.md`).
+- 11/12/2026: **Học từ trang Viral Crawl** (anh bảo xem trang FB bán tool reup có reel 147K view): học cách làm, **không reup** video người khác. Áp dụng: (1) chữ hook to, màu nổi, đọc trong 1 giây, nói kết quả gắn tiền/thời gian; (2) rủ bình luận 1 từ rồi trả lời từng người (bài họ có 180–198 bình luận chủ yếu là "." để được gửi đồ) — xem mục 3; (3) chú thích FB dạng danh sách ✅ ngắn dễ lưu/chia sẻ (bài họ 466 chia sẻ); (4) trả lời mọi bình luận trong vài giờ đầu sau khi đăng; (5) cứ ra đều — 20 reel của họ chỉ 2 bài nổ, đừng kết luận sớm. Không học: hứa "triệu view / tự động 100%", và chạy quảng cáo (luật mục 2).
 - 09/12/2026: Repo phải **tự động từ đầu tới cuối** — anh không thu, không quay; dùng giọng nhân bản + tự quay màn hình, tự đăng, tự đọc số liệu để tối ưu.
 
 ## Bản đồ repo

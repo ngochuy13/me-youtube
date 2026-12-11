@@ -9,6 +9,8 @@ Dùng Chrome của anh (Claude in Chrome), 1 tab, đóng tab khi xong.
 2. Mở https://www.facebook.com/reels/create (đang ở hồ sơ cá nhân thì chuyển sang trang trước). `find` ô chọn tệp bị ẩn → `file_upload` tệp ở bước 1.
 3. Bấm vào ô mô tả, gõ chú thích:
    - tiêu đề (bỏ `#Shorts`);
+   - kịch bản có `GỬI:` → thêm dòng "💬 Bình luận <TỪ> để mình gửi <thứ gửi>";
+   - 2–4 dòng ✅ ngắn nêu mình làm được gì (vd. "✅ Tóm tắt 50 trang còn 5 ý") — dạng danh sách dễ lưu/chia sẻ;
    - "Câu lệnh mẫu:" kèm nguyên văn dòng `LỆNH:`;
    - "Đã thử trên <công cụ> bản miễn phí. Lưu lại để dùng nhé!";
    - `#MeoAI #ChatGPT #AI ` (có dấu cách cuối), rồi bấm Escape để đóng gợi ý hashtag.
