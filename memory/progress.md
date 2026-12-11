@@ -1,24 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 10/12 16:16 ⏭ Hẹn mkt_comments lúc 16:16
-- 10/12 16:16 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $25.4 (mức ngày $13), để dành cho làm bài (không mở Claude, 0 token)
-- 10/12 16:16 ⏭ Hẹn content_make lúc 16:16
-- 10/12 16:16 [bb1935e9] ▶ Bắt đầu (content_make)
-- 10/12 16:16 [bb1935e9] ✖ Lỗi: You've hit your session limit · resets 5pm (Asia/Ho_Chi_Minh)
-- 10/12 16:46 [05d9b86d] ▶ Bắt đầu (content_make)
-- 10/12 16:46 [05d9b86d] ✖ Lỗi: You've hit your session limit · resets 5pm (Asia/Ho_Chi_Minh)
-- 10/12 16:46 [0dc66a4d] ▶ Bắt đầu (content_make)
-- 10/12 16:46 [0dc66a4d] ✖ Lỗi: You've hit your session limit · resets 5pm (Asia/Ho_Chi_Minh)
-- 10/12 19:34 [79471ad6] ▶ Bắt đầu (content_make)
-- 10/12 19:35 [79471ad6] PM: vong content_make 19:34 (gop 2 su kien trung) - kiem tra truoc: bai 12 video DA DUNG XONG (output/12-tom-tat-pdf.mp4, 53.1s, theme sang, 14:53) nhung chua upload (calendar con ghi 'kich ban xong'). TikTok backlog con thieu: bai 08, 10, 11, video dai 31 (chua co '· TT' trong lich). Giao Content: (1) dang/hen YouTube bai 12 dung gio da dinh (11/12 12:00) + hen FB Reel(+IG) + TikTok cung gio; (2) xac minh that tren TikTok Studio truoc, dang bu neu thieu thuc: 08, 10, 11, 31 (video dai dang nguyen ban 16:9).
-- 10/12 19:38 [79471ad6] Content: bai 12: xac nhan video da dung xong (output/12-tom-tat-pdf.mp4, 53.1s, theme sang) + kich ban qua 3 cau hoi chat luong (hook co CHU+CLIP ket qua, lenh dan khong bia, nguon tested Gemini free 10/12). calendar.md sua 'kich ban xong' -> 'video xong'. Buoc tiep: upload.py upload (YouTube chua co link, chua dang trung).
-- 10/12 19:39 [79471ad6] Content: bai 12: da hen gio YouTube 11/12/2026 12:00 - https://youtube.com/shorts/H9d-fiwDCs0 (nhan AI bat). calendar.md da tu dong cap nhat 'da hen gio' + link. Buoc tiep: hen Reel FB(+IG) cung gio qua Chrome.
-- 10/12 19:43 [79471ad6] Content: bai 12: da hen gio Reel Facebook thanh cong 11/12/2026 12:00 PM (xac nhan tren Content Library > Scheduled). AI label bat. PHAT HIEN: Facebook KHONG cho bat 'Share to Instagram' khi chon 'Schedule for later' (chi bat duoc voi 'Publish now') - day la gioi han that cua nen tang, giai thich vi sao 11 Reel FB truoc do (deu hen gio) khong co bai nao qua Instagram @ngochuy13. Ghi lich '· FB+IG hen' la SAI cho cac bai hen gio - can sua lai thanh '· FB hen' (khong co IG) cho dung thuc te. Buoc tiep: hen TikTok cung gio 11/12 12:00.
-- 10/12 19:45 [79471ad6] Content: TikTok backlog - xac minh that tren TikTok Studio (trang Bai dang): chi co 9 bai (01-07, 09; bai 05 bi trung 2 lan upload do loi cu). Bai 08, 10, 11, 31 THAT SU chua dang - khop du doan PM. Da huy ban nhap cu 'Video ban dang chinh sua chua duoc luu' cua bai 10 (ref_127, bam Huy bo). Buoc tiep: dang lan luot 08, 10, 11, 31.
-- 10/12 19:46 [79471ad6] Content: bai 08: da dang TikTok thanh cong (08-xoa-nguoi-doi-nen.mp4, mo ta+LENH+AI label bat, kiem tra ban quyen nhac OK khong phat hien van de). Dang 'Bay gio', trang thai 'Noi dung dang duoc xet duyet'. calendar.md can them TT 10/12. Buoc tiep: bai 10.
-- 10/12 19:51 [79471ad6] ■ Xong: Team Content đang tiếp tục làm (dù thông báo trước báo "xong", file tiến độ cho thấy việc vẫn chạy): bài 12 đã hẹn giờ lên YouTube (https://youtube.com/shorts/H9d-fiwDCs0, 11/12 12:00), bước tiếp là h
-- 10/12 19:51 ⏭ Hẹn content_optimize lúc 19:51
-- 10/12 19:51 ⏭ Hẹn content_optimize lúc 19:51
 - 10/12 19:51 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $29.1 (mức ngày $13), để dành cho làm bài (không mở Claude, 0 token)
 - 10/12 19:51 ⏭ Hẹn mkt_trend lúc 20:51
 - 10/12 19:51 ⏭ Hẹn mkt_trend lúc 20:51
@@ -80,3 +61,22 @@
 - 11/12 09:32 [8db4e64c] PM: nhan su kien fb_long31_stats - giao Marketing mo Facebook Insights doc so lieu video dai bai 31 (reel 1039510072528835, dang ~10/12 09:10-12:46, da qua ~24h) - luot phat, thoi luong xem TB, % xem toi phut 1/het, follower moi, tuong tac; so sanh voi Reel ngan. Dang chay nen.
 - 11/12 09:33 [8db4e64c] Marketing: doc Facebook Insights bai 31 (video dai) sau 24h - 146 luot phat, 25 qua giay 3 (17,1%), TB xem 4s/xem het 1%, 0 binh luan/chia se/follow moi. Da ghi brief.md + journal.md, da gui tom tat qua agent.py send.
 - 11/12 09:34 [8db4e64c] PM: xac nhan Marketing xong fb_long31_stats - FB bai 31 (video dai) sau 24h: 146 luot phat, 25 qua giay3 (17,1%, ngang Reel ngan) nhung TB xem chi 4s, xem het TB 1%, 0 binh luan/chia se/follow moi - FB phat video dai nhu Reel ngan nen it ai o lai. Ket luan: video dai tap trung YouTube, FB chi hop Reel ngan. Cap nhat board.md + sent.md. Viec ke: video dai tuan 2 (CN) can doi cach dang FB hoac bo qua FB cho video dai.
+- 11/12 09:34 [8db4e64c] ■ Xong: ng thời gian xem TB chỉ 4 giây, xem hết TB 1%, 0 tương tác/follow mới. Facebook phát video dài 8-10 phút như Reel ngắn trong feed Reels nên gần không ai ở lại xem.  **Kết luận:** video dài nên tập tru
+- 11/12 09:46 ⏭ Bỏ qua Xu hướng — hôm nay đã tiêu $6.6 (mức ngày $5), để dành cho làm bài (không mở Claude, 0 token)
+- 11/12 09:46 ⏭ Hẹn mkt_report lúc 09:46
+- 11/12 09:46 ⏭ Hẹn mkt_report lúc 09:46
+- 11/12 09:46 ⏭ Bỏ qua Số liệu — hôm nay đã tiêu $6.6 (mức ngày $5), để dành cho làm bài (không mở Claude, 0 token)
+- 11/12 09:46 ⏭ Hẹn mkt_comments lúc 09:46
+- 11/12 09:46 ⏭ Hẹn mkt_comments lúc 09:46
+- 11/12 09:46 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $6.6 (mức ngày $5), để dành cho làm bài (không mở Claude, 0 token)
+- 11/12 09:46 ⏭ Hẹn content_make lúc 09:46
+- 11/12 09:46 ⏭ Hẹn content_make lúc 09:46
+- 11/12 09:46 [db864089] ▶ Bắt đầu (content_make)
+- 11/12 09:50 [db864089] Content: bai 13: xac nhan FB da hen gio 11/12 21:30 (tu truoc, Content Library Scheduled) - IG khong bat duoc vi dung Schedule for later (gioi han that cua FB, da biet). Da hen gio TikTok 11/12 21:30 (truoc do chua co), bat Noi dung do AI tao + kiem tra ban quyen nhac OK. Buoc tiep: cap nhat calendar.md ghi chu bai 13 FB/TT, roi lam bai 14.
+- 11/12 09:53 [db864089] Content: bai 14: da thu meo that tren Gemini free (11/12, tro chuyen tam thoi) - viet lai tin nhan xin nghi gui sep, ket qua giu dung y + xung ho phu hop. Da chup content/clips/14-lenh-gemini.png + 14-ket-qua-tin-nhan.png, viet kich ban content/scripts/14-tin-nhan-sep.md (theme tu dong xoay vong = giay, khac bai 13 theme dem). Buoc tiep: make_video.py.
+- 11/12 09:58 [db864089] Content: bai 14: da dung video xong (output/14-tin-nhan-sep.mp4, 48.3s, theme giay, giong nhan ban AI). Xem khung 0 - khong trong, hien ro hook + anh ket qua tin nhan. Qua 3 cau hoi chat luong. Buoc tiep: upload.py upload de hen gio YouTube 12/12 07:00.
+- 11/12 09:58 [db864089] Content: bai 14: da hen gio YouTube 12/12/2026 07:00 - https://youtube.com/shorts/kGqjUsIoHXQ (nhan AI bat). calendar.md da tu dong cap nhat. Buoc tiep: hen Reel FB(+IG) cung gio qua Chrome, roi hen TikTok cung gio.
+- 11/12 10:05 [db864089] Content: bai 14: da hen gio Facebook Reel 12/12 07:00 (Planner xac nhan). Share to Instagram hien On truoc khi chon Schedule, nhung sau khi bam Schedule post thi tu dong ve Off (giong bug da ghi voi bai 12/13 - xac nhan lai, khong phai loi moi). Buoc tiep: hen gio TikTok 12/12 07:00 bang output/fb/14-tin-nhan-sep.mp4.
+- 11/12 10:07 [db864089] Content: bai 14: da hen gio TikTok 12/12 07:00 SA (GMT+7), xac nhan qua tiktokstudio/content listing. Nhu vay bai 14 da hen du 3 nen tang (YouTube, Facebook, TikTok); Instagram khong len duoc do bug cu (Share to Instagram tu bat ve Off khi chon Lich). Buoc tiep: cap nhat calendar.md dong 14.
+- 11/12 10:08 [db864089] Content: bai 14 hoan tat vong nay - calendar.md dong 14 da cap nhat ghi chu FB/TT. Bai 13 xac nhan du 4 nen tang (YouTube+FB+TT hen gio, IG loi cu da biet). Dong phien, bao cao PM.
+- 11/12 10:08 [db864089] PM: xac nhan Content xong ca 2 viec (content_make) - bai 13 du 3/4 nen tang (YouTube da dang, FB+TikTok da hen 21:30 11/12), IG van 0 bai do bug toggle Share-to-Instagram tu tat khi bam Schedule post (xac nhan lai dung bug cu, khong phai loi moi). Bai 14 (tin nhan gui sep) lam xong toan bo: kich ban content/scripts/14-tin-nhan-sep.md, video output/14-tin-nhan-sep.mp4 (theme giay), YouTube hen 12/12 07:00 (kGqjUsIoHXQ), FB+TikTok hen cung gio, calendar.md da cap nhat. Quyet dinh: chap nhan han che IG hien tai (khong dao sau them, da bao anh 10/12), de y tuong dung agent.py timer tu dang FB dung gio (thay bo hen gio FB) de giu toggle IG cho lan sau.

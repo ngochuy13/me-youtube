@@ -23,6 +23,7 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 - Việc cần anh: quyết TikTok bài 05 trùng (xoá/giữ/riêng tư).
 - redo_uploads (sự kiện cũ, nay lỗi thời): đối chiếu calendar.md — cả 7 bài (08/05/10/11/06/07/31) đã "đã đăng" từ hôm trước — bỏ qua, không giao team.
 - mkt_comments: giao Marketing kiểm tra lại 4 nền tảng — vẫn 0 bình luận chưa trả lời (không đổi so với 10/12 14:40). brief.md cập nhật mục Khán giả hỏi gì + Đề xuất cho Content.
+- content_make: giao Content xác nhận bài 13 (FB+TikTok hẹn 21:30, YouTube đã đăng) và sản xuất bài 14 (tin nhắn gửi sếp, Gemini) — YouTube+FB+TikTok hẹn 12/12 07:00. Instagram bài 13/14 vẫn 0 do toggle Share-to-Instagram tự tắt khi hẹn giờ Reel (xác nhận nguyên nhân, chấp nhận hạn chế, không đào sâu thêm).
 
 ## 2026-12-10
 - Bài 31 (video dài tuần 1): thử đăng lại YouTube lúc 10:3x (ưu tiên cao hơn 05–07) — vẫn bị chặn "exceeded the number of videos they may upload", giống 05/06/07/08/10. Không thử bài khác, không đụng FB (đã đăng 10/12, reel 1039510072528835). Hẹn lại timer redo_long31 12:33.
@@ -107,3 +108,9 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 - 08:08 mkt_trend: phiên bắt đầu nhưng không ghi "xong" (có thể bị ngắt) — board.md/brief.md không đổi gì từ phiên đó.
 - mkt_trend (2 sự kiện trùng): BỎ QUA — research.md mới tra 09/12 (2 ngày), lịch lặp lại là thứ Hai (15/12), tra lại ngay trùng việc tốn token. Việc dở còn lại: xác nhận TikTok bài 10/11/31/12.
 - 09:06 check_stats (phiên trước bị ngắt, nối lại): bài 04 sau đổi tiêu đề vẫn 8,3% (số lifetime, video mới ~42h) — còn quá sớm, hẹn đọc lại 13/12. Bài 01 ổn định 23,7%, bài 03 yếu 21,1%, bài 02 mẫu quá nhỏ.
+
+## 11/12/2026 — sửa video dài 31 ít view (anh bảo)
+- Nguyên nhân: kênh 2 sub, 75/76 view từ feed Shorts; không có cầu nối Shorts → video dài.
+- Đã làm: playlist 'Mẹo AI dùng ngay' (PLVXVGu6Q68DI) gồm 31 + mọi Short; bình luận link bài 31 dưới Short 01–06 (chưa ghim — anh ghim tay); bản trùng bài 08 Vbn-bhdrN8A → private, giữ 0jS5AcRc8ds.
+- Anh tự làm trong Studio: Video liên quan = bài 31 cho Short 01–06, màn hình kết thúc bài 31, ẩn livestream 2023.
+- Video dài tuần 2: nội dung mới 8–10 phút (không gom lại Short), tiêu đề theo từ khoá tìm kiếm, Short mồi trước 1 ngày trỏ sang. Mỗi lần đăng Short mới: thêm vào playlist PLVXVGu6Q68DI.
