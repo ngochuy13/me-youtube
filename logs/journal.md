@@ -91,3 +91,8 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 - 12:46 redo_long31: giới hạn upload MỞ LẠI sớm hơn dự kiến — bài 31 + bài 08 lên YouTube; giao Content đăng tiếp 05/10/06/07/11 → cả 7 bài backlog lên YouTube+Facebook. 13:16 giao Content làm bài 12 (tóm tắt PDF) + đăng TikTok backlog 11 bài.
 - 14:31 mkt_report: bài 04 xác nhận hook yếu (8,4% ở lại xem, không đổi 24h); bài 08/09 (hook sửa) đỡ hơn (13,2%/18,8%) nhưng chưa đạt 40%. Phát hiện Instagram @ngochuy13 0 bài viết dù 11 Reel FB đã đăng (cross-post có vẻ hỏng) → đã `send` báo anh.
 - 14:40 mkt_comments: vẫn 0 bình luận mới cả 4 nền tảng. TikTok Studio vẫn "chưa có bài đăng nào" — việc đăng TikTok backlog (giao 13:16) chưa xác nhận xong, theo dõi tiếp vòng content_make/optimize kế.
+- 19:34 content_make (2 sự kiện trùng): bài 12 hẹn giờ YouTube xong (H9d-fiwDCs0, 11/12 12:00) + hẹn Reel FB cùng giờ. Phát hiện: Facebook không cho bật "Share to Instagram" khi hẹn giờ (chỉ Publish now) — lý do Instagram 0 bài trước đó, không phải lỗi cấu hình. TikTok backlog thêm bài 08 xong; 10/11/31 chưa xác nhận.
+
+## 2026-12-11
+- 08:08 mkt_trend: phiên bắt đầu nhưng không ghi "xong" (có thể bị ngắt) — board.md/brief.md không đổi gì từ phiên đó.
+- mkt_trend (2 sự kiện trùng): BỎ QUA — research.md mới tra 09/12 (2 ngày), lịch lặp lại là thứ Hai (15/12), tra lại ngay trùng việc tốn token. Việc dở còn lại: xác nhận TikTok bài 10/11/31/12.

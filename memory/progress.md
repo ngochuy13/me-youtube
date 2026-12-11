@@ -1,56 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 10/12 10:46 ⏭ Bỏ qua Bình luận — YouTube không có bình luận mới chưa trả lời (Facebook kiểm lại sau 3 giờ) (không mở Claude, 0 token)
-- 10/12 10:46 ⏭ Hẹn content_make lúc 10:46
-- 10/12 10:46 [0020d915] ▶ Bắt đầu (content_make)
-- 10/12 10:46 [0020d915] PM: su kien content_make - BO QUA lam bai moi (bai 12). Ly do: 6 bai 'video xong' (08/05/10/11/06/07) + bai 31 (video dai) dang bi chan gioi han upload YouTube tu sang nay, lam them bai 12 chi tang backlog vo ich, khong dang duoc. Giu lich bai 12 'y tuong', khong doi. Cho redo_uploads 12:01 / redo_long31 12:33 mo lai gioi han roi moi lam bai moi.
-- 10/12 10:47 [0020d915] ■ Xong: Đã bỏ qua sự kiện `content_make`: backlog 7 bài ("video xong") vẫn bị chặn giới hạn upload YouTube từ sáng nay, nên làm thêm bài 12 chỉ tăng backlog, không đăng được — không giao Content lần này. Giữ 
-- 10/12 10:47 ⏭ Hẹn content_optimize lúc 10:47
-- 10/12 10:47 ⏭ Bỏ qua Tối ưu — vừa chạy 15 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
-- 10/12 10:47 ⏭ Hẹn mkt_trend lúc 11:47
-- 10/12 12:01 ⏭ Bỏ qua Xu hướng — vừa chạy 17 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
-- 10/12 12:01 ⏭ Hẹn mkt_report lúc 12:01
-- 10/12 12:01 ⏭ Bỏ qua Số liệu — vừa chạy 4 giờ trước (chạy lại sau 6 giờ) (không mở Claude, 0 token)
-- 10/12 12:01 ⏭ Hẹn mkt_comments lúc 12:01
-- 10/12 12:01 ⏭ Bỏ qua Bình luận — YouTube không có bình luận mới chưa trả lời (Facebook kiểm lại sau 2 giờ) (không mở Claude, 0 token)
-- 10/12 12:01 ⏭ Hẹn content_make lúc 12:01
-- 10/12 12:01 [49a1eb9a] ▶ Bắt đầu (content_make)
-- 10/12 12:02 [49a1eb9a] PM: su kien content_make 12:01 - tiep tuc BO QUA lam bai moi (bai 12). Ly do: gioi han upload YouTube bi chan tu ~08:17 sang nay (loi 'exceeded number of videos'), day la gioi han hang ngay/24h chu khong phai 2h - 12:01 moi la ~3.5h sau, con qua xa moc reset. Backlog 7 bai 'video xong' (08/05/10/11/06/07 Shorts + 31 video dai) van cho. Khong giao Content lam bai moi lan nay de tranh tang backlog. Giu bai 12 'y tuong'. Cho redo_uploads/redo_long31 tu kiem tra lai (chi nen thu lai gan moc ~24h tu 08:17, tuc khoang 11/12 08:17), khong thu moi 2h mot vo ich.
-- 10/12 12:02 [49a1eb9a] PM: xong vong content_make 12:01 - khong giao Content, cap nhat board.md (de xuat gian timer redo_uploads/redo_long31 ve gan moc 24h ~11/12 08:17 thay vi 2h).
-- 10/12 12:03 [49a1eb9a] ■ Xong: Vòng content_make 12:01: tiếp tục **bỏ qua** làm bài 12 mới — giới hạn upload YouTube là theo ngày (chặn từ ~08:17 sáng nay), chưa tới mốc reset nên backlog 7 bài vẫn đứng yên, không giao Content lần 
-- 10/12 12:03 ⏭ Hẹn content_optimize lúc 12:03
-- 10/12 12:03 [4c5f5a90] ▶ Bắt đầu (content_optimize, redo_uploads)
-- 10/12 12:04 [4c5f5a90] PM: vong content_optimize+redo_uploads 12:03 - BO QUA ca 2. redo_uploads: gioi han upload YouTube theo ngay tu ~08:17 sang nay, 12:03 con qua xa moc reset ~11/12 08:17, khong thu lai API; da doi timer -> 11/12 08:20. content_optimize: bai 02 (1 xem) moi ~21h tu luc dang (09/12 15:05), brief ghi can doi 24-48h moi du lieu, chua toi uu; doi timer -> 10/12 15:10. board.md da cap nhat.
-- 10/12 12:04 [4c5f5a90] ■ Xong: Vong 12:03 bo qua ca redo_uploads (chua toi moc reset gioi han upload ~24h, con ~20h nua) va content_optimize (bai 02 moi 21h, can doi toi 24h theo brief). Da gian 2 timer hop ly hon (redo_uploads->11/12 08:20, content_optimize->10/12 15:10), cap nhat board.md. Khong send anh (khong co gi bat thuong).
-- 10/12 12:04 [4c5f5a90] ■ Xong: Vòng 12:03 xong: bỏ qua cả `redo_uploads` (chưa tới mốc reset giới hạn upload ~24h, còn ~20h) và `content_optimize` (bài 02 mới ~21h, chưa đủ 24h theo brief để đánh giá). Đã dời timer hợp lý hơn — `re
-- 10/12 12:04 ⏭ Hẹn mkt_trend lúc 13:04
-- 10/12 12:46 [13552808] ▶ Bắt đầu (redo_long31)
-- 10/12 12:48 [13552808] Bai 31 (video dai tuan 1): da dang YouTube thanh cong luc 12:0x (su kien redo_long31) - https://youtube.com/watch?v=Y3Btx0SleGE - gioi han upload da MO LAI, som hon du kien (~08:17 sang + ~4h, khong phai 24h). FB reel da dang truoc do 10/12. Dang thu backlog Shorts con lai.
-- 10/12 12:49 [13552808] redo_long31 12:46: bai 31 + bai 08 dang YouTube THANH CONG - gioi han upload da MO LAI som hon du kien. Da giao Content dang tiep backlog Shorts con lai (05,10,06,07,11) len YouTube+FB, tuan tu, dung ngay neu bi chan lai.
-- 10/12 12:52 [13552808] Content: bai 05: da dang YouTube https://youtube.com/shorts/u3DEf9M6yLg + FB Reel https://www.facebook.com (Published hom nay 12:51 PM, AI label bat). calendar.md cap nhat FB 10/12 12:51. Buoc tiep: bai 10.
-- 10/12 12:54 [13552808] Content: bai 10: da dang YouTube https://youtube.com/shorts/3PB__fYlXog + FB Reel (Post, AI label bat). calendar.md cap nhat. Buoc tiep: bai 06.
-- 10/12 12:55 [13552808] Content: bai 06: da dang YouTube https://youtube.com/shorts/EnTR7Bq-qmQ + FB Reel (Post, AI label bat). calendar.md cap nhat. Buoc tiep: bai 07.
-- 10/12 12:57 [13552808] Content: bai 07: da dang YouTube https://youtube.com/shorts/hVjJmQmX5UA + FB Reel (Post, AI label bat). calendar.md cap nhat. Buoc tiep: bai 11 (cuoi cung trong backlog PM giao).
-- 10/12 12:58 [13552808] Content: bai 11: da dang YouTube https://youtube.com/shorts/tAnxtjNS1Ec + FB Reel (Post, AI label bat). calendar.md cap nhat. Hoan thanh toan bo backlog PM giao (05,10,06,07,11) - gioi han upload YouTube da mo lai tu ~12:46, khong gap loi lai lan nao trong 5 bai. Khong con bai nao trong backlog cho upload.
-- 10/12 13:00 [13552808] Vong redo_long31 12:46 HOAN TAT: 7/7 bai backlog (31,08,05,10,06,07,11) da len YouTube+Facebook. calendar.md, board.md, journal.md da cap nhat + commit+push (ab64bd2). Khong con viec dang cho upload; vong toi co the giao Content lam bai 12 moi.
-- 10/12 13:00 [13552808] ■ Xong: Toàn bộ backlog 7 bài (31, 08, 05, 10, 06, 07, 11) đã đăng xong lên YouTube + Facebook Reel sau khi giới hạn upload mở lại. `calendar.md`, `board.md`, `journal.md`, `progress.md` đã cập nhật và push (
-- 10/12 13:16 ⏭ Bỏ qua Xu hướng — vừa chạy 18 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
-- 10/12 13:16 ⏭ Hẹn mkt_report lúc 13:16
-- 10/12 13:16 ⏭ Bỏ qua Số liệu — vừa chạy 5 giờ trước (chạy lại sau 6 giờ) (không mở Claude, 0 token)
-- 10/12 13:16 ⏭ Hẹn mkt_comments lúc 13:16
-- 10/12 13:16 ⏭ Bỏ qua Bình luận — YouTube không có bình luận mới chưa trả lời (Facebook kiểm lại sau 1 giờ) (không mở Claude, 0 token)
-- 10/12 13:16 ⏭ Hẹn content_make lúc 13:16
-- 10/12 13:16 [15e49a1e] ▶ Bắt đầu (content_make)
-- 10/12 13:22 [15e49a1e] Content: bai 12: da tu thu that tren Gemini free (10/12/2026, tro chuyen tam thoi) - tai 1 PDF catalogue xe that (tu may, khong commit PDF goc) len Gemini, xin tom tat 5 y chinh + cau hoi can lam ro, dan 'khong bia thong tin ngoai tai lieu'. Gemini tra dung 5 y (phien ban, van hanh, tien nghi, an toan, mau sac) + 5 cau hoi can lam ro (gia, bao hanh, cac o loi trong bang thong so - KHONG bia, chi hoi lai dung nhu dan). Luu 2 anh content/clips/12-ket-qua-5y.png, 12-cau-hoi.png. Buoc tiep: viet kich ban content/scripts/12-tom-tat-pdf.md.
-- 10/12 13:23 [15e49a1e] Content: bai 12: viet kich ban xong tai content/scripts/12-tom-tat-pdf.md (hook ket qua 'PDF 40 trang doc xong trong 30 giay' + CLIP 12-ket-qua-5y.png, qua van-de/cach/lenh/ket-qua/ket, cau hoi that o cuoi, dan khong bia o lenh). calendar.md bai 12: y tuong -> kich ban xong. Buoc tiep: tools/make_video.py (theme tu dong 'sang', khac bai 11 rung).
-- 10/12 13:26 [15e49a1e] ■ Xong: Đang theo dõi tiến trình dựng video bài 12 (chạy nền), sẽ được báo khi xong hoặc hết 10 phút để tiếp tục giao Content đăng bài.
-- 10/12 13:26 ⏭ Hẹn content_optimize lúc 13:26
-- 10/12 13:26 ⏭ Bỏ qua Tối ưu — vừa chạy 1 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
-- 10/12 13:26 ⏭ Hẹn mkt_trend lúc 14:26
-- 10/12 14:31 ⏭ Bỏ qua Xu hướng — vừa chạy 19 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
-- 10/12 14:31 ⏭ Hẹn mkt_report lúc 14:31
-- 10/12 14:31 [ad3a0b34] ▶ Bắt đầu (mkt_report)
-- 10/12 14:38 [ad3a0b34] Marketing: xong việc Số liệu (vòng mkt_report 14:31). Đọc Studio % ở lại xem cho 11 bài Shorts + bài dài 31 (Data API + YouTube Studio). Bài 04 vẫn thấp nhất 8,4% (không đổi 24h), bài 08/09 (hook đã sửa) lên 13,2%/18,8% - đỡ hơn nhưng chưa đạt 40%. Bài 05-07,10,11 quá mới (0-5 xem). FB: bài 09 ảo 226 xem nhưng chỉ 24 qua giây thứ 3. Phát hiện bất thường: Instagram 0 bài viết dù đã đăng 11 Reel FB (cross-post có vẻ hỏng); TikTok Studio chưa có bài nào (khớp lịch, Content chưa đăng TT). Đã cập nhật memory/brief.md mục Số liệu.
 - 10/12 14:39 [ad3a0b34] PM: giao Marketing doc so lieu (vong mkt_report 14:31) - xong, cap nhat brief.md: bai 04 xac nhan hook yeu (8,4%, khong doi), bai 08/09 do hon (13-19%) nhung chua dat 40%; phat hien Instagram @ngochuy13 0 bai viet du da dang 11 Reel FB -> da send bao anh kiem tra lai noi tai khoan. Buoc tiep: cho ket qua Content (bai 12 + TikTok backlog dang chay nen).
 - 10/12 14:40 [ad3a0b34] ■ Xong:  đã đăng, xác nhận bài 04 hook yếu thật (8,4%, không đổi sau 24h), bài 08/09 (hook đã sửa) đỡ hơn nhưng chưa đạt ngưỡng tốt 40%. Phát hiện Instagram @ngochuy13 không nhận cross-post dù 11 Reel FB đã đ
 - 10/12 14:40 ⏭ Hẹn mkt_comments lúc 14:40
@@ -80,3 +29,54 @@
 - 10/12 15:16 ⏭ Hẹn mkt_trend lúc 16:16
 - 10/12 15:46 [a77f4779] ▶ Bắt đầu (redo_uploads)
 - 10/12 15:46 [a77f4779] PM: sự kiện redo_uploads - doi chieu calendar.md xac nhan 08,05,06,07,10,31,11 deu da 'da dang' voi link day du (khop board.md vong redo_long31 truoc). Bo qua, khong thu upload lai, khong giao team.
+- 10/12 15:47 [a77f4779] ■ Xong: Đã xử lý xong sự kiện `redo_uploads`: đối chiếu `content/calendar.md` xác nhận cả 7 bài (08, 05, 06, 07, 10, 31, 11) đều đã **"đã đăng"** với link đầy đủ — khớp với ghi chú trước trong `board.md` rằng
+- 10/12 16:01 ⏭ Bỏ qua Xu hướng — hôm nay đã tiêu $25.4 (mức ngày $13), để dành cho làm bài (không mở Claude, 0 token)
+- 10/12 16:01 ⏭ Hẹn mkt_report lúc 16:01
+- 10/12 16:01 ⏭ Bỏ qua Số liệu — hôm nay đã tiêu $25.4 (mức ngày $13), để dành cho làm bài (không mở Claude, 0 token)
+- 10/12 16:01 ⏭ Hẹn mkt_comments lúc 16:01
+- 10/12 16:01 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $25.4 (mức ngày $13), để dành cho làm bài (không mở Claude, 0 token)
+- 10/12 16:01 ⏭ Hẹn content_make lúc 16:01
+- 10/12 16:01 [6d0f8be8] ▶ Bắt đầu (content_make)
+- 10/12 16:01 [6d0f8be8] ✖ Lỗi: You've hit your session limit · resets 5pm (Asia/Ho_Chi_Minh)
+- 10/12 16:16 ⏭ Bỏ qua Xu hướng — hôm nay đã tiêu $25.4 (mức ngày $13), để dành cho làm bài (không mở Claude, 0 token)
+- 10/12 16:16 ⏭ Hẹn mkt_report lúc 16:16
+- 10/12 16:16 ⏭ Bỏ qua Số liệu — hôm nay đã tiêu $25.4 (mức ngày $13), để dành cho làm bài (không mở Claude, 0 token)
+- 10/12 16:16 ⏭ Hẹn mkt_comments lúc 16:16
+- 10/12 16:16 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $25.4 (mức ngày $13), để dành cho làm bài (không mở Claude, 0 token)
+- 10/12 16:16 ⏭ Hẹn content_make lúc 16:16
+- 10/12 16:16 [bb1935e9] ▶ Bắt đầu (content_make)
+- 10/12 16:16 [bb1935e9] ✖ Lỗi: You've hit your session limit · resets 5pm (Asia/Ho_Chi_Minh)
+- 10/12 16:46 [05d9b86d] ▶ Bắt đầu (content_make)
+- 10/12 16:46 [05d9b86d] ✖ Lỗi: You've hit your session limit · resets 5pm (Asia/Ho_Chi_Minh)
+- 10/12 16:46 [0dc66a4d] ▶ Bắt đầu (content_make)
+- 10/12 16:46 [0dc66a4d] ✖ Lỗi: You've hit your session limit · resets 5pm (Asia/Ho_Chi_Minh)
+- 10/12 19:34 [79471ad6] ▶ Bắt đầu (content_make)
+- 10/12 19:35 [79471ad6] PM: vong content_make 19:34 (gop 2 su kien trung) - kiem tra truoc: bai 12 video DA DUNG XONG (output/12-tom-tat-pdf.mp4, 53.1s, theme sang, 14:53) nhung chua upload (calendar con ghi 'kich ban xong'). TikTok backlog con thieu: bai 08, 10, 11, video dai 31 (chua co '· TT' trong lich). Giao Content: (1) dang/hen YouTube bai 12 dung gio da dinh (11/12 12:00) + hen FB Reel(+IG) + TikTok cung gio; (2) xac minh that tren TikTok Studio truoc, dang bu neu thieu thuc: 08, 10, 11, 31 (video dai dang nguyen ban 16:9).
+- 10/12 19:38 [79471ad6] Content: bai 12: xac nhan video da dung xong (output/12-tom-tat-pdf.mp4, 53.1s, theme sang) + kich ban qua 3 cau hoi chat luong (hook co CHU+CLIP ket qua, lenh dan khong bia, nguon tested Gemini free 10/12). calendar.md sua 'kich ban xong' -> 'video xong'. Buoc tiep: upload.py upload (YouTube chua co link, chua dang trung).
+- 10/12 19:39 [79471ad6] Content: bai 12: da hen gio YouTube 11/12/2026 12:00 - https://youtube.com/shorts/H9d-fiwDCs0 (nhan AI bat). calendar.md da tu dong cap nhat 'da hen gio' + link. Buoc tiep: hen Reel FB(+IG) cung gio qua Chrome.
+- 10/12 19:43 [79471ad6] Content: bai 12: da hen gio Reel Facebook thanh cong 11/12/2026 12:00 PM (xac nhan tren Content Library > Scheduled). AI label bat. PHAT HIEN: Facebook KHONG cho bat 'Share to Instagram' khi chon 'Schedule for later' (chi bat duoc voi 'Publish now') - day la gioi han that cua nen tang, giai thich vi sao 11 Reel FB truoc do (deu hen gio) khong co bai nao qua Instagram @ngochuy13. Ghi lich '· FB+IG hen' la SAI cho cac bai hen gio - can sua lai thanh '· FB hen' (khong co IG) cho dung thuc te. Buoc tiep: hen TikTok cung gio 11/12 12:00.
+- 10/12 19:45 [79471ad6] Content: TikTok backlog - xac minh that tren TikTok Studio (trang Bai dang): chi co 9 bai (01-07, 09; bai 05 bi trung 2 lan upload do loi cu). Bai 08, 10, 11, 31 THAT SU chua dang - khop du doan PM. Da huy ban nhap cu 'Video ban dang chinh sua chua duoc luu' cua bai 10 (ref_127, bam Huy bo). Buoc tiep: dang lan luot 08, 10, 11, 31.
+- 10/12 19:46 [79471ad6] Content: bai 08: da dang TikTok thanh cong (08-xoa-nguoi-doi-nen.mp4, mo ta+LENH+AI label bat, kiem tra ban quyen nhac OK khong phat hien van de). Dang 'Bay gio', trang thai 'Noi dung dang duoc xet duyet'. calendar.md can them TT 10/12. Buoc tiep: bai 10.
+- 10/12 19:51 [79471ad6] ■ Xong: Team Content đang tiếp tục làm (dù thông báo trước báo "xong", file tiến độ cho thấy việc vẫn chạy): bài 12 đã hẹn giờ lên YouTube (https://youtube.com/shorts/H9d-fiwDCs0, 11/12 12:00), bước tiếp là h
+- 10/12 19:51 ⏭ Hẹn content_optimize lúc 19:51
+- 10/12 19:51 ⏭ Hẹn content_optimize lúc 19:51
+- 10/12 19:51 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $29.1 (mức ngày $13), để dành cho làm bài (không mở Claude, 0 token)
+- 10/12 19:51 ⏭ Hẹn mkt_trend lúc 20:51
+- 10/12 19:51 ⏭ Hẹn mkt_trend lúc 20:51
+- 10/12 21:01 ⏭ Bỏ qua Xu hướng — hôm nay đã tiêu $29.1 (mức ngày $9), để dành cho làm bài (không mở Claude, 0 token)
+- 10/12 21:01 ⏭ Hẹn mkt_report lúc 21:01
+- 10/12 21:01 ⏭ Hẹn mkt_report lúc 21:01
+- 10/12 21:01 ⏭ Bỏ qua Số liệu — hôm nay đã tiêu $29.1 (mức ngày $9), để dành cho làm bài (không mở Claude, 0 token)
+- 10/12 21:01 ⏭ Hẹn mkt_comments lúc 21:01
+- 10/12 21:01 ⏭ Hẹn mkt_comments lúc 21:01
+- 10/12 21:01 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $29.1 (mức ngày $9), để dành cho làm bài (không mở Claude, 0 token)
+- 10/12 21:01 ⏭ Hẹn content_make lúc 21:01
+- 10/12 21:01 ⏭ Hẹn content_make lúc 21:01
+- 10/12 21:01 ⏭ Bỏ qua Sản xuất — hôm nay đã tiêu $29.1, gấp đôi mức ngày — làm tiếp ngày mai (không mở Claude, 0 token)
+- 10/12 21:01 ⏭ Hẹn content_optimize lúc 21:01
+- 10/12 21:01 ⏭ Hẹn content_optimize lúc 21:01
+- 10/12 21:01 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $29.1 (mức ngày $9), để dành cho làm bài (không mở Claude, 0 token)
+- 10/12 21:01 ⏭ Hẹn mkt_trend lúc 22:01
+- 10/12 21:01 ⏭ Hẹn mkt_trend lúc 22:01
+- 11/12 08:08 [f3e0254c] ▶ Bắt đầu (mkt_trend)
+- 11/12 08:10 [f3e0254c] PM: su kien mkt_trend 11/12 (2 lan trung) - BO QUA, khong giao Marketing. Trend moi tra 09/12 (2 ngay truoc), brief.md da cap nhat, lich lap lai la thu Hai (15/12) - tra lai ngay la trung viec. Da cap nhat board.md ly do + viec dang do (TikTok bai 10/11/31/12 chua xac nhan xong).
