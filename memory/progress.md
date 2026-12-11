@@ -1,13 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 10/12 15:00 [301eb986] ▶ Bắt đầu (user)
-- 10/12 15:01 [301eb986] PM: nhan lenh anh 14:5x - giao Content dang bu TikTok cho bai 05,06,07,09,10,11 + video dai 31 (bo gioi han 6 bai/luot), truoc do xac minh 01-04 da thuc len TikTok Studio chua. Dang chay nen.
-- 10/12 15:06 [301eb986] Content: bai 05: da dang TikTok (dev.aidungngay) thanh cong - mo ta+LENH+AI label bat, kiem tra ban quyen nhac OK, dang Bay gio (dang xet duyet). calendar.md da them TT 10/12. Buoc tiep: bai 06.
-- 10/12 15:08 [301eb986] Content: bai 06: da dang TikTok thanh cong - mo ta+LENH+AI label bat, kiem tra ban quyen nhac OK, dang Bay gio. calendar.md da them TT 10/12. Buoc tiep: bai 07.
-- 10/12 15:09 [301eb986] Content: bai 07: da dang TikTok thanh cong - mo ta+LENH+AI label bat, kiem tra ban quyen nhac OK, dang Bay gio. calendar.md da them TT 10/12. Buoc tiep: bai 09.
-- 10/12 15:11 [301eb986] Content: bai 09: da dang TikTok thanh cong - mo ta+LENH+AI label bat, kiem tra ban quyen nhac OK, dang Bay gio (bai da cong khai YouTube tu lau, lich chua cap nhat status rieng). calendar.md da them TT 10/12. Buoc tiep: bai 10.
-- 10/12 15:11 [301eb986] ■ Xong: Đã giao team Content (agent nền) xử lý yêu cầu đăng bù TikTok cho bài 05, 06, 07, 09, 10, 11 và video dài 31, kèm xác minh lại 01–04 trên TikTok Studio trước. Đã cập nhật `memory/board.md` và ghi tiến
-- 10/12 15:16 ⏭ Bỏ qua Tối ưu — vừa chạy 3 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
 - 10/12 15:16 ⏭ Hẹn mkt_trend lúc 16:16
 - 10/12 15:46 [a77f4779] ▶ Bắt đầu (redo_uploads)
 - 10/12 15:46 [a77f4779] PM: sự kiện redo_uploads - doi chieu calendar.md xac nhan 08,05,06,07,10,31,11 deu da 'da dang' voi link day du (khop board.md vong redo_long31 truoc). Bo qua, khong thu upload lai, khong giao team.
@@ -80,3 +72,11 @@
 - 11/12 08:24 ⏭ Hẹn content_make lúc 08:24
 - 11/12 08:24 [640aa52b] ▶ Bắt đầu (content_make)
 - 11/12 08:25 [640aa52b] PM: giao Content lam bai 13 (email tu choi/nhac viec lich su, hen 11/12 21:30, dang 'y tuong') - bai gan nhat chua hen gio trong lich; nhac kem: TikTok bai 05 trung cho anh duyet (khong tu xoa), Instagram van loi cross-post can kiem lai cai dat khi co phien
+- 11/12 08:28 [640aa52b] Content: bai 13: da thu meo that tren Gemini free (11/12, tro chuyen tam thoi) - email tu choi hop lich su, ket qua dung chuan. Da chup 2 clip (13-lenh-gemini.png, 13-ket-qua-email.png) + viet kich ban content/scripts/13-email-tu-choi.md (theme dem tu dong, khac bai 12 theme sang). Buoc tiep: make_video.py.
+- 11/12 08:33 [640aa52b] Content: bai 13: da dung video xong (output/13-email-tu-choi.mp4, 49.2s, theme dem, giong nhan ban AI). Da xem khung 0 - khong trong, hien ro hook + anh ket qua email. Buoc tiep: upload.py stats/check roi upload YouTube (hen 21:30 vi chua toi gio).
+- 11/12 08:33 [640aa52b] Content: bai 13: da hen gio YouTube 11/12/2026 21:30 - https://youtube.com/shorts/n1fB0LfMmsY (nhan AI bat). calendar.md da tu dong cap nhat. Buoc tiep: hen Reel FB(+IG) cung gio qua Chrome, roi hen TikTok cung gio.
+- 11/12 08:36 [640aa52b] ■ Xong: Đã giao Content làm bài 13, cập nhật bảng việc PM, commit + push (d0bc280). Agent Content đang chạy nền — sẽ kiểm kết quả khi nó báo xong.
+- 11/12 08:36 ⏭ Hẹn content_optimize lúc 08:36
+- 11/12 08:36 ⏭ Hẹn content_optimize lúc 08:36
+- 11/12 08:36 [a844b6e5] ▶ Bắt đầu (content_optimize)
+- 11/12 08:37 [a844b6e5] PM: giao Content toi uu bai 04 (hook yeu nhat 8,4% o lai xem, sua tieu de/mo ta theo mau bai 08) + bai 01 (noi link mo ta sang bai 04/08) - dung 2 video, gop 2 su kien content_optimize trung thanh 1 lan giao viec
