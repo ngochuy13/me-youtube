@@ -1,11 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 10/12 14:39 [ad3a0b34] PM: giao Marketing doc so lieu (vong mkt_report 14:31) - xong, cap nhat brief.md: bai 04 xac nhan hook yeu (8,4%, khong doi), bai 08/09 do hon (13-19%) nhung chua dat 40%; phat hien Instagram @ngochuy13 0 bai viet du da dang 11 Reel FB -> da send bao anh kiem tra lai noi tai khoan. Buoc tiep: cho ket qua Content (bai 12 + TikTok backlog dang chay nen).
-- 10/12 14:40 [ad3a0b34] ■ Xong:  đã đăng, xác nhận bài 04 hook yếu thật (8,4%, không đổi sau 24h), bài 08/09 (hook đã sửa) đỡ hơn nhưng chưa đạt ngưỡng tốt 40%. Phát hiện Instagram @ngochuy13 không nhận cross-post dù 11 Reel FB đã đ
-- 10/12 14:40 ⏭ Hẹn mkt_comments lúc 14:40
-- 10/12 14:40 [e3bef358] ▶ Bắt đầu (mkt_comments)
-- 10/12 14:43 [e3bef358] Marketing: kiem tra lai binh luan 10/12 14:40 (sau khi dang bai 05-11+31) - van 0 binh luan moi tren YouTube, Facebook, Instagram (Meta Business Suite to-do list sach); TikTok chua co bai dang nen cung chua co binh luan. Khong co gi de tra loi. Da cap nhat memory/brief.md muc Khan gia hoi gi + De xuat cho Content, luu y TikTok/Instagram chua dang duoc du bai can PM/Content kiem tra lai.
-- 10/12 14:44 [e3bef358] PM: vong mkt_comments 14:40 - Marketing xac nhan van 0 binh luan moi ca 4 nen tang (YouTube/FB/IG sach, TikTok chua co bai dang). Cap nhat brief.md. Khong send anh (khong bat thuong moi). Viec ke: xac nhan trang thai TikTok backlog voi Content.
 - 10/12 14:44 [e3bef358] ■ Xong: Vòng mkt_comments 14:40 xong: vẫn 0 bình luận mới ở cả 4 nền tảng (không có gì để trả lời). Xác nhận lại việc đã biết — TikTok vẫn chưa đăng được bài nào thật, cần theo dõi ở vòng content tới. Đã cập 
 - 10/12 14:44 ⏭ Hẹn content_make lúc 14:44
 - 10/12 14:44 [29992765] ▶ Bắt đầu (content_make)
@@ -80,3 +74,9 @@
 - 10/12 21:01 ⏭ Hẹn mkt_trend lúc 22:01
 - 11/12 08:08 [f3e0254c] ▶ Bắt đầu (mkt_trend)
 - 11/12 08:10 [f3e0254c] PM: su kien mkt_trend 11/12 (2 lan trung) - BO QUA, khong giao Marketing. Trend moi tra 09/12 (2 ngay truoc), brief.md da cap nhat, lich lap lai la thu Hai (15/12) - tra lai ngay la trung viec. Da cap nhat board.md ly do + viec dang do (TikTok bai 10/11/31/12 chua xac nhan xong).
+- 11/12 08:11 [f3e0254c] ■ Xong: Đã xử lý sự kiện `mkt_trend` (2 lần trùng): **bỏ qua**, không giao Marketing — dữ liệu xu hướng vừa tra 09/12 (mới 2 ngày), lịch lặp lại là thứ Hai (15/12), tra lại ngay chỉ tốn token vô ích. Đã cập n
+- 11/12 08:11 ⏭ Hẹn mkt_report lúc 08:11
+- 11/12 08:11 ⏭ Hẹn mkt_report lúc 08:11
+- 11/12 08:11 [07cc0b7e] ▶ Bắt đầu (mkt_report)
+- 11/12 08:19 [07cc0b7e] Marketing: da doc lai so lieu 11/12 08:1x (YouTube Studio 13 bai, FB Content Library co so 3 giay, Instagram, TikTok), cap nhat brief.md muc So lieu. Noi bat: bai 09 cai thien ro (18,8%->27,8% o lai xem); bai 04,11 van kem nhat xac nhan lai; FB bai 09/05 view cao nhung chi 10-18% qua giay 3; TikTok da co 10 bai that (bai 05 bi dang trung 2 lan); Instagram van 0 bai viet du 44 follower.
+- 11/12 08:20 [07cc0b7e] Marketing xong mkt_report: cap nhat brief.md so lieu (bai 09 tang ro nhat 18,8%->27,8% o lai xem; bai 04,11 van kem nhat on dinh lan 3; FB view cao nhung % qua giay 3 thap). Phat hien TikTok bai 05 dang trung 2 lan - khong tu xoa, da hoi anh.

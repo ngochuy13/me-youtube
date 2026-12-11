@@ -14,6 +14,13 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 
 ---
 
+## 2026-12-11
+- mkt_trend (2 lần trùng, 08:08-08:11): bỏ qua, không giao Marketing — trend mới tra 09/12, lịch lặp lại thứ Hai 15/12.
+- mkt_report (2 lần trùng, 08:1x): giao Marketing đọc số liệu YouTube+FB+IG+TikTok, so với 10/12 14:3x. Bài 09 cải thiện rõ nhất (18,8%→27,8% ở lại xem); bài 04, 11 vẫn kém nhất ổn định lần 3; FB view cao (09, 05) nhưng % qua giây 3 chỉ 10-18%.
+- Phát hiện TikTok bài 05 đăng trùng 2 lần — không tự xoá (luật an toàn), đã hỏi anh qua `ask`.
+- Bất thường chưa giải quyết: Instagram @ngochuy13 vẫn 0 bài viết dù 44 follower + bài FB đăng ngay (không hẹn giờ) — cross-post vẫn lỗi, cần kiểm lại khi có phiên content.
+- Việc cần anh: quyết TikTok bài 05 trùng (xoá/giữ/riêng tư).
+
 ## 2026-12-10
 - Bài 31 (video dài tuần 1): thử đăng lại YouTube lúc 10:3x (ưu tiên cao hơn 05–07) — vẫn bị chặn "exceeded the number of videos they may upload", giống 05/06/07/08/10. Không thử bài khác, không đụng FB (đã đăng 10/12, reel 1039510072528835). Hẹn lại timer redo_long31 12:33.
 - 12:01 content_make: tiếp tục bỏ qua làm bài 12 mới — nhận ra giới hạn upload là theo ngày/24h (chặn từ ~08:17), không phải cứ 2h lại mở; backlog 7 bài vẫn chờ. Đề xuất vòng sau giãn redo_uploads/redo_long31 về gần mốc 24h (~11/12 08:17) cho đỡ tốn quota thử sớm vô ích.
