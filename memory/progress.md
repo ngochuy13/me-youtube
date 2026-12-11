@@ -1,7 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 10/12 15:16 ⏭ Hẹn mkt_trend lúc 16:16
-- 10/12 15:46 [a77f4779] ▶ Bắt đầu (redo_uploads)
 - 10/12 15:46 [a77f4779] PM: sự kiện redo_uploads - doi chieu calendar.md xac nhan 08,05,06,07,10,31,11 deu da 'da dang' voi link day du (khop board.md vong redo_long31 truoc). Bo qua, khong thu upload lai, khong giao team.
 - 10/12 15:47 [a77f4779] ■ Xong: Đã xử lý xong sự kiện `redo_uploads`: đối chiếu `content/calendar.md` xác nhận cả 7 bài (08, 05, 06, 07, 10, 31, 11) đều đã **"đã đăng"** với link đầy đủ — khớp với ghi chú trước trong `board.md` rằng
 - 10/12 16:01 ⏭ Bỏ qua Xu hướng — hôm nay đã tiêu $25.4 (mức ngày $13), để dành cho làm bài (không mở Claude, 0 token)
@@ -80,3 +78,5 @@
 - 11/12 08:36 ⏭ Hẹn content_optimize lúc 08:36
 - 11/12 08:36 [a844b6e5] ▶ Bắt đầu (content_optimize)
 - 11/12 08:37 [a844b6e5] PM: giao Content toi uu bai 04 (hook yeu nhat 8,4% o lai xem, sua tieu de/mo ta theo mau bai 08) + bai 01 (noi link mo ta sang bai 04/08) - dung 2 video, gop 2 su kien content_optimize trung thanh 1 lan giao viec
+- 11/12 08:40 [a844b6e5] Content toi uu: bai 04 (_9skVX5Xw9g) sua tieu de 'AI viet dung giong ban: dua 1 bai mau - ChatGPT mien phi #Shorts' -> 'AI viet dung giong ban trong 10 giay - ChatGPT mien phi' (hook yeu nhat kenh, 8,4% o lai xem theo brief 10-11/12) + mo ta them dong Xem tiep noi sang bai 08 (Vbn-bhdrN8A). Bai 01 (xnYKx-WG20o) giu tieu de (da dung mau), mo ta them dong Xem tiep noi sang bai 04 va bai 08. Da ghi chi tiet cu->moi + ly do vao docs/research.md muc Toi uu. Khong gan duoc Related Video thuc qua Studio UI cho Shorts (khong co truong cards/end-screen) - can anh lam tay neu muon. Dung dung 2 video theo gioi han. Buoc tiep: khong co, cho Marketing do lai so lieu bai 04 sau vai ngay.
+- 11/12 08:41 [a844b6e5] PM: xac nhan Content xong content_optimize (commit e4ca7a7) - bai 04 sua tieu de 'AI viet dung giong ban trong 10 giay - ChatGPT mien phi' + noi link sang bai 08; bai 01 noi link sang bai 04/08. Khong gan duoc Related Video thuc qua Studio UI cho Shorts, chi link trong mo ta. Cap nhat board, viec ke: doc lai % o lai xem bai 04 sau vai ngay
