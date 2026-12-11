@@ -1,26 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 10/12 19:51 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $29.1 (mức ngày $13), để dành cho làm bài (không mở Claude, 0 token)
-- 10/12 19:51 ⏭ Hẹn mkt_trend lúc 20:51
-- 10/12 19:51 ⏭ Hẹn mkt_trend lúc 20:51
-- 10/12 21:01 ⏭ Bỏ qua Xu hướng — hôm nay đã tiêu $29.1 (mức ngày $9), để dành cho làm bài (không mở Claude, 0 token)
-- 10/12 21:01 ⏭ Hẹn mkt_report lúc 21:01
-- 10/12 21:01 ⏭ Hẹn mkt_report lúc 21:01
-- 10/12 21:01 ⏭ Bỏ qua Số liệu — hôm nay đã tiêu $29.1 (mức ngày $9), để dành cho làm bài (không mở Claude, 0 token)
-- 10/12 21:01 ⏭ Hẹn mkt_comments lúc 21:01
-- 10/12 21:01 ⏭ Hẹn mkt_comments lúc 21:01
-- 10/12 21:01 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $29.1 (mức ngày $9), để dành cho làm bài (không mở Claude, 0 token)
-- 10/12 21:01 ⏭ Hẹn content_make lúc 21:01
-- 10/12 21:01 ⏭ Hẹn content_make lúc 21:01
-- 10/12 21:01 ⏭ Bỏ qua Sản xuất — hôm nay đã tiêu $29.1, gấp đôi mức ngày — làm tiếp ngày mai (không mở Claude, 0 token)
-- 10/12 21:01 ⏭ Hẹn content_optimize lúc 21:01
-- 10/12 21:01 ⏭ Hẹn content_optimize lúc 21:01
-- 10/12 21:01 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $29.1 (mức ngày $9), để dành cho làm bài (không mở Claude, 0 token)
-- 10/12 21:01 ⏭ Hẹn mkt_trend lúc 22:01
-- 10/12 21:01 ⏭ Hẹn mkt_trend lúc 22:01
-- 11/12 08:08 [f3e0254c] ▶ Bắt đầu (mkt_trend)
-- 11/12 08:10 [f3e0254c] PM: su kien mkt_trend 11/12 (2 lan trung) - BO QUA, khong giao Marketing. Trend moi tra 09/12 (2 ngay truoc), brief.md da cap nhat, lich lap lai la thu Hai (15/12) - tra lai ngay la trung viec. Da cap nhat board.md ly do + viec dang do (TikTok bai 10/11/31/12 chua xac nhan xong).
-- 11/12 08:11 [f3e0254c] ■ Xong: Đã xử lý sự kiện `mkt_trend` (2 lần trùng): **bỏ qua**, không giao Marketing — dữ liệu xu hướng vừa tra 09/12 (mới 2 ngày), lịch lặp lại là thứ Hai (15/12), tra lại ngay chỉ tốn token vô ích. Đã cập n
 - 11/12 08:11 ⏭ Hẹn mkt_report lúc 08:11
 - 11/12 08:11 ⏭ Hẹn mkt_report lúc 08:11
 - 11/12 08:11 [07cc0b7e] ▶ Bắt đầu (mkt_report)
@@ -80,3 +59,24 @@
 - 11/12 10:07 [db864089] Content: bai 14: da hen gio TikTok 12/12 07:00 SA (GMT+7), xac nhan qua tiktokstudio/content listing. Nhu vay bai 14 da hen du 3 nen tang (YouTube, Facebook, TikTok); Instagram khong len duoc do bug cu (Share to Instagram tu bat ve Off khi chon Lich). Buoc tiep: cap nhat calendar.md dong 14.
 - 11/12 10:08 [db864089] Content: bai 14 hoan tat vong nay - calendar.md dong 14 da cap nhat ghi chu FB/TT. Bai 13 xac nhan du 4 nen tang (YouTube+FB+TT hen gio, IG loi cu da biet). Dong phien, bao cao PM.
 - 11/12 10:08 [db864089] PM: xac nhan Content xong ca 2 viec (content_make) - bai 13 du 3/4 nen tang (YouTube da dang, FB+TikTok da hen 21:30 11/12), IG van 0 bai do bug toggle Share-to-Instagram tu tat khi bam Schedule post (xac nhan lai dung bug cu, khong phai loi moi). Bai 14 (tin nhan gui sep) lam xong toan bo: kich ban content/scripts/14-tin-nhan-sep.md, video output/14-tin-nhan-sep.mp4 (theme giay), YouTube hen 12/12 07:00 (kGqjUsIoHXQ), FB+TikTok hen cung gio, calendar.md da cap nhat. Quyet dinh: chap nhan han che IG hien tai (khong dao sau them, da bao anh 10/12), de y tuong dung agent.py timer tu dang FB dung gio (thay bo hen gio FB) de giu toggle IG cho lan sau.
+- 11/12 10:10 [db864089] ■ Xong: Xong vòng: bài 13 đủ 3/4 nền tảng (YouTube đã đăng, FB+TikTok hẹn 21:30 hôm nay), bài 14 (mẹo viết lại tin nhắn gửi sếp bằng Gemini) đã làm xong và hẹn giờ cả YouTube/FB/TikTok cho 12/12 07:00. Instag
+- 11/12 10:10 ⏭ Hẹn content_optimize lúc 10:10
+- 11/12 10:10 ⏭ Hẹn content_optimize lúc 10:10
+- 11/12 10:10 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $12.2 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 11/12 10:10 ⏭ Hẹn mkt_trend lúc 11:10
+- 11/12 10:10 ⏭ Hẹn mkt_trend lúc 11:10
+- 11/12 11:16 ⏭ Bỏ qua Xu hướng — 5 giờ qua đã tiêu $12.2 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 11/12 11:16 ⏭ Hẹn mkt_report lúc 11:16
+- 11/12 11:16 ⏭ Hẹn mkt_report lúc 11:16
+- 11/12 11:16 ⏭ Bỏ qua Số liệu — 5 giờ qua đã tiêu $12.2 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 11/12 11:16 ⏭ Hẹn mkt_comments lúc 11:16
+- 11/12 11:16 ⏭ Hẹn mkt_comments lúc 11:16
+- 11/12 11:16 ⏭ Bỏ qua Bình luận — 5 giờ qua đã tiêu $12.2 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 11/12 11:16 ⏭ Hẹn content_make lúc 11:16
+- 11/12 11:16 ⏭ Hẹn content_make lúc 11:16
+- 11/12 11:16 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $12.2 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 11/12 11:16 ⏭ Hẹn content_optimize lúc 11:16
+- 11/12 11:16 ⏭ Hẹn content_optimize lúc 11:16
+- 11/12 11:16 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $12.2 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 11/12 11:16 ⏭ Hẹn mkt_trend lúc 12:16
+- 11/12 11:16 ⏭ Hẹn mkt_trend lúc 12:16
