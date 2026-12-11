@@ -15,6 +15,7 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 ---
 
 ## 2026-12-11
+- mkt_fb_long31 (~09:4x, Chrome Facebook insights, ~24h sau đăng): bài 31 (video dài) 146 lượt phát/138 viewer, 25 qua giây 3 (17,1%, ngang Reel ngắn) nhưng TB chỉ xem 4 giây, xem hết TB 1%, 1 người tới mốc 1 phút, 0 bình luận/chia sẻ, 0 follow mới — FB phát nó như Reel ngắn (97,9% traffic Reels feed) nên không ai ở lại xem hết video dài 8-10 phút. Đã ghi brief.md.
 - mkt_trend (2 lần trùng, 08:08-08:11): bỏ qua, không giao Marketing — trend mới tra 09/12, lịch lặp lại thứ Hai 15/12.
 - mkt_report (2 lần trùng, 08:1x): giao Marketing đọc số liệu YouTube+FB+IG+TikTok, so với 10/12 14:3x. Bài 09 cải thiện rõ nhất (18,8%→27,8% ở lại xem); bài 04, 11 vẫn kém nhất ổn định lần 3; FB view cao (09, 05) nhưng % qua giây 3 chỉ 10-18%.
 - Phát hiện TikTok bài 05 đăng trùng 2 lần — không tự xoá (luật an toàn), đã hỏi anh qua `ask`.

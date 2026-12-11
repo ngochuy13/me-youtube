@@ -1,10 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 10/12 16:01 [6d0f8be8] ▶ Bắt đầu (content_make)
-- 10/12 16:01 [6d0f8be8] ✖ Lỗi: You've hit your session limit · resets 5pm (Asia/Ho_Chi_Minh)
-- 10/12 16:16 ⏭ Bỏ qua Xu hướng — hôm nay đã tiêu $25.4 (mức ngày $13), để dành cho làm bài (không mở Claude, 0 token)
-- 10/12 16:16 ⏭ Hẹn mkt_report lúc 16:16
-- 10/12 16:16 ⏭ Bỏ qua Số liệu — hôm nay đã tiêu $25.4 (mức ngày $13), để dành cho làm bài (không mở Claude, 0 token)
 - 10/12 16:16 ⏭ Hẹn mkt_comments lúc 16:16
 - 10/12 16:16 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $25.4 (mức ngày $13), để dành cho làm bài (không mở Claude, 0 token)
 - 10/12 16:16 ⏭ Hẹn content_make lúc 16:16
@@ -80,3 +75,8 @@
 - 11/12 09:06 [3fe5f35b] ⚠ Lần chạy trước bị ngắt (tắt máy/treo) — sẽ làm tiếp từ bước ghi cuối.
 - 11/12 09:06 [1e9c556f] ▶ Bắt đầu (check_stats) — nối lại phiên 3fe5f35b
 - 11/12 09:08 [1e9c556f] PM: xac nhan Marketing xong check_stats bai 01-04 (du lieu da ghi docs/research.md tu phien truoc bi ngat, da kiem tra du) - bai 01 on dinh 23,7%, bai 02 mau qua nho, bai 03 yeu 21,1%, bai 04 van 8,3% nhung con qua som (so Studio la lifetime, video moi ~42h). Da hen timer check_stats 13/12 09:00 doc lai bai 01+04. Cap nhat board, viec ke: xac nhan FB/IG/TikTok bai 13 (giao Content vong sau).
+- 11/12 09:09 [1e9c556f] ■ Xong: ểm tra): số liệu Analytics bài 01–04 đã có sẵn trong `docs/research.md` từ phiên trước. Kết quả — bài 01 ổn định (23,7% ở lại xem), bài 03 yếu (21,1%), bài 02 mẫu quá nhỏ chưa đánh giá được; bài 04 sa
+- 11/12 09:31 [8db4e64c] ▶ Bắt đầu (fb_long31_stats)
+- 11/12 09:32 [8db4e64c] PM: nhan su kien fb_long31_stats - giao Marketing mo Facebook Insights doc so lieu video dai bai 31 (reel 1039510072528835, dang ~10/12 09:10-12:46, da qua ~24h) - luot phat, thoi luong xem TB, % xem toi phut 1/het, follower moi, tuong tac; so sanh voi Reel ngan. Dang chay nen.
+- 11/12 09:33 [8db4e64c] Marketing: doc Facebook Insights bai 31 (video dai) sau 24h - 146 luot phat, 25 qua giay 3 (17,1%), TB xem 4s/xem het 1%, 0 binh luan/chia se/follow moi. Da ghi brief.md + journal.md, da gui tom tat qua agent.py send.
+- 11/12 09:34 [8db4e64c] PM: xac nhan Marketing xong fb_long31_stats - FB bai 31 (video dai) sau 24h: 146 luot phat, 25 qua giay3 (17,1%, ngang Reel ngan) nhung TB xem chi 4s, xem het TB 1%, 0 binh luan/chia se/follow moi - FB phat video dai nhu Reel ngan nen it ai o lai. Ket luan: video dai tap trung YouTube, FB chi hop Reel ngan. Cap nhat board.md + sent.md. Viec ke: video dai tuan 2 (CN) can doi cach dang FB hoac bo qua FB cho video dai.
