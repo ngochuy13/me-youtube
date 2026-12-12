@@ -1,12 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 11/12 14:31 ⏭ Hẹn content_make lúc 14:31
-- 11/12 14:31 ⏭ Bỏ qua Sản xuất — hôm nay đã tiêu $12.2, gấp đôi mức ngày — làm tiếp ngày mai (không mở Claude, 0 token)
-- 11/12 14:31 ⏭ Hẹn content_optimize lúc 14:31
-- 11/12 14:31 ⏭ Hẹn content_optimize lúc 14:31
-- 11/12 14:31 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $12.2 (mức ngày $5), để dành cho làm bài (không mở Claude, 0 token)
-- 11/12 14:31 ⏭ Hẹn mkt_trend lúc 15:31
-- 11/12 14:31 ⏭ Hẹn mkt_trend lúc 15:31
 - 11/12 15:31 ⏭ Bỏ qua Xu hướng — hôm nay đã tiêu $12.2 (mức ngày $5), để dành cho làm bài (không mở Claude, 0 token)
 - 11/12 15:31 ⏭ Hẹn mkt_report lúc 15:31
 - 11/12 15:31 ⏭ Hẹn mkt_report lúc 15:31
@@ -80,3 +73,10 @@
 - 12/12 08:57 [6759a9f1] Content: bai 15 XONG het - YouTube da hen gio 12/12 12:00 (https://youtube.com/shorts/yDb2g-UocGk, lam boi phien truoc), FB Reel hen 12/12 12:00 (Content Library > Scheduled xac nhan, Share to Instagram bi khoa Off khi chon Schedule for later - dung quy luat cu, khong dieu tra them), TikTok hen 12/12 12:00 (TikTok Studio > Bai dang xac nhan '12 thang 12, 12:00 CH GMT+7 Saigon', bat Noi dung do AI tao + kiem tra ban quyen nhac OK). Da cap nhat content/calendar.md dong bai 15 voi ghi chu FB+TT. Viec dong: khong co, bai 15 da san sang len du 12:00 trua nay. Luu y ky thuat: go caption TikTok lan dau bi mat dau tieng Viet (ASCII-fold) khi dung ctrl+a+Delete roi type lai ngay - phai xoa het bang Backspace, click lai vao o roi type 1 lan moi dung dau.
 - 12/12 08:59 [6759a9f1] Content: bai 15 xong toan bo - YouTube hen gio 12/12 12:00 (https://youtube.com/shorts/yDb2g-UocGk), FB Reel hen 12/12 12:00 (nhan AI bat, Share-to-Instagram bi tat tu dong khi hen gio - da xac nhan lai loi cu), TikTok hen 12/12 12:00 (xac nhan qua tiktokstudio/content, nhan AI bat). Calendar.md hang 15 da cap nhat. Viec con do: Remotion audio-mixing loi (dang dung ffmpeg fallback), can dieu tra sau neu ranh.
 - 12/12 09:02 [6759a9f1] PM: xac nhan khong trung bai do 2 agent Content lam gon 1 viec bai 15 - kiem tra truc tiep YouTube API (chi 1 video yDb2g-UocGk), FB Scheduled (chi 1 Reel 12:00), TikTok Scheduled (chi 1 bai 12:00) - khong co ban trung nao.
+- 12/12 09:02 [6759a9f1] ■ Xong:  rủi ro thực sự: do dọn 2 sự kiện `content_make` trùng, tôi đã vô tình để 2 agent Content cùng xử lý bài 15 song song (agent đầu tiếp tục chạy nền lâu hơn dự kiến thay vì dừng hẳn). Tôi đã kiểm tra tr
+- 12/12 09:02 ⏭ Hẹn content_optimize lúc 09:02
+- 12/12 09:02 ⏭ Hẹn content_optimize lúc 09:02
+- 12/12 09:02 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $11.1 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 12/12 09:02 ⏭ Hẹn mkt_trend lúc 10:02
+- 12/12 09:02 ⏭ Hẹn mkt_trend lúc 10:02
+- 12/12 09:02 👆 Anh bấm DỪNG agent — không tự chạy việc mới cho tới khi bật lại
