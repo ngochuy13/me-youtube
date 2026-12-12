@@ -12,4 +12,6 @@ Việc kế (vòng sau): mkt_report tới thì ưu tiên báo anh phát hiện I
 
 Xong (12/12 ~09:0x): bài 15 "Giải thích khái niệm 3 mức" (ví dụ lãi suất kép, Gemini) — đã hẹn giờ cả 3 nền tảng lúc 12/12 12:00: YouTube youtube.com/shorts/yDb2g-UocGk, FB Reel (Content Library xác nhận Scheduled), TikTok. Instagram không bật được khi hẹn giờ — đúng quy luật cũ (không phải phát hiện mới). calendar.md đã cập nhật. Ghi chú kỹ thuật cho lần sau: gõ caption TikTok nên Backspace rồi gõ lại 1 lần, ctrl+a+gõ ngay có lúc mất dấu tiếng Việt.
 
+An toàn: 2 agent Content cùng làm bài 15 song song (do 2 sự kiện content_make trùng gộp chưa đủ chặt) — đã tự kiểm tra lại trực tiếp qua YouTube API/FB Scheduled/TikTok Scheduled, xác nhận **không có bản trùng** (mỗi nền tảng đúng 1 bài). May vì agent 2 kiểm tra trước khi đăng. Rút kinh nghiệm: lần sau nếu thấy 2 sự kiện content_make trùng, chờ agent đầu báo xong hẳn rồi mới giao tiếp, tránh chạy song song.
+
 Việc kế: theo dõi bài 15 lên đúng giờ 12:00; bài 16 (12/12 21:30) làm khi tới lượt.

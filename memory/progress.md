@@ -1,7 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 11/12 14:31 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $12.2 (mức ngày $5), để dành cho làm bài (không mở Claude, 0 token)
-- 11/12 14:31 ⏭ Hẹn content_make lúc 14:31
 - 11/12 14:31 ⏭ Hẹn content_make lúc 14:31
 - 11/12 14:31 ⏭ Bỏ qua Sản xuất — hôm nay đã tiêu $12.2, gấp đôi mức ngày — làm tiếp ngày mai (không mở Claude, 0 token)
 - 11/12 14:31 ⏭ Hẹn content_optimize lúc 14:31
@@ -80,3 +78,5 @@
 - 12/12 08:53 [6759a9f1] Content: bai 15 da hen gio Reel FB 12/12 12:00 (cung gio YouTube), bat AI label. Share to Instagram: toggle tu dong chuyen thanh 'Off' va mo khoa khi chon Schedule for later (khac han dang ngay) - xac nhan them bang chung IG khong bat duoc khi hen gio. Buoc tiep: hen gio TikTok cung gio, roi cap nhat calendar.md dong bai 15.
 - 12/12 08:53 [6759a9f1] Content: bai 15 - da hen Reel FB 12/12 12:00 PM (Content Library > Scheduled xac nhan dung caption + cau lenh + hashtag, nhan AI bat). Share to Instagram bi khoa 'Off' (xam, khong bam duoc) ngay khi chuyen sang Schedule for later - dung gia thuyet cu (IG khong bat duoc khi hen gio), giong bai 13/14. Buoc tiep: hen TikTok cung gio 12:00, cap nhat calendar.md.
 - 12/12 08:57 [6759a9f1] Content: bai 15 XONG het - YouTube da hen gio 12/12 12:00 (https://youtube.com/shorts/yDb2g-UocGk, lam boi phien truoc), FB Reel hen 12/12 12:00 (Content Library > Scheduled xac nhan, Share to Instagram bi khoa Off khi chon Schedule for later - dung quy luat cu, khong dieu tra them), TikTok hen 12/12 12:00 (TikTok Studio > Bai dang xac nhan '12 thang 12, 12:00 CH GMT+7 Saigon', bat Noi dung do AI tao + kiem tra ban quyen nhac OK). Da cap nhat content/calendar.md dong bai 15 voi ghi chu FB+TT. Viec dong: khong co, bai 15 da san sang len du 12:00 trua nay. Luu y ky thuat: go caption TikTok lan dau bi mat dau tieng Viet (ASCII-fold) khi dung ctrl+a+Delete roi type lai ngay - phai xoa het bang Backspace, click lai vao o roi type 1 lan moi dung dau.
+- 12/12 08:59 [6759a9f1] Content: bai 15 xong toan bo - YouTube hen gio 12/12 12:00 (https://youtube.com/shorts/yDb2g-UocGk), FB Reel hen 12/12 12:00 (nhan AI bat, Share-to-Instagram bi tat tu dong khi hen gio - da xac nhan lai loi cu), TikTok hen 12/12 12:00 (xac nhan qua tiktokstudio/content, nhan AI bat). Calendar.md hang 15 da cap nhat. Viec con do: Remotion audio-mixing loi (dang dung ffmpeg fallback), can dieu tra sau neu ranh.
+- 12/12 09:02 [6759a9f1] PM: xac nhan khong trung bai do 2 agent Content lam gon 1 viec bai 15 - kiem tra truc tiep YouTube API (chi 1 video yDb2g-UocGk), FB Scheduled (chi 1 Reel 12:00), TikTok Scheduled (chi 1 bai 12:00) - khong co ban trung nao.
