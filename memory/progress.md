@@ -1,32 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 11/12 16:31 ⏭ Hẹn mkt_report lúc 16:31
-- 11/12 16:31 ⏭ Bỏ qua Số liệu — hôm nay đã tiêu $12.2 (mức ngày $5), để dành cho làm bài (không mở Claude, 0 token)
-- 11/12 16:31 ⏭ Hẹn mkt_comments lúc 16:31
-- 11/12 16:31 ⏭ Hẹn mkt_comments lúc 16:31
-- 11/12 16:31 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $12.2 (mức ngày $5), để dành cho làm bài (không mở Claude, 0 token)
-- 11/12 16:31 ⏭ Hẹn content_make lúc 16:31
-- 11/12 16:31 ⏭ Hẹn content_make lúc 16:31
-- 11/12 16:31 ⏭ Bỏ qua Sản xuất — hôm nay đã tiêu $12.2, gấp đôi mức ngày — làm tiếp ngày mai (không mở Claude, 0 token)
-- 11/12 16:31 ⏭ Hẹn content_optimize lúc 16:31
-- 11/12 16:31 ⏭ Hẹn content_optimize lúc 16:31
-- 11/12 16:31 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $12.2 (mức ngày $5), để dành cho làm bài (không mở Claude, 0 token)
-- 11/12 16:31 ⏭ Hẹn mkt_trend lúc 17:31
-- 11/12 16:31 ⏭ Hẹn mkt_trend lúc 17:31
-- 11/12 17:31 ⏭ Bỏ qua Xu hướng — hôm nay đã tiêu $12.2 (mức ngày $5), để dành cho làm bài (không mở Claude, 0 token)
-- 11/12 17:31 ⏭ Hẹn mkt_report lúc 17:31
-- 11/12 17:31 ⏭ Hẹn mkt_report lúc 17:31
-- 11/12 17:31 ⏭ Bỏ qua Số liệu — hôm nay đã tiêu $12.2 (mức ngày $5), để dành cho làm bài (không mở Claude, 0 token)
-- 11/12 17:31 ⏭ Hẹn mkt_comments lúc 17:31
-- 11/12 17:31 ⏭ Hẹn mkt_comments lúc 17:31
-- 11/12 17:31 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $12.2 (mức ngày $5), để dành cho làm bài (không mở Claude, 0 token)
-- 11/12 17:31 ⏭ Hẹn content_make lúc 17:31
-- 11/12 17:31 ⏭ Hẹn content_make lúc 17:31
-- 11/12 17:31 ⏭ Bỏ qua Sản xuất — hôm nay đã tiêu $12.2, gấp đôi mức ngày — làm tiếp ngày mai (không mở Claude, 0 token)
-- 11/12 17:31 ⏭ Hẹn content_optimize lúc 17:31
-- 11/12 17:31 ⏭ Hẹn content_optimize lúc 17:31
-- 11/12 17:31 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $12.2 (mức ngày $5), để dành cho làm bài (không mở Claude, 0 token)
-- 11/12 17:31 ⏭ Hẹn mkt_trend lúc 18:31
 - 11/12 17:31 ⏭ Hẹn mkt_trend lúc 18:31
 - 11/12 18:01 [a37b4fec] ▶ Bắt đầu (check_stats)
 - 11/12 18:03 [a37b4fec] Marketing: doc Studio bai 05 (u3DEf9M6yLg) - chi 2 xem tu khi dang, mau qua nho nen Studio hien 'Khong du du lieu' cho % o lai xem va muc do tuong tac -> KHONG co so chia se/% xem het rieng cho bai nay (Studio chua tinh, khong phai 0). 0 like, 0 sub moi. Da ghi vao memory/brief.md.
@@ -80,3 +53,30 @@
 - 12/12 15:54 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $11.1 (mức ngày $3), để dành cho làm bài (không mở Claude, 0 token)
 - 12/12 15:54 ⏭ Hẹn mkt_trend lúc 16:54
 - 12/12 15:54 ⏭ Hẹn mkt_trend lúc 16:54
+- 12/12 17:21 👆 Anh bấm chạy ngay: mkt_trend
+- 12/12 17:22 ⏭ Bỏ qua Xu hướng — hôm nay đã tiêu $11.1 (mức ngày $3), để dành cho làm bài (không mở Claude, 0 token)
+- 12/12 17:22 ⏭ Hẹn mkt_report lúc 17:22
+- 12/12 17:22 ⏭ Hẹn mkt_report lúc 17:22
+- 12/12 17:22 ⏭ Bỏ qua Số liệu — hôm nay đã tiêu $11.1 (mức ngày $3), để dành cho làm bài (không mở Claude, 0 token)
+- 12/12 17:22 ⏭ Hẹn mkt_comments lúc 17:22
+- 12/12 17:22 ⏭ Hẹn mkt_comments lúc 17:22
+- 12/12 17:22 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $11.1 (mức ngày $3), để dành cho làm bài (không mở Claude, 0 token)
+- 12/12 17:22 ⏭ Hẹn content_make lúc 17:22
+- 12/12 17:22 ⏭ Hẹn content_make lúc 17:22
+- 12/12 17:22 ⏭ Bỏ qua Sản xuất — hôm nay đã tiêu $11.1, gấp đôi mức ngày — làm tiếp ngày mai (không mở Claude, 0 token)
+- 12/12 17:22 ⏭ Hẹn content_optimize lúc 17:22
+- 12/12 17:22 ⏭ Hẹn content_optimize lúc 17:22
+- 12/12 17:22 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $11.1 (mức ngày $3), để dành cho làm bài (không mở Claude, 0 token)
+- 12/12 17:22 ⏭ Hẹn mkt_trend lúc 18:22
+- 12/12 17:22 ⏭ Hẹn mkt_trend lúc 18:22
+- 12/12 17:22 👆 Anh bấm chạy ngay: mkt_trend
+- 12/12 17:22 ⏭ Bỏ qua Xu hướng — hôm nay đã tiêu $11.1 (mức ngày $3), để dành cho làm bài (không mở Claude, 0 token)
+- 12/12 17:22 ⏭ Hẹn mkt_report lúc 17:22
+- 12/12 17:22 ⏭ Bỏ qua Số liệu — hôm nay đã tiêu $11.1 (mức ngày $3), để dành cho làm bài (không mở Claude, 0 token)
+- 12/12 17:22 ⏭ Hẹn mkt_comments lúc 17:22
+- 12/12 17:22 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $11.1 (mức ngày $3), để dành cho làm bài (không mở Claude, 0 token)
+- 12/12 17:22 ⏭ Hẹn content_make lúc 17:22
+- 12/12 17:22 ⏭ Bỏ qua Sản xuất — hôm nay đã tiêu $11.1, gấp đôi mức ngày — làm tiếp ngày mai (không mở Claude, 0 token)
+- 12/12 17:22 ⏭ Hẹn content_optimize lúc 17:22
+- 12/12 17:22 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $11.1 (mức ngày $3), để dành cho làm bài (không mở Claude, 0 token)
+- 12/12 17:22 ⏭ Hẹn mkt_trend lúc 18:22
