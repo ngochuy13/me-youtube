@@ -5,3 +5,6 @@
 - 11/12 08:11 [msg] Agent đang tiết kiệm token: hôm nay đã tiêu $29.1. Việc ít quan trọng tạm dừng; bài đã hẹn giờ vẫn lên bình thường.
 - 11/12 08:11 [msg] Agent đang tiết kiệm token: hôm nay đã tiêu $29.1, gấp đôi mức ngày — làm tiếp ngày mai. Việc ít quan trọng tạm dừng; bài đã hẹn giờ vẫn lên bình thường.
 - 11/12 08:20 [ask] TikTok bai 05 bi dang trung 2 lan (10/12 2:59 CH va 3:06 CH, Studio xac nhan). Em khong tu xoa video da dang (luat an toan). Anh muon xoa ban trung, hay de nguyen, hay em dat 1 ban o che do rieng tu?  → trả lời: `python tools\agent.py answer 7 "..."`
+- 12/12 08:37 [msg] Bai 31 (video dai, FB, ~24h): 146 luot phat/138 viewer, 25 qua giay 3 (17,1% - ngang Reel ngan). Nhung TB chi xem 4 giay, xem het TB 1%, chi 1 nguoi toi moc 1 phut, 0 binh luan/chia se, 0 follow moi. FB dang phat no nhu Reel ngan trong feed Reels (97,9% traffic) nen khong ai o lai xem video dai 8-10 phut. Nhan dinh: hook on nhung dinh dang video dai 16:9 dang len Reel FB chua hop - YouTube nen la noi chinh cho video dai, FB chi hop Reel ngan. Da ghi brief.md + journal.md.
+- 12/12 08:38 [msg] Agent đang tiết kiệm token: hôm nay đã tiêu $6.6. Việc ít quan trọng tạm dừng; bài đã hẹn giờ vẫn lên bình thường.
+- 12/12 08:38 [msg] Agent đang tiết kiệm token: 5 giờ qua đã tiêu $12.2. Việc ít quan trọng tạm dừng; bài đã hẹn giờ vẫn lên bình thường.

@@ -8,4 +8,8 @@ Trạng thái 12/12 08:xx (vòng check_stats 07/08/09 + đăng bù FB bài 08 �
 
 Việc dở (không đổi nhiều vòng): chờ anh trả lời `ask` về TikTok bài 05 đăng trùng 2 lần — không tự xoá; video dài tuần 2 (20/12 CN) cân nhắc không đăng FB dạng Reel.
 
-Việc kế (vòng sau): mkt_report tới thì ưu tiên báo anh phát hiện Instagram lỗi cả khi đăng ngay (mục trên); Content làm bài 15 (12/12 12:00) khi tới lượt; theo dõi bài 14 lên đúng giờ 12/12 07:00.
+Việc kế (vòng sau): mkt_report tới thì ưu tiên báo anh phát hiện Instagram lỗi cả khi đăng ngay (mục trên); theo dõi bài 14 lên đúng giờ 12/12 07:00.
+
+Xong (12/12 ~09:0x): bài 15 "Giải thích khái niệm 3 mức" (ví dụ lãi suất kép, Gemini) — đã hẹn giờ cả 3 nền tảng lúc 12/12 12:00: YouTube youtube.com/shorts/yDb2g-UocGk, FB Reel (Content Library xác nhận Scheduled), TikTok. Instagram không bật được khi hẹn giờ — đúng quy luật cũ (không phải phát hiện mới). calendar.md đã cập nhật. Ghi chú kỹ thuật cho lần sau: gõ caption TikTok nên Backspace rồi gõ lại 1 lần, ctrl+a+gõ ngay có lúc mất dấu tiếng Việt.
+
+Việc kế: theo dõi bài 15 lên đúng giờ 12:00; bài 16 (12/12 21:30) làm khi tới lượt.

@@ -1,20 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 11/12 13:31 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $12.2 (mức ngày $5), để dành cho làm bài (không mở Claude, 0 token)
-- 11/12 13:31 ⏭ Hẹn content_make lúc 13:31
-- 11/12 13:31 ⏭ Hẹn content_make lúc 13:31
-- 11/12 13:31 ⏭ Bỏ qua Sản xuất — hôm nay đã tiêu $12.2, gấp đôi mức ngày — làm tiếp ngày mai (không mở Claude, 0 token)
-- 11/12 13:31 ⏭ Hẹn content_optimize lúc 13:31
-- 11/12 13:31 ⏭ Hẹn content_optimize lúc 13:31
-- 11/12 13:31 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $12.2 (mức ngày $5), để dành cho làm bài (không mở Claude, 0 token)
-- 11/12 13:31 ⏭ Hẹn mkt_trend lúc 14:31
-- 11/12 13:31 ⏭ Hẹn mkt_trend lúc 14:31
-- 11/12 14:31 ⏭ Bỏ qua Xu hướng — hôm nay đã tiêu $12.2 (mức ngày $5), để dành cho làm bài (không mở Claude, 0 token)
-- 11/12 14:31 ⏭ Hẹn mkt_report lúc 14:31
-- 11/12 14:31 ⏭ Hẹn mkt_report lúc 14:31
-- 11/12 14:31 ⏭ Bỏ qua Số liệu — hôm nay đã tiêu $12.2 (mức ngày $5), để dành cho làm bài (không mở Claude, 0 token)
-- 11/12 14:31 ⏭ Hẹn mkt_comments lúc 14:31
-- 11/12 14:31 ⏭ Hẹn mkt_comments lúc 14:31
 - 11/12 14:31 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $12.2 (mức ngày $5), để dành cho làm bài (không mở Claude, 0 token)
 - 11/12 14:31 ⏭ Hẹn content_make lúc 14:31
 - 11/12 14:31 ⏭ Hẹn content_make lúc 14:31
@@ -80,3 +65,18 @@
 - 12/12 08:28 [86fd5e23] check_stats 07/08/09 (12/12 08:3x): bai 09 tot nhat - % o lai xem tang lien tuc 18,8%->27,8%->30,0% (31 xem), hook 'het loi VALUE Excel' dang hieu qua. Bai 08 giam lien tuc 13,2%->12,3%->10,6% (75 xem). BAT THUONG: bai 07 (hVjJmQmX5UA) 0 xem/0 like sau ~48h du da xac nhan API: public, processed, khong bi tu choi - khac han 08/09 dang cung khung gio. Phat hien them: bai 08 KHONG co Reel Facebook (thieu ghi chu FB trong calendar, Content Library khong thay) - da giao Content dang bu.
 - 12/12 08:34 [86fd5e23] Content: bai 08 thieu Reel FB (PM phat hien) - xac nhan lai tren Content Library (Published/Scheduled/Drafts): khong co, dung la thieu. Da dang Reel FB ngay 12/12 08:31 (khong hen gio), bat AI label, Share to Instagram de 'On'. Link: https://www.facebook.com/share/r/1D9sH54qFY/ . Kiem tra Instagram @ngochuy13: van 0 bai viet -> IG CHUA len duoc (giong cac bai 12-14 truoc, toggle On nhung khong ra bai that). Da cap nhat content/calendar.md dong bai 08. Viec con do: nho PM/Marketing theo doi xem IG co len tre khong, neu khong thi bao loi ky thuat Share to Instagram cho 'dang ngay' cung khong hoat dong (khong chi loi khi hen gio).
 - 12/12 08:36 [86fd5e23] Content dang bu Reel FB bai 08 xong (facebook.com/share/r/1D9sH54qFY), nhung Instagram van 0 bai du dang NGAY (khong hen gio) - sua lai gia thuyet cu trong CLAUDE.md muc 6 + board.md. Da ghi journal, cap nhat calendar (Content lam), san sang commit.
+- 12/12 08:37 [86fd5e23] ■ Xong: 0 view/48h dù xác nhận video public/processed bình thường qua API**. - Phát hiện kèm: bài 08 thiếu Reel Facebook từ 10/12 → Content đã đăng bù ngay. - Phát hiện quan trọng hơn: Instagram vẫn 0 bài dù 
+- 12/12 08:37 ⏭ Hẹn mkt_report lúc 08:37
+- 12/12 08:37 ⏭ Hẹn mkt_report lúc 08:37
+- 12/12 08:38 ⏭ Bỏ qua Số liệu — hôm nay đã tiêu $3.6 (mức ngày $3), để dành cho làm bài (không mở Claude, 0 token)
+- 12/12 08:38 ⏭ Hẹn mkt_comments lúc 08:38
+- 12/12 08:38 ⏭ Hẹn mkt_comments lúc 08:38
+- 12/12 08:38 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $3.6 (mức ngày $3), để dành cho làm bài (không mở Claude, 0 token)
+- 12/12 08:38 ⏭ Hẹn content_make lúc 08:38
+- 12/12 08:38 ⏭ Hẹn content_make lúc 08:38
+- 12/12 08:38 [6759a9f1] ▶ Bắt đầu (content_make)
+- 12/12 08:43 [6759a9f1] Content: bai 15 - da thu that tren Gemini (free, tro chuyen tam thoi, 12/12/2026) voi khai niem 'lai suat kep' theo 3 muc, dung nhu ky vong; da luu clip content/clips/15-lenh-gemini.png va 15-ket-qua-3-muc.png; da viet kich ban content/scripts/15-giai-thich-3-muc.md (theme neon, khac bai 14 theme giay; co GUI: bo cau lenh goi binh luan PDF). Buoc tiep: make_video.py roi upload.py.
+- 12/12 08:50 [6759a9f1] Content: bai 15 da dung xong (ffmpeg engine, Remotion loi do thieu thu muc audio-mixing - da ghi lai de dieu tra sau), output/15-giai-thich-3-muc.mp4 53.3s, khung 0 kiem tra khong trong (co chu hook + CLIP ket qua). Da hen gio YouTube 12/12 12:00: https://youtube.com/shorts/yDb2g-UocGk (nhan AI bat). Buoc tiep: hen Reel FB (kem Instagram) va TikTok cung gio 12:00, cap nhat calendar.md.
+- 12/12 08:53 [6759a9f1] Content: bai 15 da hen gio Reel FB 12/12 12:00 (cung gio YouTube), bat AI label. Share to Instagram: toggle tu dong chuyen thanh 'Off' va mo khoa khi chon Schedule for later (khac han dang ngay) - xac nhan them bang chung IG khong bat duoc khi hen gio. Buoc tiep: hen gio TikTok cung gio, roi cap nhat calendar.md dong bai 15.
+- 12/12 08:53 [6759a9f1] Content: bai 15 - da hen Reel FB 12/12 12:00 PM (Content Library > Scheduled xac nhan dung caption + cau lenh + hashtag, nhan AI bat). Share to Instagram bi khoa 'Off' (xam, khong bam duoc) ngay khi chuyen sang Schedule for later - dung gia thuyet cu (IG khong bat duoc khi hen gio), giong bai 13/14. Buoc tiep: hen TikTok cung gio 12:00, cap nhat calendar.md.
+- 12/12 08:57 [6759a9f1] Content: bai 15 XONG het - YouTube da hen gio 12/12 12:00 (https://youtube.com/shorts/yDb2g-UocGk, lam boi phien truoc), FB Reel hen 12/12 12:00 (Content Library > Scheduled xac nhan, Share to Instagram bi khoa Off khi chon Schedule for later - dung quy luat cu, khong dieu tra them), TikTok hen 12/12 12:00 (TikTok Studio > Bai dang xac nhan '12 thang 12, 12:00 CH GMT+7 Saigon', bat Noi dung do AI tao + kiem tra ban quyen nhac OK). Da cap nhat content/calendar.md dong bai 15 voi ghi chu FB+TT. Viec dong: khong co, bai 15 da san sang len du 12:00 trua nay. Luu y ky thuat: go caption TikTok lan dau bi mat dau tieng Viet (ASCII-fold) khi dung ctrl+a+Delete roi type lai ngay - phai xoa het bang Backspace, click lai vao o roi type 1 lan moi dung dau.

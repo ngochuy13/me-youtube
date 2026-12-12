@@ -117,6 +117,12 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 - mkt_trend (2 sự kiện trùng): BỎ QUA — research.md mới tra 09/12 (2 ngày), lịch lặp lại là thứ Hai (15/12), tra lại ngay trùng việc tốn token. Việc dở còn lại: xác nhận TikTok bài 10/11/31/12.
 - 09:06 check_stats (phiên trước bị ngắt, nối lại): bài 04 sau đổi tiêu đề vẫn 8,3% (số lifetime, video mới ~42h) — còn quá sớm, hẹn đọc lại 13/12. Bài 01 ổn định 23,7%, bài 03 yếu 21,1%, bài 02 mẫu quá nhỏ.
 
+## 2026-12-12
+- 08:2x check_stats 07/08/09: bài 09 tốt nhất kênh (30,0% ở lại xem, tăng đều); bài 08 kém nhất, giảm đều (10,6%); bài 07 bất thường 0 xem/0 like sau ~48h dù API xác nhận public/processed — đã `send` báo anh.
+- 08:31 Content đăng bù Reel FB bài 08 (thiếu từ 10/12): facebook.com/share/r/1D9sH54qFY/. Instagram vẫn 0 bài dù toggle "On" — sửa giả thuyết cũ (không chỉ lỗi khi hẹn giờ).
+- 08:4x content_make (2 sự kiện trùng, gộp 1): giao Content làm bài 15 "Giải thích khái niệm 3 mức" (Gemini, ví dụ "lãi suất kép") từ ý tưởng → kịch bản → dựng → đăng.
+- Kết quả bài 15: YouTube hẹn 12/12 12:00 (youtube.com/shorts/yDb2g-UocGk); FB Reel hẹn 12:00 (Instagram không bật được khi hẹn giờ, đúng quy luật cũ); TikTok hẹn 12:00. calendar.md đã cập nhật "đã hẹn giờ".
+
 ## 11/12/2026 — sửa video dài 31 ít view (anh bảo)
 - Nguyên nhân: kênh 2 sub, 75/76 view từ feed Shorts; không có cầu nối Shorts → video dài.
 - Đã làm: playlist 'Mẹo AI dùng ngay' (PLVXVGu6Q68DI) gồm 31 + mọi Short; bình luận link bài 31 dưới Short 01–06 (chưa ghim — anh ghim tay); bản trùng bài 08 Vbn-bhdrN8A → private, giữ 0jS5AcRc8ds.
