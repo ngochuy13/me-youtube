@@ -88,12 +88,13 @@ const useEnter = (delay, anim, first) => {
   return { opacity: o, transform: tr };
 };
 
-const Line = ({ ln, i, t, anim, first }) => {
-  const st = useEnter(4 + i * 5, anim, first);
+const Line = ({ ln, i, t, anim, first, last }) => {
+  const st = useEnter(last ? i * 2 : 4 + i * 5, anim, first);
   let size = 64, color = t.fg, weight = 700, s = ln;
   if (ln.startsWith("! ")) { size = 92; color = t.a2; s = ln.slice(2); }
   else if (ln.startsWith("> ")) { size = 110; color = t.a1; s = ln.slice(2); }
   if (first) size = Math.round(size * 1.3); // hook: chữ to chiếm nửa trên màn hình
+  else if (last) size = Math.round(size * 1.15); // cảnh kết: chữ to, hiện gần như ngay
   else if (ln.startsWith('"')) weight = 400;
   return (
     <div style={{ ...st, fontFamily: t.font, fontWeight: weight, fontSize: size, color, lineHeight: 1.22,
@@ -192,10 +193,13 @@ const Captions = ({ t, voice, speech, long }) => {
 };
 
 // ---------- 1 cảnh ----------
-const Scene = ({ sc, t, anim, long, first }) => {
+// last + loopClip: cảnh kết không có clip → hiện lại ảnh kết quả của hook bên dưới chữ, để cảnh kết
+// không trống nửa dưới và cuối video khớp với đầu (video tự lặp mượt) — anh góp ý 12/12/2026.
+const Scene = ({ sc, t, anim, long, first, last, loopClip }) => {
   const { width: W, height: H } = useVideoConfig();
   const M = 90;
   const top = long ? 190 : 300;
+  if (last && !sc.clip && !sc.prompt && loopClip) sc = { ...sc, clip: loopClip, clipIsImage: true };
   const hasClip = !!sc.clip;
   const side = long && hasClip;
   return (
@@ -208,7 +212,7 @@ const Scene = ({ sc, t, anim, long, first }) => {
           <Prompt t={t} text={sc.prompt} anim={anim} dur={sc.dur} />
         ) : (
           <div style={{ flex: side ? "0 0 44%" : "0 0 auto" }}>
-            {sc.text.map((ln, i) => <Line key={i} ln={ln} i={i} t={t} anim={anim} first={first} />)}
+            {sc.text.map((ln, i) => <Line key={i} ln={ln} i={i} t={t} anim={anim} first={first} last={last} />)}
           </div>
         )}
         {hasClip ? (
@@ -226,6 +230,8 @@ export const Video = (p) => {
   const frames = p.scenes.map((s) => Math.round(s.dur * FPS));
   const starts = frames.map((_, i) => frames.slice(0, i).reduce((a, b) => a + b, 0));
   const total = frames.reduce((a, b) => a + b, 0);
+  const h = p.scenes[0];
+  const loopClip = !p.long && h && h.clip && h.clipIsImage ? h.clip : "";
   return (
     <AbsoluteFill>
       <Background t={t} />
@@ -233,7 +239,8 @@ export const Video = (p) => {
       <Series>
         {p.scenes.map((sc, i) => (
           <Series.Sequence key={i} durationInFrames={frames[i]}>
-            <Scene sc={sc} t={t} anim={p.anim} long={p.long} first={i === 0 && !p.long} />
+            <Scene sc={sc} t={t} anim={p.anim} long={p.long} first={i === 0 && !p.long}
+              last={i === p.scenes.length - 1 && i > 0 && !p.long} loopClip={loopClip} />
           </Series.Sequence>
         ))}
       </Series>
