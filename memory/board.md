@@ -1,10 +1,11 @@
 # Bảng việc của PM
 
-Trạng thái 11/12 (content_make xong — bài 13 xác nhận + bài 14 sản xuất):
-- **Bài 13 ĐỦ 3/4 nền tảng**: YouTube đã đăng (shorts/n1fB0LfMmsY), FB Reel hẹn 21:30 11/12, TikTok hẹn 21:30 11/12. Instagram vẫn 0 bài — **xác nhận rõ nguyên nhân**: toggle "Share to Instagram" tự tắt về Off ngay khi bấm "Schedule post" (chỉ lỗi khi HẸN GIỜ Reel, không lỗi khi đăng ngay — khớp ghi chú cũ bài 12 "IG không bật được khi hẹn giờ"). Đã báo anh việc này 10/12, không lặp lại; **quyết định: chấp nhận hạn chế, không đào sâu thêm lúc này**.
-- **Bài 14 ĐÃ HẸN GIỜ đủ 3 nền tảng**: kịch bản `content/scripts/14-tin-nhan-sep.md` (mẹo viết lại tin nhắn gửi sếp/khách bằng Gemini, thử thật), video `output/14-tin-nhan-sep.mp4` (theme "giây", khác bài 13 "đêm"), YouTube hẹn 12/12 07:00 (shorts/kGqjUsIoHXQ), FB+TikTok hẹn cùng giờ. `content/calendar.md` dòng 14 đã cập nhật.
-- Ý tưởng dở (chưa làm, để lần sau): dùng `agent.py timer` tự đăng FB đúng giờ (thay bộ hẹn giờ của FB) để giữ toggle Share-to-Instagram — chưa triển khai, chỉ là ý tưởng, cân nhắc nếu anh muốn ưu tiên IG.
-- Việc dở (không đổi từ vòng trước): chờ anh trả lời về TikTok bài 05 bị đăng trùng 2 lần (đã `ask`, chưa có trả lời) — không tự xoá; 13/12 đọc lại % ở lại xem bài 01+04 (timer đã đặt); video dài tuần 2 (20/12 CN) cân nhắc không đăng FB dạng Reel (theo kết luận fb_long31_stats) hoặc đổi cách đăng.
+Trạng thái 12/12 08:xx (vòng check_stats 07/08/09 + đăng bù FB bài 08 — xong):
+- **check_stats 07/08/09**: bài 09 tốt nhất kênh (30,0% ở lại xem, tăng đều 3 lần đọc 18,8%→27,8%→30,0%, hook "hết lỗi #VALUE! Excel" nên lặp lại); bài 08 giảm đều (13,2%→12,3%→10,6%); **bài 07 bất thường — 0 xem/0 like sau ~48h dù xác nhận qua API: public, processed, không bị từ chối** — khác hẳn 08/09 đăng cùng khung giờ. Đã `send` báo anh. Theo dõi tiếp ở timer 13/12 09:00 (gộp cùng bài 01+04).
+- **Bài 08 thiếu Reel Facebook** (phát hiện qua check_stats) → đã đăng bù ngay 12/12 08:31: https://www.facebook.com/share/r/1D9sH54qFY/ (nén qua fb_video.py, bật nhãn AI). calendar.md dòng 08 đã cập nhật.
+- **PHÁT HIỆN MỚI quan trọng — sửa lại giả thuyết cũ:** Instagram @ngochuy13 vẫn 0 bài dù toggle "Share to Instagram" hiện "On" **ngay cả khi đăng Reel NGAY (không hẹn giờ)** — bài 08 vừa test. Giả thuyết cũ "chỉ lỗi khi hẹn giờ" (ghi 10–11/12) **không còn đúng hoàn toàn**: lỗi xảy ra cả khi đăng ngay. Đây là lỗi kỹ thuật rộng hơn đã nghĩ, cần Marketing/PM điều tra lại cách nối tài khoản trong Meta Business Suite, chưa báo anh lần này (đã dùng hết 1 tin/lượt) — ưu tiên báo ở vòng mkt_report kế tiếp.
+- An toàn: lúc thao tác Content phát hiện clipboard trình duyệt có đoạn text lạ không liên quan ("Build app CallReal...") — không phải lệnh của PM, agent đã bỏ qua đúng, chỉ ghi lại. Không phải sự cố, không cần hành động thêm.
 
-Việc kế (vòng sau): Content làm bài 15 (12/12 12:00, ý tưởng "giải thích khái niệm khó theo 3 mức") khi tới lượt; Marketing đọc lại số liệu bài 09/01/04 theo timer đã đặt (13/12); theo dõi bài 14 lên đúng giờ 12/12 07:00 (không cần làm gì thêm nếu lịch hẹn giữ nguyên).
-- check_stats bài 05 (18:0x 11/12): YouTube chỉ 2 xem từ khi đăng → Studio "Không đủ dữ liệu" cho % ở lại xem/chia sẻ/% xem hết, không phải 0. Đọc lại khi view tăng. Ngân sách hôm nay $12.2 (2,4x mức ngày) — dừng phiên, không giao thêm việc.
+Việc dở (không đổi nhiều vòng): chờ anh trả lời `ask` về TikTok bài 05 đăng trùng 2 lần — không tự xoá; video dài tuần 2 (20/12 CN) cân nhắc không đăng FB dạng Reel.
+
+Việc kế (vòng sau): mkt_report tới thì ưu tiên báo anh phát hiện Instagram lỗi cả khi đăng ngay (mục trên); Content làm bài 15 (12/12 12:00) khi tới lượt; theo dõi bài 14 lên đúng giờ 12/12 07:00.

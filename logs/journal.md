@@ -14,6 +14,13 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 
 ---
 
+## 2026-12-12
+- mkt_trend (2 lần trùng, 08:2x): bỏ qua — research.md mới tra 09/12 (3 ngày), lịch lặp lại đã chốt thứ Hai; timer mới 15/12 08:00.
+- check_stats bài 07/08/09 (08:2x-08:3x): bài 09 tốt nhất kênh (% ở lại xem tăng đều 18,8%→27,8%→30,0%, hook "hết lỗi #VALUE! Excel" nên lặp lại); bài 08 giảm đều (13,2%→10,6%); bài 07 bất thường — 0 xem/0 like sau ~48h dù xác nhận qua YouTube API public/processed/không bị từ chối, khác hẳn 08/09 đăng cùng giờ. Đã `send` báo anh.
+- Phát hiện kèm: bài 08 thiếu Reel Facebook (không có trong Content Library) → đã đăng bù ngay: https://www.facebook.com/share/r/1D9sH54qFY/.
+- Sửa lại giả thuyết Instagram: toggle "Share to Instagram" hiện "On" cả khi đăng Reel NGAY (bài 08) nhưng Instagram vẫn 0 bài — giả thuyết cũ "chỉ lỗi khi hẹn giờ" không còn đúng hoàn toàn, lỗi rộng hơn, cần điều tra lại ở vòng mkt_report kế (ghi CLAUDE.md mục 6).
+- Việc cần anh: không có (đã gửi 1 tin số liệu+bất thường bài 07/08 trong lượt này).
+
 ## 2026-12-11
 - mkt_fb_long31 (~09:4x, Chrome Facebook insights, ~24h sau đăng): bài 31 (video dài) 146 lượt phát/138 viewer, 25 qua giây 3 (17,1%, ngang Reel ngắn) nhưng TB chỉ xem 4 giây, xem hết TB 1%, 1 người tới mốc 1 phút, 0 bình luận/chia sẻ, 0 follow mới — FB phát nó như Reel ngắn (97,9% traffic Reels feed) nên không ai ở lại xem hết video dài 8-10 phút. Đã ghi brief.md.
 - mkt_trend (2 lần trùng, 08:08-08:11): bỏ qua, không giao Marketing — trend mới tra 09/12, lịch lặp lại thứ Hai 15/12.

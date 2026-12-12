@@ -1,14 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 11/12 12:31 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $12.2 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 11/12 12:31 ⏭ Hẹn mkt_trend lúc 13:31
-- 11/12 12:31 ⏭ Hẹn mkt_trend lúc 13:31
-- 11/12 13:31 ⏭ Bỏ qua Xu hướng — hôm nay đã tiêu $12.2 (mức ngày $5), để dành cho làm bài (không mở Claude, 0 token)
-- 11/12 13:31 ⏭ Hẹn mkt_report lúc 13:31
-- 11/12 13:31 ⏭ Hẹn mkt_report lúc 13:31
-- 11/12 13:31 ⏭ Bỏ qua Số liệu — hôm nay đã tiêu $12.2 (mức ngày $5), để dành cho làm bài (không mở Claude, 0 token)
-- 11/12 13:31 ⏭ Hẹn mkt_comments lúc 13:31
-- 11/12 13:31 ⏭ Hẹn mkt_comments lúc 13:31
 - 11/12 13:31 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $12.2 (mức ngày $5), để dành cho làm bài (không mở Claude, 0 token)
 - 11/12 13:31 ⏭ Hẹn content_make lúc 13:31
 - 11/12 13:31 ⏭ Hẹn content_make lúc 13:31
@@ -80,3 +71,12 @@
 - 11/12 17:31 ⏭ Hẹn mkt_trend lúc 18:31
 - 11/12 18:01 [a37b4fec] ▶ Bắt đầu (check_stats)
 - 11/12 18:03 [a37b4fec] Marketing: doc Studio bai 05 (u3DEf9M6yLg) - chi 2 xem tu khi dang, mau qua nho nen Studio hien 'Khong du du lieu' cho % o lai xem va muc do tuong tac -> KHONG co so chia se/% xem het rieng cho bai nay (Studio chua tinh, khong phai 0). 0 like, 0 sub moi. Da ghi vao memory/brief.md.
+- 11/12 18:04 [a37b4fec] ■ Xong: Đã xong: bài 05 chỉ có 2 lượt xem nên YouTube Studio chưa đủ dữ liệu tính % ở lại xem/chia sẻ/% xem hết (không phải bằng 0) — ghi vào brief/board/journal, đã commit + push. Không mở thêm việc khác do 
+- 12/12 08:20 [86fd5e23] ▶ Bắt đầu (check_stats, mkt_trend)
+- 12/12 08:21 👆 Anh bấm DỪNG agent — không tự chạy việc mới cho tới khi bật lại
+- 12/12 08:21 👆 Anh bấm BẬT LẠI agent
+- 12/12 08:21 [86fd5e23] PM 12/12 08:2x: bo qua 2 su kien mkt_trend trung lap - research.md moi tra 09/12 (3 ngay), lich lap lai da chot la thu Hai; dat lai timer 15/12 08:00. Giao Marketing doc Analytics bai 07/08/09 (check_stats).
+- 12/12 08:26 [86fd5e23] Marketing: doc lai so lieu Analytics bai 07/08/09 (~48h sau dang). Bai 09 tot nhat, % o lai xem tang lien tuc 18,8%->27,8%->30,0% (31 xem). Bai 08 kem nhat trong 3, giam lien tuc 13,2%->12,3%->10,6% (75 xem). Bai 07 bat thuong: 0 xem/0 thich/0 sub sau gan 48h cong khai, Studio bao khong du du lieu - can PM kiem tra ky thuat. FB Content Library: bai 08 khong tim thay Reel nao (nghi chua dang duoc); bai 07 va 09 co Reel nhung % qua giay 3 thap/mau nho. Da cap nhat memory/brief.md muc So lieu.
+- 12/12 08:28 [86fd5e23] check_stats 07/08/09 (12/12 08:3x): bai 09 tot nhat - % o lai xem tang lien tuc 18,8%->27,8%->30,0% (31 xem), hook 'het loi VALUE Excel' dang hieu qua. Bai 08 giam lien tuc 13,2%->12,3%->10,6% (75 xem). BAT THUONG: bai 07 (hVjJmQmX5UA) 0 xem/0 like sau ~48h du da xac nhan API: public, processed, khong bi tu choi - khac han 08/09 dang cung khung gio. Phat hien them: bai 08 KHONG co Reel Facebook (thieu ghi chu FB trong calendar, Content Library khong thay) - da giao Content dang bu.
+- 12/12 08:34 [86fd5e23] Content: bai 08 thieu Reel FB (PM phat hien) - xac nhan lai tren Content Library (Published/Scheduled/Drafts): khong co, dung la thieu. Da dang Reel FB ngay 12/12 08:31 (khong hen gio), bat AI label, Share to Instagram de 'On'. Link: https://www.facebook.com/share/r/1D9sH54qFY/ . Kiem tra Instagram @ngochuy13: van 0 bai viet -> IG CHUA len duoc (giong cac bai 12-14 truoc, toggle On nhung khong ra bai that). Da cap nhat content/calendar.md dong bai 08. Viec con do: nho PM/Marketing theo doi xem IG co len tre khong, neu khong thi bao loi ky thuat Share to Instagram cho 'dang ngay' cung khong hoat dong (khong chi loi khi hen gio).
+- 12/12 08:36 [86fd5e23] Content dang bu Reel FB bai 08 xong (facebook.com/share/r/1D9sH54qFY), nhung Instagram van 0 bai du dang NGAY (khong hen gio) - sua lai gia thuyet cu trong CLAUDE.md muc 6 + board.md. Da ghi journal, cap nhat calendar (Content lam), san sang commit.
