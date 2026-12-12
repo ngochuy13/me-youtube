@@ -12,7 +12,7 @@ Dùng Chrome của anh (Claude in Chrome), 1 tab, đóng tab khi xong.
 4. Ô **Mô tả**: bấm vào, `ctrl+a`, rồi gõ chú thích:
    - tiêu đề (bỏ `#Shorts`);
    - "Câu lệnh mẫu:" kèm nguyên văn dòng `LỆNH:`;
-   - "Đã thử trên <công cụ> bản miễn phí. Lưu lại để dùng nhé!";
+   - 1 câu nói đã thử trên công cụ nào (bản miễn phí) + 1 câu rủ lưu hoặc gửi cho người cần, viết mới theo nội dung bài (đừng lặp nguyên câu của bài trước);
    - `#MeoAI #ChatGPT #AI #hoccungtiktok ` (có dấu cách cuối), rồi bấm Escape để đóng gợi ý.
 5. Bấm **Hiển thị thêm** → bật công tắc **"Nội dung do AI tạo"** (bắt buộc, vì video dùng giọng AI). Để nguyên "Mọi người" và "Bình luận".
 6. Bật công tắc **Kiểm tra bản quyền nhạc** trong mục "Kiểm tra" (chỉ áp dụng cho bài này) → đợi báo không có vấn đề. Báo vi phạm thì KHÔNG đăng, dừng lại và báo anh.

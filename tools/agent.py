@@ -69,7 +69,7 @@ CYCLE = [
     ("mkt_comments", "Giao team MARKETING — việc 3 (Bình luận): trả lời mọi bình luận chưa trả lời (YouTube; Facebook, "
                      "Instagram, TikTok nếu được); gom câu hỏi khán giả; chốt 'Đề xuất cho Content' trong memory/brief.md."),
     ("content_make", "Giao team CONTENT — việc 4 (Sản xuất): theo memory/brief.md, chỉnh ý tưởng sắp tới trong lịch và làm "
-                     "+ đăng bài sớm nhất chưa hẹn giờ: YouTube, rồi hẹn Reel FB (kèm Instagram) và TikTok cùng giờ; bài "
+                     "+ đăng bài sớm nhất chưa hẹn giờ (dựng xong phải qua tools/qa_video.py và tự xem ảnh output/NN-*-qa.png): YouTube, rồi hẹn Reel FB (kèm Instagram) và TikTok cùng giờ; bài "
                      "đã công khai mà chưa lên TikTok thì đăng TikTok ngay (playbooks/dang-tiktok.md)."),
     ("content_optimize", "Giao team CONTENT — việc 5 (Tối ưu): theo 'Bài cũ nên tối ưu' trong memory/brief.md, sửa tiêu đề/mô "
                          "tả (≤ 2 video/ngày), nối link bài liên quan. Không có gì đáng sửa thì viết sẵn kịch bản bài kế."),

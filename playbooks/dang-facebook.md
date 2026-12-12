@@ -10,9 +10,9 @@ Dùng Chrome của anh (Claude in Chrome), 1 tab, đóng tab khi xong.
 3. Bấm vào ô mô tả, gõ chú thích:
    - tiêu đề (bỏ `#Shorts`);
    - kịch bản có `GỬI:` → thêm dòng "💬 Bình luận <TỪ> để mình gửi <thứ gửi>";
-   - 2–4 dòng ✅ ngắn nêu mình làm được gì (vd. "✅ Tóm tắt 50 trang còn 5 ý") — dạng danh sách dễ lưu/chia sẻ;
+   - 2–4 dòng ✅ ngắn nêu người xem làm được gì sau bài này, mỗi dòng 1 kết quả cụ thể có số hoặc việc thật lấy từ chính bài (không chép dòng ✅ của bài khác) — dạng danh sách dễ lưu/chia sẻ;
    - "Câu lệnh mẫu:" kèm nguyên văn dòng `LỆNH:`;
-   - "Đã thử trên <công cụ> bản miễn phí. Lưu lại để dùng nhé!";
+   - 1 câu nói đã thử trên công cụ nào (bản miễn phí) + 1 câu rủ lưu hoặc gửi cho người cần, viết mới theo nội dung bài (đừng lặp nguyên câu của bài trước);
    - `#MeoAI #ChatGPT #AI ` (có dấu cách cuối), rồi bấm Escape để đóng gợi ý hashtag.
 4. Đợi dòng dưới cùng báo "Your reel is safe to publish" (kiểm tra bản quyền, ~20 giây) → Next.
 5. Bật **Add AI label**. Bấm **Share to Instagram** (đang "Off") → bật công tắc cạnh tài khoản **ngochuy13** (anh duyệt 10/12/2026) → đóng hộp; dòng đó phải thành "On". Chỉ bật công tắc, không bấm "Linked accounts" hay đổi liên kết.

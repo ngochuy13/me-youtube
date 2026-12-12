@@ -107,6 +107,10 @@ def upload(script, now=""):
     video = ROOT / "output" / f"{script.stem}.mp4"
     if not video.exists():
         die(f"chưa có {video.name} — chạy make_video.py trước.")
+    from qa_video import passed
+    ok, why = passed(script)
+    if not ok:
+        die(f"chưa qua kiểm tra video: {why}.")
     if meta.get("tested", "").upper().startswith("CHƯA") or not meta.get("tested"):
         die("kịch bản chưa ghi ngày thử mẹo (tested:) — luật chất lượng: không đăng.")
     _, m = find_row(num)

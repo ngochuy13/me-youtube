@@ -519,7 +519,8 @@ def build(script_path: Path):
         else:
             ff("-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", final)
     info = {"ai_voice": rec is None, "voice": "thu" if rec else ("nhan-ban" if voices else "piper"), "clips": sum(1 for s in scenes if s["clip"]),
-            "music": music or None, "theme": theme, "engine": "remotion" if remo else "ffmpeg", "duration": round(total, 1), "long": long, "chapters": chapters}
+            "music": music or None, "theme": theme, "engine": "remotion" if remo else "ffmpeg", "duration": round(total, 1), "long": long, "chapters": chapters,
+            "scenes": [round(d, 2) for _, d in parts]}
     if long:
         render_thumb(meta, final.with_name(f"{name}-thumb.png"))
     final.with_suffix(".json").write_text(json.dumps(info, ensure_ascii=False), encoding="utf-8")
@@ -527,6 +528,7 @@ def build(script_path: Path):
     lo, hi = (360, 720) if long else (30, 45)
     if not lo <= total <= hi:
         print(f"CẢNH BÁO: ngoài khung {lo}–{hi} giây")
+    print("Tiếp theo: tools/qa_video.py " + str(script_path) + " (bắt buộc trước khi đăng)")
     return final, meta, total
 
 

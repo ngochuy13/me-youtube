@@ -14,7 +14,7 @@
 - **Trong chủ đề:** câu lệnh (prompt) mẫu cho việc thật (email, Excel, CV, học, tóm tắt, dịch); tính năng ít người biết của công cụ AI phổ biến; công cụ AI miễn phí giải quyết 1 việc cụ thể; so sánh nhanh 2 cách làm.
 - **Ngoài chủ đề:** tin tức AI chung chung, dự đoán tương lai, "kiếm tiền với AI", tool trả phí không có bản free, nội dung hù dọa "AI thay thế bạn".
 - **Bắt buộc:** mọi mẹo phải **tự thử lại được** và đúng với phiên bản công cụ hiện tại; ghi tên công cụ + ngày kiểm tra trong kịch bản. Không quảng cáo/affiliate.
-- Mỗi video kết bằng câu hỏi thật, ví dụ: "Bạn hay dùng AI cho việc gì nhất?"
+- Mỗi video kết bằng 1 câu hỏi thật **gắn với chính mẹo của bài** (không dùng lại câu hỏi chung chung giữa các bài). Hướng hỏi, đổi luân phiên: hỏi tình huống của người xem (họ hay gặp việc đó lúc nào), hỏi họ sẽ dùng cho việc gì, mời họ kể cách làm của họ, cho chọn A hay B.
 
 ---
 
@@ -61,15 +61,15 @@ Không bài nào được đăng chỉ để đủ số. Trước khi đăng, t�
 
 - **Hook 2 giây đầu (quan trọng nhất — số liệu 10/12: 76–92% người xem lướt qua ngay):**
   - **Khung 0 không được trống**: cảnh `## hook` bắt buộc có `CHỮ:` + `CLIP:` (ảnh KẾT QUẢ hoặc trước/sau). Bộ dựng hiện cảnh đầu đủ ngay từ khung 0, chữ to ×1,3; thiếu CLIP thì `make_video.py` dừng.
-  - Câu hook nêu **kết quả người xem sẽ có**, không nêu vấn đề: ✅ "Xoá người khỏi ảnh trong 10 giây" / ❌ "Câu lệnh AI thiếu 4 thứ này". Tối đa 2 dòng chữ, ≤ 8 chữ/dòng.
+  - Câu hook nêu **kết quả người xem sẽ có**, không nêu vấn đề hay mẹo "thiếu gì". Đừng chép câu hook của bài cũ; mỗi bài chọn 1 hướng, không lặp hướng của bài liền trước: (a) việc + thời gian ngắn lại; (b) trước/sau: thứ lộn xộn → thứ dùng được; (c) việc ngại làm → AI làm hộ; (d) con số cụ thể người xem nhận được (số trang, số ý, số tiền); (e) cái ít ai biết công cụ làm được. Tối đa 2 dòng chữ, ≤ 8 chữ/dòng (`qa_video.py` báo nếu vượt).
   - Câu đọc đầu tiên ≤ 2 giây, vào thẳng kết quả. Không mở bằng "Xin chào", không giới thiệu kênh.
 - **Giữ người xem tới cuối:** nhắm 25–40 giây (dài hơn chỉ khi nội dung thật sự cần); câu kết nối lại được với câu mở để video tự lặp; gắn "Mẹo NN/30" trong câu kết và hứa mẹo tiếp theo (lý do để đăng ký).
 - **1 việc thật + 1 câu lệnh dán vào là chạy** mỗi video. Câu lệnh hiện **nguyên văn ≥ 3 giây** để người xem chụp lại; dán nguyên văn vào mô tả.
 - **Cảnh:** ưu tiên quay màn hình thao tác thật (ô chat, Excel, Docs), không chỉ chữ trên nền.
 - **Dài khoảng 30–45 giây, nhưng vượt cũng được** (anh duyệt 09/12/2026): không cắt lời/cảnh chỉ để ép vào 45s; nội dung cần thì cứ để dài (Shorts tối đa 3 phút).
 - **Kết bằng 1 câu hỏi thật** + nhắc "lưu lại để dùng". Không "nhớ like và sub".
-- **Xen kẽ lời rủ bình luận 1 từ** (khoảng 1/3 số bài, từ 11/12/2026): "Bình luận **PDF** để mình gửi bộ câu lệnh đầy đủ" — nói ở câu kết + ghi ở dòng đầu mô tả/chú thích FB. Phải có thứ thật để gửi (bản câu lệnh dài hơn, 2–3 biến thể) ghi sẵn trong kịch bản mục `GỬI:`; ai bình luận đúng từ → trả lời bằng nội dung đó (`upload.py reply`, FB trả lời bình luận). Không hứa thứ không có.
-- **Hook gắn với thứ người xem muốn có**: thời gian tiết kiệm, tiền, điểm số, việc làm — ✅ "Báo cáo 2 tiếng còn 5 phút" hơn ✅ "Tóm tắt PDF bằng Gemini". Vẫn phải đúng sự thật, không hứa "kiếm tiền tự động", "triệu view".
+- **Xen kẽ lời rủ bình luận 1 từ** (khoảng 1/3 số bài, từ 11/12/2026): mời người xem bình luận **1 từ gắn với đúng thứ sẽ gửi** (từ khác nhau giữa các bài, chọn theo nội dung: tên việc, tên công cụ, tên bộ câu lệnh) để nhận bản đầy đủ — nói ở câu kết + ghi ở dòng đầu mô tả/chú thích FB. Phải có thứ thật để gửi (bản câu lệnh dài hơn, 2–3 biến thể) ghi sẵn trong kịch bản mục `GỬI:`; ai bình luận đúng từ → trả lời bằng nội dung đó (`upload.py reply`, FB trả lời bình luận). Không hứa thứ không có.
+- **Hook gắn với thứ người xem muốn có**: thời gian tiết kiệm, tiền, điểm số, việc làm, đỡ ngại — nói cái người xem được, không nói tên tính năng hay tên công cụ trước. Vẫn phải đúng sự thật, không hứa "kiếm tiền tự động", "triệu view".
 - **Tiêu đề** ≤ 60 ký tự, mẫu `[Việc cụ thể] trong [thời gian/kết quả] — [công cụ] miễn phí`. **Tránh** mẫu chung chung "3 mẹo ChatGPT…" (bão hoà, < 1K view). **Mô tả** 2–3 dòng + câu lệnh + 3 hashtag (có `#Shorts`).
 - **Không làm:** troll/meme AI, tin giật gân, "qua mặt AI detector".
 - **Không rập khuôn** (YouTube đang lọc nội dung AI sản xuất hàng loạt): giọng nhân bản của anh + clip quay màn hình thao tác thật; đổi cách mở/bố cục giữa các bài, không để 2 bài liền nhau cùng khuôn. Không giấu việc dùng AI — giọng AI thì bật nhãn.
@@ -101,6 +101,8 @@ Không bài nào được đăng chỉ để đủ số. Trước khi đăng, t�
 
 ## 6. Bài học & góp ý của anh
 
+> **Câu mẫu trong tệp này và playbook chỉ để hiểu ý, không để chép.** Một câu ví dụ duy nhất sẽ thành câu của mọi bài (rập khuôn → YouTube lọc). Viết theo mô tả + các hướng đã liệt kê, đổi hướng giữa các bài.
+
 > Mỗi lần anh góp ý ("chữ to hơn", "đọc chậm lại"…), em ghi một dòng vào đây kèm ngày.
 
 - 09/12/2026: Cảnh màn hình: ChatGPT hoặc Gemini, **chế độ trò chuyện tạm thời, thu gọn thanh bên** (không lộ lịch sử chat). ChatGPT của anh xưng "tao/mày" — anh duyệt: **cứ để, như vậy mới thật**. Không quay vùng màn hình máy (dính cửa sổ khác) — chụp ảnh tab bằng Chrome.
@@ -119,6 +121,7 @@ Không bài nào được đăng chỉ để đủ số. Trước khi đăng, t�
 - 10/12/2026: **Đăng kèm Instagram** (anh duyệt): mỗi Reel FB bật "Share to Instagram" → tài khoản @ngochuy13 đã nối với trang (`playbooks/dang-facebook.md` bước 5). Ghi chú lịch `· FB+IG …`. 
 - 10/12/2026: **Đăng kèm TikTok** (anh tạo tài khoản dev.aidungngay, đăng nhập sẵn trong Chrome): upload YouTube xong → hẹn giờ TikTok cùng giờ (anh cho phép TikTok lưu video để đăng theo lịch, 10/12/2026); bài đã công khai mà chưa lên TikTok → đăng ngay. Bật "Nội dung do AI tạo", ghi `· TT …` (`playbooks/dang-tiktok.md`).
 - 12/12/2026: **Bài thắng → làm loạt** (anh chỉ ra bài 13 "email khó nói" thắng cả YT lẫn FB mà Marketing không nhận ra): bước Số liệu giờ phải tìm bài vượt ≥ 2 lần trung bình, ghi khuôn thắng vào brief và tự thêm 3–5 ý cùng khuôn vào lịch. Khuôn thắng hiện tại: AI viết hộ tin nhắn/email mình ngại viết + "trong 10 giây" (loạt 35–39).
+- 12/12/2026: **Kiểm tra video trước khi đăng + bỏ câu mẫu** (học từ repo WeftCut anh gửi): dựng xong chạy `tools/qa_video.py <kịch bản>` — bắt màn hình đen, khung đầu trống, im lặng đầu bài, hook nêu vấn đề, hook dài; ghi tờ ghép khung hình `output/NN-*-qa.png` để tự soi chữ tràn/vùng an toàn. `upload.py` từ chối bài chưa qua. Câu mẫu trong playbook đã đổi thành mô tả + nhiều hướng để bài không cùng khuôn.
 - 11/12/2026: **Học từ trang Viral Crawl** (anh bảo xem trang FB bán tool reup có reel 147K view): học cách làm, **không reup** video người khác. Áp dụng: (1) chữ hook to, màu nổi, đọc trong 1 giây, nói kết quả gắn tiền/thời gian; (2) rủ bình luận 1 từ rồi trả lời từng người (bài họ có 180–198 bình luận chủ yếu là "." để được gửi đồ) — xem mục 3; (3) chú thích FB dạng danh sách ✅ ngắn dễ lưu/chia sẻ (bài họ 466 chia sẻ); (4) trả lời mọi bình luận trong vài giờ đầu sau khi đăng; (5) cứ ra đều — 20 reel của họ chỉ 2 bài nổ, đừng kết luận sớm. Không học: hứa "triệu view / tự động 100%", và chạy quảng cáo (luật mục 2).
 - 09/12/2026: Repo phải **tự động từ đầu tới cuối** — anh không thu, không quay; dùng giọng nhân bản + tự quay màn hình, tự đăng, tự đọc số liệu để tối ưu.
 - 12/12/2026: **Sửa lại giả thuyết Instagram** (ghi 10–11/12: "toggle Share-to-Instagram chỉ lỗi khi hẹn giờ") — **không còn đúng hoàn toàn**: bài 08 đăng Reel FB NGAY (không hẹn giờ), toggle hiện "On", nhưng Instagram @ngochuy13 vẫn 0 bài. Lỗi rộng hơn đã nghĩ, chưa rõ nguyên nhân thật — cần điều tra lại cách nối tài khoản trong Meta Business Suite, đừng coi đăng-ngay là cách khắc phục chắc chắn nữa.
@@ -134,6 +137,7 @@ Không bài nào được đăng chỉ để đủ số. Trước khi đăng, t�
 | `playbooks/upload-youtube.md` | Các bước đăng bài + cài OAuth |
 | `playbooks/thu-am-quay-man-hinh.md` | (Dự phòng) anh tự thu giọng/quay tay |
 | `tools/clone_tts.py` | Đọc lời bằng giọng nhân bản |
+| `tools/qa_video.py` | Kiểm tra video trước khi đăng (lỗi/cảnh báo + tờ ghép khung hình) |
 | `playbooks/daily-run.md` | Các bước chuẩn bị/đăng 1 bài (khối ```steps```) |
 | `playbooks/dang-facebook.md` | Cách đăng Reel lên trang Facebook (kèm Instagram) |
 | `playbooks/dang-tiktok.md` | Cách đăng lên TikTok dev.aidungngay |
