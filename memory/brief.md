@@ -8,6 +8,11 @@
 - Không theo: tính năng chỉ có ở Mỹ (Tax Checkup, tìm suất chiếu), tin đồn model chưa kiểm chứng
 - Ghi chú: docs/research.md mục Trend mới cập nhật 09/12 (trong 24h) → lượt này không web search thêm, dùng lại dữ liệu cũ. Lặp lại tra vào các thứ Hai tới.
 
+## Bài thắng (12/12, anh chỉ ra)
+- **Bài 13 "Email khó nói nhất, AI viết trong 10 giây"** (đăng 11/12 21:30): sau <1 ngày **YouTube 208 xem** (cao nhất kênh; bài 04 cùng khuôn "AI viết… trong 10 giây" 200 xem qua 3 ngày), **FB 219 xem / 208 người, 68 qua giây 3 (31%)**, 98,6% người lạ, 99% từ Reels, +1 theo dõi. Điểm yếu: xem TB 4 giây, rớt nhiều nhất ở 0:01, 0 thích/bình luận/chia sẻ cả 2 nền tảng.
+- **Khuôn thắng:** AI viết hộ một tin nhắn/email *mình ngại viết* (cảm xúc công sở) + "trong 10 giây". Khuôn thua: mẹo viết câu lệnh chung chung (02, 03, 06, 07 gần 0 xem).
+- **Đã làm:** thêm loạt KHÓ NÓI bài 35–39 vào lịch (1 bài/ngày, 19:00, 13–17/12). Content: giây đầu hiện ngay tin nhắn AI viết xong (không mở bằng chữ "VẤN ĐỀ"), kết bằng "Bình luận EMAIL" + `GỬI:` câu lệnh.
+
 ## Số liệu
 - **YouTube Studio 12/12 ~08:2x (bài 07/08/09, ~48h sau đăng, so với 11/12 08:1x):** 07 (lần đầu đọc) **0 xem / 0 thích / 0 sub**, "Không đủ dữ liệu" % ở lại xem — **bất thường**: công khai từ 10/12 12:55 (gần 48h) mà chưa có lượt xem thật nào, khác hẳn 08/09 đăng cùng khung giờ trưa hôm đó; cần Content/PM kiểm tra (có thể bị hạn chế phân phối). 08: 75 xem (từ 57), **10,6% ở lại xem — giảm tiếp 3 lần đọc liên tiếp** (13,2%→12,3%→10,6%) = kém nhất trong 3 bài. 09: 31 xem (từ 27), **30,0% ở lại xem — tăng tiếp 3 lần đọc liên tiếp** (18,8%→27,8%→30,0%) = tốt nhất trong 3 bài, tốt nhất kênh hiện tại dù vẫn <40%. Cả 3 bài: 0 thích, 0 sub mới.
 - **Facebook Reels (Content Library, 12/12):** 07 "Đừng copy từng dòng": 3 xem/1 viewer, 3 qua giây 3 (mẫu quá nhỏ); 09 "Hết lỗi #VALUE!": 4 xem/3 viewer, chỉ **1 qua giây 3 (25%)** — giữ chân FB kém dù YouTube đang tăng; **08 "Xoá 1 người khỏi ảnh" không thấy trong Content Library** (tìm theo tên bài, theo từ khoá đều không ra) — nghi Reel FB của bài 08 chưa đăng được/bị lỗi, Content/PM nên kiểm tra riêng.

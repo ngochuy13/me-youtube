@@ -61,7 +61,11 @@ CYCLE = [
     ("mkt_trend", "Giao team MARKETING — việc 1 (Xu hướng): tra xu hướng AI mới, ghi docs/research.md mục Trend, "
                   "cập nhật phần 'Xu hướng đáng làm' trong memory/brief.md."),
     ("mkt_report", "Giao team MARKETING — việc 2 (Số liệu): đọc số liệu các video đã đăng (YouTube + Facebook + Instagram + TikTok), so với lần "
-                   "trước: bài nào tăng/giảm tương tác, vì sao; cập nhật phần 'Số liệu' trong memory/brief.md."),
+                   "trước: bài nào tăng/giảm tương tác, vì sao; cập nhật phần 'Số liệu' trong memory/brief.md. Đọc cả các bài "
+                   "mới đăng trong 24h. TÌM BÀI THẮNG: bài có lượt xem ≥ 2 lần trung bình kênh (YouTube hoặc FB) hoặc % qua "
+                   "giây 3 cao nhất → ghi vào phần 'Bài thắng' của brief: khuôn chung (đề tài + kiểu hook), so với bài thua; "
+                   "nếu khuôn đó chưa có loạt tiếp theo trong content/calendar.md thì thêm 3–5 ý cùng khuôn (số mới, mỗi ngày "
+                   "tối đa 1 bài cùng khuôn, ưu tiên khung 19:00, dời bài cũ ra sau) và ghi rõ 'thắng: bài X' ở cột ghi chú."),
     ("mkt_comments", "Giao team MARKETING — việc 3 (Bình luận): trả lời mọi bình luận chưa trả lời (YouTube; Facebook, "
                      "Instagram, TikTok nếu được); gom câu hỏi khán giả; chốt 'Đề xuất cho Content' trong memory/brief.md."),
     ("content_make", "Giao team CONTENT — việc 4 (Sản xuất): theo memory/brief.md, chỉnh ý tưởng sắp tới trong lịch và làm "
