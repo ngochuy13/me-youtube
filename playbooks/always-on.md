@@ -51,6 +51,7 @@ Windows Task Scheduler có task **`AI-Dung-Ngay-Agent`**, chạy khi anh đăng 
 
 Nút trên trang (chỉ đụng hàng đợi của agent, rồi chạy 1 tick ngay — không chờ 15 phút):
 - **Chạy việc tiếp ngay** (khi đang nghỉ giữa vòng): bỏ thời gian nghỉ, chạy việc kế tiếp luôn.
+- **Dừng agent / Bật lại agent** (anh thêm 12/12/2026): Dừng → ghi `paused` vào bảng `kv`; mọi lần `tick` (Task Scheduler 15 phút) thoát ngay, không mở Claude; việc đang chạy dở được làm cho xong rồi đứng yên (không giết giữa chừng để khỏi đăng dở). Các nút khác bị khoá khi đang dừng. Bật lại → xoá cờ và chạy 1 tick ngay.
 - Việc **✖ lỗi / ⚠ bị ngắt**: trang ghi agent sẽ tự làm gì (tự thử lại lúc mấy giờ, tự nối lại), kèm nút **Chạy lại ngay** và **Bỏ qua, đi tiếp** (vòng sang việc kế).
 - Mỗi lần bấm được ghi vào sổ tiến độ (`👆 Anh bấm …`). Trang chặn lệnh từ trang web khác (cần header riêng + đúng Host/Origin).
 

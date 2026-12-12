@@ -631,10 +631,30 @@ def kick_tick():
                      stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 
 
+def paused(c):
+    """Thời điểm anh bấm "Dừng agent" (None = đang bật)."""
+    return (c.execute("SELECT v FROM kv WHERE k='paused'").fetchone() or [None])[0]
+
+
 def do_action(act, run_id=None):
     """Nút trên trang theo dõi. Chỉ đụng tới hàng đợi của agent, không làm gì ngoài máy."""
     c = db()
     lock = LOCK.exists() and pid_alive((json.loads(LOCK.read_text() or "{}") or {}).get("pid", 0))
+    if act == "pause":
+        c.execute("INSERT OR REPLACE INTO kv VALUES('paused',?)", (NOW().isoformat(),))
+        c.commit()
+        note("👆 Anh bấm DỪNG agent — không tự chạy việc mới cho tới khi bật lại")
+        return ("Đã dừng. Việc đang chạy dở sẽ làm cho xong, sau đó agent đứng yên."
+                if lock else "Đã dừng. Agent sẽ không tự chạy việc nào nữa.")
+    if act == "resume":
+        c.execute("DELETE FROM kv WHERE k='paused'")
+        c.commit()
+        note("👆 Anh bấm BẬT LẠI agent")
+        if not lock:
+            kick_tick()
+        return "Đã bật lại — agent chạy tiếp ngay."
+    if paused(c):
+        return "Agent đang dừng — bấm \"Bật lại agent\" trước."
     if act == "next":                 # đang nghỉ giữa vòng → chạy việc kế tiếp ngay
         marks = ",".join("?" * len(CYCLE_TYPES))
         t = c.execute(f"SELECT id,type FROM timers WHERE status='active' AND type IN ({marks}) ORDER BY due",
@@ -726,7 +746,7 @@ def web_state(nr=5, nl=10):
                       and not n["text"].startswith(("▶ Bắt đầu", "■ Xong", "✖ Lỗi", "⚠ Lần chạy"))]
         d["hint"], d["actions"] = run_actions(c, d, latest, lock)
     return {
-        "now": NOW().isoformat(), "gap": CYCLE_GAP,
+        "now": NOW().isoformat(), "gap": CYCLE_GAP, "paused": paused(c),
         "stages": [{"type": t, "team": STAGE_LABEL[t][0], "name": STAGE_LABEL[t][1]} for t in CYCLE_TYPES],
         "rounds": rounds, "runs": runs, "running": lock,
         "total_rounds": c.execute("SELECT COUNT(*) FROM rounds").fetchone()[0],
@@ -841,6 +861,10 @@ def main():
     cmd, *a = sys.argv[1:] or ["-h"]
     c = db()
     if cmd == "tick":
+        if paused(c):                  # anh bấm "Dừng agent" trên trang theo dõi → không làm gì cho tới khi bật lại
+            c.execute("INSERT OR REPLACE INTO kv VALUES('last_tick',?)", (f"{NOW()} · đang dừng (anh bấm)",))
+            c.commit()
+            return
         ensure_cycle(c)
         poll_sources(c)
         start = NOW()
@@ -848,7 +872,8 @@ def main():
             fire_timers(c)
             res = worker(c)
             dispatch(c)
-            if res in ("không có việc", "đang có worker chạy") or NOW() - start > dt.timedelta(hours=5):
+            if (res in ("không có việc", "đang có worker chạy") or NOW() - start > dt.timedelta(hours=5)
+                    or paused(c)):         # anh bấm dừng giữa vòng → xong việc này thì thôi
                 break
         c.execute("INSERT OR REPLACE INTO kv VALUES('last_tick',?)", (f"{NOW()} · {res[:200]}",))
         c.commit()

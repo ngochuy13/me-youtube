@@ -129,6 +129,7 @@
   <div class="grow"></div>
   <div id="status" class="pill">…</div>
   <button class="btn" id="nextBtn" style="display:none">Chạy việc tiếp ngay</button>
+  <button class="btn ghost" id="pauseBtn">Dừng agent</button>
 </header>
 <main>
   <section class="page" id="p-agent">
@@ -428,7 +429,14 @@ function renderHeader() {
     stat.className = "pill";
     stat.textContent = nxt ? `Đang nghỉ · việc tiếp lúc ${dmhm(nxt.due)}` : "Đang nghỉ";
   }
-  document.getElementById("nextBtn").style.display = !run && s.timers.some(t => s.stages.some(x => x.type === t.type)) ? "" : "none";
+  if (s.paused) {
+    stat.className = "pill";
+    stat.textContent = run ? `Đã bấm dừng · đang làm nốt việc dở · ${mins(run.started)}` : `Đã dừng từ ${dmhm(s.paused)}`;
+  }
+  document.getElementById("nextBtn").style.display = !run && !s.paused && s.timers.some(t => s.stages.some(x => x.type === t.type)) ? "" : "none";
+  const pb = document.getElementById("pauseBtn");
+  pb.textContent = s.paused ? "Bật lại agent" : "Dừng agent";
+  pb.className = s.paused ? "btn" : "btn ghost";
 }
 
 function toast(msg) {
@@ -459,6 +467,10 @@ async function act(kind, run, ask, btn) {
 }
 document.getElementById("nextBtn").onclick = e =>
   act("next", null, "Không chờ hết giờ nghỉ — chạy việc tiếp theo của vòng ngay bây giờ?", e.target);
+
+document.getElementById("pauseBtn").onclick = e => state && state.paused
+  ? act("resume", null, "Bật lại agent — tự chạy việc theo vòng như cũ?", e.target)
+  : act("pause", null, "Dừng agent tự chạy? Việc đang chạy dở (nếu có) sẽ làm cho xong rồi đứng yên, tới khi anh bấm Bật lại.", e.target);
 
 async function refresh() {
   try {
