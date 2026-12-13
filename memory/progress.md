@@ -1,29 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 13/12 10:16 ⏭ Hẹn mkt_report lúc 10:16
-- 13/12 10:16 ⏭ Hẹn mkt_report lúc 10:16
-- 13/12 10:16 ⏭ Hẹn mkt_report lúc 10:16
-- 13/12 10:16 ⏭ Hẹn mkt_report lúc 10:16
-- 13/12 10:16 ⏭ Hẹn mkt_report lúc 10:16
-- 13/12 10:16 ⏭ Hẹn mkt_report lúc 10:16
-- 13/12 10:16 ⏭ Bỏ qua Số liệu — hôm nay đã tiêu $5.8 (mức ngày $2), để dành cho làm bài (không mở Claude, 0 token)
-- 13/12 10:16 ⏭ Hẹn mkt_comments lúc 10:16
-- 13/12 10:16 ⏭ Hẹn mkt_comments lúc 10:16
-- 13/12 10:16 ⏭ Hẹn mkt_comments lúc 10:16
-- 13/12 10:16 ⏭ Hẹn mkt_comments lúc 10:16
-- 13/12 10:16 ⏭ Hẹn mkt_comments lúc 10:16
-- 13/12 10:16 ⏭ Hẹn mkt_comments lúc 10:16
-- 13/12 10:16 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $5.8 (mức ngày $2), để dành cho làm bài (không mở Claude, 0 token)
-- 13/12 10:16 ⏭ Hẹn content_make lúc 10:16
-- 13/12 10:16 ⏭ Hẹn content_make lúc 10:16
-- 13/12 10:16 ⏭ Hẹn content_make lúc 10:16
-- 13/12 10:16 ⏭ Hẹn content_make lúc 10:16
-- 13/12 10:16 ⏭ Hẹn content_make lúc 10:16
-- 13/12 10:16 ⏭ Hẹn content_make lúc 10:16
-- 13/12 10:16 ⏭ Bỏ qua Sản xuất — hôm nay đã tiêu $5.8, gấp đôi mức ngày — làm tiếp ngày mai (không mở Claude, 0 token)
-- 13/12 10:16 ⏭ Hẹn content_optimize lúc 10:16
-- 13/12 10:16 ⏭ Hẹn content_optimize lúc 10:16
-- 13/12 10:16 ⏭ Hẹn content_optimize lúc 10:16
 - 13/12 10:16 ⏭ Hẹn content_optimize lúc 10:16
 - 13/12 10:16 ⏭ Hẹn content_optimize lúc 10:16
 - 13/12 10:16 ⏭ Hẹn content_optimize lúc 10:16
@@ -80,3 +56,27 @@
 - 13/12 12:36 [206d61e3] ▶ Bắt đầu (mkt_comments) — nối lại phiên 36d67ce9
 - 13/12 12:39 [206d61e3] Marketing: kiem tra lai binh luan (goi 2, sau gate bao output khac rong) - YouTube/Facebook/TikTok deu 0 binh luan nguoi xem thuc; 6 dong YouTube tra ve chi la comment tu dang cua chinh kenh chua co reply (khong phai nguoi xem). Xac nhan ket luan 09:05 van dung, da ghi ro ly do vao brief.md.
 - 13/12 12:40 [206d61e3] Bình luận 13/12 12:3x: 0 bình luận thật (YT/FB/TikTok), xác nhận. Sửa bug upload.py comments() đếm nhầm comment kênh tự đăng là chưa trả lời (gây báo giả gate mkt_comments mỗi 12h) — đã lọc authorChannelId, kiểm lại OK. brief.md + board.md cập nhật.
+- 13/12 12:40 [206d61e3] ■ Xong: Xong vòng này: xác nhận 0 bình luận thật trên YouTube/Facebook/TikTok, đồng thời sửa bug `upload.py comments()` đếm nhầm comment kênh tự đăng khiến gate báo giả mỗi 12h. Đã ghi board/brief/progress/jo
+- 13/12 12:40 ⏭ Hẹn content_make lúc 12:40
+- 13/12 12:40 [a54c0777] ▶ Bắt đầu (content_make)
+- 13/12 12:45 [a54c0777] Content: bai 35: da thu meo tren Gemini free (13/12, tro chuyen tam thoi) - tu choi them viec sep qua tin nhan Zalo, ket qua lich su 3-4 cau dung yeu cau; da chup 2 anh content/clips/35-lenh-gemini.png va 35-ket-qua-tin-nhan.png. Tiep: viet kich ban, sua hook sang huong KET QUA (khong lap loi bai 13-15).
+- 13/12 12:46 [a54c0777] Content: bai 35: da viet kich ban content/scripts/35-tu-choi-sep.md - hook sua sang huong KET QUA (10 giay xong, khong mat long) + CLIP ket qua that ngay khung 0, theme rung (khac bai 15 vua dang - neon). Tiep: dung video.
+- 13/12 12:51 [a54c0777] Content: bai 35: dung video xong (46.4s, theme rung), qa_video.py OK, khung 0 da co CLIP ket qua (khong trong). Tiep: dang YouTube.
+- 13/12 12:51 [a54c0777] Content: bai 35: da hen gio YouTube 13/12 19:00 - https://youtube.com/shorts/Acnbwm-qPs8 (nhan AI bat). Tiep: hen gio Reel FB (kem Instagram) cung 19:00.
+- 13/12 12:52 [a54c0777] ■ Xong: Đã giao team Content làm bài 35 (chạy nền, có thể mất một lúc vì phải thử mẹo thật + quay cảnh + dựng video). Board.md đã cập nhật trạng thái vòng này. Sẽ chờ báo cáo từ Content rồi kiểm kết quả thật,
+- 13/12 12:52 ⏭ Hẹn content_optimize lúc 12:52
+- 13/12 12:52 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $8.3 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 13/12 12:52 ⏭ Hẹn mkt_trend lúc 13:52
+- 13/12 13:01 [9c32e8f8] ▶ Bắt đầu (user)
+- 13/12 13:01 [9c32e8f8] ✖ Lỗi: You've hit your session limit · resets 1:50pm (Asia/Ho_Chi_Minh)
+- 13/12 13:31 [815a8243] ▶ Bắt đầu (user)
+- 13/12 13:32 [815a8243] ✖ Lỗi: You've hit your session limit · resets 1:50pm (Asia/Ho_Chi_Minh)
+- 13/12 14:01 ⏭ Bỏ qua Xu hướng — vừa chạy 5 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
+- 13/12 14:01 ⏭ Hẹn mkt_report lúc 14:01
+- 13/12 14:01 ⏭ Bỏ qua Số liệu — vừa chạy 5 giờ trước (chạy lại sau 12 giờ) (không mở Claude, 0 token)
+- 13/12 14:01 ⏭ Hẹn mkt_comments lúc 14:01
+- 13/12 14:01 ⏭ Bỏ qua Bình luận — YouTube không có bình luận mới chưa trả lời (Facebook kiểm lại sau 11 giờ) (không mở Claude, 0 token)
+- 13/12 14:01 ⏭ Hẹn content_make lúc 14:01
+- 13/12 14:01 [37baf9f7] ▶ Bắt đầu (content_make)
+- 13/12 14:23 [37baf9f7] Content: bai 35: da hen gio Reel FB (trang Dev . AI Dung Ngay) 13/12 19:00 cung gio YouTube, caption day du (GUI TUCHOI, 3 dong check, cau lenh nguyen van, AI label bat), xac nhan qua Content Library > Scheduled. Instagram @ngochuy13: toggle Share to Instagram hien 'On' luc dau nhung ngay khi chon 'Schedule for later' thi tu dong chuyen 'Off' va bi khoa xam (khong bam duoc) - dung bug da ghi 12/12, khong co cach sua trong pham vi. Khong dang TikTok bai nay (dang tam dung toan kenh theo quyet dinh PM). Calendar.md da ghi chu. Bai 35 xong toan bo cac buoc dang/hen gio.
+- 13/12 14:26 [37baf9f7] PM: bai 35 xong toan bo (YouTube+FB hen 19:00, IG loi cu, bo TikTok). Da cap nhat board/journal. Viec ke: do % o lai xem bai 35 sau 19:00 roi moi lam 36-39.

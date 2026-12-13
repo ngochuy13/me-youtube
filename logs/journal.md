@@ -18,6 +18,7 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 - mkt_trend (2 lần trùng, anh bấm "Chạy ngay" 08:57): giao Marketing tra xu hướng mới (không chờ thứ Hai vì anh yêu cầu). Xong, cập nhật docs/research.md + brief.md.
 - Phát hiện quan trọng: **Gemini Tasks** mở free 190 nước từ 02/12 (có VN) — tự đọc hộp mail, soạn sẵn trả lời email/tin nhắn chưa trả lời → khớp đúng khuôn đang thắng (bài 13 "khó nói... 10 giây"). Đã ghi board.md để Content làm bài mẫu khi tới lượt content_make.
 - Khác: Nano Banana 3 thêm tách nền trong suốt; ChatGPT free bỏ giới hạn chat + nút Think (ưu tiên thấp hơn, không phải Gemini).
+- content_make (12:40-14:23, 2 phiên bị session limit giữa chừng): bài 35 "từ chối sếp" xong toàn bộ — YouTube hẹn 19:00 (Acnbwm-qPs8), FB Reel hẹn 19:00; Instagram vẫn lỗi cũ (toggle tự tắt khi hẹn giờ); không TikTok (tạm dừng toàn kênh). Việc kế: đo % ở lại xem bài 35 sau 19:00 trước khi làm 36-39.
 - Việc cần anh: không có.
 
 ## 2026-12-12
