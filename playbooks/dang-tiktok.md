@@ -14,7 +14,9 @@ Dùng Chrome của anh (Claude in Chrome), 1 tab, đóng tab khi xong.
    - "Câu lệnh mẫu:" kèm nguyên văn dòng `LỆNH:`;
    - 1 câu nói đã thử trên công cụ nào (bản miễn phí) + 1 câu rủ lưu hoặc gửi cho người cần, viết mới theo nội dung bài (đừng lặp nguyên câu của bài trước);
    - `#MeoAI #ChatGPT #AI #hoccungtiktok ` (có dấu cách cuối), rồi bấm Escape để đóng gợi ý.
-5. Bấm **Hiển thị thêm** → bật công tắc **"Nội dung do AI tạo"** (bắt buộc, vì video dùng giọng AI). Để nguyên "Mọi người" và "Bình luận".
+5. Bấm **Hiển thị thêm** → bật công tắc **"Nội dung do AI tạo"** (bắt buộc, vì video dùng giọng AI và ảnh do AI tạo/sửa). Để nguyên "Mọi người" và "Bình luận".
+   - **Kiểm lại trước khi đăng:** `find` "Nội dung do AI tạo" → công tắc phải ở trạng thái bật (checked / aria-checked=true). Chưa bật → bấm lại rồi kiểm lần nữa. Vẫn không bật được → KHÔNG đăng, dừng lại và báo anh.
+   - Lý do (13/12/2026): bài "Xoá 1 người khỏi ảnh" đăng 10/12 12:46 bị TikTok **tự gắn nhãn "Do AI tạo"** = lúc đăng công tắc chưa bật. Để TikTok tự phát hiện nhiều lần là bị coi là cố tình không khai báo (có thể bị gỡ bài, giảm phân phối). Bị TikTok gắn nhãn đúng thì **không khiếu nại**.
 6. Bật công tắc **Kiểm tra bản quyền nhạc** trong mục "Kiểm tra" (chỉ áp dụng cho bài này) → đợi báo không có vấn đề. Báo vi phạm thì KHÔNG đăng, dừng lại và báo anh.
 7. Thời điểm đăng:
    - Bài YouTube còn đang hẹn giờ → chọn **Lên lịch** → chọn ngày và giờ trùng giờ YouTube (múi GMT+7) → bấm nút **Lên lịch** cuối trang.
