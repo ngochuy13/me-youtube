@@ -1,45 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 13/12 11:16 ⏭ Hẹn mkt_comments lúc 11:16
-- 13/12 11:16 ⏭ Hẹn mkt_comments lúc 11:16
-- 13/12 11:16 ⏭ Hẹn mkt_comments lúc 11:16
-- 13/12 11:16 ⏭ Hẹn mkt_comments lúc 11:16
-- 13/12 11:16 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $5.8 (mức ngày $2), để dành cho làm bài (không mở Claude, 0 token)
-- 13/12 11:16 ⏭ Hẹn content_make lúc 11:16
-- 13/12 11:16 ⏭ Hẹn content_make lúc 11:16
-- 13/12 11:16 ⏭ Hẹn content_make lúc 11:16
-- 13/12 11:16 ⏭ Hẹn content_make lúc 11:16
-- 13/12 11:16 ⏭ Hẹn content_make lúc 11:16
-- 13/12 11:16 ⏭ Hẹn content_make lúc 11:16
-- 13/12 11:16 ⏭ Bỏ qua Sản xuất — hôm nay đã tiêu $5.8, gấp đôi mức ngày — làm tiếp ngày mai (không mở Claude, 0 token)
-- 13/12 11:16 ⏭ Hẹn content_optimize lúc 11:16
-- 13/12 11:16 ⏭ Hẹn content_optimize lúc 11:16
-- 13/12 11:16 ⏭ Hẹn content_optimize lúc 11:16
-- 13/12 11:16 ⏭ Hẹn content_optimize lúc 11:16
-- 13/12 11:16 ⏭ Hẹn content_optimize lúc 11:16
-- 13/12 11:16 ⏭ Hẹn content_optimize lúc 11:16
-- 13/12 11:16 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $5.8 (mức ngày $2), để dành cho làm bài (không mở Claude, 0 token)
-- 13/12 11:16 ⏭ Hẹn mkt_trend lúc 12:16
-- 13/12 11:16 ⏭ Hẹn mkt_trend lúc 12:16
-- 13/12 11:16 ⏭ Hẹn mkt_trend lúc 12:16
-- 13/12 11:16 ⏭ Hẹn mkt_trend lúc 12:16
-- 13/12 11:16 ⏭ Hẹn mkt_trend lúc 12:16
-- 13/12 11:16 ⏭ Hẹn mkt_trend lúc 12:16
-- 13/12 12:16 ⏭ Bỏ qua Xu hướng — vừa chạy 3 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
-- 13/12 12:35 ⏭ Bỏ qua Xu hướng — vừa chạy 4 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
-- 13/12 12:35 ⏭ Hẹn mkt_report lúc 12:35
-- 13/12 12:35 ⏭ Bỏ qua Số liệu — vừa chạy 3 giờ trước (chạy lại sau 12 giờ) (không mở Claude, 0 token)
-- 13/12 12:35 ⏭ Hẹn mkt_comments lúc 12:35
-- 13/12 12:35 [36d67ce9] ▶ Bắt đầu (mkt_comments)
-- 13/12 12:36 [36d67ce9] ✖ Lỗi: 
-- 13/12 12:36 [36d67ce9] ⚠ Lần chạy trước bị ngắt (tắt máy/treo) — sẽ làm tiếp từ bước ghi cuối.
-- 13/12 12:36 [206d61e3] ▶ Bắt đầu (mkt_comments) — nối lại phiên 36d67ce9
-- 13/12 12:39 [206d61e3] Marketing: kiem tra lai binh luan (goi 2, sau gate bao output khac rong) - YouTube/Facebook/TikTok deu 0 binh luan nguoi xem thuc; 6 dong YouTube tra ve chi la comment tu dang cua chinh kenh chua co reply (khong phai nguoi xem). Xac nhan ket luan 09:05 van dung, da ghi ro ly do vao brief.md.
-- 13/12 12:40 [206d61e3] Bình luận 13/12 12:3x: 0 bình luận thật (YT/FB/TikTok), xác nhận. Sửa bug upload.py comments() đếm nhầm comment kênh tự đăng là chưa trả lời (gây báo giả gate mkt_comments mỗi 12h) — đã lọc authorChannelId, kiểm lại OK. brief.md + board.md cập nhật.
-- 13/12 12:40 [206d61e3] ■ Xong: Xong vòng này: xác nhận 0 bình luận thật trên YouTube/Facebook/TikTok, đồng thời sửa bug `upload.py comments()` đếm nhầm comment kênh tự đăng khiến gate báo giả mỗi 12h. Đã ghi board/brief/progress/jo
-- 13/12 12:40 ⏭ Hẹn content_make lúc 12:40
-- 13/12 12:40 [a54c0777] ▶ Bắt đầu (content_make)
-- 13/12 12:45 [a54c0777] Content: bai 35: da thu meo tren Gemini free (13/12, tro chuyen tam thoi) - tu choi them viec sep qua tin nhan Zalo, ket qua lich su 3-4 cau dung yeu cau; da chup 2 anh content/clips/35-lenh-gemini.png va 35-ket-qua-tin-nhan.png. Tiep: viet kich ban, sua hook sang huong KET QUA (khong lap loi bai 13-15).
 - 13/12 12:46 [a54c0777] Content: bai 35: da viet kich ban content/scripts/35-tu-choi-sep.md - hook sua sang huong KET QUA (10 giay xong, khong mat long) + CLIP ket qua that ngay khung 0, theme rung (khac bai 15 vua dang - neon). Tiep: dung video.
 - 13/12 12:51 [a54c0777] Content: bai 35: dung video xong (46.4s, theme rung), qa_video.py OK, khung 0 da co CLIP ket qua (khong trong). Tiep: dang YouTube.
 - 13/12 12:51 [a54c0777] Content: bai 35: da hen gio YouTube 13/12 19:00 - https://youtube.com/shorts/Acnbwm-qPs8 (nhan AI bat). Tiep: hen gio Reel FB (kem Instagram) cung 19:00.
@@ -80,3 +40,43 @@
 - 13/12 15:30 [7e66766d] Content: bai 16: da thu meo that tren Gemini free (13/12, tro chuyen tam thoi) - dan tai lieu Pomodoro + cau lenh xin 10 cau trac nghiem A/B/C/D kem dap an, Gemini tra dung 10 cau + bang dap an 1-10. Da chup 3 anh content/clips/16-lenh-gemini.png, 16-ket-qua-cauhoi.png, 16-dap-an.png. Da viet kich ban content/scripts/16-tai-lieu-trac-nghiem.md (theme giay, khac bai 15-neon/35-rung/36-chanh; khong dung van-de scene, khong dung GUI vi bai 15 lien truoc da dung). Hook sua sang huong KET QUA (10 cau hoi + co dap an), khong dung cau hoi/van de lam hook. Tiep: dung video.
 - 13/12 15:36 [7e66766d] Content: bai 16: dung video xong (41.0s, 5 canh, theme giay), qa_video.py OK sau khi rut gon cau doc hook tu 16 xuong 12 chu; khung 0 da co CLIP dap an (khong trong). Da dang YouTube CONG KHAI NGAY (gio hen 12/12 21:30 da qua lau) - https://youtube.com/shorts/l9jrUobzSpQ (nhan AI bat). calendar.md da tu cap nhat 'da dang'. Tiep: dang Reel FB (kem thu Share to Instagram) ngay theo playbooks/dang-facebook.md.
 - 13/12 15:39 [7e66766d] Content: bai 16: da dang Reel FB NGAY (khong hen gio, vi gio goc 12/12 21:30 da qua lau) - facebook.com/reel/4567481486826506, AI label bat, Share to Instagram toggle 'On' mac dinh (chua xac nhan IG @ngochuy13 co bai that, nghi van lap lai loi cross-post cu da ghi 10-12/12). KHONG dang TikTok bai nay theo chi dao PM (de xep nhip rieng, toi da 2 bai/ngay). calendar.md da cap nhat dong bai 16 day du (YouTube+FB). Bai 16 xong toan bo cac buoc duoc giao (thu meo, kich ban, dung video, QA, dang YouTube+FB).
+- 13/12 15:43 [7e66766d] Content: bai 17 - da kiem tra THAT Gemini Live tren gemini.google.com (tai khoan VN, Chrome, 13/12). KHONG tim thay bat ky loi vao 'Live'/tro chuyen giong noi lien tuc nao: menu + (Tai file/Tao hinh/Tao video/Tao nhac/Cong cu khac), menu chon model (Tu dong + 3 model khoa Hydrogen/Neon/Carbon), thanh ben (Cuoc tro chuyen moi/Tim kiem/Thu vien/Da len lich/Sinh vien) deu khong co. Nut mic canh o nhap chi la 'Nhap bang giong noi' (dictation bam-tha chu khong phai Live hoi thoai) va bao loi 'Khong the truy cap micro' (moi truong khong co quyen mic that). Ket luan: Gemini Live KHONG the demo bang canh quay man hinh Chrome desktop (tinh nang thuoc app dien thoai/Android, khong co tren web nay cho tai khoan hien tai) - dung lam bai 17 theo y cu, KHONG tu doi sang y khac. Da bao PM kem de xuat thay the (Gemini Tasks - doc hop mail/tra loi ho) lay tu brief.md, cho PM quyet dinh.
+- 13/12 15:45 [7e66766d] Content: bai 17 - da thu meo that tren Gemini free (13/12, tro chuyen tam thoi): dan 1 email mau khach bao tre deadline, xin Gemini viet tra loi ho - Gemini tra ve email 5 cau chuyen nghiep, xin loi + ly do + cam ket ngay cu the (16/12) + hoi lai neu khach can gap hon, chi sau ~5 giay. Da chup 2 anh content/clips/17-lenh-gemini.png va 17-ket-qua-email.png. Doi y bai 17 theo PM duyet (tu 'Gemini Live luyen noi tieng Anh' khong demo duoc sang 'Gemini doc hop mail, viet tra loi ho'). Tiep: sua calendar.md dong 17, viet kich ban.
+- 13/12 15:52 [7e66766d] Content: bai 17: da viet kich ban content/scripts/17-doc-mail-tra-loi.md (hook KET QUA + CLIP that, theme sang - khac bai 16 giay/35 rung/36 chanh/15 neon). Dung video xong (43.2s, 5 canh), qa_video.py OK sau khi rut gon cau doc hook tu 17 xuong 11 chu. Da xem anh ghep khung hinh output/17-doc-mail-tra-loi-qa.png: khung 0 co CLIP ket qua khong trong, chu khong tran/khong duoi vach do. Qua 3 cau hoi chat luong. Tiep: dang YouTube CONG KHAI NGAY (gio hen 13/12 07:00 da qua rat lau).
+- 13/12 15:52 [7e66766d] Content: bai 17: da dang YouTube CONG KHAI NGAY - https://youtube.com/shorts/S0B9QY_59vQ (nhan AI bat, gio hen goc 13/12 07:00 da qua lau). calendar.md tu dong cap nhat dong 17 'da dang'. Tiep: dang Reel FB NGAY (khong hen gio) theo playbooks/dang-facebook.md, thu Share to Instagram.
+- 13/12 15:52 [7e66766d] ✖ Lỗi: quá 60 phút
+- 13/12 15:52 ⏭ Bỏ qua Xu hướng — vừa chạy 7 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
+- 13/12 15:52 ⏭ Hẹn mkt_report lúc 15:52
+- 13/12 15:52 ⏭ Bỏ qua Số liệu — vừa chạy 7 giờ trước (chạy lại sau 12 giờ) (không mở Claude, 0 token)
+- 13/12 15:52 ⏭ Hẹn mkt_comments lúc 15:52
+- 13/12 16:01 ⏭ Bỏ qua Bình luận — YouTube không có bình luận mới chưa trả lời (Facebook kiểm lại sau 9 giờ) (không mở Claude, 0 token)
+- 13/12 16:01 ⏭ Hẹn content_make lúc 16:01
+- 13/12 16:01 [a43db615] ▶ Bắt đầu (content_make)
+- 13/12 16:07 [a43db615] Content: bai 17: da dang Reel FB NGAY (khong hen gio, gio goc 13/12 07:00 da qua lau; phien truoc bi cat luc chuan bi dang) - kiem tra THAT tren Facebook Content Library truoc (Published/Scheduled/Drafts deu chua co), khong tao trung. Da dang: https://www.facebook.com/reel/29454274240848877, AI label bat, Share to Instagram toggle 'On' mac dinh nhung xac nhan lai tren instagram.com/ngochuy13 van 0 bai (lap lai loi cross-post cu da ghi 12/12, khong co cach sua). KHONG dang TikTok bai nay theo chi dao PM. calendar.md da cap nhat dong bai 17 day du. Bai 17 xong toan bo cac buoc duoc giao.
+- 13/12 16:08 [a43db615] Content: bai 18: da thu meo that tren Gemini free (13/12, tro chuyen tam thoi) - dan 1 cau tieng Anh sai ngu phap that (she don't went... she were sick), xin sua + giai thich ngan loi sai. Gemini tra ve cau dung + giai thich 2 loi (thi qua khu don: didn't+go thay vi don't+went; was thay vi were) chi sau vai giay. Da chup 2 anh content/clips/18-lenh-gemini.png va 18-ket-qua-sua-cau.png. Tiep: viet kich ban content/scripts/18-sua-loi-ngu-phap.md, theme dem hoac neon (khac bai 16 giay/17 sang/35 rung/36 chanh).
+- 13/12 16:09 [a43db615] Content: bai 18: da viet kich ban content/scripts/18-sua-loi-ngu-phap.md - hook huong KET QUA (cau sai duoc AI sua + chi ro loi) + CLIP ket qua that ngay khung 0, theme dem (khac bai 16 giay/17 sang/35 rung/36 chanh). Khong dung GUI binh luan 1 tu lan nay (can bang ty le, 3/5 bai gan day da co). Tiep: dung video bang make_video.py.
+- 13/12 16:13 [a43db615] Content: bai 18: dung video xong (40.5s, 5 canh, theme dem), qa_video.py OK, da xem anh ghep khung hinh output/18-sua-loi-ngu-phap-qa.png - khung 0 co CLIP ket qua that, khong trong, chu khong tran. Da dang YouTube CONG KHAI NGAY (gio hen 13/12 12:00 da qua lau) - https://youtube.com/shorts/wWvwoM7gKkU (nhan AI bat). calendar.md tu dong cap nhat dong 18 'da dang'. Tiep: dang Reel FB NGAY (khong hen gio) theo playbooks/dang-facebook.md, thu Share to Instagram.
+- 13/12 16:15 [a43db615] Content: bai 18: da dang Reel FB NGAY (khong hen gio) - kiem tra THAT tren trang Reels (profile reels_tab) truoc, xac nhan bai hien dung vi tri dau. Link: https://www.facebook.com/reel/29653613997568242, AI label bat, Share to Instagram toggle 'On' mac dinh (chua kiem lai tren instagram.com/ngochuy13, theo le thuong van lap lai loi cross-post cu). KHONG dang TikTok bai nay theo chi dao PM. calendar.md da cap nhat dong bai 18 day du. Bai 18 xong toan bo cac buoc duoc giao (thu meo That+anh, kich ban, dung video, QA, dang YouTube+FB).
+- 13/12 16:16 [a43db615] ✖ Lỗi: You've hit your session limit · resets 7pm (Asia/Ho_Chi_Minh)
+- 13/12 16:31 [44efd494] ▶ Bắt đầu (user)
+- 13/12 16:31 [44efd494] ✖ Lỗi: You've hit your session limit · resets 7pm (Asia/Ho_Chi_Minh)
+- 13/12 16:46 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $10.3 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 13/12 16:46 ⏭ Hẹn content_optimize lúc 16:46
+- 13/12 16:46 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $10.3 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 13/12 16:46 ⏭ Hẹn mkt_trend lúc 17:46
+- 13/12 17:16 [dae5f15b] ▶ Bắt đầu (user)
+- 13/12 17:16 [dae5f15b] ✖ Lỗi: You've hit your session limit · resets 7pm (Asia/Ho_Chi_Minh)
+- 13/12 19:35 👆 Anh bấm chạy lại: content_make
+- 13/12 19:35 [5a0f856c] ▶ Bắt đầu (content_make, mkt_trend, tiktok_post)
+- 13/12 19:45 [5a0f856c] Content: bai 21 - da thu meo that tren Gemini free (13/12/2026, tro chuyen tam thoi): dan transcript TED 19 phut 'Sleep Is Your Superpower' -> xin tom tat 5 y + 6 flashcard, Gemini tra ket qua trong vai giay. Da luu anh content/clips/21-lenh-gemini.png va 21-ket-qua-flashcard.png. Buoc tiep: viet content/scripts/21-hoc-tu-video-dai.md
+- 13/12 19:48 [5a0f856c] ■ Xong: Đã cập nhật `memory/board.md` với quyết định vòng này. Đang chờ team Content báo kết quả thật về bài #21 (do tôi lỡ gọi ở chế độ nền) trước khi ghi tiến độ, commit và tổng kết — sẽ báo lại khi có kết 
+- 13/12 19:48 ⏭ Hẹn content_optimize lúc 19:48
+- 13/12 19:48 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $18.7 (mức ngày $12), để dành cho làm bài (không mở Claude, 0 token)
+- 13/12 19:48 ⏭ Hẹn mkt_trend lúc 20:48
+- 13/12 21:01 ⏭ Bỏ qua Xu hướng — hôm nay đã tiêu $18.7 (mức ngày $12), để dành cho làm bài (không mở Claude, 0 token)
+- 13/12 21:01 ⏭ Hẹn mkt_report lúc 21:01
+- 13/12 21:01 ⏭ Bỏ qua Số liệu — hôm nay đã tiêu $18.7 (mức ngày $12), để dành cho làm bài (không mở Claude, 0 token)
+- 13/12 21:01 ⏭ Hẹn mkt_comments lúc 21:01
+- 13/12 21:01 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $18.7 (mức ngày $12), để dành cho làm bài (không mở Claude, 0 token)
+- 13/12 21:01 ⏭ Hẹn content_make lúc 21:01
+- 13/12 21:01 [616348ef] ▶ Bắt đầu (content_make)

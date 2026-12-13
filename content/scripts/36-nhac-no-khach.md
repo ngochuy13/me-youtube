@@ -20,7 +20,7 @@ CHỮ:
 ! Khách nợ 2 tháng, 3 triệu
 Tin nhắn nhắc khéo — AI viết xong
 CLIP: 36-ket-qua-tin-nhan.png
-ĐỌC: Khách nợ hai tháng, ba triệu đồng — tin nhắn nhắc khéo mà vẫn giữ khách, AI viết xong chỉ trong vài giây.
+ĐỌC: Nợ hai tháng, ba triệu, tin nhắn nhắc khéo, AI viết xong.
 
 ## tinh-huong
 CHỮ:
