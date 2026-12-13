@@ -1,11 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 12/12 17:22 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $11.1 (mức ngày $3), để dành cho làm bài (không mở Claude, 0 token)
-- 12/12 17:22 ⏭ Hẹn mkt_trend lúc 18:22
-- 12/12 17:22 ⏭ Hẹn mkt_trend lúc 18:22
-- 12/12 17:22 👆 Anh bấm chạy ngay: mkt_trend
-- 12/12 17:22 ⏭ Bỏ qua Xu hướng — hôm nay đã tiêu $11.1 (mức ngày $3), để dành cho làm bài (không mở Claude, 0 token)
-- 12/12 17:22 ⏭ Hẹn mkt_report lúc 17:22
 - 12/12 17:22 ⏭ Bỏ qua Số liệu — hôm nay đã tiêu $11.1 (mức ngày $3), để dành cho làm bài (không mở Claude, 0 token)
 - 12/12 17:22 ⏭ Hẹn mkt_comments lúc 17:22
 - 12/12 17:22 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $11.1 (mức ngày $3), để dành cho làm bài (không mở Claude, 0 token)
@@ -80,3 +74,9 @@
 - 13/12 08:59 [88aef8ae] mkt_trend: phat hien 2 phien PM chay song song cung luc 08:57 (worker.lock giu boi pid 2140/session 88aef8ae la phien nay; con 1 phien khac pid 15720 khong giu lock van chay) - nghi loi race condition khi bam 'chay ngay' tren dashboard trung voi tick lich. Phien nay (co lock) tiep tuc lam viec mkt_trend, se ghi vao board de bao anh kiem tra agent.py.
 - 13/12 09:00 [4fb22319] Marketing: tra xu huong 13/12 xong - Gemini Tasks mien phi 190 nuoc (co VN, soan email ho) la xu huong hop khuon thang nhat; cap nhat Nano Banana 3 (tach lop, nen trong suot); ChatGPT free bo gioi han + Think. Da ghi docs/research.md (muc Cap nhat 13/12/2026) va memory/brief.md (muc Xu huong dang lam).
 - 13/12 09:01 [4fb22319] PM: giao Marketing tra xu hướng 13/12 (anh bấm chạy ngay) - xong, đã cập nhật docs/research.md + brief.md. Phát hiện quan trọng: Gemini Tasks (free, VN, tự trả lời email) khớp khuôn thắng bài 13 - ghi vào board để Content làm bài mẫu khi tới lượt.
+- 13/12 09:02 [4fb22319] ■ Xong: Đã xong vòng mkt_trend: team Marketing cập nhật `docs/research.md` + `brief.md` với phát hiện quan trọng — **Gemini Tasks** (free, có VN, tự trả lời email) khớp đúng khuôn đang thắng (bài 13 "khó nói.
+- 13/12 09:02 ⏭ Hẹn mkt_report lúc 09:02
+- 13/12 09:02 ⏭ Hẹn mkt_report lúc 09:02
+- 13/12 09:02 [6f68ef08] ▶ Bắt đầu (check_stats, mkt_report)
+- 13/12 09:03 [88aef8ae] mkt_trend (phien 88aef8ae): xac nhan viec da bi phien khac (6f68ef08, giu lock hien tai) lam xong truoc va commit+push (313b3c2) - khong lam lai/khong commit trung. Da bo sung vao board.md phan 'SU CO KY THUAT' ve loi 2 vong tick chay song song (pid 2140 vs pid 9808) gay trung su kien mkt_trend - can anh duyet truoc khi sua agent.py. Dung phien nay o day, khong dong thoi lam check_stats/mkt_report vi phien 6f68ef08 dang giu lock va da bat dau viec do.
+- 13/12 09:03 [6f68ef08] PM: gop 2 su kien mkt_report trung + 2 check_stats (bai 01/04/07) thanh 1 viec, giao Marketing doc so lieu toan kenh + theo doi bai 07 (0 view bat thuong) + bai 04 (doi tieu de) + tim bai thang moi (bai 13 cu da co loat 35-39). Dang chay nen, cho ket qua.

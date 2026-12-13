@@ -8,3 +8,6 @@
 - 12/12 08:37 [msg] Bai 31 (video dai, FB, ~24h): 146 luot phat/138 viewer, 25 qua giay 3 (17,1% - ngang Reel ngan). Nhung TB chi xem 4 giay, xem het TB 1%, chi 1 nguoi toi moc 1 phut, 0 binh luan/chia se, 0 follow moi. FB dang phat no nhu Reel ngan trong feed Reels (97,9% traffic) nen khong ai o lai xem video dai 8-10 phut. Nhan dinh: hook on nhung dinh dang video dai 16:9 dang len Reel FB chua hop - YouTube nen la noi chinh cho video dai, FB chi hop Reel ngan. Da ghi brief.md + journal.md.
 - 12/12 08:38 [msg] Agent đang tiết kiệm token: hôm nay đã tiêu $6.6. Việc ít quan trọng tạm dừng; bài đã hẹn giờ vẫn lên bình thường.
 - 12/12 08:38 [msg] Agent đang tiết kiệm token: 5 giờ qua đã tiêu $12.2. Việc ít quan trọng tạm dừng; bài đã hẹn giờ vẫn lên bình thường.
+- 13/12 09:02 [msg] Agent đang tiết kiệm token: hôm nay đã tiêu $12.2. Việc ít quan trọng tạm dừng; bài đã hẹn giờ vẫn lên bình thường.
+- 13/12 09:02 [msg] Agent đang tiết kiệm token: hôm nay đã tiêu $12.2, gấp đôi mức ngày — làm tiếp ngày mai. Việc ít quan trọng tạm dừng; bài đã hẹn giờ vẫn lên bình thường.
+- 13/12 09:02 [msg] So lieu 12/12: bai 09 dang tot nhat kenh (30% o lai xem, tang deu). Phat hien la: bai 07 cong khai, khong bi loi gi (da kiem qua API) nhung 0 view sau 48h - khac han 2 bai dang cung gio. Bai 08 thieu Reel Facebook - dang giao Content dang bu.
