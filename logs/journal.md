@@ -14,6 +14,12 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 
 ---
 
+## 2026-12-13
+- mkt_trend (2 lần trùng, anh bấm "Chạy ngay" 08:57): giao Marketing tra xu hướng mới (không chờ thứ Hai vì anh yêu cầu). Xong, cập nhật docs/research.md + brief.md.
+- Phát hiện quan trọng: **Gemini Tasks** mở free 190 nước từ 02/12 (có VN) — tự đọc hộp mail, soạn sẵn trả lời email/tin nhắn chưa trả lời → khớp đúng khuôn đang thắng (bài 13 "khó nói... 10 giây"). Đã ghi board.md để Content làm bài mẫu khi tới lượt content_make.
+- Khác: Nano Banana 3 thêm tách nền trong suốt; ChatGPT free bỏ giới hạn chat + nút Think (ưu tiên thấp hơn, không phải Gemini).
+- Việc cần anh: không có.
+
 ## 2026-12-12
 - mkt_trend (2 lần trùng, 08:2x): bỏ qua — research.md mới tra 09/12 (3 ngày), lịch lặp lại đã chốt thứ Hai; timer mới 15/12 08:00.
 - check_stats bài 07/08/09 (08:2x-08:3x): bài 09 tốt nhất kênh (% ở lại xem tăng đều 18,8%→27,8%→30,0%, hook "hết lỗi #VALUE! Excel" nên lặp lại); bài 08 giảm đều (13,2%→10,6%); bài 07 bất thường — 0 xem/0 like sau ~48h dù xác nhận qua YouTube API public/processed/không bị từ chối, khác hẳn 08/09 đăng cùng giờ. Đã `send` báo anh.

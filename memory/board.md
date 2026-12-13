@@ -15,3 +15,8 @@ Xong (12/12 ~09:0x): bài 15 "Giải thích khái niệm 3 mức" (ví dụ lãi
 An toàn: 2 agent Content cùng làm bài 15 song song (do 2 sự kiện content_make trùng gộp chưa đủ chặt) — đã tự kiểm tra lại trực tiếp qua YouTube API/FB Scheduled/TikTok Scheduled, xác nhận **không có bản trùng** (mỗi nền tảng đúng 1 bài). May vì agent 2 kiểm tra trước khi đăng. Rút kinh nghiệm: lần sau nếu thấy 2 sự kiện content_make trùng, chờ agent đầu báo xong hẳn rồi mới giao tiếp, tránh chạy song song.
 
 Việc kế: theo dõi bài 15 lên đúng giờ 12:00; bài 16 (12/12 21:30) làm khi tới lượt.
+
+Vòng 13/12 09:xx (mkt_trend, anh bấm chạy ngay): Marketing đã tra xu hướng mới, cập nhật docs/research.md + brief.md.
+- **Phát hiện đáng chú ý nhất:** Gemini Tasks mở free 190 nước từ 02/12 (có VN) — tự đọc hộp mail, soạn sẵn trả lời email/tin nhắn chưa trả lời → khớp đúng khuôn đang thắng (bài 13 "khó nói... 10 giây"). Nên giao Content làm bài mẫu "Gemini đọc hộp mail, viết trả lời hộ" sớm (ưu tiên cao nhất trong lịch sắp tới, cùng hướng loạt KHÓ NÓI 35–39).
+- Khác: Nano Banana 3 thêm tách nền trong suốt (bài mới ngoài 08/20); ChatGPT free bỏ giới hạn chat + nút Think (ưu tiên thấp, không phải Gemini).
+- Chưa giao Content làm video — việc này chờ sự kiện content_make tới hoặc PM chủ động giao khi có khung lịch trống phù hợp.

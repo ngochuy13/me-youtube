@@ -1,12 +1,14 @@
 # Bản tin Marketing — 12/12 08:30 (số liệu bài 07/08/09 vừa cập nhật)
 
-## Xu hướng đáng làm (xếp theo ưu tiên)
-- Sửa ảnh bằng 1 câu (Nano Banana 3, Gemini, ra 08/12) — sửa từng vật trong ảnh, phong cách riêng → làm mẫu trước/sau trong 1 phút, dễ lan — Gemini free, tra 09/12 (docs/research.md)
-- Luyện nói tiếng Anh bằng Gemini Live (Gemini 4 Live, 02/12) — trò chuyện giọng nói nhanh ~3 lần, có giọng địa phương → mẹo "luyện nói 1 phút với AI" — Gemini free, tra 09/12
-- Demo mọi mẹo trên Gemini, câu lệnh tiếng Việt — Gemini đang tăng mạnh ở VN (thị phần ~21%, +315%/năm; 89% câu lệnh tiếng Việt; ~17% về học tập) → ưu tiên quay Gemini hơn ChatGPT, nhắm sinh viên/học tập — nguồn vietnamnet.vn, tra 09/12
-- Chủ đề mùa lễ (Giáng sinh, tổng kết năm, mục tiêu năm mới, nhảy việc sau Tết) — mẹo AI viết lời chúc/tổng kết/kế hoạch năm mới — đã gán bài 20, 26, 29 trong lịch
-- Không theo: tính năng chỉ có ở Mỹ (Tax Checkup, tìm suất chiếu), tin đồn model chưa kiểm chứng
-- Ghi chú: docs/research.md mục Trend mới cập nhật 09/12 (trong 24h) → lượt này không web search thêm, dùng lại dữ liệu cũ. Lặp lại tra vào các thứ Hai tới.
+## Xu hướng đáng làm (xếp theo ưu tiên, cập nhật 13/12)
+- **Gemini Tasks mở miễn phí 190 nước từ 02/12 (có VN)** — nhờ Gemini tự đọc hộp mail, **soạn sẵn trả lời cho email/tin nhắn chưa trả lời** → khớp đúng khuôn thắng "AI làm hộ việc ngại làm" (như bài 13), lại đúng Gemini — làm ngay 1 bài mẫu "Gemini đọc hộp mail, viết trả lời hộ trong X giây". Nguồn 200lab.io, cafef.vn, tra 13/12
+- Sửa ảnh bằng 1 câu (Nano Banana 3, Gemini) — cập nhật: chọn đúng vật thể để sửa, tách lớp, nền trong suốt, zoom 8K → có thể làm thêm bài "tách người/vật lấy nền trong suốt" ngoài bài 08/20 đã có — Gemini free, tra 13/12 (digiagent.vn)
+- ChatGPT bản free bỏ giới hạn chat + nút "Think" (suy luận sâu hơn) — tin tốt nhưng không phải Gemini nên ưu tiên thấp hơn; có thể làm 1 bài "bật Think khi câu khó nói cần ChatGPT suy nghĩ kỹ" — tra 13/12 (vov.gov.vn)
+- Luyện nói tiếng Anh bằng Gemini Live (Gemini 4 Live) — trò chuyện giọng nói nhanh ~3 lần, giọng địa phương → mẹo "luyện nói 1 phút với AI" — Gemini free, tra 09/12
+- Demo mọi mẹo trên Gemini, câu lệnh tiếng Việt — Gemini đang tăng mạnh ở VN (thị phần ~21%, +315%/năm; 89% câu lệnh tiếng Việt) → ưu tiên quay Gemini hơn ChatGPT, nhắm sinh viên/học tập — nguồn vietnamnet.vn, tra 09/12
+- Chủ đề mùa lễ (Noel còn ~12 ngày, tổng kết năm, mục tiêu năm mới, nhảy việc sau Tết) — mẹo AI viết lời chúc/tổng kết/kế hoạch năm mới — đã gán bài 20, 26, 29 trong lịch
+- Không theo: Gemini GIF động (chưa có ở VN), tính năng chỉ có ở Mỹ, tin đồn model chưa kiểm chứng
+- docs/research.md mục Trend đã cập nhật 13/12 (mục "Cập nhật 13/12/2026"). Lặp lại tra vào thứ Hai tới hoặc khi PM yêu cầu.
 
 ## Bài thắng (12/12, anh chỉ ra)
 - **Bài 13 "Email khó nói nhất, AI viết trong 10 giây"** (đăng 11/12 21:30): sau <1 ngày **YouTube 208 xem** (cao nhất kênh; bài 04 cùng khuôn "AI viết… trong 10 giây" 200 xem qua 3 ngày), **FB 219 xem / 208 người, 68 qua giây 3 (31%)**, 98,6% người lạ, 99% từ Reels, +1 theo dõi. Điểm yếu: xem TB 4 giây, rớt nhiều nhất ở 0:01, 0 thích/bình luận/chia sẻ cả 2 nền tảng.

@@ -49,6 +49,14 @@ Nguồn: tìm trên YouTube (đã đăng nhập) với 3 truy vấn `mẹo chatg
 - Nguồn: momenticmarketing.com/ai-updates, warigonganga.substack.com (tuần 30/11–04/12), vietnamnet.vn (thị phần Gemini), vietnamnet.vn (người Việt dùng Gemini làm gì).
 - **Lặp lại mỗi thứ Hai:** tra nhanh tính năng mới của ChatGPT/Gemini có bản free ở VN, đổi tối đa 2 bài "ý tưởng" trong tuần tới.
 
+### Cập nhật 13/12/2026 (web search, 4 ngày sau lần tra trước)
+
+- **Gemini Tasks mở miễn phí 190 nước kể từ 02/12/2026, có Việt Nam** (trước đó chỉ ở Mỹ từ 17/11): bật ở app Gemini, gạt "Chat" sang "Task", nhờ Gemini tự đọc hộp mail và **soạn sẵn câu trả lời cho các email chưa trả lời trong tuần** (ví dụ có sẵn), hoặc canh giá vé, theo dõi hoá đơn. Khớp đúng khuôn thắng "AI làm hộ việc ngại làm" — ưu tiên cao nhất, làm mẫu "nhờ Gemini đọc hộp mail, soạn trả lời hộ trong X giây". Nguồn: 200lab.io, cafef.vn, cellphones.com.vn (tra 13/12/2026).
+- **ChatGPT bản miễn phí bỏ giới hạn chat văn bản + thêm nút "Think"** (suy luận sâu hơn cho câu hỏi khó), model mặc định mới GPT-5.6 Luna, giảm 62% lỗi — tin tốt nhưng không phải Gemini nên xếp ưu tiên thấp hơn; có thể làm mẹo "bật Think khi cần ChatGPT trả lời câu khó nói kỹ càng hơn". Nguồn: vov.gov.vn, vnreview.vn (tra 13/12/2026).
+- **Nano Banana 3 (Gemini) — cập nhật thêm chi tiết**: chọn đúng vật thể để sửa, tách ảnh thành nhiều lớp (layer), nền trong suốt, zoom tới 8K — vẫn hợp mẹo "sửa ảnh bằng 1 câu" đã lên bài 08/20, có thể làm thêm bài "tách người/vật khỏi ảnh lấy nền trong suốt". Nguồn: digiagent.vn (tra 13/12/2026).
+- **Không theo:** tính năng tạo GIF động của Gemini free — chưa có ở Việt Nam (chỉ Mỹ/Nhật/Hàn/Úc/Canada/Anh/Đức/Pháp theo bài tra được).
+- Mùa lễ (Noel còn ~12 ngày, tổng kết năm, mục tiêu năm mới) vẫn đúng, giữ nguyên các bài đã gán (20, 26, 29).
+
 ## Bài học từ số liệu
 
 | Ngày | Bài | Xem | Xem có chủ đích | Xem TB / dài | Ở lại / lướt qua | Thích·Chia sẻ·Sub | Nhận xét → làm gì |
