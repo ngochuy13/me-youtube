@@ -135,6 +135,7 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 - 09:0x check_stats/mkt_report: bài 01 24,8% (tăng nhẹ), bài 04 8,5% (đổi tiêu đề không cứu được), bài 07 vẫn 0 xem >68h (API bình thường). SỬA LẠI kết luận cũ: bài 13-15 view cao nhưng % ở lại xem YT chỉ 4,8-6,6% (kém hơn cả bài 04) — do thuật toán đẩy rộng test, không phải hook tốt. Đã `send` báo anh.
 - Sự cố: lock `tools/agent.py` chạy trùng 2 phiên PM 2 lần sáng nay (mkt_trend 08:57, check_stats/mkt_report 09:02) — không hỏng dữ liệu nhưng tốn gấp đôi token. Đã `send` báo anh, chờ duyệt sửa agent.py.
 - 12:3x mkt_comments: 0 bình luận thật (YT/FB/TikTok, IG vẫn 0 bài). Sửa bug `upload.py comments()` đếm nhầm comment kênh tự đăng (ghim) là "chưa trả lời" → gây gate báo giả mỗi 12h; đã lọc theo `authorChannelId`, kiểm lại trả về rỗng đúng kỳ vọng.
+- 14:3x: kiểm lại Reel FB bài 35 theo yêu cầu anh (nghi phiên trước bị cắt giữa chừng) — xác nhận THẬT đã có trên Scheduled 19:00 13/12, log cũ đúng, không tạo trùng. Content tối ưu: bài 07 Studio xác nhận không vi phạm/không hạn chế nhưng 0 view >70h (thuật toán không phân phối, hết cách sửa); bài 04 quyết định không dựng lại (Shorts đã đăng không đổi được file, view thấp không đáng công); nối link liên quan bài 35↔13; viết sẵn kịch bản bài 36 (nhắc nợ khách, Gemini).
 
 ## 11/12/2026 — sửa video dài 31 ít view (anh bảo)
 - Nguyên nhân: kênh 2 sub, 75/76 view từ feed Shorts; không có cầu nối Shorts → video dài.

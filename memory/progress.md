@@ -1,11 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 13/12 10:16 ⏭ Hẹn content_optimize lúc 10:16
-- 13/12 10:16 ⏭ Hẹn content_optimize lúc 10:16
-- 13/12 10:16 ⏭ Hẹn content_optimize lúc 10:16
-- 13/12 10:16 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $5.8 (mức ngày $2), để dành cho làm bài (không mở Claude, 0 token)
-- 13/12 10:16 ⏭ Hẹn mkt_trend lúc 11:16
-- 13/12 10:16 ⏭ Hẹn mkt_trend lúc 11:16
 - 13/12 10:16 ⏭ Hẹn mkt_trend lúc 11:16
 - 13/12 10:16 ⏭ Hẹn mkt_trend lúc 11:16
 - 13/12 10:16 ⏭ Hẹn mkt_trend lúc 11:16
@@ -80,3 +74,9 @@
 - 13/12 14:01 [37baf9f7] ▶ Bắt đầu (content_make)
 - 13/12 14:23 [37baf9f7] Content: bai 35: da hen gio Reel FB (trang Dev . AI Dung Ngay) 13/12 19:00 cung gio YouTube, caption day du (GUI TUCHOI, 3 dong check, cau lenh nguyen van, AI label bat), xac nhan qua Content Library > Scheduled. Instagram @ngochuy13: toggle Share to Instagram hien 'On' luc dau nhung ngay khi chon 'Schedule for later' thi tu dong chuyen 'Off' va bi khoa xam (khong bam duoc) - dung bug da ghi 12/12, khong co cach sua trong pham vi. Khong dang TikTok bai nay (dang tam dung toan kenh theo quyet dinh PM). Calendar.md da ghi chu. Bai 35 xong toan bo cac buoc dang/hen gio.
 - 13/12 14:26 [37baf9f7] PM: bai 35 xong toan bo (YouTube+FB hen 19:00, IG loi cu, bo TikTok). Da cap nhat board/journal. Viec ke: do % o lai xem bai 35 sau 19:00 roi moi lam 36-39.
+- 13/12 14:27 [37baf9f7] ■ Xong: Đã push, working tree sạch.  **Tóm tắt vòng này:** Bài 35 ("từ chối sếp giao thêm việc") đã hoàn tất toàn bộ — YouTube hẹn 13/12 19:00, Reel FB hẹn 19:00 cùng giờ, bỏ TikTok (đang tạm dừng toàn kênh),
+- 13/12 14:27 ⏭ Hẹn content_optimize lúc 14:27
+- 13/12 14:27 [bc0feba0] ▶ Bắt đầu (content_optimize, user)
+- 13/12 14:29 [bc0feba0] Content: bai 35: da kiem tra lai THAT tren Facebook Content Library > Scheduled (khong tin log cu) - xac nhan Reel 'Tu choi viec them tu sep trong 10 giay' DA co that, hien dung 'Scheduled - Dec 13, 2026, 7:00 PM', dung caption/cau lenh bai 35. Khong co tab treo tu phien truoc (chi co New Tab). Khong tao Reel moi (tranh trung). Instagram van loi cu (khong co bai, toggle tu tat khi chon Schedule). Khong dong TikTok. calendar.md khong doi (da dung thuc te). Bai 35 xong that su toan bo cac buoc dang/hen gio.
+- 13/12 14:51 [bc0feba0] Content: toi uu bai lien quan (13/12) - (1) Bai 07 hVjJmQmX5UA: kiem tra THAT tren YouTube Studio (chuyen dung kenh Dev AI Dung Ngay, truoc do nham kenh What If Viet) - khong co canh bao ban quyen/vi pham/han che do tuoi, 'Thong bao xac nhan quyen so huu': khong co, Che do hien thi = Cong khai, link cong khai phat binh thuong. Pham vi tiep can: 0 view/0 nguoi xem rieng biet tu luc dang (>70h), khong co nguon traffic nao - ket luan: KHONG phai loi ky thuat/vi pham, giong bi thuat toan khong phan phoi, Content khong co hanh dong nao them de sua. (2) Bai 04 _9skVX5Xw9g: XAC NHAN hook sai cong thuc CLAUDE.md (mo bang VAN DE truoc/sau thay vi KET QUA). Quyet dinh KHONG dung lai video: Studio khong co nut 'Thay video' cho Shorts da dang (chi co Tai xuong/Xoa/Quang ba/Len y tuong), dung lai = phai tao video ID moi = trung y, ma view qua thap (202) khong dang chi phi. Ghi ly do day du vao docs/research.md muc Toi uu. (3) Noi link lien quan: sua desc Acnbwm-qPs8 (bai 35) va n1fB0LfMmsY (bai 13) noi 2 chieu loat KHO NOI (trong han muc 2 video/ngay). (4) Da thu meo that tren Gemini free (13/12, tro chuyen tam thoi) cho bai 36 'nhac no khach 2 thang 3 trieu', chup 2 anh content/clips/36-ket-qua-tin-nhan.png va 36-lenh-gemini.png, viet kich ban content/scripts/36-nhac-no-khach.md (theme chanh, hook hien so tien/thoi gian cu the ngay khung 0, khac khuon 13-15), calendar.md cap nhat trang thai kich ban xong. Chua dung video/dang - de lan content_make sau.
+- 13/12 14:52 [bc0feba0] PM: bai 35 xac nhan THAT da hen Reel FB 19:00 13/12 (khong trung); Content toi uu xong bai 07 (0 view >70h do thuat toan, khong vi pham) + bai 04 (quyet dinh khong dung lai) + noi link 35-13 + kich ban bai 36 san sang.
