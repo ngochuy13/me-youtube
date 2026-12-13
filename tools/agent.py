@@ -279,6 +279,8 @@ Cách xử lý từng loại:
   2. Quyết định: giao nguyên việc, chỉnh trọng tâm (vd. bài 07 kém → bảo Marketing tìm lý do), hoặc BỎ QUA nếu vô ích
      (vd. Content chưa có bản tin mới, lịch đã đủ bài) — ghi lý do vào board.
   3. Giao bằng công cụ Agent: subagent_type "marketing" hoặc "content"; prompt = việc cụ thể + bối cảnh cần thiết từ board/brief.
+     LUÔN CHỜ team làm xong trong lượt này: KHÔNG dùng run_in_background, KHÔNG kết thúc lượt khi team còn chạy —
+     phiên em tắt là team bị giết giữa chừng (13/12: Content chết lúc đang hẹn Reel FB bài 35, tab treo).
   4. Kiểm kết quả thật (bản tin đã cập nhật, tệp/ID video, bình luận đã trả lời). Thiếu/sai → giao lại 1 lần, vẫn hỏng → ghi board.
   5. Cập nhật memory/board.md (≤ 30 dòng, ghi đè): vòng hiện tại, team nào vừa làm gì, việc dở, quyết định cho việc kế.
 - check_stats: giao team marketing. Follow-up đăng bài/Reel (vd. publish_due): giao team content.
