@@ -1,9 +1,11 @@
 # Bảng việc của PM
 
-Vòng 13/12 19:3x — ĐANG CHẠY: 3 sự kiện gộp (content_make, tiktok_post, mkt_trend).
-- **content_make**: đã giao Content làm bài #21 "Học từ video dài: dán transcript → tóm tắt + flashcard" (slot 21:30 hôm nay, sớm nhất còn "ý tưởng" trong lịch). Yêu cầu: thử mẹo thật, kịch bản (theme khác 17/18), dựng, QA, hẹn YouTube+FB(+IG) 21:30, KHÔNG đăng TikTok bài này (giữ nhịp). LƯU Ý LỖI: agent lỡ gọi ở chế độ background (phạm luật "luôn chờ trong lượt") — đang chờ thông báo kết quả thật, CHƯA xác nhận xong, chưa commit.
-- **tiktok_post (bài 15)**: BỎ QUA lúc 19:3x — bài 35 mới hẹn TikTok 19:00 hôm nay (chỉ 35 phút trước), chưa đủ 3 tiếng theo luật (CLAUDE.md 13/12). Đã tự hẹn lại `timer add 2026-12-13T22:00 tiktok_post` để đăng bài 15 lúc 22:00 tối nay (đủ 3h từ bài 35).
-- **mkt_trend**: BỎ QUA lúc 19:3x — bản tin brief.md đã cập nhật mục Xu hướng hôm nay 13/12 09:05, tự ghi "tra lại thứ Hai tới hoặc khi PM yêu cầu"; chưa quá vài giờ nên không giao lại Marketing, tránh tốn token trùng việc. Vòng lặp 5-việc sẽ tự đưa lại mkt_trend ở vòng sau nếu cần.
+Vòng 13/12 21:01 — content_make: bài #21 XONG THẬT (xác nhận qua Content, không phải giao nền nữa).
+- YouTube: https://youtube.com/shorts/56wBTROjEqQ (đăng ngay, công khai, nhãn AI bật).
+- Facebook: https://www.facebook.com/reel/1897494568267467 (đăng ngay, xác nhận qua Content Library Published).
+- Instagram: vẫn 0 bài (lỗi cross-post cũ, xảy ra cả khi đăng ngay không hẹn giờ — không phải lỗi Content).
+- TikTok: KHÔNG đăng (bài 21 không nằm trong hàng đợi TikTok đã duyệt: 13,14,35 xong → tiếp 15,12,11,10,31).
+- calendar.md dòng 21 đã cập nhật "đã đăng". Đã commit (5f1639e + commit mới sau bài 21).
 
 Mang theo từ vòng trước (chưa đổi):
 - TikTok hàng đợi bù theo thứ tự anh duyệt: 13,14 (đã có sẵn), 35 (đã đăng 19:00 hôm nay), tiếp theo 15 (hẹn 22:00 tối nay), rồi 12, 11, 10, 31. Luật: tối đa 2 bài/ngày, cách nhau ≥3 tiếng, đổi caption, không đăng dồn.

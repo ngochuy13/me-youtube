@@ -16,7 +16,7 @@ CHỮ:
 Video 1 tiếng
 Học xong trong 3 phút
 CLIP: 21-ket-qua-flashcard.png
-ĐỌC: Video dài một tiếng? Giờ học xong nội dung chỉ trong ba phút, không cần xem lại.
+ĐỌC: Video dài một tiếng, học xong chỉ trong ba phút.
 
 ## truoc-sau
 CHỮ:

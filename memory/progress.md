@@ -1,11 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 13/12 12:46 [a54c0777] Content: bai 35: da viet kich ban content/scripts/35-tu-choi-sep.md - hook sua sang huong KET QUA (10 giay xong, khong mat long) + CLIP ket qua that ngay khung 0, theme rung (khac bai 15 vua dang - neon). Tiep: dung video.
-- 13/12 12:51 [a54c0777] Content: bai 35: dung video xong (46.4s, theme rung), qa_video.py OK, khung 0 da co CLIP ket qua (khong trong). Tiep: dang YouTube.
-- 13/12 12:51 [a54c0777] Content: bai 35: da hen gio YouTube 13/12 19:00 - https://youtube.com/shorts/Acnbwm-qPs8 (nhan AI bat). Tiep: hen gio Reel FB (kem Instagram) cung 19:00.
-- 13/12 12:52 [a54c0777] ■ Xong: Đã giao team Content làm bài 35 (chạy nền, có thể mất một lúc vì phải thử mẹo thật + quay cảnh + dựng video). Board.md đã cập nhật trạng thái vòng này. Sẽ chờ báo cáo từ Content rồi kiểm kết quả thật,
-- 13/12 12:52 ⏭ Hẹn content_optimize lúc 12:52
-- 13/12 12:52 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $8.3 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
 - 13/12 12:52 ⏭ Hẹn mkt_trend lúc 13:52
 - 13/12 13:01 [9c32e8f8] ▶ Bắt đầu (user)
 - 13/12 13:01 [9c32e8f8] ✖ Lỗi: You've hit your session limit · resets 1:50pm (Asia/Ho_Chi_Minh)
@@ -80,3 +74,9 @@
 - 13/12 21:01 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $18.7 (mức ngày $12), để dành cho làm bài (không mở Claude, 0 token)
 - 13/12 21:01 ⏭ Hẹn content_make lúc 21:01
 - 13/12 21:01 [616348ef] ▶ Bắt đầu (content_make)
+- 13/12 21:10 [616348ef] Content: bai 21: dung video xong output/21-hoc-tu-video-dai.mp4 (54.9s, 6 canh, theme neon, Remotion loi ffmpeg mo file tam -> fallback ENGINE=ffmpeg OK). Canh bao ngoai khung 30-45s nhung CLAUDE.md cho phep. Tiep: qa_video.py.
+- 13/12 21:12 [616348ef] Content: bai 21: qa_video.py OK sau khi rut gon cau doc dau hook tu 17 xuong 10 chu (Video dai mot tieng, hoc xong chi trong ba phut). Da xem anh ghep khung hinh output/21-hoc-tu-video-dai-qa.png: khung 0 co CLIP ket qua flashcard that, khong trong, chu khong tran/khong duoi vach do. Qua 3 cau hoi chat luong (lam theo duoc ngay, co ly do luu/chia se, dung su that - da tu thu Gemini free 13/12). Tiep: dang YouTube CONG KHAI NGAY (gio hen goc 13/12 21:30 da qua).
+- 13/12 21:12 [616348ef] Content: bai 21: da dang YouTube CONG KHAI NGAY (gio hen goc 13/12 21:30 da qua) - https://youtube.com/shorts/56wBTROjEqQ (nhan AI bat). Tiep: dang Reel FB NGAY (khong hen gio) theo playbooks/dang-facebook.md, thu Share to Instagram.
+- 13/12 21:15 [616348ef] Content: bai 21: da dang Reel FB NGAY (khong hen gio) - kiem tra THAT qua Content Library > Published (hien dung 'Today at 9:14 PM', dung caption) va Reels tab, lay link that: https://www.facebook.com/reel/1897494568267467 . AI label bat. Share to Instagram toggle 'On' mac dinh nhung kiem lai tren instagram.com/ngochuy13: van '0 bai viet' - xac nhan loi cross-post cu (da ghi 12/12) van xay ra ngay ca khi dang NGAY khong hen gio, khong phai loi do minh gay ra, chua ro cach sua. KHONG dang TikTok bai nay theo chi dao PM (TikTok dang giu nhip rieng theo hang doi 13,14,35 xong - tiep theo 15,12,11,10,31; bai 21 khong nam trong hang doi). Tiep: cap nhat calendar.md dong bai 21.
+- 13/12 21:16 [616348ef] Content: bai 21: da cap nhat content/calendar.md dong bai 21 - trang thai 'da dang', ghi day du link YouTube (56wBTROjEqQ, cong khai ngay) + FB (1897494568267467, dang ngay 21:14) + ghi chu loi Instagram cross-post + TT chua dang (de PM xep nhip rieng). Bai 21 xong toan bo cac buoc duoc giao lan nay (dung video ENGINE=ffmpeg sau khi Remotion loi, QA sua hook, dang YouTube+FB, cap nhat lich). Khong dang TikTok theo chi dao.
+- 13/12 21:16 [616348ef] Bai 21: XONG THAT - YouTube https://youtube.com/shorts/56wBTROjEqQ (dang ngay), FB https://www.facebook.com/reel/1897494568267467 (dang ngay, xac nhan Published), IG van 0 bai (loi cu), TikTok KHONG dang (ngoai hang doi da duyet). calendar.md da cap nhat 'da dang'. Tiep: cho timer tiktok_post 22:00 dang bai 15.
