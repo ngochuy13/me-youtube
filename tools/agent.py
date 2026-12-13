@@ -110,13 +110,17 @@ def schedule_stage(c, typ, minutes):
 
 def ensure_cycle(c):
     """Vòng phải luôn có đúng 1 bước đang chờ (hẹn giờ hoặc sự kiện). Mất (DB mới, lỗi) → bắt đầu lại từ bước 1."""
-    marks = ",".join("?" * len(CYCLE_TYPES))
-    alive = c.execute(f"SELECT 1 FROM timers WHERE status='active' AND type IN ({marks})", CYCLE_TYPES).fetchone() \
-        or c.execute(f"SELECT 1 FROM events WHERE status IN ('pending','running') AND type IN ({marks})",
-                     CYCLE_TYPES).fetchone()
-    if not alive:
+    if not cycle_alive(c):
         schedule_stage(c, CYCLE_TYPES[0], 0)
         log("vòng: bắt đầu từ bước 1")
+
+
+def cycle_alive(c):
+    """Vòng còn bước đang chờ (hẹn giờ hoặc sự kiện chưa xong)?"""
+    marks = ",".join("?" * len(CYCLE_TYPES))
+    return c.execute(f"SELECT 1 FROM timers WHERE status='active' AND kind='cycle' AND type IN ({marks})", CYCLE_TYPES).fetchone() \
+        or c.execute(f"SELECT 1 FROM events WHERE status IN ('pending','running') AND type IN ({marks})",
+                     CYCLE_TYPES).fetchone()
 
 
 def new_round(c, ts):
@@ -133,6 +137,8 @@ def advance_cycle(c, evs):
             continue
         st = c.execute("SELECT status FROM events WHERE id=?", (e["id"],)).fetchone()["status"]
         if st in ("done", "failed"):
+            if cycle_alive(c):      # 13/12/2026: sự kiện trùng không được đẻ thêm bước — vòng chỉ có 1 bước chờ
+                continue
             nxt = CYCLE_TYPES[(CYCLE_TYPES.index(e["type"]) + 1) % len(CYCLE_TYPES)]
             due = schedule_stage(c, nxt, CYCLE_GAP if nxt == CYCLE_TYPES[0] else 0)
             note(f"⏭ Hẹn {nxt} lúc {due:%H:%M}")
@@ -390,7 +396,8 @@ MAKE_AHEAD_H = 36       # bài chưa hẹn giờ sớm nhất còn xa hơn bấy
 
 # Ngân sách token (anh, 10/12/2026): hạn mức TUẦN của gói đặt lại 04:00 thứ Năm (giờ VN); hạn mức PHIÊN tính theo
 # khung 5 giờ, dùng chung với anh. Đo bằng cost ước tính của các phiên agent (đô API, chỉ để so tương đối).
-WEEK_USD = float(os.environ.get("AGENT_WEEK_USD", "60"))      # phần của agent trong 1 tuần hạn mức
+# 13/12/2026 anh: tuần này agent được dùng phần còn lại của gói tới thứ Ba (anh đi du lịch tới thứ Sáu) → 105.
+WEEK_USD = float(os.environ.get("AGENT_WEEK_USD", "105"))      # phần của agent trong 1 tuần hạn mức
 WINDOW_USD = float(os.environ.get("AGENT_5H_USD", "8"))       # tối đa trong 5 giờ gần nhất, chừa khung cho anh
 RESET_WD, RESET_H = 3, 4                                       # thứ Năm 04:00
 
@@ -454,9 +461,36 @@ def gate(c, typ):
     return None
 
 
+def take_lock():
+    """Giành khoá NGUYÊN TỬ (13/12/2026: Task Scheduler + dashboard tick cùng giây từng chạy 2 phiên song song)."""
+    try:
+        fd = os.open(LOCK, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+    except FileExistsError:
+        return False
+    os.write(fd, json.dumps({"pid": os.getpid(), "started": NOW().isoformat()}).encode())
+    os.close(fd)
+    return True
+
+
+def release_lock():
+    """Chỉ xoá khoá của chính tiến trình này, không xoá khoá của tiến trình khác."""
+    try:
+        if json.loads(LOCK.read_text()).get("pid") == os.getpid():
+            LOCK.unlink(missing_ok=True)
+    except (OSError, ValueError, AttributeError):
+        pass
+
+
 def worker(c, force=False):
-    if recover(c):
+    if recover(c) or not take_lock():
         return "đang có worker chạy"
+    try:
+        return _work(c, force)
+    finally:
+        release_lock()
+
+
+def _work(c, force=False):
     q = "SELECT * FROM events WHERE status='pending'" + ("" if force else " AND ready<=?")
     evs = c.execute(q + " ORDER BY id", () if force else (NOW().isoformat(),)).fetchall()
     if not evs:
@@ -524,8 +558,6 @@ def worker(c, force=False):
             summary = (r.stdout or r.stderr)[-400:]
     except subprocess.TimeoutExpired:
         ok, summary = False, "quá 60 phút"
-    finally:
-        LOCK.unlink(missing_ok=True)
     if resume and not ok and "No conversation found" in summary:   # phiên cũ mất → lần sau chạy phiên mới
         log("phiên cũ không còn, lần sau chạy mới")
     note(("■ Xong: " if ok else "✖ Lỗi: ") + summary.replace("\n", " ")[:200], sid)
