@@ -1,26 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 12/12 18:31 ⏭ Hẹn mkt_report lúc 18:31
-- 12/12 18:31 ⏭ Hẹn mkt_report lúc 18:31
-- 12/12 18:31 ⏭ Bỏ qua Số liệu — hôm nay đã tiêu $11.1 (mức ngày $3), để dành cho làm bài (không mở Claude, 0 token)
-- 12/12 18:31 ⏭ Hẹn mkt_comments lúc 18:31
-- 12/12 18:31 ⏭ Hẹn mkt_comments lúc 18:31
-- 12/12 18:31 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $11.1 (mức ngày $3), để dành cho làm bài (không mở Claude, 0 token)
-- 12/12 18:31 ⏭ Hẹn content_make lúc 18:31
-- 12/12 18:31 ⏭ Hẹn content_make lúc 18:31
-- 12/12 18:31 ⏭ Bỏ qua Sản xuất — hôm nay đã tiêu $11.1, gấp đôi mức ngày — làm tiếp ngày mai (không mở Claude, 0 token)
-- 12/12 18:31 ⏭ Hẹn content_optimize lúc 18:31
-- 12/12 18:31 ⏭ Hẹn content_optimize lúc 18:31
-- 12/12 18:31 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $11.1 (mức ngày $3), để dành cho làm bài (không mở Claude, 0 token)
-- 12/12 18:31 ⏭ Hẹn mkt_trend lúc 19:31
-- 12/12 18:31 ⏭ Hẹn mkt_trend lúc 19:31
-- 12/12 19:31 ⏭ Bỏ qua Xu hướng — hôm nay đã tiêu $11.1 (mức ngày $3), để dành cho làm bài (không mở Claude, 0 token)
-- 12/12 19:31 ⏭ Hẹn mkt_report lúc 19:31
-- 12/12 19:31 ⏭ Hẹn mkt_report lúc 19:31
-- 12/12 19:31 ⏭ Bỏ qua Số liệu — hôm nay đã tiêu $11.1 (mức ngày $3), để dành cho làm bài (không mở Claude, 0 token)
-- 12/12 19:31 ⏭ Hẹn mkt_comments lúc 19:31
-- 12/12 19:31 ⏭ Hẹn mkt_comments lúc 19:31
-- 12/12 19:31 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $11.1 (mức ngày $3), để dành cho làm bài (không mở Claude, 0 token)
 - 12/12 19:31 ⏭ Hẹn content_make lúc 19:31
 - 12/12 19:31 ⏭ Hẹn content_make lúc 19:31
 - 12/12 19:31 ⏭ Bỏ qua Sản xuất — hôm nay đã tiêu $11.1, gấp đôi mức ngày — làm tiếp ngày mai (không mở Claude, 0 token)
@@ -80,3 +59,24 @@
 - 13/12 09:08 [6f68ef08] Marketing: Da doc lai % o lai xem bai 01 (24,8%, tang nhe), 04 (8,5%, doi tieu de KHONG cai thien), 07 (van 0 xem sau 68h, bat thuong keo dai - can kiem tra ky thuat). Doc moi bai 13/14/15: view cao (81-222) nhung % o lai xem rat thap (4,8-6,6% YT, TB xem 2-4s FB) - view do thuat toan day, khong phai hook tot; sua lai nhan dinh bai thang 12/12. Instagram van 0 bai, TikTok 0 xem. 0 binh luan moi ca 4 nen tang. Da ghi vao memory/brief.md.
 - 13/12 09:09 [0899904c] Marketing: Phat hien trung viec - phien PM khac (6f68ef08) da lam xong check_stats(01/04/07)+mkt_report va ghi memory/brief.md luc 09:08 truoc khi phien nay kip ghi (tool Edit bao 'File has been modified since read' 2 lan). Da tu doc lai doc lap qua YouTube Studio + upload.py stats + Chrome (FB/IG Meta Business Suite, TikTok Studio) va XAC NHAN KHOP 100% voi so lieu da ghi: bai 01 89 xem/24,8% o lai xem (tang nhe tu 23,9%), bai 04 202 xem/8,5% o lai xem (doi tieu de 11/12 KHONG cai thien, van hook yeu nhat), bai 07 van 0 xem/0 thich sau ~68h (bat thuong keo dai, nghi han che phan phoi); 0 binh luan moi ca 4 nen tang (YouTube, FB, Instagram, TikTok); chua co bai thang moi khac bai 13 (va brief da tu sua lai: bai 13-15 view cao nhung % o lai xem rat thap 4,8-6,6%, nghi do thuat toan day khong phai hook tot). KHONG ghi de brief.md them (de tranh noi dung trung/mau thuan, du lieu da dung va day du). Day la LAN THU 2 loi khoa chay song song (truoc o mkt_trend 08:57, gio o check_stats/mkt_report 09:02-09:03, 2 phien PM 6f68ef08 va 0899904c) - de nghi anh/PM uu tien sua tools/agent.py lock truoc khi loi xay ra o content_make/upload (se ton gap doi tien thuc, khong chi token).
 - 13/12 09:11 [0899904c] PM: xac nhan Marketing (phien 6f68ef08) da hoan thanh check_stats(01/04/07)+mkt_report luc 09:08, khong bi ngat that; phien nay (0899904c) kiem lai doc lap, so khop 100%, khong ghi de trung. Cap nhat board.md (sua ket luan bai thang 12/12: bai 13-15 retention thap 4,8-6,6%, khong phai hook tot), journal.md, da send 2 tin (ket qua so lieu + loi khoa lap lan 2). Sap commit+push.
+- 13/12 09:12 [0899904c] ■ Xong: 07 + toàn kênh). Phát hiện quan trọng: bài 13-15 (loạt KHÓ NÓI) view cao nhưng % ở lại xem YouTube chỉ 4,8–6,6% — kém hơn cả bài 04, do thuật toán đẩy rộng chứ không phải hook tốt. Đã sửa lại board.md
+- 13/12 09:12 ⏭ Hẹn mkt_comments lúc 09:12
+- 13/12 09:12 ⏭ Hẹn mkt_comments lúc 09:12
+- 13/12 09:12 ⏭ Hẹn mkt_comments lúc 09:12
+- 13/12 09:12 ⏭ Hẹn mkt_comments lúc 09:12
+- 13/12 09:12 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $3.7 (mức ngày $2), để dành cho làm bài (không mở Claude, 0 token)
+- 13/12 09:12 ⏭ Hẹn content_make lúc 09:12
+- 13/12 09:12 ⏭ Hẹn content_make lúc 09:12
+- 13/12 09:12 ⏭ Hẹn content_make lúc 09:12
+- 13/12 09:12 ⏭ Hẹn content_make lúc 09:12
+- 13/12 09:12 ⏭ Bỏ qua Sản xuất — hôm nay đã tiêu $3.7, gấp đôi mức ngày — làm tiếp ngày mai (không mở Claude, 0 token)
+- 13/12 09:12 ⏭ Hẹn content_optimize lúc 09:12
+- 13/12 09:12 ⏭ Hẹn content_optimize lúc 09:12
+- 13/12 09:12 ⏭ Hẹn content_optimize lúc 09:12
+- 13/12 09:12 ⏭ Hẹn content_optimize lúc 09:12
+- 13/12 09:12 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $3.7 (mức ngày $2), để dành cho làm bài (không mở Claude, 0 token)
+- 13/12 09:12 ⏭ Hẹn mkt_trend lúc 10:12
+- 13/12 09:12 ⏭ Hẹn mkt_trend lúc 10:12
+- 13/12 09:12 ⏭ Hẹn mkt_trend lúc 10:12
+- 13/12 09:12 ⏭ Hẹn mkt_trend lúc 10:12
+- 13/12 09:14 [6f68ef08] PM (phien 6f68ef08): phat hien phien PM khac (0899904c) cung xu ly trung su kien check_stats/mkt_report (loi khoa lap lan 2, da ghi board.md) - phien do da tu kiem lai doc lap, cap nhat board.md/brief.md/journal.md va commit+push (9df4511) truoc khi phien nay kip ghi. Xac nhan noi dung dung, khong lam lai/khong ghi de trung. Dung phien nay o day, chi commit rieng progress.md.
