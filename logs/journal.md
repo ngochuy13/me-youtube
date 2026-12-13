@@ -129,6 +129,11 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 - 08:4x content_make (2 sự kiện trùng, gộp 1): giao Content làm bài 15 "Giải thích khái niệm 3 mức" (Gemini, ví dụ "lãi suất kép") từ ý tưởng → kịch bản → dựng → đăng.
 - Kết quả bài 15: YouTube hẹn 12/12 12:00 (youtube.com/shorts/yDb2g-UocGk); FB Reel hẹn 12:00 (Instagram không bật được khi hẹn giờ, đúng quy luật cũ); TikTok hẹn 12:00. calendar.md đã cập nhật "đã hẹn giờ".
 
+## 2026-12-13
+- 08:57 mkt_trend: Gemini Tasks free/VN (tự trả lời email) khớp khuôn KHÓ NÓI — ghi research.md + brief.md.
+- 09:0x check_stats/mkt_report: bài 01 24,8% (tăng nhẹ), bài 04 8,5% (đổi tiêu đề không cứu được), bài 07 vẫn 0 xem >68h (API bình thường). SỬA LẠI kết luận cũ: bài 13-15 view cao nhưng % ở lại xem YT chỉ 4,8-6,6% (kém hơn cả bài 04) — do thuật toán đẩy rộng test, không phải hook tốt. Đã `send` báo anh.
+- Sự cố: lock `tools/agent.py` chạy trùng 2 phiên PM 2 lần sáng nay (mkt_trend 08:57, check_stats/mkt_report 09:02) — không hỏng dữ liệu nhưng tốn gấp đôi token. Đã `send` báo anh, chờ duyệt sửa agent.py.
+
 ## 11/12/2026 — sửa video dài 31 ít view (anh bảo)
 - Nguyên nhân: kênh 2 sub, 75/76 view từ feed Shorts; không có cầu nối Shorts → video dài.
 - Đã làm: playlist 'Mẹo AI dùng ngay' (PLVXVGu6Q68DI) gồm 31 + mọi Short; bình luận link bài 31 dưới Short 01–06 (chưa ghim — anh ghim tay); bản trùng bài 08 Vbn-bhdrN8A → private, giữ 0jS5AcRc8ds.

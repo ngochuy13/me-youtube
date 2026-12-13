@@ -1,24 +1,19 @@
 # Bảng việc của PM
 
-Trạng thái 12/12 08:xx (vòng check_stats 07/08/09 + đăng bù FB bài 08 — xong):
-- **check_stats 07/08/09**: bài 09 tốt nhất kênh (30,0% ở lại xem, tăng đều 3 lần đọc 18,8%→27,8%→30,0%, hook "hết lỗi #VALUE! Excel" nên lặp lại); bài 08 giảm đều (13,2%→12,3%→10,6%); **bài 07 bất thường — 0 xem/0 like sau ~48h dù xác nhận qua API: public, processed, không bị từ chối** — khác hẳn 08/09 đăng cùng khung giờ. Đã `send` báo anh. Theo dõi tiếp ở timer 13/12 09:00 (gộp cùng bài 01+04).
-- **Bài 08 thiếu Reel Facebook** (phát hiện qua check_stats) → đã đăng bù ngay 12/12 08:31: https://www.facebook.com/share/r/1D9sH54qFY/ (nén qua fb_video.py, bật nhãn AI). calendar.md dòng 08 đã cập nhật.
-- **PHÁT HIỆN MỚI quan trọng — sửa lại giả thuyết cũ:** Instagram @ngochuy13 vẫn 0 bài dù toggle "Share to Instagram" hiện "On" **ngay cả khi đăng Reel NGAY (không hẹn giờ)** — bài 08 vừa test. Giả thuyết cũ "chỉ lỗi khi hẹn giờ" (ghi 10–11/12) **không còn đúng hoàn toàn**: lỗi xảy ra cả khi đăng ngay. Đây là lỗi kỹ thuật rộng hơn đã nghĩ, cần Marketing/PM điều tra lại cách nối tài khoản trong Meta Business Suite, chưa báo anh lần này (đã dùng hết 1 tin/lượt) — ưu tiên báo ở vòng mkt_report kế tiếp.
-- An toàn: lúc thao tác Content phát hiện clipboard trình duyệt có đoạn text lạ không liên quan ("Build app CallReal...") — không phải lệnh của PM, agent đã bỏ qua đúng, chỉ ghi lại. Không phải sự cố, không cần hành động thêm.
+Vòng 13/12 09:xx — xong: mkt_trend (Gemini Tasks free/VN tự trả lời email, khớp khuôn KHÓ NÓI) + check_stats/mkt_report (bài 01/04/07 + toàn kênh). Đã cập nhật docs/research.md + brief.md.
 
-Việc dở (không đổi nhiều vòng): chờ anh trả lời `ask` về TikTok bài 05 đăng trùng 2 lần — không tự xoá; video dài tuần 2 (20/12 CN) cân nhắc không đăng FB dạng Reel.
+**SỬA LẠI kết luận "bài thắng" 12/12 (quan trọng):** bài 13/14/15 (loạt KHÓ NÓI) view cao (81–210 YT, 104–222 FB) nhưng **% ở lại xem YouTube chỉ 4,8–6,6%** — kém hơn cả bài 04 (8,5%). FB cùng chiều: TB xem 2–4 giây, gần 0 tương tác. View cao do thuật toán đẩy rộng để test ("Đề xuất" 90–98% traffic), KHÔNG phải hook giữ chân tốt. Đã `send` báo anh.
 
-Việc kế (vòng sau): mkt_report tới thì ưu tiên báo anh phát hiện Instagram lỗi cả khi đăng ngay (mục trên); theo dõi bài 14 lên đúng giờ 12/12 07:00.
+**Hành động cho Content — ưu tiên cao:** bài 35 (19:00 hôm nay 13/12) vẫn "ý tưởng", chưa làm. Khi làm: KHÔNG copy khung 2 giây đầu kiểu bài 13-15 (chỉ hiện tin nhắn) — phải có CLIP kết quả rõ ngay khung 0 + hook nêu kết quả cụ thể (mục 3 CLAUDE.md). Làm xong bài 35 thì đo % ở lại xem trước khi làm tiếp 36–39, đừng làm cả loạt luôn.
 
-Xong (12/12 ~09:0x): bài 15 "Giải thích khái niệm 3 mức" (ví dụ lãi suất kép, Gemini) — đã hẹn giờ cả 3 nền tảng lúc 12/12 12:00: YouTube youtube.com/shorts/yDb2g-UocGk, FB Reel (Content Library xác nhận Scheduled), TikTok. Instagram không bật được khi hẹn giờ — đúng quy luật cũ (không phải phát hiện mới). calendar.md đã cập nhật. Ghi chú kỹ thuật cho lần sau: gõ caption TikTok nên Backspace rồi gõ lại 1 lần, ctrl+a+gõ ngay có lúc mất dấu tiếng Việt.
+Bài 07 (hVjJmQmX5UA): vẫn 0 xem/0 thích sau >68h, API xác nhận bình thường (public/processed/embeddable) — không có cờ lỗi lộ qua API, có thể bị hạn chế phân phối chỉ thấy trong Studio UI (đã nhờ anh xem trực tiếp qua `send`). Chưa có cách tự kiểm sâu hơn.
 
-An toàn: 2 agent Content cùng làm bài 15 song song (do 2 sự kiện content_make trùng gộp chưa đủ chặt) — đã tự kiểm tra lại trực tiếp qua YouTube API/FB Scheduled/TikTok Scheduled, xác nhận **không có bản trùng** (mỗi nền tảng đúng 1 bài). May vì agent 2 kiểm tra trước khi đăng. Rút kinh nghiệm: lần sau nếu thấy 2 sự kiện content_make trùng, chờ agent đầu báo xong hẳn rồi mới giao tiếp, tránh chạy song song.
+Bài 01: 24,8% ở lại xem (89 xem, tăng nhẹ). Bài 04: 8,5% (202 xem) — đổi tiêu đề 11/12 KHÔNG cứu được retention, vẫn hook yếu nhất kênh.
 
-Việc kế: theo dõi bài 15 lên đúng giờ 12:00; bài 16 (12/12 21:30) làm khi tới lượt.
+Instagram @ngochuy13 vẫn 0 bài (không đổi, đã báo nhiều lần, không lặp lại trong `send`).
 
-Vòng 13/12 09:xx (mkt_trend, anh bấm chạy ngay): Marketing đã tra xu hướng mới, cập nhật docs/research.md + brief.md.
-- **Phát hiện đáng chú ý nhất:** Gemini Tasks mở free 190 nước từ 02/12 (có VN) — tự đọc hộp mail, soạn sẵn trả lời email/tin nhắn chưa trả lời → khớp đúng khuôn đang thắng (bài 13 "khó nói... 10 giây"). Nên giao Content làm bài mẫu "Gemini đọc hộp mail, viết trả lời hộ" sớm (ưu tiên cao nhất trong lịch sắp tới, cùng hướng loạt KHÓ NÓI 35–39).
-- Khác: Nano Banana 3 thêm tách nền trong suốt (bài mới ngoài 08/20); ChatGPT free bỏ giới hạn chat + nút Think (ưu tiên thấp, không phải Gemini).
-- Chưa giao Content làm video — việc này chờ sự kiện content_make tới hoặc PM chủ động giao khi có khung lịch trống phù hợp.
+**SỰ CỐ KỸ THUẬT — lock `tools/agent.py` chạy trùng 2 lần sáng nay** (08:57 mkt_trend; 09:02 check_stats/mkt_report) — cả 2 lần kết quả trùng khớp nên không hỏng dữ liệu, nhưng tốn gấp đôi token/API. Đã `send` báo anh (xác nhận có trong logs/outbox.md). Rủi ro nếu lan tới content_make/upload: đăng trùng video thật. Chưa tự sửa agent.py — chờ anh duyệt.
 
-**SỰ CỐ KỸ THUẬT cần báo anh — 2 vòng tick chạy song song trong `tools/agent.py`:** lúc 08:57 hôm nay, sự kiện mkt_trend bị **2 phiên PM Claude xử lý trùng cùng lúc** — phiên qua Task Scheduler (pid 2140) và phiên qua tick riêng của trang web dashboard (pid 9808, do bấm "chạy ngay"). Cả 2 đều không thấy lock của nhau lúc bắt đầu (lock chỉ ghi 1 pid tại 1 thời điểm), nên cả 2 cùng giao việc cho Marketing — may là kết quả 2 bên giống nhau (cùng tìm ra Gemini Tasks) nên không có nội dung trái ngược, nhưng đây là **lỗi khoá (lock) thật**, không phải do PM dọn sự kiện trùng (khác với sự cố content_make 12/12). Rủi ro nếu xảy ra ở content_make/upload: có thể đăng trùng video thật (tốn API, tốn token gấp đôi). Đề xuất: anh hoặc agent xem lại 2 vòng lặp tick (`tools/agent.py tick`, dòng ~40 LOCK, ~608-650 run_actions) — có vẻ tick của tiến trình `agent.py web` (dashboard) chạy độc lập song song với tick của Task Scheduler, không dùng chung kiểm tra lock trước khi spawn Claude. Chưa tự sửa code vì ngoài phạm vi việc được giao hôm nay (mkt_trend) — cần anh duyệt trước khi sửa `agent.py`.
+Việc dở: chờ anh trả lời `ask` TikTok bài 05 trùng 2 lần (không tự xoá); video dài tuần 2 (20/12) cân nhắc không đăng FB dạng Reel (bài 31 cho thấy FB phát video dài như Reel ngắn, ít người ở lại).
+
+Việc kế: content_make bài 35 (ưu tiên cao, xem mục trên) khi tới sự kiện; bài 16 (12/12 21:30, "ý tưởng") làm bù khi có khung; theo dõi bài 07 có lên view không.
