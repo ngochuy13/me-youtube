@@ -17,3 +17,5 @@ Instagram @ngochuy13 vẫn 0 bài (không đổi, đã báo nhiều lần, khôn
 Việc dở: chờ anh trả lời `ask` TikTok bài 05 trùng 2 lần (không tự xoá); video dài tuần 2 (20/12) cân nhắc không đăng FB dạng Reel (bài 31 cho thấy FB phát video dài như Reel ngắn, ít người ở lại).
 
 Việc kế: content_make bài 35 (ưu tiên cao, xem mục trên) khi tới sự kiện; bài 16 (12/12 21:30, "ý tưởng") làm bù khi có khung; theo dõi bài 07 có lên view không.
+
+mkt_comments 13/12 12:3x: giao Marketing 2 lần (lần 1 agent bị ngắt do máy tắt/treo, chưa làm gì). Lần 2 xác nhận **0 bình luận thật** ở YouTube/FB/TikTok (IG bỏ qua, vẫn 0 bài). Phát hiện bug: `upload.py comments()` đếm cả comment kênh tự đăng (ghim) là "chưa trả lời" → gate báo giả "có việc" mỗi 12h, tốn 1 phiên Marketing vô ích. **Đã sửa** `tools/upload.py` (lọc `authorChannelId == kênh mình`), kiểm lại trả về rỗng đúng như kỳ vọng. brief.md đã cập nhật mục Khán giả hỏi gì.

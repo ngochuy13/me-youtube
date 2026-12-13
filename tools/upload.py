@@ -226,6 +226,8 @@ def comments(n=20):
             continue
         c = t["snippet"]["topLevelComment"]
         s = c["snippet"]
+        if s.get("authorChannelId", {}).get("value") == ch:
+            continue  # bình luận kênh tự đăng (vd. ghim giới thiệu) — không tính là bình luận chờ trả lời
         print(f"{c['id']} | {s['videoId']} | {s['authorDisplayName']}: {s['textOriginal'][:200]}")
 
 

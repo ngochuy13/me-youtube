@@ -23,9 +23,9 @@
 - TikTok (13,14,15): **vẫn 0 xem/0 thích/0 bình luận** cho cả 3 bài mới; "Chưa có bình luận nào" toàn kênh.
 
 ## Khán giả hỏi gì (từ bình luận)
-- Kiểm tra lại 13/12 09:1x. YouTube (`upload.py comments 50`): chỉ thấy bình luận do chính kênh tự đăng (pin giới thiệu playlist) — **0 bình luận thật của người xem chưa trả lời**.
-- Facebook (Meta Business Suite, to-do list): **"You're up to date"** = 0 bình luận/tin mới. Instagram: 0 bài nên không có bình luận. TikTok Studio: **"Chưa có bình luận nào"**.
-- Kết luận: **0 bình luận cần trả lời** ở cả 4 nền tảng lần này, không có gì để trả lời.
+- Kiểm tra lại lần 2, 13/12 ~12:5x (gate báo output khác rỗng lúc 12:35 nên tra lại từ đầu, không tin kết luận 09:05). YouTube (`upload.py comments 50` + kiểm trực tiếp API `commentThreads` kèm `replies`): 6 dòng trả về đều là **chính kênh @HuyPham1989 tự đăng** (comment pin "Xem đủ 6 câu lệnh…" trên 6 video khác nhau), **0 reply từ người xem** trên cả 6 — đây là lý do output "khác rỗng" (comment tự đăng luôn tồn tại trong danh sách chưa-có-reply, không phải bình luận mới của người xem). Xác nhận: **0 bình luận thật của người xem chưa trả lời**.
+- Facebook (Meta Business Suite, to-do list): **"You're up to date on your to-do list"** = 0 bình luận/tin mới. Instagram: vẫn 0 bài viết (theo brief trước) nên bỏ qua. TikTok Studio (xem cả 8 bài gần nhất): tất cả **0 lượt xem / 0 thích / 0 bình luận** — không có gì để trả lời.
+- Kết luận: **vẫn 0 bình luận cần trả lời** ở các nền tảng đã kiểm, không khác kết luận 09:05 — gate chỉ là báo động giả do logic script đếm cả comment tự đăng của kênh.
 
 ## Đề xuất cho Content
 - Bài mới nên làm: "Gemini đọc hộp mail, viết trả lời hộ trong X giây" (Gemini Tasks mới), hoặc "tách nền trong suốt bằng 1 câu" (Nano Banana 3).

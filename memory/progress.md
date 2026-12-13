@@ -1,82 +1,82 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 12/12 19:31 ⏭ Hẹn content_make lúc 19:31
-- 12/12 19:31 ⏭ Hẹn content_make lúc 19:31
-- 12/12 19:31 ⏭ Bỏ qua Sản xuất — hôm nay đã tiêu $11.1, gấp đôi mức ngày — làm tiếp ngày mai (không mở Claude, 0 token)
-- 12/12 19:31 ⏭ Hẹn content_optimize lúc 19:31
-- 12/12 19:31 ⏭ Hẹn content_optimize lúc 19:31
-- 12/12 19:31 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $11.1 (mức ngày $3), để dành cho làm bài (không mở Claude, 0 token)
-- 12/12 19:31 ⏭ Hẹn mkt_trend lúc 20:31
-- 12/12 19:31 ⏭ Hẹn mkt_trend lúc 20:31
-- 12/12 20:31 ⏭ Bỏ qua Xu hướng — hôm nay đã tiêu $11.1 (mức ngày $3), để dành cho làm bài (không mở Claude, 0 token)
-- 12/12 20:31 ⏭ Hẹn mkt_report lúc 20:31
-- 12/12 20:31 ⏭ Hẹn mkt_report lúc 20:31
-- 12/12 20:31 ⏭ Bỏ qua Số liệu — hôm nay đã tiêu $11.1 (mức ngày $3), để dành cho làm bài (không mở Claude, 0 token)
-- 12/12 20:31 ⏭ Hẹn mkt_comments lúc 20:31
-- 12/12 20:31 ⏭ Hẹn mkt_comments lúc 20:31
-- 12/12 20:31 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $11.1 (mức ngày $3), để dành cho làm bài (không mở Claude, 0 token)
-- 12/12 20:31 ⏭ Hẹn content_make lúc 20:31
-- 12/12 20:31 ⏭ Hẹn content_make lúc 20:31
-- 12/12 20:31 ⏭ Bỏ qua Sản xuất — hôm nay đã tiêu $11.1, gấp đôi mức ngày — làm tiếp ngày mai (không mở Claude, 0 token)
-- 12/12 20:31 ⏭ Hẹn content_optimize lúc 20:31
-- 12/12 20:31 ⏭ Hẹn content_optimize lúc 20:31
-- 12/12 20:31 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $11.1 (mức ngày $3), để dành cho làm bài (không mở Claude, 0 token)
-- 12/12 20:31 ⏭ Hẹn mkt_trend lúc 21:31
-- 12/12 20:31 ⏭ Hẹn mkt_trend lúc 21:31
-- 12/12 21:31 ⏭ Bỏ qua Xu hướng — hôm nay đã tiêu $11.1 (mức ngày $3), để dành cho làm bài (không mở Claude, 0 token)
-- 12/12 21:31 ⏭ Hẹn mkt_report lúc 21:31
-- 12/12 21:31 ⏭ Hẹn mkt_report lúc 21:31
-- 12/12 21:31 ⏭ Bỏ qua Số liệu — hôm nay đã tiêu $11.1 (mức ngày $3), để dành cho làm bài (không mở Claude, 0 token)
-- 12/12 21:31 ⏭ Hẹn mkt_comments lúc 21:31
-- 12/12 21:31 ⏭ Hẹn mkt_comments lúc 21:31
-- 12/12 21:31 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $11.1 (mức ngày $3), để dành cho làm bài (không mở Claude, 0 token)
-- 12/12 21:31 ⏭ Hẹn content_make lúc 21:31
-- 12/12 21:31 ⏭ Hẹn content_make lúc 21:31
-- 12/12 21:31 ⏭ Bỏ qua Sản xuất — hôm nay đã tiêu $11.1, gấp đôi mức ngày — làm tiếp ngày mai (không mở Claude, 0 token)
-- 12/12 21:31 ⏭ Hẹn content_optimize lúc 21:31
-- 12/12 21:31 ⏭ Hẹn content_optimize lúc 21:31
-- 12/12 21:31 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $11.1 (mức ngày $3), để dành cho làm bài (không mở Claude, 0 token)
-- 12/12 21:31 ⏭ Hẹn mkt_trend lúc 22:31
-- 12/12 21:31 ⏭ Hẹn mkt_trend lúc 22:31
-- 13/12 08:57 👆 Anh bấm chạy ngay: mkt_trend
-- 13/12 08:57 [88aef8ae] ▶ Bắt đầu (mkt_trend)
-- 13/12 08:57 [4fb22319] ▶ Bắt đầu (mkt_trend)
-- 13/12 08:59 [88aef8ae] mkt_trend: phat hien 2 phien PM chay song song cung luc 08:57 (worker.lock giu boi pid 2140/session 88aef8ae la phien nay; con 1 phien khac pid 15720 khong giu lock van chay) - nghi loi race condition khi bam 'chay ngay' tren dashboard trung voi tick lich. Phien nay (co lock) tiep tuc lam viec mkt_trend, se ghi vao board de bao anh kiem tra agent.py.
-- 13/12 09:00 [4fb22319] Marketing: tra xu huong 13/12 xong - Gemini Tasks mien phi 190 nuoc (co VN, soan email ho) la xu huong hop khuon thang nhat; cap nhat Nano Banana 3 (tach lop, nen trong suot); ChatGPT free bo gioi han + Think. Da ghi docs/research.md (muc Cap nhat 13/12/2026) va memory/brief.md (muc Xu huong dang lam).
-- 13/12 09:01 [4fb22319] PM: giao Marketing tra xu hướng 13/12 (anh bấm chạy ngay) - xong, đã cập nhật docs/research.md + brief.md. Phát hiện quan trọng: Gemini Tasks (free, VN, tự trả lời email) khớp khuôn thắng bài 13 - ghi vào board để Content làm bài mẫu khi tới lượt.
-- 13/12 09:02 [4fb22319] ■ Xong: Đã xong vòng mkt_trend: team Marketing cập nhật `docs/research.md` + `brief.md` với phát hiện quan trọng — **Gemini Tasks** (free, có VN, tự trả lời email) khớp đúng khuôn đang thắng (bài 13 "khó nói.
-- 13/12 09:02 ⏭ Hẹn mkt_report lúc 09:02
-- 13/12 09:02 ⏭ Hẹn mkt_report lúc 09:02
-- 13/12 09:02 [6f68ef08] ▶ Bắt đầu (check_stats, mkt_report)
-- 13/12 09:03 [88aef8ae] mkt_trend (phien 88aef8ae): xac nhan viec da bi phien khac (6f68ef08, giu lock hien tai) lam xong truoc va commit+push (313b3c2) - khong lam lai/khong commit trung. Da bo sung vao board.md phan 'SU CO KY THUAT' ve loi 2 vong tick chay song song (pid 2140 vs pid 9808) gay trung su kien mkt_trend - can anh duyet truoc khi sua agent.py. Dung phien nay o day, khong dong thoi lam check_stats/mkt_report vi phien 6f68ef08 dang giu lock va da bat dau viec do.
-- 13/12 09:03 [6f68ef08] PM: gop 2 su kien mkt_report trung + 2 check_stats (bai 01/04/07) thanh 1 viec, giao Marketing doc so lieu toan kenh + theo doi bai 07 (0 view bat thuong) + bai 04 (doi tieu de) + tim bai thang moi (bai 13 cu da co loat 35-39). Dang chay nen, cho ket qua.
-- 13/12 09:03 [88aef8ae] ■ Xong: Đã xong vòng mkt_trend. Tóm tắt: việc tra xu hướng đã được một phiên PM khác (chạy song song do lỗi khoá) làm xong và commit trước (phát hiện chính: Gemini Tasks miễn phí có VN, tự trả lời email — khớ
-- 13/12 09:03 ⏭ Hẹn mkt_report lúc 09:03
-- 13/12 09:03 ⏭ Hẹn mkt_report lúc 09:03
-- 13/12 09:03 ⚠ Lần chạy trước bị ngắt (tắt máy/treo) — sẽ làm tiếp từ bước ghi cuối.
-- 13/12 09:03 [0899904c] ▶ Bắt đầu (check_stats, mkt_report)
-- 13/12 09:05 [0899904c] PM (phien 0899904c): da giao Marketing lam viec check_stats(01/04/07)+mkt_report bi ngat tu phien truoc (6f68ef08) - dang chay nen agent a810f368167e16e6c, cho ket qua roi cap nhat board/brief.
-- 13/12 09:08 [6f68ef08] Marketing: Da doc lai % o lai xem bai 01 (24,8%, tang nhe), 04 (8,5%, doi tieu de KHONG cai thien), 07 (van 0 xem sau 68h, bat thuong keo dai - can kiem tra ky thuat). Doc moi bai 13/14/15: view cao (81-222) nhung % o lai xem rat thap (4,8-6,6% YT, TB xem 2-4s FB) - view do thuat toan day, khong phai hook tot; sua lai nhan dinh bai thang 12/12. Instagram van 0 bai, TikTok 0 xem. 0 binh luan moi ca 4 nen tang. Da ghi vao memory/brief.md.
-- 13/12 09:09 [0899904c] Marketing: Phat hien trung viec - phien PM khac (6f68ef08) da lam xong check_stats(01/04/07)+mkt_report va ghi memory/brief.md luc 09:08 truoc khi phien nay kip ghi (tool Edit bao 'File has been modified since read' 2 lan). Da tu doc lai doc lap qua YouTube Studio + upload.py stats + Chrome (FB/IG Meta Business Suite, TikTok Studio) va XAC NHAN KHOP 100% voi so lieu da ghi: bai 01 89 xem/24,8% o lai xem (tang nhe tu 23,9%), bai 04 202 xem/8,5% o lai xem (doi tieu de 11/12 KHONG cai thien, van hook yeu nhat), bai 07 van 0 xem/0 thich sau ~68h (bat thuong keo dai, nghi han che phan phoi); 0 binh luan moi ca 4 nen tang (YouTube, FB, Instagram, TikTok); chua co bai thang moi khac bai 13 (va brief da tu sua lai: bai 13-15 view cao nhung % o lai xem rat thap 4,8-6,6%, nghi do thuat toan day khong phai hook tot). KHONG ghi de brief.md them (de tranh noi dung trung/mau thuan, du lieu da dung va day du). Day la LAN THU 2 loi khoa chay song song (truoc o mkt_trend 08:57, gio o check_stats/mkt_report 09:02-09:03, 2 phien PM 6f68ef08 va 0899904c) - de nghi anh/PM uu tien sua tools/agent.py lock truoc khi loi xay ra o content_make/upload (se ton gap doi tien thuc, khong chi token).
-- 13/12 09:11 [0899904c] PM: xac nhan Marketing (phien 6f68ef08) da hoan thanh check_stats(01/04/07)+mkt_report luc 09:08, khong bi ngat that; phien nay (0899904c) kiem lai doc lap, so khop 100%, khong ghi de trung. Cap nhat board.md (sua ket luan bai thang 12/12: bai 13-15 retention thap 4,8-6,6%, khong phai hook tot), journal.md, da send 2 tin (ket qua so lieu + loi khoa lap lan 2). Sap commit+push.
-- 13/12 09:12 [0899904c] ■ Xong: 07 + toàn kênh). Phát hiện quan trọng: bài 13-15 (loạt KHÓ NÓI) view cao nhưng % ở lại xem YouTube chỉ 4,8–6,6% — kém hơn cả bài 04, do thuật toán đẩy rộng chứ không phải hook tốt. Đã sửa lại board.md
-- 13/12 09:12 ⏭ Hẹn mkt_comments lúc 09:12
-- 13/12 09:12 ⏭ Hẹn mkt_comments lúc 09:12
-- 13/12 09:12 ⏭ Hẹn mkt_comments lúc 09:12
-- 13/12 09:12 ⏭ Hẹn mkt_comments lúc 09:12
-- 13/12 09:12 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $3.7 (mức ngày $2), để dành cho làm bài (không mở Claude, 0 token)
-- 13/12 09:12 ⏭ Hẹn content_make lúc 09:12
-- 13/12 09:12 ⏭ Hẹn content_make lúc 09:12
-- 13/12 09:12 ⏭ Hẹn content_make lúc 09:12
-- 13/12 09:12 ⏭ Hẹn content_make lúc 09:12
-- 13/12 09:12 ⏭ Bỏ qua Sản xuất — hôm nay đã tiêu $3.7, gấp đôi mức ngày — làm tiếp ngày mai (không mở Claude, 0 token)
-- 13/12 09:12 ⏭ Hẹn content_optimize lúc 09:12
-- 13/12 09:12 ⏭ Hẹn content_optimize lúc 09:12
-- 13/12 09:12 ⏭ Hẹn content_optimize lúc 09:12
-- 13/12 09:12 ⏭ Hẹn content_optimize lúc 09:12
-- 13/12 09:12 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $3.7 (mức ngày $2), để dành cho làm bài (không mở Claude, 0 token)
-- 13/12 09:12 ⏭ Hẹn mkt_trend lúc 10:12
-- 13/12 09:12 ⏭ Hẹn mkt_trend lúc 10:12
-- 13/12 09:12 ⏭ Hẹn mkt_trend lúc 10:12
-- 13/12 09:12 ⏭ Hẹn mkt_trend lúc 10:12
-- 13/12 09:14 [6f68ef08] PM (phien 6f68ef08): phat hien phien PM khac (0899904c) cung xu ly trung su kien check_stats/mkt_report (loi khoa lap lan 2, da ghi board.md) - phien do da tu kiem lai doc lap, cap nhat board.md/brief.md/journal.md va commit+push (9df4511) truoc khi phien nay kip ghi. Xac nhan noi dung dung, khong lam lai/khong ghi de trung. Dung phien nay o day, chi commit rieng progress.md.
+- 13/12 10:16 ⏭ Hẹn mkt_report lúc 10:16
+- 13/12 10:16 ⏭ Hẹn mkt_report lúc 10:16
+- 13/12 10:16 ⏭ Hẹn mkt_report lúc 10:16
+- 13/12 10:16 ⏭ Hẹn mkt_report lúc 10:16
+- 13/12 10:16 ⏭ Hẹn mkt_report lúc 10:16
+- 13/12 10:16 ⏭ Hẹn mkt_report lúc 10:16
+- 13/12 10:16 ⏭ Bỏ qua Số liệu — hôm nay đã tiêu $5.8 (mức ngày $2), để dành cho làm bài (không mở Claude, 0 token)
+- 13/12 10:16 ⏭ Hẹn mkt_comments lúc 10:16
+- 13/12 10:16 ⏭ Hẹn mkt_comments lúc 10:16
+- 13/12 10:16 ⏭ Hẹn mkt_comments lúc 10:16
+- 13/12 10:16 ⏭ Hẹn mkt_comments lúc 10:16
+- 13/12 10:16 ⏭ Hẹn mkt_comments lúc 10:16
+- 13/12 10:16 ⏭ Hẹn mkt_comments lúc 10:16
+- 13/12 10:16 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $5.8 (mức ngày $2), để dành cho làm bài (không mở Claude, 0 token)
+- 13/12 10:16 ⏭ Hẹn content_make lúc 10:16
+- 13/12 10:16 ⏭ Hẹn content_make lúc 10:16
+- 13/12 10:16 ⏭ Hẹn content_make lúc 10:16
+- 13/12 10:16 ⏭ Hẹn content_make lúc 10:16
+- 13/12 10:16 ⏭ Hẹn content_make lúc 10:16
+- 13/12 10:16 ⏭ Hẹn content_make lúc 10:16
+- 13/12 10:16 ⏭ Bỏ qua Sản xuất — hôm nay đã tiêu $5.8, gấp đôi mức ngày — làm tiếp ngày mai (không mở Claude, 0 token)
+- 13/12 10:16 ⏭ Hẹn content_optimize lúc 10:16
+- 13/12 10:16 ⏭ Hẹn content_optimize lúc 10:16
+- 13/12 10:16 ⏭ Hẹn content_optimize lúc 10:16
+- 13/12 10:16 ⏭ Hẹn content_optimize lúc 10:16
+- 13/12 10:16 ⏭ Hẹn content_optimize lúc 10:16
+- 13/12 10:16 ⏭ Hẹn content_optimize lúc 10:16
+- 13/12 10:16 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $5.8 (mức ngày $2), để dành cho làm bài (không mở Claude, 0 token)
+- 13/12 10:16 ⏭ Hẹn mkt_trend lúc 11:16
+- 13/12 10:16 ⏭ Hẹn mkt_trend lúc 11:16
+- 13/12 10:16 ⏭ Hẹn mkt_trend lúc 11:16
+- 13/12 10:16 ⏭ Hẹn mkt_trend lúc 11:16
+- 13/12 10:16 ⏭ Hẹn mkt_trend lúc 11:16
+- 13/12 10:16 ⏭ Hẹn mkt_trend lúc 11:16
+- 13/12 11:16 ⏭ Bỏ qua Xu hướng — hôm nay đã tiêu $5.8 (mức ngày $2), để dành cho làm bài (không mở Claude, 0 token)
+- 13/12 11:16 ⏭ Hẹn mkt_report lúc 11:16
+- 13/12 11:16 ⏭ Hẹn mkt_report lúc 11:16
+- 13/12 11:16 ⏭ Hẹn mkt_report lúc 11:16
+- 13/12 11:16 ⏭ Hẹn mkt_report lúc 11:16
+- 13/12 11:16 ⏭ Hẹn mkt_report lúc 11:16
+- 13/12 11:16 ⏭ Hẹn mkt_report lúc 11:16
+- 13/12 11:16 ⏭ Bỏ qua Số liệu — hôm nay đã tiêu $5.8 (mức ngày $2), để dành cho làm bài (không mở Claude, 0 token)
+- 13/12 11:16 ⏭ Hẹn mkt_comments lúc 11:16
+- 13/12 11:16 ⏭ Hẹn mkt_comments lúc 11:16
+- 13/12 11:16 ⏭ Hẹn mkt_comments lúc 11:16
+- 13/12 11:16 ⏭ Hẹn mkt_comments lúc 11:16
+- 13/12 11:16 ⏭ Hẹn mkt_comments lúc 11:16
+- 13/12 11:16 ⏭ Hẹn mkt_comments lúc 11:16
+- 13/12 11:16 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $5.8 (mức ngày $2), để dành cho làm bài (không mở Claude, 0 token)
+- 13/12 11:16 ⏭ Hẹn content_make lúc 11:16
+- 13/12 11:16 ⏭ Hẹn content_make lúc 11:16
+- 13/12 11:16 ⏭ Hẹn content_make lúc 11:16
+- 13/12 11:16 ⏭ Hẹn content_make lúc 11:16
+- 13/12 11:16 ⏭ Hẹn content_make lúc 11:16
+- 13/12 11:16 ⏭ Hẹn content_make lúc 11:16
+- 13/12 11:16 ⏭ Bỏ qua Sản xuất — hôm nay đã tiêu $5.8, gấp đôi mức ngày — làm tiếp ngày mai (không mở Claude, 0 token)
+- 13/12 11:16 ⏭ Hẹn content_optimize lúc 11:16
+- 13/12 11:16 ⏭ Hẹn content_optimize lúc 11:16
+- 13/12 11:16 ⏭ Hẹn content_optimize lúc 11:16
+- 13/12 11:16 ⏭ Hẹn content_optimize lúc 11:16
+- 13/12 11:16 ⏭ Hẹn content_optimize lúc 11:16
+- 13/12 11:16 ⏭ Hẹn content_optimize lúc 11:16
+- 13/12 11:16 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $5.8 (mức ngày $2), để dành cho làm bài (không mở Claude, 0 token)
+- 13/12 11:16 ⏭ Hẹn mkt_trend lúc 12:16
+- 13/12 11:16 ⏭ Hẹn mkt_trend lúc 12:16
+- 13/12 11:16 ⏭ Hẹn mkt_trend lúc 12:16
+- 13/12 11:16 ⏭ Hẹn mkt_trend lúc 12:16
+- 13/12 11:16 ⏭ Hẹn mkt_trend lúc 12:16
+- 13/12 11:16 ⏭ Hẹn mkt_trend lúc 12:16
+- 13/12 12:16 ⏭ Bỏ qua Xu hướng — vừa chạy 3 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
+- 13/12 12:35 ⏭ Bỏ qua Xu hướng — vừa chạy 4 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
+- 13/12 12:35 ⏭ Hẹn mkt_report lúc 12:35
+- 13/12 12:35 ⏭ Bỏ qua Số liệu — vừa chạy 3 giờ trước (chạy lại sau 12 giờ) (không mở Claude, 0 token)
+- 13/12 12:35 ⏭ Hẹn mkt_comments lúc 12:35
+- 13/12 12:35 [36d67ce9] ▶ Bắt đầu (mkt_comments)
+- 13/12 12:36 [36d67ce9] ✖ Lỗi: 
+- 13/12 12:36 [36d67ce9] ⚠ Lần chạy trước bị ngắt (tắt máy/treo) — sẽ làm tiếp từ bước ghi cuối.
+- 13/12 12:36 [206d61e3] ▶ Bắt đầu (mkt_comments) — nối lại phiên 36d67ce9
+- 13/12 12:39 [206d61e3] Marketing: kiem tra lai binh luan (goi 2, sau gate bao output khac rong) - YouTube/Facebook/TikTok deu 0 binh luan nguoi xem thuc; 6 dong YouTube tra ve chi la comment tu dang cua chinh kenh chua co reply (khong phai nguoi xem). Xac nhan ket luan 09:05 van dung, da ghi ro ly do vao brief.md.
+- 13/12 12:40 [206d61e3] Bình luận 13/12 12:3x: 0 bình luận thật (YT/FB/TikTok), xác nhận. Sửa bug upload.py comments() đếm nhầm comment kênh tự đăng là chưa trả lời (gây báo giả gate mkt_comments mỗi 12h) — đã lọc authorChannelId, kiểm lại OK. brief.md + board.md cập nhật.
