@@ -1,27 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 13/12 16:16 [a43db615] ✖ Lỗi: You've hit your session limit · resets 7pm (Asia/Ho_Chi_Minh)
-- 13/12 16:31 [44efd494] ▶ Bắt đầu (user)
-- 13/12 16:31 [44efd494] ✖ Lỗi: You've hit your session limit · resets 7pm (Asia/Ho_Chi_Minh)
-- 13/12 16:46 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $10.3 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 13/12 16:46 ⏭ Hẹn content_optimize lúc 16:46
-- 13/12 16:46 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $10.3 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 13/12 16:46 ⏭ Hẹn mkt_trend lúc 17:46
-- 13/12 17:16 [dae5f15b] ▶ Bắt đầu (user)
-- 13/12 17:16 [dae5f15b] ✖ Lỗi: You've hit your session limit · resets 7pm (Asia/Ho_Chi_Minh)
-- 13/12 19:35 👆 Anh bấm chạy lại: content_make
-- 13/12 19:35 [5a0f856c] ▶ Bắt đầu (content_make, mkt_trend, tiktok_post)
-- 13/12 19:45 [5a0f856c] Content: bai 21 - da thu meo that tren Gemini free (13/12/2026, tro chuyen tam thoi): dan transcript TED 19 phut 'Sleep Is Your Superpower' -> xin tom tat 5 y + 6 flashcard, Gemini tra ket qua trong vai giay. Da luu anh content/clips/21-lenh-gemini.png va 21-ket-qua-flashcard.png. Buoc tiep: viet content/scripts/21-hoc-tu-video-dai.md
-- 13/12 19:48 [5a0f856c] ■ Xong: Đã cập nhật `memory/board.md` với quyết định vòng này. Đang chờ team Content báo kết quả thật về bài #21 (do tôi lỡ gọi ở chế độ nền) trước khi ghi tiến độ, commit và tổng kết — sẽ báo lại khi có kết 
-- 13/12 19:48 ⏭ Hẹn content_optimize lúc 19:48
-- 13/12 19:48 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $18.7 (mức ngày $12), để dành cho làm bài (không mở Claude, 0 token)
-- 13/12 19:48 ⏭ Hẹn mkt_trend lúc 20:48
-- 13/12 21:01 ⏭ Bỏ qua Xu hướng — hôm nay đã tiêu $18.7 (mức ngày $12), để dành cho làm bài (không mở Claude, 0 token)
-- 13/12 21:01 ⏭ Hẹn mkt_report lúc 21:01
-- 13/12 21:01 ⏭ Bỏ qua Số liệu — hôm nay đã tiêu $18.7 (mức ngày $12), để dành cho làm bài (không mở Claude, 0 token)
-- 13/12 21:01 ⏭ Hẹn mkt_comments lúc 21:01
-- 13/12 21:01 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $18.7 (mức ngày $12), để dành cho làm bài (không mở Claude, 0 token)
-- 13/12 21:01 ⏭ Hẹn content_make lúc 21:01
 - 13/12 21:01 [616348ef] ▶ Bắt đầu (content_make)
 - 13/12 21:10 [616348ef] Content: bai 21: dung video xong output/21-hoc-tu-video-dai.mp4 (54.9s, 6 canh, theme neon, Remotion loi ffmpeg mo file tam -> fallback ENGINE=ffmpeg OK). Canh bao ngoai khung 30-45s nhung CLAUDE.md cho phep. Tiep: qa_video.py.
 - 13/12 21:12 [616348ef] Content: bai 21: qa_video.py OK sau khi rut gon cau doc dau hook tu 17 xuong 10 chu (Video dai mot tieng, hoc xong chi trong ba phut). Da xem anh ghep khung hinh output/21-hoc-tu-video-dai-qa.png: khung 0 co CLIP ket qua flashcard that, khong trong, chu khong tran/khong duoi vach do. Qua 3 cau hoi chat luong (lam theo duoc ngay, co ly do luu/chia se, dung su that - da tu thu Gemini free 13/12). Tiep: dang YouTube CONG KHAI NGAY (gio hen goc 13/12 21:30 da qua).
@@ -80,3 +58,25 @@
 - 14/12 09:14 [1826702f] ▶ Bắt đầu (content_optimize, tiktok_post)
 - 14/12 09:18 [1826702f] Content: bai 15 TikTok - KHONG dang moi. Kiem TikTok Studio (tiktokstudio/content) truoc khi dang theo chi dao PM, phat hien bai 15 DA TON TAI THAT: caption khop dung 'Khong hieu bai? Gemini giai thich 3 muc trong 10 giay', ngay 12 thang 12, 12:00 CH (dung gio hen cu trong lich), link that https://www.tiktok.com/@dev.aidungngay/video/7718230725178264839 (0 xem/0 thich/0 binh luan). Day la bai da HEN GIO THANH CONG truoc do (TikTok server tu dang theo lich, khong can Chrome luc dang) - khac voi lan thu dang MOI sang nay 08:11 bi chan rieng (co the la thu dang lai/trung, khong phai lan dau). KHONG dang trung. Da sua content/calendar.md dong 15: status 'da dang', TikTok ghi 'DA DANG THAT 12/12 12:00' kem link that thay vi ghi chu cu chua xac minh. KHONG dang bai 12 (giu dung chi dao, can gio tiep theo trong hang doi TikTok).
 - 14/12 09:20 [1826702f] Content: content_optimize 14/12 - doc brief.md muc De xuat cho Content: bai 04 (8,5% o lai xem) va bai 07 (0 view >4 ngay) BO QUA sua tieu de/mo ta theo dung chi dao PM (da thu/khong phai loi metadata). Khong co goi y moi dang sua tieu de/mo ta cu the nao khac trong brief lan nay -> KHONG sua video nao (dung muc toi da 2/ngay, lan nay = 0 vi khong co ly do). Thay vao do viet khung kich ban bai #40 'Gemini Tasks tu doc hop mail, soan san email tra loi cho duyet' (uu tien 1 theo brief) - content/scripts/40-gemini-tasks-mail.md (hook+tinh huong+lenh+cach dung+ket qua+ket, CONG CU + CAN THU LAI: co ghi ro, CLIP danh dau [CAN CHUP khi co Chrome], GUI: 2 bien the tac vu). Nhan manh an toan: cau lenh chi LUU NHAP khong tu gui. Da cap nhat content/calendar.md dong 40 -> 'kich ban xong'. Khong nối link lien quan lan nay (khong chac co loi, theo huong dan PM la khong bat buoc).
+- 14/12 09:22 [1826702f] ■ Xong: ống hẹn giờ báo nhầm "đăng bài 12" lên TikTok, nhưng kiểm Studio phát hiện bài 15 đã đăng thật từ 12/12 12:00 (lịch hẹn chạy phía server) — đã sửa calendar.md, không đăng trùng, không đăng bài 12 (giữ
+- 14/12 09:22 ⏭ Hẹn mkt_trend lúc 10:22
+- 14/12 10:31 ⏭ Bỏ qua Xu hướng — 5 giờ qua đã tiêu $11.6 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 14/12 10:31 ⏭ Hẹn mkt_report lúc 10:31
+- 14/12 10:31 ⏭ Bỏ qua Số liệu — 5 giờ qua đã tiêu $11.6 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 14/12 10:31 ⏭ Hẹn mkt_comments lúc 10:31
+- 14/12 10:31 ⏭ Bỏ qua Bình luận — 5 giờ qua đã tiêu $11.6 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 14/12 10:31 ⏭ Hẹn content_make lúc 10:31
+- 14/12 10:31 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $11.6 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 14/12 10:31 ⏭ Hẹn content_optimize lúc 10:31
+- 14/12 10:31 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $11.6 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 14/12 10:31 ⏭ Hẹn mkt_trend lúc 11:31
+- 14/12 11:31 ⏭ Bỏ qua Xu hướng — 5 giờ qua đã tiêu $11.6 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 14/12 11:31 ⏭ Hẹn mkt_report lúc 11:31
+- 14/12 11:31 ⏭ Bỏ qua Số liệu — 5 giờ qua đã tiêu $11.6 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 14/12 11:31 ⏭ Hẹn mkt_comments lúc 11:31
+- 14/12 11:31 ⏭ Bỏ qua Bình luận — 5 giờ qua đã tiêu $11.6 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 14/12 11:31 ⏭ Hẹn content_make lúc 11:31
+- 14/12 11:31 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $11.6 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 14/12 11:31 ⏭ Hẹn content_optimize lúc 11:31
+- 14/12 11:31 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $11.6 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 14/12 11:31 ⏭ Hẹn mkt_trend lúc 12:31
