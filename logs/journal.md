@@ -21,6 +21,7 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 - mkt_trend (08:08): Marketing tra xu hướng mới — Gemini Skills (free, thay Gems), Gemini nhớ hội thoại cũ, NotebookLM 2026 free (nối bài 23); Gemini Tasks vẫn ưu tiên 1, chưa có dòng ý tưởng riêng trong calendar. Đã cập nhật docs/research.md + brief.md.
 - tiktok_post bài 15 (08:08): BỊ CHẶN — Chrome extension "Claude in Chrome" không kết nối, Content không vào được TikTok Studio. Video+QA bài 15 đã sẵn (output/15-giai-thich-3-muc.mp4). Chưa đăng, chưa sửa calendar.md dòng 15.
 - Việc cần anh: mở lại Chrome/extension để chạy tiếp TikTok bài 15 — đã `send` báo.
+- Chrome nối lại (~09:13): Content hoàn thiện bài 22+23 (thử mẹo thật, dựng, QA, đăng YouTube+FB Reel), cả 2 đều IG vẫn 0 bài (lỗi cross-post cũ). Việc tiktok_post lúc 09:14 báo "đăng bài 12" nhưng kiểm Studio phát hiện bài 15 **đã đăng thật từ 12/12 12:00** (TikTok tự chạy lịch hẹn phía server dù Chrome từng mất kết nối) — sửa calendar.md, không đăng trùng, không đăng bài 12 (giữ nhịp ≥3h). content_optimize: bài 04/07 bỏ qua (không phải lỗi metadata), viết khung kịch bản bài #40 (Gemini Tasks đọc hộp mail) — chưa thử mẹo thật.
 
 ## 2026-12-13
 - mkt_trend (2 lần trùng, anh bấm "Chạy ngay" 08:57): giao Marketing tra xu hướng mới (không chờ thứ Hai vì anh yêu cầu). Xong, cập nhật docs/research.md + brief.md.
