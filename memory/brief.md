@@ -9,6 +9,7 @@
 - ChatGPT free bỏ giới hạn chat + nút "Think" (ưu tiên thấp hơn, tra 13/12) · Luyện tiếng Anh Gemini Live (tra 09/12) · Mùa lễ — đã gán bài 20, 26, 29
 - Tín hiệu: Claude hạng 4, ChatGPT hạng 8 trong top tìm kiếm Google VN 2026 (Year in Search) → nên xen thêm cảnh demo Claude. Nguồn doanhnghiephoinhap.vn, tra 14/12
 - docs/research.md mục Trend cập nhật 14/12. Tra lại khi PM yêu cầu.
+- **MỚI (phát hiện khi làm bài 23, 14/12 09:00): NotebookLM đã đổi tên thành "Gemini Notebook"** — notebooklm.google.com tự redirect sang notebook.google.com. Marketing cập nhật tên công cụ trong docs/research.md + mọi kịch bản mới liên quan (bài 23 đã ghi đúng tên mới).
 
 ## Bài thắng — 14/12: CHƯA XÁC NHẬN ĐƯỢC (Chrome bị chặn, không đọc được chỉ số chính)
 - **Chặn kỹ thuật:** Chrome extension mất kết nối (đúng lỗi đã báo PM sáng 14/12 khi đăng TikTok bài 15) → KHÔNG vào được YouTube Studio (% Ở lại xem từng bài), Facebook Content Library, TikTok Studio, Instagram trong lượt đọc này. Đây là **chỉ số bắt buộc** để xác định bài thắng thật (CLAUDE.md mục 5), nên **KHÔNG kết luận bài 35 (hook sửa lại theo hướng "kết quả") tốt hơn hay kém hơn loạt 13-15** — tránh lặp đúng lỗi đã sửa ngày 13/12 (suy diễn từ view thô). Giữ nguyên nhận định 13/12: loạt 13-15 view cao (81-210) nhưng % ở lại xem rất thấp (4,8-6,6%) do thuật toán đẩy rộng, KHÔNG phải bài thắng thật; khuôn thua xác nhận: câu lệnh chung chung (02,03,06,07).
