@@ -1,18 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 14/12 08:25 [cbcc1f41] ■ Xong: Vòng mkt_comments xong: YouTube 0 bình luận thật chưa trả lời (kiểm cả bài mới 16-21/35/36); Facebook/Instagram/TikTok bỏ qua vì Chrome vẫn mất kết nối (xác nhận lần 3). Đã chốt "Đề xuất cho Content" 
-- 14/12 08:25 ⏭ Hẹn content_make lúc 08:25
-- 14/12 08:25 [85a7746c] ▶ Bắt đầu (content_make)
-- 14/12 08:30 [85a7746c] Content: kiem Chrome 1 lan dau viec - van 'not connected' (lan 4), KHONG thu lai. Chuyen sang viet kich ban khong can Chrome cho 3 bai tre gio hom nay (22,23,25): da viet content/scripts/22-chup-anh-ra-bang.md, 23-notebooklm-hoi-dap.md, 25-cv-theo-jd.md (hook KET QUA + CLIP danh dau [CAN CHUP khi co Chrome], theme khong trung lien ke: 22 dem, 23 sang, 25 giay, khac 21-neon va 36-chanh). Moi kich ban co dong CONG CU + CAN THU LAI: co, chua thu vi Chrome mat ket noi - PHAI verify that truoc khi dung video. KHONG dung/KHONG dang gi ca. Da cap nhat calendar.md dong 22/23/25 -> 'kich ban xong' (ghi chu chua thu). Tiep: them 1 dong y tuong moi.
-- 14/12 08:30 [85a7746c] Content: da them dong y tuong moi #40 vao content/calendar.md - 'Gemini Tasks tu doc hop mail, soan san email tra loi cho duyet' (khac bai 17 - bai 17 dan tay 1 email, bai 40 Gemini Tasks tu quet Gmail), xep 17/12/2026 07:00 (khung trong, chua trung bai nao). Day la uu tien 1 theo brief 14/12 (Gemini Tasks free 190 nuoc co VN tu 02/12). Khong dung tiep ma PM da chi dao (bai 07 kiem Studio, bai 15 TikTok, bai 36 TikTok) - de lai cho luot sau khi Chrome noi lai. Vong content_make 14/12 08:2x XONG: 3 kich ban moi + 1 y tuong moi, khong dung/khong dang gi vi thieu Chrome.
-- 14/12 08:32 [85a7746c] ■ Xong: Vòng content_make 14/12 xong: Chrome vẫn mất kết nối (lần 4), nên Content chỉ viết kịch bản cho 3 bài trễ giờ hôm nay (22, 23, 25 — chưa thử mẹo thật, chưa dựng/đăng) và thêm bài mới #40 "Gemini Tasks
-- 14/12 08:32 ⏭ Hẹn content_optimize lúc 08:32
-- 14/12 08:32 ⏭ Bỏ qua Tối ưu — vừa chạy 18 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
-- 14/12 08:32 ⏭ Hẹn mkt_trend lúc 09:32
-- 14/12 08:36 👆 Anh bấm chạy ngay: mkt_trend
-- 14/12 08:36 ⏭ Bỏ qua Xu hướng — vừa chạy 0 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
-- 14/12 08:36 ⏭ Hẹn mkt_report lúc 08:36
-- 14/12 08:36 ⏭ Bỏ qua Số liệu — vừa chạy 0 giờ trước (chạy lại sau 12 giờ) (không mở Claude, 0 token)
 - 14/12 08:36 ⏭ Hẹn mkt_comments lúc 08:36
 - 14/12 08:36 ⏭ Bỏ qua Bình luận — YouTube không có bình luận mới chưa trả lời (Facebook kiểm lại sau 12 giờ) (không mở Claude, 0 token)
 - 14/12 08:36 ⏭ Hẹn content_make lúc 08:36
@@ -80,3 +67,16 @@
 - 14/12 14:07 [3272cf25] Content: bai 25 - QA OK sau khi rut gon cau doc dau hook (16->10 chu). Da dang YouTube HEN GIO 14/12 21:30: https://youtube.com/shorts/LgR6HZ44InM (nhan AI bat). Tiep: hen Reel FB + TikTok cung gio 21:30.
 - 14/12 14:15 [3272cf25] Content: bai 25: da hen gio Reel FB 14/12 21:30 (trung YouTube). Luu y: che do hen gio khien cong tac Share to Instagram bi disabled/Off (gioi han nen tang khi Schedule for later, khong phai loi) -> ghi FB hen (khong co IG). Tiep theo: dang TikTok cung gio.
 - 14/12 14:19 [3272cf25] Content: bai 25 HOAN TAT ca 3 nen tang - YouTube da hen 14/12 21:30 (https://youtube.com/shorts/LgR6HZ44InM), FB Reel da hen 14/12 21:30 (Add AI label bat, Share to Instagram KHONG bat duoc vi cong tac bi disabled khi chon Schedule for later - gioi han nen tang, da ghi vao calendar + progress), TikTok da hen 14/12 21:30 (Noi dung do AI tao da bat va xac minh qua find, kiem tra ban quyen nhac OK). Da cap nhat content/calendar.md dong bai 25. Khong con viec dang do cho bai 25.
+- 14/12 14:20 [3272cf25] ■ Xong: Vòng content_make 14/12 (~14:0x) xong: bài 25 "CV theo JD" đã thử mẹo thật trên Gemini, dựng, qua QA sạch, hẹn giờ 21:30 hôm nay trên cả YouTube, Facebook Reel, TikTok (TikTok đủ điều kiện nhịp ≥3h/2 
+- 14/12 14:20 ⏭ Hẹn content_optimize lúc 14:20
+- 14/12 14:20 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $18.3 (mức ngày $10), để dành cho làm bài (không mở Claude, 0 token)
+- 14/12 14:20 ⏭ Hẹn mkt_trend lúc 15:20
+- 14/12 15:31 ⏭ Bỏ qua Xu hướng — hôm nay đã tiêu $18.3 (mức ngày $10), để dành cho làm bài (không mở Claude, 0 token)
+- 14/12 15:31 ⏭ Hẹn mkt_report lúc 15:31
+- 14/12 15:31 ⏭ Bỏ qua Số liệu — hôm nay đã tiêu $18.3 (mức ngày $10), để dành cho làm bài (không mở Claude, 0 token)
+- 14/12 15:31 ⏭ Hẹn mkt_comments lúc 15:31
+- 14/12 15:31 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $18.3 (mức ngày $10), để dành cho làm bài (không mở Claude, 0 token)
+- 14/12 15:31 ⏭ Hẹn content_make lúc 15:31
+- 14/12 15:31 [417a8571] ▶ Bắt đầu (content_make)
+- 14/12 15:35 [417a8571] Content: bai 40 (Gemini Tasks doc hop mail) - da thu mo Gemini that (dang nhap san), chuyen sang che do 'Nhiem vu', dan dung cau LENH trong kich ban, chup anh that content/clips/40-lenh-gemini-tasks.png. DUNG LAI truoc khi bam Tiep tuc: hop thoai 'Giao nhiem vu cho Gemini' la xin CAP QUYEN RONG (ung dung ket noi, vi tri, chia se ten/lien he/tep/muc do uu tien cho ben thu 3) - ap dung cho MOI nhiem vu Gemini Tasks, khong rieng Gmail. Day la cap quyen OAuth/ket noi tai khoan that, can anh duyet truoc, khong tu y bam. Da bam 'Khong, cam on' de thoat an toan, KHONG tao tac vu that, KHONG the xac nhan Gemini doc duoc Gmail/soan nhap dung nhu kich ban. Script 40 van o trang thai CHUA thu duoc that su (tested: CHUA + ly do). KHONG dung video, KHONG dang bai 40 lan nay. Can bao PM/anh xin duyet cap quyen nay truoc khi thu tiep.
+- 14/12 15:36 [417a8571] Content: bai 40 DUNG VONG NAY - da cap nhat content/scripts/40-gemini-tasks-mail.md (CLIP lenh that + ghi ro bi chan o buoc cap quyen OAuth Gemini Tasks) va content/calendar.md dong 40 (ghi chu moi, status van 'kich ban xong', KHONG doi thanh da hen gio vi chua dung video). KHONG lam make_video/qa_video/upload lan nay. Viec do/can PM bao anh: xin duyet cap quyen 'Giao nhiem vu cho Gemini' (OAuth, chia se du lieu ben thu 3) truoc khi thu tiep bai 40; day la dieu kien chung cho MOI tac vu Gemini Tasks, anh huong ca cac bai tuong lai dung tinh nang nay.

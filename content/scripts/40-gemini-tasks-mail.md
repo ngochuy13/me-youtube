@@ -9,7 +9,7 @@ tags: #Shorts #MeoAI #Gemini
 tool: Gemini Tasks (bản miễn phí, mở thêm Việt Nam từ 02/12/2026) — cần nối Gmail khi tạo tác vụ lần đầu
 theme: neon
 CÔNG CỤ: Gemini Tasks (gemini.google.com, mục "Tasks"/biểu tượng lịch bên trái) — cần tài khoản Gmail cá nhân, tự bật quyền truy cập Gmail khi tạo tác vụ đầu tiên
-CẦN THỬ LẠI: có, CHƯA thử thật — mới viết khung theo tin tức (200lab.io, cafef.vn, tra 13-14/12/2026, Gemini Tasks free mở 190 nước có VN từ 02/12). PHẢI tự thử bằng Chrome trước khi dựng: tạo 1 tác vụ thật trên tài khoản Gmail (ưu tiên hộp mail test/cá nhân ít dữ liệu nhạy cảm), xác nhận Gemini Tasks đọc đúng mail chưa đọc, soạn nháp đúng giọng, chỉ LƯU NHÁP chứ KHÔNG tự gửi khi chưa duyệt — đúng luật an toàn (không để AI tự gửi thay mình). Nếu tính năng chưa khả dụng ở tài khoản đang thử hoặc khác mô tả tin tức thì sửa lại kịch bản cho đúng thực tế, không đăng bài chưa tự thử lại được (CLAUDE.md mục "Chủ đề — bắt buộc").
+CẦN THỬ LẠI: có, CHƯA thử thật được — ĐÃ TỰ THỬ 14/12/2026 bằng Chrome (Gemini đăng nhập sẵn, chuyển mode "Nhiệm vụ", dán đúng câu LỆNH, chụp content/clips/40-lenh-gemini-tasks.png) nhưng BỊ CHẶN ở bước bắt buộc trước khi tạo bất kỳ tác vụ nào: hộp thoại "Giao nhiệm vụ cho Gemini" xin CẤP QUYỀN RỘNG (Gemini dùng dữ liệu từ "các ứng dụng có kết nối", Trí thông minh cá nhân, các trang web đã đăng nhập, vị trí…; và có thể CHIA SẺ cho bên thứ 3 tên, thông tin liên hệ, tệp, mức ưu tiên, thông tin nhạy cảm) — áp dụng cho MỌI tác vụ Gemini Tasks, không riêng việc đọc Gmail. Đây là cấp quyền kiểu OAuth/kết nối tài khoản thật, cần anh duyệt trước khi bấm "Tiếp tục", nên đã dừng và bấm "Không, cảm ơn" — KHÔNG tạo tác vụ thật, KHÔNG xác nhận được Gemini có đọc đúng mail/soạn đúng nháp như tin tức mô tả hay không. CHƯA ĐƯỢC DỰNG VIDEO cho tới khi anh duyệt bước cấp quyền này và agent thử lại xác nhận đúng hành vi (chỉ lưu nháp, không tự gửi).
 quay: Khung Gemini Tasks: tạo tác vụ mới → dán câu lệnh LỆNH → bật chạy mỗi sáng 7h → (sau khi chạy) mở danh sách nháp email đã soạn sẵn, mở 1 nháp xem nội dung thật.
 GỬI: Bộ 2 biến thể tác vụ Gemini — (1) NHẮC LỊCH HỌP: mỗi sáng 7h nhắc các cuộc họp trong ngày kèm link/tài liệu liên quan; (2) TÓM TẮT CUỐI NGÀY: 17h tổng hợp các email quan trọng chưa trả lời trong ngày, xếp theo mức khẩn. Ai bình luận "TASK" thì gửi đủ 2 bản.
 ---
@@ -29,7 +29,7 @@ Ngồi gõ từng cái, mất cả giờ mới xong
 
 ## lenh
 LỆNH: Tạo tác vụ: Mỗi sáng 7 giờ, đọc các email CHƯA ĐỌC trong hộp thư đến Gmail của tôi. Với mỗi email cần trả lời, soạn sẵn 1 email trả lời phù hợp, ngắn gọn, đúng giọng công việc, và LƯU NHÁP (không gửi). Gửi tôi danh sách các nháp đã soạn để tôi duyệt trước khi gửi đi.
-CLIP: [CẦN CHỤP khi có Chrome] 40-lenh-gemini-tasks.png — khung tạo tác vụ đã dán câu lệnh này (chụp khi tự thử thật)
+CLIP: 40-lenh-gemini-tasks.png
 ĐỌC: Dán câu lệnh này khi tạo tác vụ mới trong Gemini Tasks, đổi giờ chạy theo thói quen của bạn. Chụp lại nhé.
 GIỮ: 9
 
