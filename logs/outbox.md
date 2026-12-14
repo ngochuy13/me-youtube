@@ -12,3 +12,6 @@
 - 13/12 09:02 [msg] Agent đang tiết kiệm token: hôm nay đã tiêu $12.2, gấp đôi mức ngày — làm tiếp ngày mai. Việc ít quan trọng tạm dừng; bài đã hẹn giờ vẫn lên bình thường.
 - 13/12 09:02 [msg] So lieu 12/12: bai 09 dang tot nhat kenh (30% o lai xem, tang deu). Phat hien la: bai 07 cong khai, khong bi loi gi (da kiem qua API) nhung 0 view sau 48h - khac han 2 bai dang cung gio. Bai 08 thieu Reel Facebook - dang giao Content dang bu.
 - 13/12 17:16 [alert] Agent chạy lỗi 3 lần (You've hit your session limit · resets 7pm (Asia/Ho_Chi_Minh)). Xem state/runs.log.
+- 14/12 08:15 [msg] Agent đang tiết kiệm token: hôm nay đã tiêu $3.6. Việc ít quan trọng tạm dừng; bài đã hẹn giờ vẫn lên bình thường.
+- 14/12 08:15 [msg] Agent đang tiết kiệm token: 5 giờ qua đã tiêu $11.1. Việc ít quan trọng tạm dừng; bài đã hẹn giờ vẫn lên bình thường.
+- 14/12 08:15 [msg] Agent đang tiết kiệm token: hôm nay đã tiêu $11.1. Việc ít quan trọng tạm dừng; bài đã hẹn giờ vẫn lên bình thường.

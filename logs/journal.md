@@ -15,6 +15,7 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 ---
 
 ## 2026-12-14
+- mkt_report (~08:2x): Marketing cập nhật Số liệu/Bài thắng trong brief.md. Chrome extension vẫn mất kết nối (cùng lỗi TikTok 08:08) → không đọc được % Ở lại xem (YouTube), Facebook, TikTok, Instagram. Chỉ lấy được số liệu thô qua `upload.py stats`: 13 (210 xem), 04 (200), 15 (122) cao nhất view nhưng CHƯA xác nhận hook tốt (thiếu % ở lại xem). Bài 07 vẫn 0 toàn bộ (>4 ngày). Bài 16,17,18,21,35,36 chưa có số liệu API (quá mới). Sub kênh vẫn 2, không đổi. Chưa thêm ý tưởng calendar (chưa có bằng chứng khuôn thắng). Việc cần anh: mở lại Chrome extension để đọc % ở lại xem bài 35 (ưu tiên cao nhất) khi có thể.
 - mkt_trend (08:08): Marketing tra xu hướng mới — Gemini Skills (free, thay Gems), Gemini nhớ hội thoại cũ, NotebookLM 2026 free (nối bài 23); Gemini Tasks vẫn ưu tiên 1, chưa có dòng ý tưởng riêng trong calendar. Đã cập nhật docs/research.md + brief.md.
 - tiktok_post bài 15 (08:08): BỊ CHẶN — Chrome extension "Claude in Chrome" không kết nối, Content không vào được TikTok Studio. Video+QA bài 15 đã sẵn (output/15-giai-thich-3-muc.mp4). Chưa đăng, chưa sửa calendar.md dòng 15.
 - Việc cần anh: mở lại Chrome/extension để chạy tiếp TikTok bài 15 — đã `send` báo.

@@ -1,4 +1,4 @@
-# Bản tin Marketing — 13/12 09:05 (follow-up bài 01/04/07 + số liệu bài 13-15)
+# Bản tin Marketing — 14/12 08:2x (số liệu: Chrome bị chặn, chỉ có API; xem mục Số liệu/Bài thắng)
 
 ## Xu hướng đáng làm (xếp theo ưu tiên, cập nhật 14/12)
 - **Gemini Tasks mở miễn phí 190 nước từ 02/12 (có VN)** — tự đọc hộp mail, soạn sẵn trả lời — bài "Gemini đọc hộp mail, viết trả lời hộ trong X giây" vẫn ƯU TIÊN 1, chưa thấy dòng ý tưởng trong content/calendar.md → Content cần thêm. Nguồn 200lab.io, cafef.vn, tra 13/12
@@ -10,19 +10,20 @@
 - Tín hiệu: Claude hạng 4, ChatGPT hạng 8 trong top tìm kiếm Google VN 2026 (Year in Search) → nên xen thêm cảnh demo Claude. Nguồn doanhnghiephoinhap.vn, tra 14/12
 - docs/research.md mục Trend cập nhật 14/12. Tra lại khi PM yêu cầu.
 
-## Bài thắng — SỬA LẠI nhận định 12/12 (13/12, đọc kỹ hơn)
-- **Cảnh báo:** loạt KHÓ NÓI 13-15 có **view cao** (YT 81-210, FB 104-222, nhờ 90-98% traffic từ Đề xuất/Recommendations) nhưng **% ở lại xem YouTube rất thấp: bài 13 chỉ 5,0%, bài 14 6,6%, bài 15 4,8%** — tệ hơn cả bài 04 (8,5%). FB cùng chiều: xem TB 2-4 giây, rớt ở giây 0:04-0:05, 0-1 reaction, 0 bình luận/chia sẻ cả 3 bài. → **View cao là do thuật toán đẩy phát rộng, KHÔNG phải vì hook giữ chân tốt** — khuôn "AI viết hộ... trong 10 giây" chưa chắc là khuôn thắng thật, chỉ đang được test rộng. Content nên siết lại khung 2 giây đầu cho loạt 35-39 (giống hướng dẫn CLAUDE.md), không mặc định lặp nguyên khuôn cũ.
-- Khuôn thua xác nhận: mẹo viết câu lệnh chung chung (02, 03, 06, 07).
-- Đã làm (12/12): thêm loạt KHÓ NÓI bài 35–39 vào lịch — giữ nguyên, nhưng theo dõi % ở lại xem bài 35-39 kỹ, đừng coi 13-15 là mẫu chuẩn.
+## Bài thắng — 14/12: CHƯA XÁC NHẬN ĐƯỢC (Chrome bị chặn, không đọc được chỉ số chính)
+- **Chặn kỹ thuật:** Chrome extension mất kết nối (đúng lỗi đã báo PM sáng 14/12 khi đăng TikTok bài 15) → KHÔNG vào được YouTube Studio (% Ở lại xem từng bài), Facebook Content Library, TikTok Studio, Instagram trong lượt đọc này. Đây là **chỉ số bắt buộc** để xác định bài thắng thật (CLAUDE.md mục 5), nên **KHÔNG kết luận bài 35 (hook sửa lại theo hướng "kết quả") tốt hơn hay kém hơn loạt 13-15** — tránh lặp đúng lỗi đã sửa ngày 13/12 (suy diễn từ view thô). Giữ nguyên nhận định 13/12: loạt 13-15 view cao (81-210) nhưng % ở lại xem rất thấp (4,8-6,6%) do thuật toán đẩy rộng, KHÔNG phải bài thắng thật; khuôn thua xác nhận: câu lệnh chung chung (02,03,06,07).
+- **Chưa thêm ý tưởng mới vào calendar** lượt này — chưa có bằng chứng xác nhận khuôn thắng (bài 37-39 đã có sẵn trong lịch từ 12/12, đủ, không cần thêm).
+- **Việc ưu tiên cao nhất lượt sau:** khi Chrome kết nối lại, đọc % ở lại xem bài 35 (Acnbwm-qPs8, hẹn 13/12 19:00) TRƯỚC — quyết định có làm tiếp 37-39 theo đúng khuôn này không.
 
 ## Số liệu
-- **Follow-up bài 01/04/07 (YouTube Studio 13/12 09:0x, so với lần đọc 11/12):** 01 **89 xem (từ 77), 24,8% ở lại xem (từ 23,9%)** — nhích nhẹ, vẫn dưới 40%. 04 (đã đổi tiêu đề ~11/12) **202 xem (từ 197), 8,5% ở lại xem (từ 8,4%)** — **đổi tiêu đề KHÔNG cải thiện % ở lại xem**, vẫn kém nhất nhóm cũ, vấn đề nằm ở hook/nội dung chứ không phải tiêu đề. 07: **vẫn 0 xem / 0 thích / 0 sub** sau >68 giờ (công khai 10/12 12:56, đọc 13/12 09:04) — **xác nhận bất thường kéo dài, không tự hết** — khác hẳn mọi bài khác cùng kênh; đây là vấn đề kỹ thuật thật (nghi bị hạn chế phân phối/shadow), cần Content/PM kiểm tra trạng thái video (giật bản quyền, vi phạm ẩn, hoặc lỗi xử lý) — không phải vấn đề nội dung.
-- **Bài 13/14/15 (YouTube, đăng 11-12/12):** 13 (n1fB0LfMmsY) 210 xem, **5,0% ở lại xem**, 0 thích. 14 (kGqjUsIoHXQ) 81 xem, **6,6% ở lại xem**, 1 thích. 15 (yDb2g-UocGk) 122 xem, **4,8% ở lại xem**, 0 thích. Cả 3 đều <10% — kém hơn cả bài 04/08, chỉ hơn bài 11.
-- **Bài 13/14/15 (Facebook, Content Library):** 13: 222 xem, TB xem 4s, 15s-views 10, rớt ở 0:04, 0 thích/bình luận/chia sẻ. 14: 190 xem, TB xem 3s, 15s-views 7, rớt ở 0:05, 0 tương tác. 15: 104 xem, TB xem 2s, 15s-views 1, rớt ở 0:05, 1 reaction/0 bình luận/0 chia sẻ. Traffic 90-98% từ Recommendations (không phải follower).
-- Bài 16 (yêu cầu kiểm tra): **chưa đăng** — calendar.md vẫn ghi trạng thái "ý tưởng", chưa có link, không có số liệu để đọc.
-- Bài 02,03,05,06,08-12,31, Instagram, TikTok (các bài cũ): giữ số lần đọc 11-12/12 trong lịch sử agent, không đọc lại lượt này.
-- Instagram @ngochuy13: xác nhận lại 13/12 — **vẫn 0 bài viết**, 44 follower không đổi. Lỗi cross-post vẫn tồn tại.
-- TikTok (13,14,15): **vẫn 0 xem/0 thích/0 bình luận** cho cả 3 bài mới; "Chưa có bình luận nào" toàn kênh.
+- **Nguồn:** `upload.py stats` (YouTube Analytics API, 01-14/12/2026) — cột "%xem" là `averageViewPercentage` của API, **KHÔNG PHẢI** "% Ở lại xem" (Trang Shorts), vì Chrome bị chặn nên không đọc được chỉ số đó lượt này; để tham khảo xu hướng view/like/sub thô thôi, không dùng để kết luận bài thắng.
+- 01: 89 xem · 02: 3 · 03: 17 · 04: 200 · 05: 3 · 06: 0 (đều 0 share, 0-2 like, 1 bình luận/video — là comment kênh tự ghim, không phải người xem).
+- 08: 76 · 09: 34 · 10: 2 · 11: 5 · 12: 17.
+- 13: 210 xem · 14: 79 · 15: 122 (0 share, 0-1 like) — view cao nhưng lần đọc trước (13/12, qua Chrome) đã xác nhận % ở lại xem chỉ 4,8-6,6%, rất kém; giữ nguyên kết luận đó.
+- **07 (hVjJmQmX5UA): KHÔNG xuất hiện trong kết quả API** (API chỉ trả về bài có ≥1 chỉ số khác 0) → toàn bộ chỉ số vẫn = 0 sau >4 ngày (đăng 10/12 12:56) — **xác nhận bất thường vẫn tiếp diễn**, không tự hết.
+- **16, 17, 18, 21 (đăng 13/12 15:36-21:12) và 35, 36: CHƯA có số liệu API** — quá mới (<48h, Analytics còn xử lý) và chưa đọc được qua Chrome (bị chặn) → **đây là việc cần làm ưu tiên cao nhất lượt đọc sau**, nhất là bài 35.
+- Tổng sub kênh (`upload.py check`): **2 sub — không đổi** so với các lần đọc trước (09-13/12), chưa có bài nào kéo được sub mới.
+- Facebook/Instagram/TikTok: **không đọc được lượt này** (cùng lỗi Chrome). Giữ nguyên số liệu cũ trong lịch sử: Instagram @ngochuy13 0 bài viết (lỗi cross-post); TikTok 13/14/15 từng 0 xem/0 thích.
 
 ## Khán giả hỏi gì (từ bình luận)
 - Kiểm tra lại lần 2, 13/12 ~12:5x (gate báo output khác rỗng lúc 12:35 nên tra lại từ đầu, không tin kết luận 09:05). YouTube (`upload.py comments 50` + kiểm trực tiếp API `commentThreads` kèm `replies`): 6 dòng trả về đều là **chính kênh @HuyPham1989 tự đăng** (comment pin "Xem đủ 6 câu lệnh…" trên 6 video khác nhau), **0 reply từ người xem** trên cả 6 — đây là lý do output "khác rỗng" (comment tự đăng luôn tồn tại trong danh sách chưa-có-reply, không phải bình luận mới của người xem). Xác nhận: **0 bình luận thật của người xem chưa trả lời**.
