@@ -1,12 +1,14 @@
 # Bản tin Marketing — 13/12 09:05 (follow-up bài 01/04/07 + số liệu bài 13-15)
 
-## Xu hướng đáng làm (xếp theo ưu tiên, cập nhật 13/12)
-- **Gemini Tasks mở miễn phí 190 nước từ 02/12 (có VN)** — Gemini tự đọc hộp mail, soạn sẵn trả lời email/tin nhắn chưa trả lời → khớp khuôn "AI làm hộ việc ngại viết" — làm 1 bài "Gemini đọc hộp mail, viết trả lời hộ trong X giây". Nguồn 200lab.io, cafef.vn, tra 13/12
-- Sửa ảnh bằng 1 câu (Nano Banana 3, Gemini) — chọn đúng vật thể, tách lớp, nền trong suốt → bài "tách người/vật lấy nền trong suốt" ngoài bài 08/20. Gemini free, tra 13/12 (digiagent.vn)
-- ChatGPT free bỏ giới hạn chat + nút "Think" — ưu tiên thấp hơn (không phải Gemini) — tra 13/12 (vov.gov.vn)
-- Luyện nói tiếng Anh bằng Gemini Live — Gemini free, tra 09/12. Gemini đang tăng mạnh ở VN (~21% thị phần, 89% câu lệnh tiếng Việt) — ưu tiên quay Gemini, tra 09/12
-- Chủ đề mùa lễ (Noel, tổng kết năm) — đã gán bài 20, 26, 29
-- docs/research.md mục Trend cập nhật 13/12. Tra lại thứ Hai tới hoặc khi PM yêu cầu.
+## Xu hướng đáng làm (xếp theo ưu tiên, cập nhật 14/12)
+- **Gemini Tasks mở miễn phí 190 nước từ 02/12 (có VN)** — tự đọc hộp mail, soạn sẵn trả lời — bài "Gemini đọc hộp mail, viết trả lời hộ trong X giây" vẫn ƯU TIÊN 1, chưa thấy dòng ý tưởng trong content/calendar.md → Content cần thêm. Nguồn 200lab.io, cafef.vn, tra 13/12
+- **MỚI: Gemini Skills thay Gems, miễn phí cho mọi tài khoản cá nhân** (web app, không cần Workspace) — đóng gói 1 bộ hướng dẫn dùng lại nhiều lần — bài "tạo 1 Skill Gemini dùng mãi cho việc lặp lại" (chấm bài, viết email theo văn phong…). Nguồn htt.com.vn, neowin.net, tra 14/12
+- **MỚI: Gemini free mở khoá nhớ hội thoại trước đây** (bật ở "Hướng dẫn cho Gemini") — mẹo "bật Gemini nhớ việc của bạn, khỏi gõ lại ngữ cảnh". Nguồn tiin.vn, vnreview.vn, tra 14/12
+- Sửa ảnh bằng 1 câu (Nano Banana 3, Gemini) — chọn đúng vật thể, tách lớp, nền trong suốt → bài "tách người/vật lấy nền trong suốt" ngoài bài 08/20, chưa có tin mới hơn. Gemini free, tra 13/12 (digiagent.vn)
+- **MỚI: NotebookLM free tự tạo thẻ học (flashcard) + video tóm tắt từ tài liệu** — hợp sinh viên, nối được với bài 23 (14/12, "hỏi đáp trên tài liệu"). Nguồn cloudaz.io, tra 14/12
+- ChatGPT free bỏ giới hạn chat + nút "Think" (ưu tiên thấp hơn, tra 13/12) · Luyện tiếng Anh Gemini Live (tra 09/12) · Mùa lễ — đã gán bài 20, 26, 29
+- Tín hiệu: Claude hạng 4, ChatGPT hạng 8 trong top tìm kiếm Google VN 2026 (Year in Search) → nên xen thêm cảnh demo Claude. Nguồn doanhnghiephoinhap.vn, tra 14/12
+- docs/research.md mục Trend cập nhật 14/12. Tra lại khi PM yêu cầu.
 
 ## Bài thắng — SỬA LẠI nhận định 12/12 (13/12, đọc kỹ hơn)
 - **Cảnh báo:** loạt KHÓ NÓI 13-15 có **view cao** (YT 81-210, FB 104-222, nhờ 90-98% traffic từ Đề xuất/Recommendations) nhưng **% ở lại xem YouTube rất thấp: bài 13 chỉ 5,0%, bài 14 6,6%, bài 15 4,8%** — tệ hơn cả bài 04 (8,5%). FB cùng chiều: xem TB 2-4 giây, rớt ở giây 0:04-0:05, 0-1 reaction, 0 bình luận/chia sẻ cả 3 bài. → **View cao là do thuật toán đẩy phát rộng, KHÔNG phải vì hook giữ chân tốt** — khuôn "AI viết hộ... trong 10 giây" chưa chắc là khuôn thắng thật, chỉ đang được test rộng. Content nên siết lại khung 2 giây đầu cho loạt 35-39 (giống hướng dẫn CLAUDE.md), không mặc định lặp nguyên khuôn cũ.

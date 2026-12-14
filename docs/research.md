@@ -57,6 +57,15 @@ Nguồn: tìm trên YouTube (đã đăng nhập) với 3 truy vấn `mẹo chatg
 - **Không theo:** tính năng tạo GIF động của Gemini free — chưa có ở Việt Nam (chỉ Mỹ/Nhật/Hàn/Úc/Canada/Anh/Đức/Pháp theo bài tra được).
 - Mùa lễ (Noel còn ~12 ngày, tổng kết năm, mục tiêu năm mới) vẫn đúng, giữ nguyên các bài đã gán (20, 26, 29).
 
+### Cập nhật 14/12/2026 (web search, 1 ngày sau lần tra trước)
+
+- **Gemini Skills thay thế Gems, miễn phí cho mọi tài khoản cá nhân trên web app Gemini** (không cần Workspace trả phí): đóng gói 1 bộ hướng dẫn dùng lại nhiều lần (như "công thức" prompt lưu sẵn) — hợp mẹo "tạo 1 Skill Gemini, dùng lại mãi mãi" cho việc lặp lại (viết email theo văn phong, chấm bài theo tiêu chí…). Nguồn: htt.com.vn, neowin.net, gcs.vn (tra 14/12/2026).
+- **Gemini bản miễn phí được mở khoá "ghi nhớ hội thoại trước đây"** (mục "Các cuộc trò chuyện trước đây" + "Hướng dẫn cho Gemini" để kiểm soát): AI tự nhớ ngữ cảnh cũ, không cần nhắc lại — mẹo "bật Gemini nhớ sở thích/công việc của bạn, lần sau khỏi gõ lại". Nguồn: tiin.vn, vnreview.vn, baoquocte.vn (tra 14/12/2026).
+- **NotebookLM 2026 (Google, miễn phí)**: tự tạo thẻ học (flashcard) từ tài liệu tải lên, dựng slide và "Video tóm tắt" (Cinematic Video Overview) — hợp sinh viên (đã ghi 09/12: ~17% câu lệnh Gemini ở VN là học tập). Mẹo "tải giáo trình vào NotebookLM, tự có bộ thẻ học" — nối được với bài 23 (14/12, ý tưởng "NotebookLM hỏi đáp trên tài liệu"). Nguồn: cloudaz.io, geeky-gadgets.com (tra 14/12/2026).
+- **ChatGPT free (OpenAI) tuần này:** tính năng mới (tra kết quả xét nghiệm/lịch khám, Tax Checkup, tìm suất chiếu phim) đều chỉ ở Mỹ — giữ kết luận 13/12, không theo.
+- **Tín hiệu VN (Google Year in Search 2026):** Claude xếp hạng 4, ChatGPT hạng 8 trong top từ khoá tìm kiếm tại Việt Nam năm 2026 — Claude được quan tâm nhiều hơn ChatGPT ở VN, nên xen thêm cảnh demo trên Claude. Nguồn: doanhnghiephoinhap.vn (tra 14/12/2026).
+- Đối chiếu ưu tiên 13/12: **Gemini Tasks** (đọc hộp mail, soạn trả lời hộ) vẫn là tin mạnh nhất, giữ ưu tiên 1 — kiểm `content/calendar.md` chưa thấy dòng ý tưởng riêng cho bài này, Content nên thêm. Nano Banana 3 (tách nền) không có tin mới hơn, giữ nguyên ưu tiên sau Gemini Skills/memory.
+
 ## Bài học từ số liệu
 
 | Ngày | Bài | Xem | Xem có chủ đích | Xem TB / dài | Ở lại / lướt qua | Thích·Chia sẻ·Sub | Nhận xét → làm gì |

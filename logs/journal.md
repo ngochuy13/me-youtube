@@ -14,6 +14,11 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 
 ---
 
+## 2026-12-14
+- mkt_trend (08:08): Marketing tra xu hướng mới — Gemini Skills (free, thay Gems), Gemini nhớ hội thoại cũ, NotebookLM 2026 free (nối bài 23); Gemini Tasks vẫn ưu tiên 1, chưa có dòng ý tưởng riêng trong calendar. Đã cập nhật docs/research.md + brief.md.
+- tiktok_post bài 15 (08:08): BỊ CHẶN — Chrome extension "Claude in Chrome" không kết nối, Content không vào được TikTok Studio. Video+QA bài 15 đã sẵn (output/15-giai-thich-3-muc.mp4). Chưa đăng, chưa sửa calendar.md dòng 15.
+- Việc cần anh: mở lại Chrome/extension để chạy tiếp TikTok bài 15 — đã `send` báo.
+
 ## 2026-12-13
 - mkt_trend (2 lần trùng, anh bấm "Chạy ngay" 08:57): giao Marketing tra xu hướng mới (không chờ thứ Hai vì anh yêu cầu). Xong, cập nhật docs/research.md + brief.md.
 - Phát hiện quan trọng: **Gemini Tasks** mở free 190 nước từ 02/12 (có VN) — tự đọc hộp mail, soạn sẵn trả lời email/tin nhắn chưa trả lời → khớp đúng khuôn đang thắng (bài 13 "khó nói... 10 giây"). Đã ghi board.md để Content làm bài mẫu khi tới lượt content_make.
