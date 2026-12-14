@@ -1,17 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 13/12 21:01 [616348ef] ▶ Bắt đầu (content_make)
-- 13/12 21:10 [616348ef] Content: bai 21: dung video xong output/21-hoc-tu-video-dai.mp4 (54.9s, 6 canh, theme neon, Remotion loi ffmpeg mo file tam -> fallback ENGINE=ffmpeg OK). Canh bao ngoai khung 30-45s nhung CLAUDE.md cho phep. Tiep: qa_video.py.
-- 13/12 21:12 [616348ef] Content: bai 21: qa_video.py OK sau khi rut gon cau doc dau hook tu 17 xuong 10 chu (Video dai mot tieng, hoc xong chi trong ba phut). Da xem anh ghep khung hinh output/21-hoc-tu-video-dai-qa.png: khung 0 co CLIP ket qua flashcard that, khong trong, chu khong tran/khong duoi vach do. Qua 3 cau hoi chat luong (lam theo duoc ngay, co ly do luu/chia se, dung su that - da tu thu Gemini free 13/12). Tiep: dang YouTube CONG KHAI NGAY (gio hen goc 13/12 21:30 da qua).
-- 13/12 21:12 [616348ef] Content: bai 21: da dang YouTube CONG KHAI NGAY (gio hen goc 13/12 21:30 da qua) - https://youtube.com/shorts/56wBTROjEqQ (nhan AI bat). Tiep: dang Reel FB NGAY (khong hen gio) theo playbooks/dang-facebook.md, thu Share to Instagram.
-- 13/12 21:15 [616348ef] Content: bai 21: da dang Reel FB NGAY (khong hen gio) - kiem tra THAT qua Content Library > Published (hien dung 'Today at 9:14 PM', dung caption) va Reels tab, lay link that: https://www.facebook.com/reel/1897494568267467 . AI label bat. Share to Instagram toggle 'On' mac dinh nhung kiem lai tren instagram.com/ngochuy13: van '0 bai viet' - xac nhan loi cross-post cu (da ghi 12/12) van xay ra ngay ca khi dang NGAY khong hen gio, khong phai loi do minh gay ra, chua ro cach sua. KHONG dang TikTok bai nay theo chi dao PM (TikTok dang giu nhip rieng theo hang doi 13,14,35 xong - tiep theo 15,12,11,10,31; bai 21 khong nam trong hang doi). Tiep: cap nhat calendar.md dong bai 21.
-- 13/12 21:16 [616348ef] Content: bai 21: da cap nhat content/calendar.md dong bai 21 - trang thai 'da dang', ghi day du link YouTube (56wBTROjEqQ, cong khai ngay) + FB (1897494568267467, dang ngay 21:14) + ghi chu loi Instagram cross-post + TT chua dang (de PM xep nhip rieng). Bai 21 xong toan bo cac buoc duoc giao lan nay (dung video ENGINE=ffmpeg sau khi Remotion loi, QA sua hook, dang YouTube+FB, cap nhat lich). Khong dang TikTok theo chi dao.
-- 13/12 21:16 [616348ef] Bai 21: XONG THAT - YouTube https://youtube.com/shorts/56wBTROjEqQ (dang ngay), FB https://www.facebook.com/reel/1897494568267467 (dang ngay, xac nhan Published), IG van 0 bai (loi cu), TikTok KHONG dang (ngoai hang doi da duyet). calendar.md da cap nhat 'da dang'. Tiep: cho timer tiktok_post 22:00 dang bai 15.
-- 13/12 21:17 [616348ef] ■ Xong: Vòng này xong: commit việc dở từ phiên trước (bài 16/17/18 YouTube+FB), giao Content hoàn thiện bài 21 (dựng video, QA, đăng YouTube + Facebook Reel thật), cập nhật board/progress/calendar, commit + p
-- 13/12 21:17 ⏭ Hẹn content_optimize lúc 21:17
-- 13/12 21:17 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $21.0 (mức ngày $12), để dành cho làm bài (không mở Claude, 0 token)
-- 13/12 21:17 ⏭ Hẹn mkt_trend lúc 22:17
-- 14/12 08:08 [22e0b93a] ▶ Bắt đầu (mkt_trend, tiktok_post)
 - 14/12 08:11 [22e0b93a] Content: bai 15 TikTok - CHUA dang duoc. Kiem tra truoc: video/kich ban da co san (output/15-giai-thich-3-muc.mp4 6.06MB duoi 10MB, da QA output/15-giai-thich-3-muc-qa.png, content/scripts/15-giai-thich-3-muc.md). Theo board.md hang doi TikTok da duyet (13,14,35 xong) ke tiep la 15 - dung thu tu. NHUNG khong mo duoc Chrome: tabs_context_mcp bao 'Browser extension is not connected'. Khong the vao TikTok Studio de kiem tra bai da ton tai hay chua (buoc bat buoc truoc khi dang) nen KHONG dang. Dung lai, chua sua calendar.md (dong 15 van giu 'TT hen 12/12 12:00' cu, chua xac minh). Can anh mo lai Chrome/extension roi chay lai.
 - 14/12 08:13 [22e0b93a] Marketing: tra xu huong AI moi (14/12) - them Gemini Skills (thay Gems, mien phi ca nhan), Gemini nho hoi thoai (free), NotebookLM flashcard/video tom tat, tin hieu Claude hang 4 > ChatGPT hang 8 trong tim kiem VN 2026. Da cap nhat docs/research.md muc Trend va memory/brief.md muc Xu huong dang lam.
 - 14/12 08:14 [22e0b93a] mkt_trend XONG: cap nhat docs/research.md + brief.md (Gemini Skills free, Gemini nho hoi thoai, NotebookLM 2026 free, Gemini Tasks van uu tien 1 nhung chua co dong y tuong rieng trong calendar). tiktok_post bai 15: BI CHAN - Chrome extension khong ket noi (khong phai loi video/lich), video+QA bai 15 da san o output/15-giai-thich-3-muc.mp4. Da bao anh. Tiep: cho anh mo lai Chrome roi giao lai Content dang bai 15.
@@ -80,3 +68,15 @@
 - 14/12 11:31 ⏭ Hẹn content_optimize lúc 11:31
 - 14/12 11:31 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $11.6 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
 - 14/12 11:31 ⏭ Hẹn mkt_trend lúc 12:31
+- 14/12 12:46 ⏭ Bỏ qua Xu hướng — 5 giờ qua đã tiêu $11.6 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 14/12 12:46 ⏭ Hẹn mkt_report lúc 12:46
+- 14/12 12:46 ⏭ Bỏ qua Số liệu — 5 giờ qua đã tiêu $11.6 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 14/12 12:46 ⏭ Hẹn mkt_comments lúc 12:46
+- 14/12 12:46 ⏭ Bỏ qua Bình luận — 5 giờ qua đã tiêu $11.6 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 14/12 12:46 ⏭ Hẹn content_make lúc 12:46
+- 14/12 12:46 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $11.6 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 14/12 12:46 ⏭ Hẹn content_optimize lúc 12:46
+- 14/12 12:46 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $11.6 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 14/12 12:46 ⏭ Hẹn mkt_trend lúc 13:46
+- 14/12 13:01 [b3c354c6] ▶ Bắt đầu (tiktok_post)
+- 14/12 13:08 [b3c354c6] Content: TikTok bai 12 (Tom tat PDF) - da kiem TikTok Studio truoc (dung quy trinh): bai 12 CHUA co, bai 11 CHUA co; nhung phat hien bai 10 DA DANG THAT tu dot dang don 10/12 7:51 CH (ngoai hang doi, da sua calendar.md khong dang lai). Dang bai 12 'Bay gio' (YouTube da cong khai qua gio hen), cach bai That gan nhat (bai 35, 13/12 19:00) ~18h, du 3h. Caption moi khac khuon cu, nhan 'Noi dung do AI tao' da BAT va kiem lai bang anh chup (xanh, dung tray) truoc khi dang, kiem tra ban quyen nhac + noi dung deu OK. Dang xong, Studio hien bai 12 trang thai 'Dang duoc xet duyet'. Da cap nhat content/calendar.md dong 12 (TT) va dong 10 (TT da co san, khong dang lai) + memory/board.md hang doi con lai 11 -> 31. Tiep: bai 11 cho qua 3h ke tu bai 12 (14/12 13:0x) va kiem da du 2 bai/ngay chua truoc khi dang.

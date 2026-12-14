@@ -10,7 +10,7 @@ Việc dở — ƯU TIÊN lượt sau:
 2. Bài 40 (Gemini Tasks đọc hộp mail) — kịch bản xong, cần Chrome để tự thử mẹo thật (tạo tác vụ Gmail) trước khi dựng, đúng theo CLAUDE.md "mọi mẹo phải tự thử lại được".
 3. Đọc % ở lại xem bài 35 (Acnbwm-qPs8) — quyết có làm tiếp 37-39 (loạt KHÓ NÓI) không. QUAN TRỌNG NHẤT, vẫn chưa đọc được qua Chrome.
 4. Đọc số liệu bài 16, 17, 18, 21, 22, 23 (YouTube %ở lại xem + Facebook) — chưa đọc lần nào qua Chrome.
-5. Hàng đợi TikTok còn lại: 12 → 11 → 10 → 31 (mỗi bài cách ≥3h kể từ bài 15 vừa xác nhận 12/12 12:00 — vì không phải lần đăng mới hôm nay, tính mốc theo bài 35 thật 13/12 19:00 vẫn là mốc gần nhất chắc chắn). Bài 36 hẹn 19:00 hôm nay — xác nhận đã lên YouTube/FB rồi mới xếp TikTok.
+5. Hàng đợi TikTok còn lại: 11 → 31 (bài 12 đăng thật 14/12 13:0x — kiểm Studio trước, xác nhận chưa có, đăng "Bây giờ", đang "xét duyệt"; bài 10 phát hiện ĐÃ có sẵn từ đợt đăng dồn 10/12 7:51 CH — không phải hàng đợi này, đã sửa calendar.md, không đăng lại). Mốc TikTok gần nhất giờ là bài 12, 14/12 13:0x — bài 11 phải chờ ≥3h kể từ mốc này mới đăng, và đã đủ 2 bài TikTok/ngày hôm nay nếu tính luôn bài 12 (kiểm lại trước khi đăng 11). Bài 36 hẹn 19:00 hôm nay — xác nhận đã lên YouTube/FB rồi mới xếp TikTok.
 6. Bài 07 (hVjJmQmX5UA): 0 view tuyệt đối >4 ngày — mở Studio kiểm trạng thái (giới hạn phân phối ẩn?).
 
 Mang theo từ vòng trước (chưa đổi):
