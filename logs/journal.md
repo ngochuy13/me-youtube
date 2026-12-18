@@ -20,7 +20,8 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 - mkt_report (18:0x): BÀI THẮNG xác nhận bài 22 (chụp hoá đơn→bảng Excel) 63,6% ở lại xem — cao nhất kênh; bài 23 (NotebookLM) 50%. Thêm bài 41-43 cùng khuôn vào calendar.md. Sửa nhận định sai cũ: loạt khó nói 37-39 vẫn kém (bài 35 6,1%, bài 36 12,7%).
 - mkt_comments (17:4x): 0 bình luận khán giả thật trên cả 4 nền tảng cần trả lời.
 - content_make (17:55-18:0x): xác nhận `upload.py check` → token YouTube chết thật (RefreshError). Giao Content làm bài 41 (khuôn thắng bài 22) tới video xong + QA sạch, dừng trước upload. calendar.md dòng 41 → "video xong".
-- Việc cần anh: chạy `upload.py login` (đã báo nhiều lần, chưa có gì mới để báo thêm).
+- content_optimize (18:1x): bỏ qua sửa tiêu đề/mô tả bài cũ (brief nói không gấp + token vẫn chết) — thay bằng kịch bản bài 42 (sổ chi tiêu viết tay, khuôn bài 22) tới video xong + QA sạch; sửa ghi chú sai cũ "thắng: bài 13" ở dòng 37-39 thành cảnh báo đúng.
+- Việc cần anh: chạy `upload.py login` (đã báo nhiều lần, chưa có gì mới để báo thêm — bài 41+42 đang chờ).
 
 ## 2026-12-14
 - content_make (~08:3x): Chrome vẫn mất kết nối (lần 4) — PM tự kiểm trước khi giao, Content không thử lại. Viết kịch bản 3 bài trễ giờ hôm nay: #22 (07:00, đã trễ), #23 (12:00), #25 (21:30) — mỗi bài đánh dấu "chưa thử mẹo, cần Chrome để verify" trước khi dựng/đăng. Cập nhật calendar.md 3 dòng → "kịch bản xong". Thêm bài mới #40 "Gemini Tasks đọc hộp mail" vào calendar (17/12 07:00). Không dựng/không đăng gì. Việc cần anh: mở lại Chrome extension — hiện chặn cả việc thử mẹo, quay cảnh, đăng FB/TikTok cho các bài hôm nay.
