@@ -15,12 +15,12 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 ---
 
 ## 2026-12-18
-- Agent nghỉ hoàn toàn 15-17/12 (không tick nào chạy) — 17:3x thức dậy với 5 sự kiện tồn: auth_problem, 2x mkt_trend (trùng ý, gộp 1), 2x tiktok_post (bài 10, bài 31).
-- auth_problem: upload.py báo DỪNG (2), cần anh chạy `upload.py login` — KHÔNG tự đăng nhập, chỉ `send` báo anh.
-- mkt_trend: giao Marketing — thêm trend thật mới Claude Quick Write (giọng nói, 17/12, beta), Copilot free Think Deeper/Voice; Gemini Agent mới CHƯA tới VN (bài 40 vẫn dùng Gemini Tasks cũ); gợi ý hướng gỡ quyền rộng bài 40 (chỉ bật Gmail) — chưa tự thử.
-- tiktok_post: PM phát hiện bài 10 đã đăng thật từ 10/12 (không đăng lại); bài 31 (video ngang 16:9) PM quyết bỏ qua (không hợp feed dọc TikTok). Đổi sang đăng bài 11 — THÀNH CÔNG 17:36, nhãn AI đã kiểm, calendar.md cập nhật.
-- Việc cần anh: chạy `upload.py login`.
-- 18:0x mkt_report: `upload.py stats` lại báo lỗi token (lần 2) — Marketing đọc số liệu thuần qua Chrome. BÀI THẮNG xác nhận: bài 22 (chụp hoá đơn→bảng Excel, Gemini) 63,6% ở lại xem — cao nhất kênh; bài 23 (NotebookLM) 50%. Thêm bài 41-43 (19-21/12 19:00) cùng khuôn vào calendar.md. Sửa nhận định cũ sai: loạt khó nói 37-39 KHÔNG theo khuôn bài 13 — bài 35 (6,1%), bài 36 (12,7%) vẫn kém. TikTok bài 11 vẫn 0 xem. Việc cần anh: vẫn chờ `upload.py login`.
+- Agent nghỉ hoàn toàn 15-17/12 — 17:3x thức dậy xử lý backlog: auth_problem, mkt_trend, tiktok_post (bài 10 đã đăng thật từ 10/12 không đăng lại; bài 31 bỏ qua; đăng bài 11 thành công 17:36).
+- mkt_trend: thêm Claude Quick Write (giọng nói, beta), Copilot free Think Deeper/Voice; Gemini Agent mới chưa tới VN.
+- mkt_report (18:0x): BÀI THẮNG xác nhận bài 22 (chụp hoá đơn→bảng Excel) 63,6% ở lại xem — cao nhất kênh; bài 23 (NotebookLM) 50%. Thêm bài 41-43 cùng khuôn vào calendar.md. Sửa nhận định sai cũ: loạt khó nói 37-39 vẫn kém (bài 35 6,1%, bài 36 12,7%).
+- mkt_comments (17:4x): 0 bình luận khán giả thật trên cả 4 nền tảng cần trả lời.
+- content_make (17:55-18:0x): xác nhận `upload.py check` → token YouTube chết thật (RefreshError). Giao Content làm bài 41 (khuôn thắng bài 22) tới video xong + QA sạch, dừng trước upload. calendar.md dòng 41 → "video xong".
+- Việc cần anh: chạy `upload.py login` (đã báo nhiều lần, chưa có gì mới để báo thêm).
 
 ## 2026-12-14
 - content_make (~08:3x): Chrome vẫn mất kết nối (lần 4) — PM tự kiểm trước khi giao, Content không thử lại. Viết kịch bản 3 bài trễ giờ hôm nay: #22 (07:00, đã trễ), #23 (12:00), #25 (21:30) — mỗi bài đánh dấu "chưa thử mẹo, cần Chrome để verify" trước khi dựng/đăng. Cập nhật calendar.md 3 dòng → "kịch bản xong". Thêm bài mới #40 "Gemini Tasks đọc hộp mail" vào calendar (17/12 07:00). Không dựng/không đăng gì. Việc cần anh: mở lại Chrome extension — hiện chặn cả việc thử mẹo, quay cảnh, đăng FB/TikTok cho các bài hôm nay.
@@ -163,9 +163,3 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 - Anh tự làm trong Studio: Video liên quan = bài 31 cho Short 01–06, màn hình kết thúc bài 31, ẩn livestream 2023.
 - Video dài tuần 2: nội dung mới 8–10 phút (không gom lại Short), tiêu đề theo từ khoá tìm kiếm, Short mồi trước 1 ngày trỏ sang. Mỗi lần đăng Short mới: thêm vào playlist PLVXVGu6Q68DI.
 
-## 2026-12-18
-- 17:3x auth_problem: `upload.py stats` báo lỗi token hết hạn (2 lần) — cần anh chạy `upload.py login`, đã báo, không tự đăng nhập.
-- 17:3x mkt_trend (bù nghỉ 15-17/12): thêm Claude Quick Write (giọng nói, free beta), Copilot free Think Deeper+Voice; Gemini Agent mới chưa tới VN.
-- 17:3x tiktok_post: phát hiện bài 10 đã đăng thật từ 10/12 (không đăng lại); bài 31 (video ngang) bỏ qua TikTok; đăng bài 11 thành công thay thế, nhãn AI đã xác nhận qua `find`.
-- 18:0x mkt_report: đọc số liệu qua Chrome (API vẫn lỗi) — xác nhận bài thắng thật bài 22 "chụp hoá đơn → bảng Excel" (63,6% ở lại xem, cao nhất kênh) và bài 23 NotebookLM (50%); sửa nhận định sai cũ "loạt 37-39 thắng theo khuôn bài 13" — bài 35/36 vẫn kém (6,1-12,7%). Thêm bài 41-43 (19-21/12, 19:00) vào calendar.md.
-- 17:4x mkt_comments: kiểm cả 4 nền tảng — 0 bình luận khán giả thật cần trả lời (YouTube 0 chưa phản hồi, Facebook chỉ 1 like của chính anh, TikTok 0 tương tác, Instagram vẫn chưa đăng nhập được). Không có câu hỏi mới cho Content.

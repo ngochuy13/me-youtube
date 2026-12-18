@@ -1,5 +1,10 @@
 # Bảng việc của PM
 
+Vòng 18/12 (~17:55-18:0x) — content_make (bài 41), xong.
+- Đã xác minh thật: YouTube token chết — `upload.py check` → "DỪNG: token hết hạn/bị thu hồi" (vừa kiểm trước khi giao việc). Giao Content làm bài 41 (khuôn thắng bài 22) nhưng DỪNG trước bước upload YouTube, tránh lặp lỗi tốn token.
+- Content xong: tự thử thật ChatGPT (ảnh hoá đơn mẫu tự tạo → bảng chi tiêu, không bịa), kịch bản `content/scripts/41-hoa-don-quan-an-chatgpt.md`, video `output/41-hoa-don-quan-an-chatgpt.mp4` (50,2s), QA sạch (đã xem ảnh). calendar.md dòng 41 → "video xong". CHƯA đăng YouTube/FB/TikTok — chờ anh `upload.py login`.
+- Việc dở ưu tiên NHẤT lượt sau: khi token OK → `upload.py upload content/scripts/41-hoa-don-quan-an-chatgpt.md` rồi hẹn FB+IG+TikTok cùng giờ 19:00 19/12.
+
 Vòng 18/12 (~17:4x) — mkt_comments (Bình luận), xong.
 - Kiểm cả 4 nền tảng qua Chrome (API vẫn lỗi token): **0 bình luận khán giả thật cần trả lời**. YouTube: lọc "Chưa phản hồi" trống. Facebook: chỉ 1 bình luận, từ chính tài khoản anh (Huy Phamm) thả emoji — không phải khách. TikTok: 5 bài gần nhất vẫn 0 tương tác. Instagram: Chrome chưa đăng nhập, không kiểm được.
 - Không có câu hỏi khán giả mới cho Content. brief.md mục "Khán giả hỏi gì" + "Đề xuất cho Content" đã cập nhật (dòng 6: ưu tiên vẫn là tăng view thật trước).

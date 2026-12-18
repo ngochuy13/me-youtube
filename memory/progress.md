@@ -1,10 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 14/12 11:31 ⏭ Hẹn mkt_trend lúc 12:31
-- 14/12 12:46 ⏭ Bỏ qua Xu hướng — 5 giờ qua đã tiêu $11.6 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 14/12 12:46 ⏭ Hẹn mkt_report lúc 12:46
-- 14/12 12:46 ⏭ Bỏ qua Số liệu — 5 giờ qua đã tiêu $11.6 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 14/12 12:46 ⏭ Hẹn mkt_comments lúc 12:46
 - 14/12 12:46 ⏭ Bỏ qua Bình luận — 5 giờ qua đã tiêu $11.6 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
 - 14/12 12:46 ⏭ Hẹn content_make lúc 12:46
 - 14/12 12:46 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $11.6 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
@@ -80,3 +75,8 @@
 - 18/12 17:53 [5bc4547e] Marketing: kiem binh luan 18/12 ~17:4x qua Chrome (API loi token). YouTube 0 binh luan chua phan hoi. Facebook (Meta Business Suite) chi co 1 binh luan - tu tai khoan ca nhan anh (Huy Phamm) tha emoji, khong phai khach hoi. TikTok Studio 5 bai gan nhat van 0 xem/0 thich/0 binh luan. Instagram @ngochuy13 Chrome chua dang nhap, khong tu dang nhap. Khong co cau hoi khan gia nao can tra loi hoac lam bai moi lan nay. Da cap nhat memory/brief.md muc Khan gia hoi gi va De xuat cho Content.
 - 18/12 17:54 [5bc4547e] PM 18/12 17:4x: giao Marketing mkt_comments xong - kiem 4 nen tang (API van loi token), 0 binh luan khan gia that can tra loi (YouTube 0 chua phan hoi, FB chi 1 like cua chinh anh, TikTok 0 tuong tac, Instagram chua dang nhap duoc). Khong co cau hoi moi cho Content. brief.md + board.md da cap nhat.
 - 18/12 17:54 [5bc4547e] ■ Xong: Xong vòng này: Marketing kiểm bình luận 4 nền tảng, xác nhận 0 bình luận khán giả thật cần trả lời/gợi ý bài mới (chỉ người quen/anh). brief.md, board.md, journal.md đã cập nhật.
+- 18/12 17:55 [5bc4547e] ■ Xong: Xong vòng này: Marketing kiểm bình luận trên cả 4 nền tảng (API vẫn lỗi token) — không có bình luận khán giả thật nào cần trả lời hoặc gợi ý bài mới (chỉ có 1 like từ chính anh trên Facebook). Đã cập 
+- 18/12 17:55 ⏭ Hẹn content_make lúc 17:55
+- 18/12 17:55 [e3ba7f0b] ▶ Bắt đầu (content_make)
+- 18/12 18:01 [e3ba7f0b] Content: bai 41 - da tu thu meo that: dung ChatGPT (chatgpt.com, tro chuyen tam thoi, thu gon thanh ben) chup anh hoa don quan an MAU (tu tao bang HTML rieng, khong phai thong tin that cua ai) + dan cau LENH, ChatGPT dung code interpreter doc anh, tra dung bang 5 dong dung thu tu, khong bia, tong khop 204.750d. Anh: content/clips/41-hoa-don-mau.png (hoa don mau), 41-lenh-chatgpt.png (canh dan lenh), 41-ket-qua-bang.png (bang ket qua). Tiep: viet kich ban content/scripts/41-*.md.
+- 18/12 18:07 [e3ba7f0b] Content: bai 41 (chup hoa don quan an -> ChatGPT bang chi tieu) - da viet kich ban content/scripts/41-hoa-don-quan-an-chatgpt.md (theme sang, khac bai 25-giay/40-neon lien ke), dung video output/41-hoa-don-quan-an-chatgpt.mp4 (50.2s, 6 canh, ngoai khung 30-45s nhung duoc phep), qa_video.py OK, da Read anh output/41-hoa-don-quan-an-chatgpt-qa.png kiem khung 0 co hook+anh ket qua that (khong trong), chu khong tran, khong lot vach do. DA CAP NHAT content/calendar.md dong 41: 'y tuong' -> 'video xong', ghi cho anh upload.py login truoc khi dang. DUNG LAI DUNG CHI DAN: KHONG chay upload.py upload (token YouTube da chet, da bao anh truoc do), KHONG hen FB Reel/TikTok lan nay (quy tac dang YouTube truoc). Viec con lai: cho anh dang nhap lai YouTube roi upload.py upload content/scripts/41-hoa-don-quan-an-chatgpt.md, sau do hen FB+TikTok cung gio 19:00.
