@@ -1,10 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 14/12 10:31 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $11.6 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 14/12 10:31 ⏭ Hẹn mkt_trend lúc 11:31
-- 14/12 11:31 ⏭ Bỏ qua Xu hướng — 5 giờ qua đã tiêu $11.6 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 14/12 11:31 ⏭ Hẹn mkt_report lúc 11:31
-- 14/12 11:31 ⏭ Bỏ qua Số liệu — 5 giờ qua đã tiêu $11.6 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
 - 14/12 11:31 ⏭ Hẹn mkt_comments lúc 11:31
 - 14/12 11:31 ⏭ Bỏ qua Bình luận — 5 giờ qua đã tiêu $11.6 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
 - 14/12 11:31 ⏭ Hẹn content_make lúc 11:31
@@ -80,3 +75,8 @@
 - 18/12 17:37 [f43324e0] PM 18/12 17:3x: xu ly 3 su kien goi lai sau 15-17/12 nghi. auth_problem: upload.py DUNG (can upload.py login) - KHONG tu dang nhap, chi ghi nhan, da bao anh.
 - 18/12 17:37 [f43324e0] PM 18/12 17:3x: giao Marketing tra xu huong dinh ky - them Claude Quick Write (17/12, nhap lieu giong noi), Copilot Think Deeper+Voice free, Gemini Agent moi CHUA toi VN (van dung Gemini Tasks cu cho bai 40); da cap nhat docs/research.md + brief.md.
 - 18/12 17:37 [f43324e0] PM 18/12 17:3x: TikTok - phat hien bai 10 da dang that tu 10/12 (khong dang lai); bai 31 (video ngang 16:9) PM quyet dinh BO QUA cho TikTok (khong hop dinh dang doc, giong ket luan cu voi FB); doi sang dang bai 11 - THANH CONG 17:36 (nhan AI da kiem qua find), calendar.md da cap nhat.
+- 18/12 17:39 [f43324e0] ■ Xong: Xong vòng này: đã báo anh `upload.py login` (auth_problem, không tự đăng nhập), Marketing cập nhật xu hướng mới, TikTok bài 11 đăng thành công thay cho bài 10 (đã đăng từ trước) và bài 31 (video ngang
+- 18/12 17:39 ⏭ Hẹn mkt_report lúc 17:39
+- 18/12 17:39 [dfc65d00] ▶ Bắt đầu (mkt_report)
+- 18/12 17:47 [dfc65d00] Marketing: doc so lieu YouTube Studio qua Chrome (API loi token het han, da ghi nhan cho anh login). Tim duoc BAI THANG that: bai 22 'chup hoa don -> bang Excel' 63,6% o lai xem (cao nhat kenh), bai 23 NotebookLM 50%. Bai 35,36 (khuon 'kho noi') van kem 6,1-12,7% nhu bai 13-15, sua lai nhan dinh sai 'thang: bai 13' trong lich. Them 3 dong lich moi (41-43, 19:00 19-21/12) cung khuon bai 22. TikTok van 0 view toan bo ke ca bai 11 moi dang. Sub kenh van 2, khong doi.
+- 18/12 17:48 [dfc65d00] PM 18/12 18:0x: giao Marketing mkt_report xong - doc so lieu qua Chrome (API loi token lan 2). BAI THANG xac nhan: bai 22 (chup hoa don->bang Excel) 63,6% o lai xem, bai 23 (NotebookLM) 50%. Them bai 41-43 (19-21/12 19:00) cung khuon vao calendar.md. Sua nhan dinh cu sai: loat kho noi 37-39 KHONG theo khuon bai 13 - bai 35 (6,1%) bai 36 (12,7%) van kem. brief.md + board.md da cap nhat.

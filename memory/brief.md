@@ -1,43 +1,33 @@
-# Bản tin Marketing — 14/12 08:2x (số liệu: Chrome bị chặn, chỉ có API; xem mục Số liệu/Bài thắng)
+# Bản tin Marketing — 18/12 18:0x (số liệu mới qua Chrome; API `upload.py stats` BÁO LỖI token hết hạn — cần anh `upload.py login`, đã ghi nhận, KHÔNG tự đăng nhập)
 
-## Xu hướng đáng làm (xếp theo ưu tiên, cập nhật 18/12)
-- **Gemini Tasks mở miễn phí 190 nước từ 02/12 (có VN)** — tự đọc hộp mail, soạn sẵn trả lời — vẫn ƯU TIÊN 1. Bài 40 đang bị chặn vì màn hình xin quyền rộng "chia sẻ dữ liệu bên thứ 3" cho mọi tác vụ Tasks. Gợi ý mới 18/12 (CHƯA tự thử): tạo Task chỉ bật kết nối Gmail, tắt Calendar/Drive — xem màn hình xin quyền có hẹp lại không; Content tự thử trước khi quyết làm/bỏ bài 40. Nguồn 200lab.io (13/12), support.google.com/gemini (18/12)
-- **MỚI: Claude Quick Write — nhập liệu bằng giọng nói trong hầu hết app trên máy tính, có ở bản Free** (công bố 17/12, đang beta macOS/Windows/Linux) — mẹo "đọc miệng ra chữ, dán vào email/tài liệu"; tiếng Việt còn beta, tự thử trước khi lên bài. Nguồn congngheviet.com, tra 18/12
-- **MỚI: Microsoft Copilot mở free không giới hạn "Think Deeper" + "Voice"** — thêm công cụ free để xen kẽ (CLAUDE.md muốn xen ChatGPT/Gemini/Claude/Copilot/NotebookLM); mẹo "hỏi Copilot câu khó, bật Think Deeper". Nguồn toolify.ai, tra 18/12
-- Gemini Skills thay Gems, free cho mọi tài khoản cá nhân — mẹo "tạo 1 Skill dùng mãi" (chấm bài, văn phong email…). Nguồn htt.com.vn, tra 14/12
-- Gemini free mở khoá nhớ hội thoại trước đây — mẹo "bật Gemini nhớ việc của bạn, khỏi gõ lại ngữ cảnh". Nguồn tiin.vn, tra 14/12
-- Sửa ảnh bằng 1 câu (Nano Banana 3, Gemini) — tách lớp, nền trong suốt → nối bài 08/20, chưa có tin mới hơn từ 13/12.
-- Gemini Notebook (đổi tên từ NotebookLM) tự tạo flashcard + video tóm tắt — nối bài 23. Nguồn cloudaz.io, tra 14/12
-- Gemini Agent (bản mới thay Tasks, rollout 14/12) — CHỈ free ở Mỹ/Canada/Úc/Hàn Quốc, CHƯA tới VN → không áp dụng, cứ dùng Gemini Tasks bản cũ. Nguồn kucoin.com/vi, tra 18/12
-- ChatGPT free: thêm Search + Voice (GPT-Live-1 mini) — bổ sung nhỏ, vẫn ưu tiên thấp hơn Gemini. Nguồn vov.gov.vn, tra 18/12
-- Mùa lễ (Noel, tổng kết năm) — đã gán bài 20, 26, 29
-- docs/research.md mục Trend cập nhật 18/12. Tra lại khi PM yêu cầu.
+## Xu hướng đáng làm (giữ nguyên từ bản 18/12 trước, chưa tra lại lượt này)
+- ƯU TIÊN 1: Gemini Tasks free 190 nước (có VN) — bài 40 bị chặn màn xin quyền rộng, gợi ý thử chỉ bật Gmail tắt Calendar/Drive trước khi quyết.
+- Claude Quick Write (giọng nói → chữ, Free, beta) · Copilot free Think Deeper+Voice · Gemini Skills · Gemini nhớ hội thoại · Nano Banana 3 (nối 08/20) · Gemini Notebook flashcard (nối 23). Chi tiết: docs/research.md mục Trend.
+- Mùa lễ Noel/tổng kết năm — đã gán bài 20, 26, 29.
 
-## Bài thắng — 14/12: CHƯA XÁC NHẬN ĐƯỢC (Chrome bị chặn, không đọc được chỉ số chính)
-- **Chặn kỹ thuật:** Chrome extension mất kết nối (đúng lỗi đã báo PM sáng 14/12 khi đăng TikTok bài 15) → KHÔNG vào được YouTube Studio (% Ở lại xem từng bài), Facebook Content Library, TikTok Studio, Instagram trong lượt đọc này. Đây là **chỉ số bắt buộc** để xác định bài thắng thật (CLAUDE.md mục 5), nên **KHÔNG kết luận bài 35 (hook sửa lại theo hướng "kết quả") tốt hơn hay kém hơn loạt 13-15** — tránh lặp đúng lỗi đã sửa ngày 13/12 (suy diễn từ view thô). Giữ nguyên nhận định 13/12: loạt 13-15 view cao (81-210) nhưng % ở lại xem rất thấp (4,8-6,6%) do thuật toán đẩy rộng, KHÔNG phải bài thắng thật; khuôn thua xác nhận: câu lệnh chung chung (02,03,06,07).
-- **Chưa thêm ý tưởng mới vào calendar** lượt này — chưa có bằng chứng xác nhận khuôn thắng (bài 37-39 đã có sẵn trong lịch từ 12/12, đủ, không cần thêm).
-- **Việc ưu tiên cao nhất lượt sau:** khi Chrome kết nối lại, đọc % ở lại xem bài 35 (Acnbwm-qPs8, hẹn 13/12 19:00) TRƯỚC — quyết định có làm tiếp 37-39 theo đúng khuôn này không.
+## Bài thắng — 18/12: XÁC NHẬN bài 22 "chụp hoá đơn → bảng Excel"
+- Đọc qua YouTube Studio (Chrome): **bài 22 (6MLgRVagGU0) = 63,6% Ở lại xem** — cao nhất kênh từ trước đến nay, vượt mốc "tốt" 60% (CLAUDE.md). Bài 23 (NotebookLM hỏi đáp tài liệu) = 50% — tốt nhì. Cùng khuôn: **chụp ảnh/dán tài liệu THẬT → AI tự trích đúng cấu trúc (bảng/trả lời), không bịa**. View còn thấp (18-30, bài mới ít người biết) nhưng % ở lại xem là chỉ số chính, không chờ view cao mới kết luận.
+- **Sửa nhận định cũ:** ghi chú lịch "thắng: bài 13" cho loạt 37-39 là SAI — bài 35 (6,1% ở lại xem, 195 xem) và bài 36 (12,7%, 105 xem) đọc lần này xác nhận loạt "khó nói" vẫn kém như 13-15 (4,8-6,6%) dù view cao. Đề nghị Content xem lại 37-39 trước khi dựng tiếp.
+- **Đã thêm 3 dòng lịch mới (41-43, khung 19:00, 19-21/12)** cùng khuôn bài 22 — chụp ảnh thật → kết quả có cấu trúc, xen kẽ ChatGPT/Gemini/Claude, ghi rõ "THẮNG: bài 22" ở ghi chú (content/calendar.md).
 
-## Số liệu
-- **Nguồn:** `upload.py stats` (YouTube Analytics API, 01-14/12/2026) — cột "%xem" là `averageViewPercentage` của API, **KHÔNG PHẢI** "% Ở lại xem" (Trang Shorts), vì Chrome bị chặn nên không đọc được chỉ số đó lượt này; để tham khảo xu hướng view/like/sub thô thôi, không dùng để kết luận bài thắng.
-- 01: 89 xem · 02: 3 · 03: 17 · 04: 200 · 05: 3 · 06: 0 (đều 0 share, 0-2 like, 1 bình luận/video — là comment kênh tự ghim, không phải người xem).
-- 08: 76 · 09: 34 · 10: 2 · 11: 5 · 12: 17.
-- 13: 210 xem · 14: 79 · 15: 122 (0 share, 0-1 like) — view cao nhưng lần đọc trước (13/12, qua Chrome) đã xác nhận % ở lại xem chỉ 4,8-6,6%, rất kém; giữ nguyên kết luận đó.
-- **07 (hVjJmQmX5UA): KHÔNG xuất hiện trong kết quả API** (API chỉ trả về bài có ≥1 chỉ số khác 0) → toàn bộ chỉ số vẫn = 0 sau >4 ngày (đăng 10/12 12:56) — **xác nhận bất thường vẫn tiếp diễn**, không tự hết.
-- **16, 17, 18, 21 (đăng 13/12 15:36-21:12) và 35, 36: CHƯA có số liệu API** — quá mới (<48h, Analytics còn xử lý) và chưa đọc được qua Chrome (bị chặn) → **đây là việc cần làm ưu tiên cao nhất lượt đọc sau**, nhất là bài 35.
-- Tổng sub kênh (`upload.py check`): **2 sub — không đổi** so với các lần đọc trước (09-13/12), chưa có bài nào kéo được sub mới.
-- Facebook/Instagram/TikTok: **không đọc được lượt này** (cùng lỗi Chrome). Giữ nguyên số liệu cũ trong lịch sử: Instagram @ngochuy13 0 bài viết (lỗi cross-post); TikTok 13/14/15 từng 0 xem/0 thích.
+## Số liệu (đọc 18/12 qua YouTube Studio/Chrome, không qua API)
+- **Tốt nhất: bài 22** — 63,6% ở lại xem (18 xem, 1 like, tìm thấy qua Tìm kiếm). Nhì: bài 23 — 50% (6-30 xem).
+- **Kém nhất:** bài 25 (CV theo JD) 4,8% · bài 17 5,2% · bài 21 5,3% · bài 35 (khó nói) 6,1% · bài 18 6,4% · bài 16 7,1%. Bài 16/17/18/21 view khá cao (270-690, vào từ YouTube Tìm kiếm) nhưng % ở lại xem vẫn thấp — không phải bài thắng dù view cao.
+- Bài 35 (Acnbwm-qPs8): 195 xem, 6,1% ở lại xem, 0 sub, 0 like. Bài 36 (aPfUJANl-PA): 105 xem, 12,7% ở lại xem — nhỉnh hơn 35 nhưng vẫn dưới mốc ổn 40%.
+- Tổng kênh: **2 sub — vẫn không đổi** từ 09/12. 28 ngày gần nhất: 3,4K xem, 3,0 giờ xem.
+- TikTok (Studio, 8 bài gần nhất kể cả bài 11 vừa đăng 18/12 17:36): **toàn bộ 0 xem/0 thích/0 bình luận** — bất thường vẫn tiếp diễn, không tự hồi phục.
+- Facebook trang "Dev . AI Dùng Ngay": 4 follower trang; lượt xem Reel đọc nhanh dao động 3-236 (giao diện không gắn tên bài rõ, cần đọc kỹ hơn lượt sau).
+- Instagram @ngochuy13: 44 follower; **không xem được số bài viết** (phiên Chrome chưa đăng nhập IG, không tự đăng nhập theo luật an toàn) — chưa xác nhận lại tình trạng lỗi cross-post lượt này.
 
 ## Khán giả hỏi gì (từ bình luận)
-- Kiểm tra lại lần 2, 13/12 ~12:5x (gate báo output khác rỗng lúc 12:35 nên tra lại từ đầu, không tin kết luận 09:05). YouTube (`upload.py comments 50` + kiểm trực tiếp API `commentThreads` kèm `replies`): 6 dòng trả về đều là **chính kênh @HuyPham1989 tự đăng** (comment pin "Xem đủ 6 câu lệnh…" trên 6 video khác nhau), **0 reply từ người xem** trên cả 6 — đây là lý do output "khác rỗng" (comment tự đăng luôn tồn tại trong danh sách chưa-có-reply, không phải bình luận mới của người xem). Xác nhận: **0 bình luận thật của người xem chưa trả lời**.
-- Facebook (Meta Business Suite, to-do list): **"You're up to date on your to-do list"** = 0 bình luận/tin mới. Instagram: vẫn 0 bài viết (theo brief trước) nên bỏ qua. TikTok Studio (xem cả 8 bài gần nhất): tất cả **0 lượt xem / 0 thích / 0 bình luận** — không có gì để trả lời.
-- Kết luận: **vẫn 0 bình luận cần trả lời** ở các nền tảng đã kiểm, không khác kết luận 09:05 — gate chỉ là báo động giả do logic script đếm cả comment tự đăng của kênh.
-- **Kiểm lại 14/12 (lượt bình luận #3, sau khi Chrome báo mất kết nối lần 2):** `upload.py comments 50` (order=time, quét toàn kênh nên tự gồm cả bài mới 16,17,18,21,35,36) → **output rỗng = 0 bình luận thật chưa trả lời** trên mọi video, kể cả các bài mới chưa kiểm riêng lần nào. Script đã tự lọc comment kênh tự ghim và thread đã có reply. Không có gì để trả lời lượt này. Facebook/Instagram/TikTok: **không kiểm được** (Chrome extension mất kết nối, cùng lỗi đã báo anh 08:0x — không thử lại nhiều lần theo chỉ đạo).
+- Chưa kiểm lại lượt này (ngoài phạm vi việc được giao). Lượt trước (14/12): 0 bình luận thật chưa trả lời trên YouTube/Facebook/TikTok.
 
-## Đề xuất cho Content (chốt ưu tiên 14/12)
-1. **Bài 07 — kiểm tra kỹ thuật trước tiên:** 0 view thật sau >4 ngày, không tự hết — mở Studio kiểm trạng thái video (giới hạn phân phối/vi phạm ẩn) trước khi làm thêm bài theo khuôn 07.
-2. **Loạt khó nói 36-39 — sửa hook trước khi dựng tiếp:** đừng copy khung đầu bài 13-15 (view cao 81-210 nhưng % ở lại xem 4,8-6,6%, kém nhất kênh). Dựng 36 với khung 2 giây đầu hiện ngay kết quả cụ thể (không nêu vấn đề), rồi mới làm 37-39.
-3. **Bài mới ưu tiên 1: "Gemini đọc hộp mail, viết trả lời hộ trong X giây"** (Gemini Tasks, free 190 nước có VN) — chưa có trong calendar, nên thêm sớm.
-4. **Bài 04 — làm lại hook/khung đầu**, không chỉ đổi tiêu đề (đã thử, % ở lại xem vẫn 8,5%).
-5. Bài mới tiếp theo theo trend mới (14/12), xen kẽ công cụ: "tạo 1 Skill Gemini dùng mãi" (Gemini Skills), "bật Gemini nhớ việc của bạn" (nhớ hội thoại), NotebookLM tạo flashcard (nối bài 23), "tách nền trong suốt bằng 1 câu" (Nano Banana 3).
-6. Instagram vẫn lỗi cross-post (0 bài viết) — cần Content/PM kiểm lại cài đặt nối tài khoản Meta Business Suite khi có dịp, không phải gấp.
+## Đi giao lưu (anh tự đăng)
+- Chưa làm lượt này (ngoài phạm vi việc được giao).
+
+## Đề xuất cho Content
+1. **Làm loạt theo khuôn bài 22/23** (chụp ảnh/tài liệu thật → bảng/kết quả có cấu trúc, không bịa) — đã thêm bài 41-43 vào lịch, khung 19:00 ngày 19-21/12.
+2. **Xem lại loạt khó nói 37-39** trước khi dựng tiếp — bài 35, 36 xác nhận % ở lại xem vẫn thấp (6,1-12,7%), cùng vấn đề bài 13-15; cân nhắc đổi hook hoặc tạm dừng loạt.
+3. Bài 16/17/18/21/25 — % ở lại xem thấp (4,8-7,1%) dù một số view cao nhờ Tìm kiếm; không cần sửa gấp nhưng tránh lặp khuôn hook tương tự khi làm bài mới.
+4. TikTok 0 view kéo dài kể cả bài mới đăng hôm nay — cân nhắc báo anh kiểm lại "Trạng thái tài khoản" trong app.
+5. Bài mới ưu tiên theo trend: Gemini Tasks đọc hộp mail (bài 40, đang chờ duyệt quyền), Gemini Skills, Gemini nhớ hội thoại, NotebookLM flashcard, Nano Banana tách nền.

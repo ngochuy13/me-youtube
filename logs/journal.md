@@ -20,6 +20,7 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 - mkt_trend: giao Marketing — thêm trend thật mới Claude Quick Write (giọng nói, 17/12, beta), Copilot free Think Deeper/Voice; Gemini Agent mới CHƯA tới VN (bài 40 vẫn dùng Gemini Tasks cũ); gợi ý hướng gỡ quyền rộng bài 40 (chỉ bật Gmail) — chưa tự thử.
 - tiktok_post: PM phát hiện bài 10 đã đăng thật từ 10/12 (không đăng lại); bài 31 (video ngang 16:9) PM quyết bỏ qua (không hợp feed dọc TikTok). Đổi sang đăng bài 11 — THÀNH CÔNG 17:36, nhãn AI đã kiểm, calendar.md cập nhật.
 - Việc cần anh: chạy `upload.py login`.
+- 18:0x mkt_report: `upload.py stats` lại báo lỗi token (lần 2) — Marketing đọc số liệu thuần qua Chrome. BÀI THẮNG xác nhận: bài 22 (chụp hoá đơn→bảng Excel, Gemini) 63,6% ở lại xem — cao nhất kênh; bài 23 (NotebookLM) 50%. Thêm bài 41-43 (19-21/12 19:00) cùng khuôn vào calendar.md. Sửa nhận định cũ sai: loạt khó nói 37-39 KHÔNG theo khuôn bài 13 — bài 35 (6,1%), bài 36 (12,7%) vẫn kém. TikTok bài 11 vẫn 0 xem. Việc cần anh: vẫn chờ `upload.py login`.
 
 ## 2026-12-14
 - content_make (~08:3x): Chrome vẫn mất kết nối (lần 4) — PM tự kiểm trước khi giao, Content không thử lại. Viết kịch bản 3 bài trễ giờ hôm nay: #22 (07:00, đã trễ), #23 (12:00), #25 (21:30) — mỗi bài đánh dấu "chưa thử mẹo, cần Chrome để verify" trước khi dựng/đăng. Cập nhật calendar.md 3 dòng → "kịch bản xong". Thêm bài mới #40 "Gemini Tasks đọc hộp mail" vào calendar (17/12 07:00). Không dựng/không đăng gì. Việc cần anh: mở lại Chrome extension — hiện chặn cả việc thử mẹo, quay cảnh, đăng FB/TikTok cho các bài hôm nay.
