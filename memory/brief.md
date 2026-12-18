@@ -1,15 +1,17 @@
 # Bản tin Marketing — 14/12 08:2x (số liệu: Chrome bị chặn, chỉ có API; xem mục Số liệu/Bài thắng)
 
-## Xu hướng đáng làm (xếp theo ưu tiên, cập nhật 14/12)
-- **Gemini Tasks mở miễn phí 190 nước từ 02/12 (có VN)** — tự đọc hộp mail, soạn sẵn trả lời — bài "Gemini đọc hộp mail, viết trả lời hộ trong X giây" vẫn ƯU TIÊN 1, chưa thấy dòng ý tưởng trong content/calendar.md → Content cần thêm. Nguồn 200lab.io, cafef.vn, tra 13/12
-- **MỚI: Gemini Skills thay Gems, miễn phí cho mọi tài khoản cá nhân** (web app, không cần Workspace) — đóng gói 1 bộ hướng dẫn dùng lại nhiều lần — bài "tạo 1 Skill Gemini dùng mãi cho việc lặp lại" (chấm bài, viết email theo văn phong…). Nguồn htt.com.vn, neowin.net, tra 14/12
-- **MỚI: Gemini free mở khoá nhớ hội thoại trước đây** (bật ở "Hướng dẫn cho Gemini") — mẹo "bật Gemini nhớ việc của bạn, khỏi gõ lại ngữ cảnh". Nguồn tiin.vn, vnreview.vn, tra 14/12
-- Sửa ảnh bằng 1 câu (Nano Banana 3, Gemini) — chọn đúng vật thể, tách lớp, nền trong suốt → bài "tách người/vật lấy nền trong suốt" ngoài bài 08/20, chưa có tin mới hơn. Gemini free, tra 13/12 (digiagent.vn)
-- **MỚI: NotebookLM free tự tạo thẻ học (flashcard) + video tóm tắt từ tài liệu** — hợp sinh viên, nối được với bài 23 (14/12, "hỏi đáp trên tài liệu"). Nguồn cloudaz.io, tra 14/12
-- ChatGPT free bỏ giới hạn chat + nút "Think" (ưu tiên thấp hơn, tra 13/12) · Luyện tiếng Anh Gemini Live (tra 09/12) · Mùa lễ — đã gán bài 20, 26, 29
-- Tín hiệu: Claude hạng 4, ChatGPT hạng 8 trong top tìm kiếm Google VN 2026 (Year in Search) → nên xen thêm cảnh demo Claude. Nguồn doanhnghiephoinhap.vn, tra 14/12
-- docs/research.md mục Trend cập nhật 14/12. Tra lại khi PM yêu cầu.
-- **MỚI (phát hiện khi làm bài 23, 14/12 09:00): NotebookLM đã đổi tên thành "Gemini Notebook"** — notebooklm.google.com tự redirect sang notebook.google.com. Marketing cập nhật tên công cụ trong docs/research.md + mọi kịch bản mới liên quan (bài 23 đã ghi đúng tên mới).
+## Xu hướng đáng làm (xếp theo ưu tiên, cập nhật 18/12)
+- **Gemini Tasks mở miễn phí 190 nước từ 02/12 (có VN)** — tự đọc hộp mail, soạn sẵn trả lời — vẫn ƯU TIÊN 1. Bài 40 đang bị chặn vì màn hình xin quyền rộng "chia sẻ dữ liệu bên thứ 3" cho mọi tác vụ Tasks. Gợi ý mới 18/12 (CHƯA tự thử): tạo Task chỉ bật kết nối Gmail, tắt Calendar/Drive — xem màn hình xin quyền có hẹp lại không; Content tự thử trước khi quyết làm/bỏ bài 40. Nguồn 200lab.io (13/12), support.google.com/gemini (18/12)
+- **MỚI: Claude Quick Write — nhập liệu bằng giọng nói trong hầu hết app trên máy tính, có ở bản Free** (công bố 17/12, đang beta macOS/Windows/Linux) — mẹo "đọc miệng ra chữ, dán vào email/tài liệu"; tiếng Việt còn beta, tự thử trước khi lên bài. Nguồn congngheviet.com, tra 18/12
+- **MỚI: Microsoft Copilot mở free không giới hạn "Think Deeper" + "Voice"** — thêm công cụ free để xen kẽ (CLAUDE.md muốn xen ChatGPT/Gemini/Claude/Copilot/NotebookLM); mẹo "hỏi Copilot câu khó, bật Think Deeper". Nguồn toolify.ai, tra 18/12
+- Gemini Skills thay Gems, free cho mọi tài khoản cá nhân — mẹo "tạo 1 Skill dùng mãi" (chấm bài, văn phong email…). Nguồn htt.com.vn, tra 14/12
+- Gemini free mở khoá nhớ hội thoại trước đây — mẹo "bật Gemini nhớ việc của bạn, khỏi gõ lại ngữ cảnh". Nguồn tiin.vn, tra 14/12
+- Sửa ảnh bằng 1 câu (Nano Banana 3, Gemini) — tách lớp, nền trong suốt → nối bài 08/20, chưa có tin mới hơn từ 13/12.
+- Gemini Notebook (đổi tên từ NotebookLM) tự tạo flashcard + video tóm tắt — nối bài 23. Nguồn cloudaz.io, tra 14/12
+- Gemini Agent (bản mới thay Tasks, rollout 14/12) — CHỈ free ở Mỹ/Canada/Úc/Hàn Quốc, CHƯA tới VN → không áp dụng, cứ dùng Gemini Tasks bản cũ. Nguồn kucoin.com/vi, tra 18/12
+- ChatGPT free: thêm Search + Voice (GPT-Live-1 mini) — bổ sung nhỏ, vẫn ưu tiên thấp hơn Gemini. Nguồn vov.gov.vn, tra 18/12
+- Mùa lễ (Noel, tổng kết năm) — đã gán bài 20, 26, 29
+- docs/research.md mục Trend cập nhật 18/12. Tra lại khi PM yêu cầu.
 
 ## Bài thắng — 14/12: CHƯA XÁC NHẬN ĐƯỢC (Chrome bị chặn, không đọc được chỉ số chính)
 - **Chặn kỹ thuật:** Chrome extension mất kết nối (đúng lỗi đã báo PM sáng 14/12 khi đăng TikTok bài 15) → KHÔNG vào được YouTube Studio (% Ở lại xem từng bài), Facebook Content Library, TikTok Studio, Instagram trong lượt đọc này. Đây là **chỉ số bắt buộc** để xác định bài thắng thật (CLAUDE.md mục 5), nên **KHÔNG kết luận bài 35 (hook sửa lại theo hướng "kết quả") tốt hơn hay kém hơn loạt 13-15** — tránh lặp đúng lỗi đã sửa ngày 13/12 (suy diễn từ view thô). Giữ nguyên nhận định 13/12: loạt 13-15 view cao (81-210) nhưng % ở lại xem rất thấp (4,8-6,6%) do thuật toán đẩy rộng, KHÔNG phải bài thắng thật; khuôn thua xác nhận: câu lệnh chung chung (02,03,06,07).

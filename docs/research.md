@@ -57,6 +57,15 @@ Nguồn: tìm trên YouTube (đã đăng nhập) với 3 truy vấn `mẹo chatg
 - **Không theo:** tính năng tạo GIF động của Gemini free — chưa có ở Việt Nam (chỉ Mỹ/Nhật/Hàn/Úc/Canada/Anh/Đức/Pháp theo bài tra được).
 - Mùa lễ (Noel còn ~12 ngày, tổng kết năm, mục tiêu năm mới) vẫn đúng, giữ nguyên các bài đã gán (20, 26, 29).
 
+### Cập nhật 18/12/2026 (web search, 4 ngày sau lần tra trước — bù vì agent nghỉ 15-17/12)
+
+- **MỚI: Claude Quick Write (Anthropic) — nhập liệu bằng giọng nói trong gần như mọi app trên máy tính, có ở bản Free**, công bố 17/12/2026, đang chạy beta (macOS/Windows/Linux). Hợp mẹo "đọc miệng ra chữ, dán vào email/tài liệu/ghi chú" — tiếng ngoài Anh còn beta, cần tự thử trước khi lên bài. Nguồn: congngheviet.com (tra 18/12/2026).
+- **MỚI: Microsoft Copilot mở miễn phí không giới hạn "Think Deeper" (suy luận sâu) và "Voice"** cho mọi tài khoản Microsoft — thêm 1 công cụ free để xen kẽ (CLAUDE.md muốn xen ChatGPT/Gemini/Claude/Copilot/NotebookLM); mẹo "hỏi Copilot câu khó, bật Think Deeper". Nguồn: toolify.ai (tra 18/12/2026).
+- **Gemini Agent (bản thiết kế lại, thay Gemini Tasks) triển khai từ 14/12/2026 — nhưng CHỈ miễn phí ở Mỹ, Canada, Úc, Hàn Quốc, CHƯA tới Việt Nam** → không áp dụng ngay; Gemini Tasks bản cũ (free 190 nước có VN từ 02/12) vẫn là bản dùng được ở VN. Nguồn: kucoin.com/vi, cellphones.com.vn (tra 18/12/2026).
+- **Gemini Tasks — quyền "Giao nhiệm vụ" (bài 40 đang bị chặn):** trang trợ giúp Google cho biết "Ứng dụng đã kết nối" (Connected Apps) mặc định TẮT hết, chỉ bật từng ứng dụng khi thật sự cần → hướng thử gợi ý: khi tạo Task mới, chỉ bật kết nối Gmail (không bật thêm Calendar/Drive), xem màn hình xin quyền có còn xin "chia sẻ dữ liệu bên thứ 3 cho mọi tác vụ" hay hẹp hơn không. Đây là hướng gợi ý từ tài liệu, CHƯA tự thử trên tài khoản thật — Content/PM cần tự thử lại trước khi kết luận bài 40 dùng được hay vẫn bỏ. Nguồn: support.google.com/gemini (tra 18/12/2026).
+- ChatGPT free: thêm Search (tin tức/giá/lịch cập nhật) và Voice (GPT-Live-1 mini) cho gói Free — bổ sung nhỏ cho trend "bỏ giới hạn chat" đã ghi 13/12, không đổi thứ tự ưu tiên (vẫn dưới Gemini). Nguồn: vov.gov.vn (tra 18/12/2026).
+- Không có tin mới kể từ 14/12 về NotebookLM/Gemini Notebook, Nano Banana 3, Gemini Skills, Claude (ngoài Quick Write ở trên) — giữ nguyên ưu tiên đã ghi.
+
 ### Cập nhật 14/12/2026 (web search, 1 ngày sau lần tra trước)
 
 - **Gemini Skills thay thế Gems, miễn phí cho mọi tài khoản cá nhân trên web app Gemini** (không cần Workspace trả phí): đóng gói 1 bộ hướng dẫn dùng lại nhiều lần (như "công thức" prompt lưu sẵn) — hợp mẹo "tạo 1 Skill Gemini, dùng lại mãi mãi" cho việc lặp lại (viết email theo văn phong, chấm bài theo tiêu chí…). Nguồn: htt.com.vn, neowin.net, gcs.vn (tra 14/12/2026).

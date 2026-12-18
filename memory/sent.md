@@ -4,4 +4,5 @@
 - 11/12 09:3x: Số liệu — bài 31 (video dài) trên FB sau 24h: 146 lượt phát nhưng TB xem chỉ 4 giây, xem hết TB 1%, 0 bình luận/follow mới — Facebook phát video dài như Reel ngắn nên gần không ai ở lại xem; video dài nên tập trung YouTube, FB chỉ hợp Reel ngắn.
 - 14/12 08:0x: TikTok bài 15 bị chặn — Chrome extension "Claude in Chrome" không kết nối nên Content không vào được TikTok Studio. Video+QA đã sẵn, chỉ chờ anh mở lại Chrome.
 - 14/12 09:1x: Chrome nối lại — đã đăng xong bài 22 (chụp hoá đơn → bảng Excel) và bài 23 (NotebookLM/Gemini Notebook hỏi đáp tài liệu) lên YouTube + Facebook Reel. TikTok vẫn giữ hàng đợi cũ (15→12→...). IG vẫn lỗi cũ, không có gì mới.
+- 18/12 17:3x: upload.py báo DỪNG (2) — cần anh chạy `upload.py login` để cập nhật token YouTube, em không tự đăng nhập. Đã xong trong lúc chờ: TikTok bài 11 đăng thành công (bài 10 phát hiện đã đăng từ 10/12, bài 31 video ngang bỏ qua vì không hợp TikTok); Marketing cập nhật trend mới (Claude Quick Write, Copilot free Think Deeper/Voice).
 

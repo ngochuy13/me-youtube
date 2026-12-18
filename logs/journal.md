@@ -14,6 +14,13 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 
 ---
 
+## 2026-12-18
+- Agent nghỉ hoàn toàn 15-17/12 (không tick nào chạy) — 17:3x thức dậy với 5 sự kiện tồn: auth_problem, 2x mkt_trend (trùng ý, gộp 1), 2x tiktok_post (bài 10, bài 31).
+- auth_problem: upload.py báo DỪNG (2), cần anh chạy `upload.py login` — KHÔNG tự đăng nhập, chỉ `send` báo anh.
+- mkt_trend: giao Marketing — thêm trend thật mới Claude Quick Write (giọng nói, 17/12, beta), Copilot free Think Deeper/Voice; Gemini Agent mới CHƯA tới VN (bài 40 vẫn dùng Gemini Tasks cũ); gợi ý hướng gỡ quyền rộng bài 40 (chỉ bật Gmail) — chưa tự thử.
+- tiktok_post: PM phát hiện bài 10 đã đăng thật từ 10/12 (không đăng lại); bài 31 (video ngang 16:9) PM quyết bỏ qua (không hợp feed dọc TikTok). Đổi sang đăng bài 11 — THÀNH CÔNG 17:36, nhãn AI đã kiểm, calendar.md cập nhật.
+- Việc cần anh: chạy `upload.py login`.
+
 ## 2026-12-14
 - content_make (~08:3x): Chrome vẫn mất kết nối (lần 4) — PM tự kiểm trước khi giao, Content không thử lại. Viết kịch bản 3 bài trễ giờ hôm nay: #22 (07:00, đã trễ), #23 (12:00), #25 (21:30) — mỗi bài đánh dấu "chưa thử mẹo, cần Chrome để verify" trước khi dựng/đăng. Cập nhật calendar.md 3 dòng → "kịch bản xong". Thêm bài mới #40 "Gemini Tasks đọc hộp mail" vào calendar (17/12 07:00). Không dựng/không đăng gì. Việc cần anh: mở lại Chrome extension — hiện chặn cả việc thử mẹo, quay cảnh, đăng FB/TikTok cho các bài hôm nay.
 - mkt_comments (~08:2x): YouTube 0 bình luận thật chưa trả lời (quét cả bài mới 16,17,18,21,35,36 qua API). FB/IG/TikTok bỏ qua — Chrome vẫn mất kết nối (PM tự xác nhận lần 3 bằng `tabs_context_mcp`). Đã chốt "Đề xuất cho Content" trong brief.md theo 6 ưu tiên (bài 07, hook loạt 36-39, bài Gemini Tasks, hook bài 04, bài trend mới, IG). Không `send` lại (chưa có gì mới).
