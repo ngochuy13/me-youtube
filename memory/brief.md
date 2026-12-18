@@ -20,7 +20,8 @@
 - Instagram @ngochuy13: 44 follower; **không xem được số bài viết** (phiên Chrome chưa đăng nhập IG, không tự đăng nhập theo luật an toàn) — chưa xác nhận lại tình trạng lỗi cross-post lượt này.
 
 ## Khán giả hỏi gì (từ bình luận)
-- Chưa kiểm lại lượt này (ngoài phạm vi việc được giao). Lượt trước (14/12): 0 bình luận thật chưa trả lời trên YouTube/Facebook/TikTok.
+- Đã kiểm 18/12 ~17:4x qua Chrome (API vẫn lỗi token): **YouTube 0 bình luận chưa phản hồi** (lọc "Chưa phản hồi" trống; các bình luận hiện có đều do kênh tự ghim mời bình luận từ khoá, không phải khán giả hỏi). **Facebook (Meta Business Suite):** cả trang chỉ có 1 bình luận, từ chính tài khoản cá nhân "Huy Phamm" (anh) thả 🙌 ở bài NotebookLM — không phải câu hỏi khán giả, không cần trả lời. **TikTok Studio:** 5 bài gần nhất vẫn 0 lượt xem/0 thích/0 bình luận — không có gì để trả lời. **Instagram:** Chrome chưa đăng nhập @ngochuy13 (hiện màn "Đăng nhập/Đăng ký") — không tự đăng nhập, không kiểm được bình luận, giữ nguyên tình trạng đã báo anh nhiều lượt.
+- Kết luận: chưa có câu hỏi khán giả thật nào để Content làm bài trả lời riêng. Kênh còn ít tương tác thật (chủ yếu người quen/anh tự thử) — cần thêm lượt xem tự nhiên trước khi có bình luận khán giả để khai thác.
 
 ## Đi giao lưu (anh tự đăng)
 - Chưa làm lượt này (ngoài phạm vi việc được giao).
@@ -31,3 +32,4 @@
 3. Bài 16/17/18/21/25 — % ở lại xem thấp (4,8-7,1%) dù một số view cao nhờ Tìm kiếm; không cần sửa gấp nhưng tránh lặp khuôn hook tương tự khi làm bài mới.
 4. TikTok 0 view kéo dài kể cả bài mới đăng hôm nay — cân nhắc báo anh kiểm lại "Trạng thái tài khoản" trong app.
 5. Bài mới ưu tiên theo trend: Gemini Tasks đọc hộp mail (bài 40, đang chờ duyệt quyền), Gemini Skills, Gemini nhớ hội thoại, NotebookLM flashcard, Nano Banana tách nền.
+6. Không có bình luận khán giả nào cần bài trả lời riêng lượt này (18/12 17:4x) — ưu tiên vẫn là tăng lượt xem thật (mục 1-3) để có tương tác khai thác. Instagram vẫn chưa đăng nhập được trong Chrome, TikTok vẫn 0 view/0 bình luận — đã báo anh, không tự xử lý thêm.

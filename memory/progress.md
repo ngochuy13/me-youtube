@@ -1,11 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 14/12 11:31 ⏭ Hẹn mkt_comments lúc 11:31
-- 14/12 11:31 ⏭ Bỏ qua Bình luận — 5 giờ qua đã tiêu $11.6 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 14/12 11:31 ⏭ Hẹn content_make lúc 11:31
-- 14/12 11:31 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $11.6 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 14/12 11:31 ⏭ Hẹn content_optimize lúc 11:31
-- 14/12 11:31 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $11.6 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
 - 14/12 11:31 ⏭ Hẹn mkt_trend lúc 12:31
 - 14/12 12:46 ⏭ Bỏ qua Xu hướng — 5 giờ qua đã tiêu $11.6 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
 - 14/12 12:46 ⏭ Hẹn mkt_report lúc 12:46
@@ -80,3 +74,9 @@
 - 18/12 17:39 [dfc65d00] ▶ Bắt đầu (mkt_report)
 - 18/12 17:47 [dfc65d00] Marketing: doc so lieu YouTube Studio qua Chrome (API loi token het han, da ghi nhan cho anh login). Tim duoc BAI THANG that: bai 22 'chup hoa don -> bang Excel' 63,6% o lai xem (cao nhat kenh), bai 23 NotebookLM 50%. Bai 35,36 (khuon 'kho noi') van kem 6,1-12,7% nhu bai 13-15, sua lai nhan dinh sai 'thang: bai 13' trong lich. Them 3 dong lich moi (41-43, 19:00 19-21/12) cung khuon bai 22. TikTok van 0 view toan bo ke ca bai 11 moi dang. Sub kenh van 2, khong doi.
 - 18/12 17:48 [dfc65d00] PM 18/12 18:0x: giao Marketing mkt_report xong - doc so lieu qua Chrome (API loi token lan 2). BAI THANG xac nhan: bai 22 (chup hoa don->bang Excel) 63,6% o lai xem, bai 23 (NotebookLM) 50%. Them bai 41-43 (19-21/12 19:00) cung khuon vao calendar.md. Sua nhan dinh cu sai: loat kho noi 37-39 KHONG theo khuon bai 13 - bai 35 (6,1%) bai 36 (12,7%) van kem. brief.md + board.md da cap nhat.
+- 18/12 17:49 [dfc65d00] ■ Xong: Xong vòng này: giao Marketing đọc số liệu qua Chrome (API vẫn lỗi token lần 2), xác nhận bài thắng thật — bài 22 "chụp hoá đơn → bảng Excel" (63,6% ở lại xem, cao nhất kênh) và bài 23 (50%), đã thêm b
+- 18/12 17:49 ⏭ Hẹn mkt_comments lúc 17:49
+- 18/12 17:49 [5bc4547e] ▶ Bắt đầu (mkt_comments)
+- 18/12 17:53 [5bc4547e] Marketing: kiem binh luan 18/12 ~17:4x qua Chrome (API loi token). YouTube 0 binh luan chua phan hoi. Facebook (Meta Business Suite) chi co 1 binh luan - tu tai khoan ca nhan anh (Huy Phamm) tha emoji, khong phai khach hoi. TikTok Studio 5 bai gan nhat van 0 xem/0 thich/0 binh luan. Instagram @ngochuy13 Chrome chua dang nhap, khong tu dang nhap. Khong co cau hoi khan gia nao can tra loi hoac lam bai moi lan nay. Da cap nhat memory/brief.md muc Khan gia hoi gi va De xuat cho Content.
+- 18/12 17:54 [5bc4547e] PM 18/12 17:4x: giao Marketing mkt_comments xong - kiem 4 nen tang (API van loi token), 0 binh luan khan gia that can tra loi (YouTube 0 chua phan hoi, FB chi 1 like cua chinh anh, TikTok 0 tuong tac, Instagram chua dang nhap duoc). Khong co cau hoi moi cho Content. brief.md + board.md da cap nhat.
+- 18/12 17:54 [5bc4547e] ■ Xong: Xong vòng này: Marketing kiểm bình luận 4 nền tảng, xác nhận 0 bình luận khán giả thật cần trả lời/gợi ý bài mới (chỉ người quen/anh). brief.md, board.md, journal.md đã cập nhật.

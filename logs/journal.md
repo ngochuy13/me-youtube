@@ -162,3 +162,10 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 - Đã làm: playlist 'Mẹo AI dùng ngay' (PLVXVGu6Q68DI) gồm 31 + mọi Short; bình luận link bài 31 dưới Short 01–06 (chưa ghim — anh ghim tay); bản trùng bài 08 Vbn-bhdrN8A → private, giữ 0jS5AcRc8ds.
 - Anh tự làm trong Studio: Video liên quan = bài 31 cho Short 01–06, màn hình kết thúc bài 31, ẩn livestream 2023.
 - Video dài tuần 2: nội dung mới 8–10 phút (không gom lại Short), tiêu đề theo từ khoá tìm kiếm, Short mồi trước 1 ngày trỏ sang. Mỗi lần đăng Short mới: thêm vào playlist PLVXVGu6Q68DI.
+
+## 2026-12-18
+- 17:3x auth_problem: `upload.py stats` báo lỗi token hết hạn (2 lần) — cần anh chạy `upload.py login`, đã báo, không tự đăng nhập.
+- 17:3x mkt_trend (bù nghỉ 15-17/12): thêm Claude Quick Write (giọng nói, free beta), Copilot free Think Deeper+Voice; Gemini Agent mới chưa tới VN.
+- 17:3x tiktok_post: phát hiện bài 10 đã đăng thật từ 10/12 (không đăng lại); bài 31 (video ngang) bỏ qua TikTok; đăng bài 11 thành công thay thế, nhãn AI đã xác nhận qua `find`.
+- 18:0x mkt_report: đọc số liệu qua Chrome (API vẫn lỗi) — xác nhận bài thắng thật bài 22 "chụp hoá đơn → bảng Excel" (63,6% ở lại xem, cao nhất kênh) và bài 23 NotebookLM (50%); sửa nhận định sai cũ "loạt 37-39 thắng theo khuôn bài 13" — bài 35/36 vẫn kém (6,1-12,7%). Thêm bài 41-43 (19-21/12, 19:00) vào calendar.md.
+- 17:4x mkt_comments: kiểm cả 4 nền tảng — 0 bình luận khán giả thật cần trả lời (YouTube 0 chưa phản hồi, Facebook chỉ 1 like của chính anh, TikTok 0 tương tác, Instagram vẫn chưa đăng nhập được). Không có câu hỏi mới cho Content.
