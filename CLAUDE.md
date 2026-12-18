@@ -92,7 +92,7 @@ Không bài nào được đăng chỉ để đủ số. Trước khi đăng, t�
 
 ## 5. Việc hằng ngày (chạy 1 lần/ngày, ví dụ 21:30)
 
-1. **Kiểm tra đăng nhập / token API** còn hợp lệ. Không hợp lệ → dừng, báo anh (KHÔNG tự đăng nhập).
+1. **Kiểm tra đăng nhập / token API** còn hợp lệ. Không hợp lệ → báo anh (KHÔNG tự đăng nhập), bài tới giờ vẫn đăng YouTube qua Chrome (`playbooks/dang-youtube-chrome.md`).
 2. **Bài hôm nay đã lên chưa?** Đối chiếu `content/calendar.md` với kênh. Cập nhật trạng thái.
 3. **Chuẩn bị bài ngày mai** nếu chưa "đã hẹn giờ" (theo đúng `playbooks/upload-youtube.md`).
 4. **Trả lời bình luận** mới (tối đa ~20 bình luận/lần, bỏ qua spam, không tranh cãi).
@@ -129,6 +129,7 @@ Không bài nào được đăng chỉ để đủ số. Trước khi đăng, t�
 - 13/12/2026: **Anh cho TikTok chạy lại** (sau tạm dừng từ 13/12 do 0 view 14 bài liên tiếp) — anh chỉ đạo 14:3x: đăng bù bài 13, 14 trước (khuôn thắng "khó nói"), rồi 35, 15, 12, 11, 10, 31. Vẫn giữ luật cũ: tối đa 2 bài/ngày, cách nhau ≥ 3 tiếng, đổi chú thích mỗi bài, bật nhãn AI, không đăng dồn. Hôm nay (13/12): bài 13 đăng ngay, bài 14 sau ≥ 3 tiếng; các bài còn lại xếp timer theo đúng nhịp đó.
 - 13/12/2026: **TikTok tự gắn nhãn "Do AI tạo"** cho bài "Xoá 1 người khỏi ảnh" (đăng 10/12 12:46, đợt đăng dồn) → lúc đăng công tắc nhãn AI chưa bật. Nhãn đúng, **không khiếu nại**. Từ nay bật công tắc xong phải `find` kiểm nó đã bật thật rồi mới đăng; không bật được thì không đăng (`playbooks/dang-tiktok.md` bước 5).
 - 12/12/2026: **Sửa lại giả thuyết Instagram** (ghi 10–11/12: "toggle Share-to-Instagram chỉ lỗi khi hẹn giờ") — **không còn đúng hoàn toàn**: bài 08 đăng Reel FB NGAY (không hẹn giờ), toggle hiện "On", nhưng Instagram @ngochuy13 vẫn 0 bài. Lỗi rộng hơn đã nghĩ, chưa rõ nguyên nhân thật — cần điều tra lại cách nối tài khoản trong Meta Business Suite, đừng coi đăng-ngay là cách khắc phục chắc chắn nữa.
+- 18/12/2026: **Token YouTube hỏng không được làm đứng việc đăng** (anh: "sao ko kêu nó dùng luôn browser của tao mà làm… browser tao luôn login hết rồi"). Token API hỏng → vẫn đăng qua YouTube Studio trên Chrome của anh: `upload.py chrome` (kiểm tra + in tiêu đề/mô tả/giờ) → tải lên Studio → `upload.py mark`. Xem `playbooks/dang-youtube-chrome.md`. Vẫn không tự đăng nhập/cấp quyền OAuth. Tin báo token hỏng: nhắc lại mỗi 3 tiếng, nằm trên màn hình tới khi anh tắt, băng đỏ trên trang theo dõi tới khi login lại (anh không thấy tin báo 1 lần/ngày).
 
 ## Bản đồ repo
 
@@ -145,6 +146,7 @@ Không bài nào được đăng chỉ để đủ số. Trước khi đăng, t�
 | `playbooks/daily-run.md` | Các bước chuẩn bị/đăng 1 bài (khối ```steps```) |
 | `playbooks/dang-facebook.md` | Cách đăng Reel lên trang Facebook (kèm Instagram) |
 | `playbooks/dang-tiktok.md` | Cách đăng lên TikTok dev.aidungngay |
+| `playbooks/dang-youtube-chrome.md` | Đăng YouTube qua Studio trên Chrome khi token API hỏng |
 | `tools/agent.py` + `playbooks/always-on.md` | Agent luôn bật: hộp sự kiện, hẹn giờ, hộp thư đi (`state/` không commit) |
 | `memory/` | Bộ nhớ dài hạn của agent (ghi chú, việc dở, tin đã gửi, `board.md` của PM, `brief.md` bản tin Marketing) |
 | `.claude/agents/` | 2 team: `marketing.md`, `content.md` |

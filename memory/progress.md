@@ -1,37 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 14/12 13:09 [b3c354c6] ■ Xong: Xong việc tiktok_post. Đã kiểm Studio trước khi đăng: bài 12, 11 chưa có; phát hiện bài 10 đã đăng thật từ đợt dồn 10/12 (sửa calendar, không đăng lại). Đăng bài 12 ("Tóm tắt PDF") lên TikTok — captio
-- 14/12 13:46 ⏭ Bỏ qua Xu hướng — hôm nay đã tiêu $13.4 (mức ngày $10), để dành cho làm bài (không mở Claude, 0 token)
-- 14/12 13:46 ⏭ Hẹn mkt_report lúc 13:46
-- 14/12 13:46 ⏭ Bỏ qua Số liệu — hôm nay đã tiêu $13.4 (mức ngày $10), để dành cho làm bài (không mở Claude, 0 token)
-- 14/12 13:46 ⏭ Hẹn mkt_comments lúc 13:46
-- 14/12 13:46 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $13.4 (mức ngày $10), để dành cho làm bài (không mở Claude, 0 token)
-- 14/12 13:46 ⏭ Hẹn content_make lúc 13:46
-- 14/12 13:46 [3272cf25] ▶ Bắt đầu (content_make)
-- 14/12 13:50 [3272cf25] Content: bai 25 (CV theo JD) - da thu meo that tren Gemini free (14/12/2026, tro chuyen tam thoi): dan JD mau (Content Marketing, can TikTok/IG/SEO/Canva/CapCut/Google Analytics) + CV mau gia dinh (chi co fanpage/Office). Gemini tra dung bang tu khoa thieu, xep Muc do uu tien 1/2/3, co luu y khong bia kinh nghiem - dung nhu kich ban. Da luu anh that content/clips/25-lenh-gemini.png va 25-ket-qua-tu-khoa.png, cap nhat script voi dong tested: va CLIP dung ten file. Tiep: make_video.py bai 25.
-- 14/12 14:03 [3272cf25] Content: bai 25 - phat hien + sua loi ha tang: cache HuggingFace (E:\DevCache\huggingface) bi hong 0-byte cho VieNeu-TTS-v3-Turbo va MOSS-Audio-Tokenizer-Nano-ONNX (lam make_video.py loi TTS/onnxruntime lien tuc) - da force_download lai cac tep that. Cung sua dinh dang CLIP: trong script 25 (dong CLIP khong duoc co mo ta sau ten file, chi ten file thoi - 3 dong da sua). Dung video xong: output/25-cv-theo-jd.mp4 48.5s 6 canh theme giay Remotion (ngoai khung 30-45s nhung duoc phep). Tiep: qa_video.py.
-- 14/12 14:07 [3272cf25] Content: bai 25 - QA OK sau khi rut gon cau doc dau hook (16->10 chu). Da dang YouTube HEN GIO 14/12 21:30: https://youtube.com/shorts/LgR6HZ44InM (nhan AI bat). Tiep: hen Reel FB + TikTok cung gio 21:30.
-- 14/12 14:15 [3272cf25] Content: bai 25: da hen gio Reel FB 14/12 21:30 (trung YouTube). Luu y: che do hen gio khien cong tac Share to Instagram bi disabled/Off (gioi han nen tang khi Schedule for later, khong phai loi) -> ghi FB hen (khong co IG). Tiep theo: dang TikTok cung gio.
-- 14/12 14:19 [3272cf25] Content: bai 25 HOAN TAT ca 3 nen tang - YouTube da hen 14/12 21:30 (https://youtube.com/shorts/LgR6HZ44InM), FB Reel da hen 14/12 21:30 (Add AI label bat, Share to Instagram KHONG bat duoc vi cong tac bi disabled khi chon Schedule for later - gioi han nen tang, da ghi vao calendar + progress), TikTok da hen 14/12 21:30 (Noi dung do AI tao da bat va xac minh qua find, kiem tra ban quyen nhac OK). Da cap nhat content/calendar.md dong bai 25. Khong con viec dang do cho bai 25.
-- 14/12 14:20 [3272cf25] ■ Xong: Vòng content_make 14/12 (~14:0x) xong: bài 25 "CV theo JD" đã thử mẹo thật trên Gemini, dựng, qua QA sạch, hẹn giờ 21:30 hôm nay trên cả YouTube, Facebook Reel, TikTok (TikTok đủ điều kiện nhịp ≥3h/2 
-- 14/12 14:20 ⏭ Hẹn content_optimize lúc 14:20
-- 14/12 14:20 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $18.3 (mức ngày $10), để dành cho làm bài (không mở Claude, 0 token)
-- 14/12 14:20 ⏭ Hẹn mkt_trend lúc 15:20
-- 14/12 15:31 ⏭ Bỏ qua Xu hướng — hôm nay đã tiêu $18.3 (mức ngày $10), để dành cho làm bài (không mở Claude, 0 token)
-- 14/12 15:31 ⏭ Hẹn mkt_report lúc 15:31
-- 14/12 15:31 ⏭ Bỏ qua Số liệu — hôm nay đã tiêu $18.3 (mức ngày $10), để dành cho làm bài (không mở Claude, 0 token)
-- 14/12 15:31 ⏭ Hẹn mkt_comments lúc 15:31
-- 14/12 15:31 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $18.3 (mức ngày $10), để dành cho làm bài (không mở Claude, 0 token)
-- 14/12 15:31 ⏭ Hẹn content_make lúc 15:31
-- 14/12 15:31 [417a8571] ▶ Bắt đầu (content_make)
-- 14/12 15:35 [417a8571] Content: bai 40 (Gemini Tasks doc hop mail) - da thu mo Gemini that (dang nhap san), chuyen sang che do 'Nhiem vu', dan dung cau LENH trong kich ban, chup anh that content/clips/40-lenh-gemini-tasks.png. DUNG LAI truoc khi bam Tiep tuc: hop thoai 'Giao nhiem vu cho Gemini' la xin CAP QUYEN RONG (ung dung ket noi, vi tri, chia se ten/lien he/tep/muc do uu tien cho ben thu 3) - ap dung cho MOI nhiem vu Gemini Tasks, khong rieng Gmail. Day la cap quyen OAuth/ket noi tai khoan that, can anh duyet truoc, khong tu y bam. Da bam 'Khong, cam on' de thoat an toan, KHONG tao tac vu that, KHONG the xac nhan Gemini doc duoc Gmail/soan nhap dung nhu kich ban. Script 40 van o trang thai CHUA thu duoc that su (tested: CHUA + ly do). KHONG dung video, KHONG dang bai 40 lan nay. Can bao PM/anh xin duyet cap quyen nay truoc khi thu tiep.
-- 14/12 15:36 [417a8571] Content: bai 40 DUNG VONG NAY - da cap nhat content/scripts/40-gemini-tasks-mail.md (CLIP lenh that + ghi ro bi chan o buoc cap quyen OAuth Gemini Tasks) va content/calendar.md dong 40 (ghi chu moi, status van 'kich ban xong', KHONG doi thanh da hen gio vi chua dung video). KHONG lam make_video/qa_video/upload lan nay. Viec do/can PM bao anh: xin duyet cap quyen 'Giao nhiem vu cho Gemini' (OAuth, chia se du lieu ben thu 3) truoc khi thu tiep bai 40; day la dieu kien chung cho MOI tac vu Gemini Tasks, anh huong ca cac bai tuong lai dung tinh nang nay.
-- 14/12 15:37 [417a8571] ■ Xong: Vòng content_make 14/12 (~15:3x) xong: giao Content làm bài 40 "Gemini Tasks đọc hộp mail" (ưu tiên 1 theo brief), nhưng bị chặn vì Gemini bắt buộc xin quyền rộng kiểu đổi liên kết tài khoản (chia sẻ 
-- 14/12 15:37 ⏭ Hẹn content_optimize lúc 15:37
-- 14/12 15:37 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $8.1 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 14/12 15:37 ⏭ Hẹn mkt_trend lúc 16:37
-- 14/12 21:37 ⏭ Bỏ qua Xu hướng — hôm nay đã tiêu $19.7 (mức ngày $10), để dành cho làm bài (không mở Claude, 0 token)
-- 14/12 21:37 ⏭ Hẹn mkt_report lúc 21:37
 - 14/12 21:37 ⏭ Bỏ qua Số liệu — hôm nay đã tiêu $19.7 (mức ngày $10), để dành cho làm bài (không mở Claude, 0 token)
 - 14/12 21:37 ⏭ Hẹn mkt_comments lúc 21:37
 - 14/12 21:37 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $19.7 (mức ngày $10), để dành cho làm bài (không mở Claude, 0 token)
@@ -80,3 +48,35 @@
 - 18/12 18:16 [a47da82f] Content: bai 42 - da tu thu meo that: dung Gemini free (gemini.google.com, tro chuyen tam thoi, thu gon thanh ben) 18/12/2026, tu tao 1 trang so tay chi tieu viet tay MAU (12 dong, 1 dong gach ngang) bang HTML rieng + serve qua localhost (file:// bi chan) roi chup qua Chrome. Gemini doc dung 11 dong con tinh, bo dung dong gach ngang, gop dung 4 danh muc (An uong 159k, Di lai 182k, Hoa don/Sinh hoat 139k, Khac 160k), tong dung 640k, khong bia. Anh that: content/clips/42-so-chi-tieu-mau.png, 42-lenh-gemini.png, 42-ket-qua-danh-muc.png. Da viet kich ban content/scripts/42-so-chi-tieu-viet-tay.md (theme chanh, khac bai 40-neon/41-sang lien ke, doi thu tu canh: hook-tinh_huong-lenh-ket_qua-cach_dung-ket). Tiep: make_video.py + qa_video.py.
 - 18/12 18:23 [a47da82f] Content: bai 42 - dung video output/42-so-chi-tieu-viet-tay.mp4 (49.6s, 6 canh, theme chanh, ngoai khung 30-45s nhung duoc phep). qa_video.py canh bao cau doc dau 16 chu -> da rut gon con 12 chu, dung lai, QA OK khong con canh bao. Da Read anh output/42-so-chi-tieu-viet-tay-qa.png: khung 0 co hook + anh bang ket qua that ngay 0.1s (khong trong), chu khong tran/khong duoi vach do. DA CAP NHAT content/calendar.md dong 42: 'y tuong' -> 'video xong', ghi cho anh upload.py login truoc khi dang (giong bai 41). DUNG LAI DUNG CHI DAN: KHONG upload YouTube/FB/TikTok lan nay (token YouTube van chet). Da don tab Chrome + tat local http.server tam (dung de chup anh so tay mau qua localhost vi file:// bi chan). Viec con lai: cho anh dang nhap lai YouTube roi upload.py upload content/scripts/42-so-chi-tieu-viet-tay.md, sau do hen FB+TikTok cung gio 19:00 20/12.
 - 18/12 18:23 [a47da82f] Content: bai 42 (so chi tieu viet tay -> Gemini bang danh muc, khuon thang bai 22) da tu thu that qua Gemini free + kich ban content/scripts/42-so-chi-tieu-viet-tay.md + video output/42-so-chi-tieu-viet-tay.mp4 (49.6s) + QA sach. calendar.md dong 42 -> video xong. DUNG truoc upload (token YouTube van chet). Da sua ghi chu sai 'thang: bai 13' o dong 37-39 thanh canh bao dung (bai 35/36 van kem).
+- 18/12 18:25 [a47da82f] ■ Xong: không có bài nào cần sửa gấp tiêu đề/mô tả (brief xác nhận không gấp, token YouTube vẫn chết nên sửa metadata qua API cũng vô ích) — nên giao Content viết sẵn kịch bản bài kế (bài 42: sổ chi tiêu viết
+- 18/12 18:25 ⏭ Hẹn mkt_trend lúc 19:25
+- 18/12 19:31 ⏭ Bỏ qua Xu hướng — 5 giờ qua đã tiêu $9.8 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 18/12 19:31 ⏭ Hẹn mkt_report lúc 19:31
+- 18/12 19:31 ⏭ Bỏ qua Số liệu — 5 giờ qua đã tiêu $9.8 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 18/12 19:31 ⏭ Hẹn mkt_comments lúc 19:31
+- 18/12 19:31 ⏭ Bỏ qua Bình luận — 5 giờ qua đã tiêu $9.8 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 18/12 19:31 ⏭ Hẹn content_make lúc 19:31
+- 18/12 19:31 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $9.8 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 18/12 19:31 ⏭ Hẹn content_optimize lúc 19:31
+- 18/12 19:31 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $9.8 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 18/12 19:31 ⏭ Hẹn mkt_trend lúc 20:31
+- 18/12 20:31 ⏭ Bỏ qua Xu hướng — 5 giờ qua đã tiêu $9.8 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 18/12 20:31 ⏭ Hẹn mkt_report lúc 20:31
+- 18/12 20:31 ⏭ Bỏ qua Số liệu — 5 giờ qua đã tiêu $9.8 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 18/12 20:31 ⏭ Hẹn mkt_comments lúc 20:31
+- 18/12 20:31 ⏭ Bỏ qua Bình luận — 5 giờ qua đã tiêu $9.8 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 18/12 20:31 ⏭ Hẹn content_make lúc 20:31
+- 18/12 20:31 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $9.8 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 18/12 20:31 ⏭ Hẹn content_optimize lúc 20:31
+- 18/12 20:31 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $9.8 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 18/12 20:31 ⏭ Hẹn mkt_trend lúc 21:31
+- 18/12 21:31 ⏭ Bỏ qua Xu hướng — 5 giờ qua đã tiêu $9.8 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 18/12 21:31 ⏭ Hẹn mkt_report lúc 21:31
+- 18/12 21:31 ⏭ Bỏ qua Số liệu — 5 giờ qua đã tiêu $9.8 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 18/12 21:31 ⏭ Hẹn mkt_comments lúc 21:31
+- 18/12 21:31 ⏭ Bỏ qua Bình luận — 5 giờ qua đã tiêu $9.8 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 18/12 21:31 ⏭ Hẹn content_make lúc 21:31
+- 18/12 21:31 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $9.8 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 18/12 21:31 ⏭ Hẹn content_optimize lúc 21:31
+- 18/12 21:31 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $9.8 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 18/12 21:31 ⏭ Hẹn mkt_trend lúc 22:31

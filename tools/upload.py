@@ -8,8 +8,11 @@
   comments [n]                bình luận mới chưa trả lời (mặc định 20)
   reply <comment_id> <nội dung>
   meta <video_id> [title|desc <nội dung | @tệp>]   xem / sửa tiêu đề, mô tả video đã đăng (tối ưu bài cũ)
+  chrome <kịch-bản.md> [now]  token hỏng → kiểm tra như upload + in tiêu đề/mô tả/giờ để đăng qua YouTube Studio
+                              trên Chrome (playbooks/dang-youtube-chrome.md). Không cần token.
+  mark <NN> <link> [now]      ghi vào lịch bài vừa đăng qua Chrome
 
-Agent KHÔNG BAO GIỜ chạy `login`. Token hỏng → dừng, báo anh.
+Agent KHÔNG BAO GIỜ chạy `login`. Token hỏng → báo anh, vẫn đăng tiếp qua Chrome (lệnh `chrome`).
 """
 import datetime as dt
 import json
@@ -99,7 +102,8 @@ def set_row(num, status, note, date=None):
 
 
 # ---------- đăng ----------
-def upload(script, now=""):
+def prepare(script, now=""):
+    """Mọi bước kiểm tra + soạn tiêu đề/mô tả, KHÔNG gọi API (dùng chung cho đăng qua API và qua Chrome)."""
     now = now == "now"
     script = Path(script)
     meta, scenes = parse(script.read_text(encoding="utf-8"))
@@ -137,11 +141,45 @@ def upload(script, now=""):
             ch = [[0, "Mở đầu"]] + ch
         desc += "\n\n" + "\n".join(f"{t // 60}:{t % 60:02d} {n}" for t, n in ch)
     desc += f"\n\nCông cụ: {meta.get('tool', '')} · kiểm tra {meta['tested']}\n{meta.get('tags', '#Shorts')}"
+    return dict(num=num, script=script, video=video, now=now, when=when, slot=m.group(2), ai_voice=ai_voice,
+                long=long, title=title, desc=desc, tags=[t.lstrip("#") for t in meta.get("tags", "").split()])
+
+
+def chrome(script, now=""):
+    """Token API hỏng → in sẵn mọi thứ để đăng tay qua YouTube Studio trên Chrome (playbooks/dang-youtube-chrome.md)."""
+    p = prepare(script, now)
+    thumb = p["video"].with_name(f"{p['script'].stem}-thumb.png")
+    print(json.dumps({
+        "bai": p["num"], "tep_video": str(p["video"]), "anh_bia": str(thumb) if p["long"] and thumb.exists() else None,
+        "tieu_de": p["title"], "mo_ta": p["desc"], "the": ", ".join(p["tags"]),
+        "che_do": "Công khai ngay" if p["now"] else "Lên lịch",
+        "ngay": p["when"].strftime("%d/%m/%Y"), "gio": p["when"].strftime("%H:%M"),
+        "nhan_noi_dung_thay_doi": "Có" if p["ai_voice"] else "Không",
+        "danh_cho_tre_em": "Không", "danh_muc": "Giáo dục", "dang": "video dài" if p["long"] else "Shorts",
+        "xong_thi_chay": f"upload.py mark {p['num']} <link video> {'now' if p['now'] else ''}".strip(),
+    }, ensure_ascii=False, indent=1))
+
+
+def mark(num, url, now=""):
+    """Ghi vào lịch bài đã đăng qua Chrome (giống upload() ghi sau khi đăng qua API)."""
+    _, m = find_row(num)
+    if m.group(4).strip() in ("đã hẹn giờ", "đã đăng"):
+        die(f"bài {num} đã ở trạng thái '{m.group(4).strip()}' — không ghi đè.", 0)
+    if now == "now":
+        set_row(num, "đã đăng", f"{url} · YT qua Chrome", dt.datetime.now(TZ).strftime("%d/%m/%Y %H:%M"))
+    else:
+        set_row(num, "đã hẹn giờ", f"{url} · YT qua Chrome")
+    print(f"Đã ghi lịch bài {num}: {url}")
+
+
+def upload(script, now=""):
+    p = prepare(script, now)
+    num, video, now, when, ai_voice, long = p["num"], p["video"], p["now"], p["when"], p["ai_voice"], p["long"]
+    script = p["script"]
     body = {
         "snippet": {
-            "title": title, "description": desc, "categoryId": "27",  # Education
-            "defaultLanguage": "vi", "defaultAudioLanguage": "vi",
-            "tags": [t.lstrip("#") for t in meta.get("tags", "").split()],
+            "title": p["title"], "description": p["desc"], "categoryId": "27",  # Education
+            "defaultLanguage": "vi", "defaultAudioLanguage": "vi", "tags": p["tags"],
         },
         "status": {
             "privacyStatus": "public" if now else "private",
@@ -170,7 +208,7 @@ def upload(script, now=""):
         print(f"Đã đăng công khai: {url} · nhãn AI: {'bật' if ai_voice else 'tắt'}")
     else:
         set_row(num, "đã hẹn giờ", url)
-        print(f"Đã hẹn giờ {m.group(2)}: {url} · nhãn AI: {'bật' if ai_voice else 'tắt'}")
+        print(f"Đã hẹn giờ {p['slot']}: {url} · nhãn AI: {'bật' if ai_voice else 'tắt'}")
 
 
 def publish(num):
@@ -261,7 +299,8 @@ if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     cmd, *args = sys.argv[1:] or ["-h"]
     fn = {"login": login, "check": check, "upload": upload, "publish": publish, "stats": stats,
-          "comments": comments, "reply": reply, "meta": meta}.get(cmd)
+          "comments": comments, "reply": reply, "meta": meta,
+          "chrome": chrome, "mark": mark}.get(cmd)
     if not fn:
         sys.exit(__doc__)
     try:

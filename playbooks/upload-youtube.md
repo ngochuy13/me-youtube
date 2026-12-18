@@ -27,6 +27,6 @@ Công cụ tự chặn: chưa thử mẹo, giờ đăng đã qua, bài đã hẹ
 
 ## Khi gặp lỗi
 
-- `DỪNG: token…` → báo anh chạy lại `login`. Agent không tự đăng nhập.
+- `DỪNG: token…` → báo anh chạy lại `login`. Agent không tự đăng nhập, nhưng vẫn đăng tiếp qua Chrome theo `playbooks/dang-youtube-chrome.md`.
 - `quotaExceeded` (1 lần đăng ≈ 1.600 / 10.000 đơn vị mỗi ngày) → dừng, để lần chạy sau.
 - Cảnh báo bản quyền / vi phạm / video bị khoá → dừng, không đăng lại, báo anh.

@@ -44,6 +44,7 @@ RUN_LOG = STATE / "runs.log"
 PY = ROOT / ".venv/Scripts/python.exe"
 WORKER_TIMEOUT = 60 * 60          # 1 phiên tối đa 60 phút
 MAX_MSG_PER_DAY = 3
+AUTH_NAG_H = 3                    # token hỏng → nhắc anh lại sau bấy nhiêu giờ
 QUIET = (23, 7)                   # giờ im lặng
 NOWIN = getattr(subprocess, "CREATE_NO_WINDOW", 0)   # chạy ngầm, không bật cửa sổ đen
 MODEL = os.environ.get("AGENT_MODEL", "sonnet")
@@ -192,11 +193,20 @@ def poll_sources(c):
     try:
         import upload
         upload.yt().channels().list(part="id", mine=True).execute()
-    except SystemExit as e:   # upload.die(): token hỏng → báo anh 1 lần/ngày, không tự đăng nhập
-        add_event(c, "auth_problem", f"upload.py báo DỪNG ({e}). Anh cần chạy `upload.py login`.",
+        c.execute("DELETE FROM kv WHERE k='auth_bad'")      # token tốt lại → tắt băng đỏ trên trang theo dõi
+        c.commit()
+    except SystemExit as e:   # upload.die(): token hỏng → báo anh, không tự đăng nhập; bài vẫn đăng qua Chrome
+        add_event(c, "auth_problem", f"upload.py báo DỪNG ({e}). Anh cần chạy `upload.py login`. "
+                  "Bài tới giờ thì đăng YouTube qua Chrome (playbooks/dang-youtube-chrome.md).",
                   src=f"auth:{NOW():%Y-%m-%d}", delay=0)
-        queue_msg(c, "alert", "Token YouTube hỏng/hết hạn — anh chạy `.venv" + "\\" + "Scripts" + "\\" +
-                  "python tools" + "\\" + "upload.py login` giúp em.", urgent=1, src_day=True)
+        c.execute("INSERT OR IGNORE INTO kv VALUES('auth_bad',?)", (NOW().isoformat(),))
+        c.commit()
+        # 18/12/2026: anh không thấy tin báo 1 lần/ngày → nhắc lại mỗi AUTH_NAG_H giờ (trừ giờ im lặng) tới khi login.
+        body = ("Token YouTube hỏng/hết hạn — anh chạy `.venv\\Scripts\\python tools\\upload.py login` giúp em. "
+                "Trong lúc chờ, em đăng YouTube qua Chrome.")
+        last = c.execute("SELECT MAX(created) FROM outbox WHERE kind='alert' AND body=?", (body,)).fetchone()[0]
+        if not last or NOW() - dt.datetime.fromisoformat(last) >= dt.timedelta(hours=AUTH_NAG_H):
+            queue_msg(c, "alert", body, urgent=1)
     except Exception as e:  # mạng chập chờn: bỏ qua lần này
         log(f"poll lỗi: {e!r}"[:300])
 
@@ -285,7 +295,8 @@ Cách xử lý từng loại:
   5. Cập nhật memory/board.md (≤ 30 dòng, ghi đè): vòng hiện tại, team nào vừa làm gì, việc dở, quyết định cho việc kế.
 - check_stats: giao team marketing. Follow-up đăng bài/Reel (vd. publish_due): giao team content.
 - user: anh nhắn — làm theo (trong giới hạn CLAUDE.md). answer: anh trả lời câu em hỏi trước đó — làm tiếp.
-- auth_problem: KHÔNG đăng nhập; chỉ ghi nhật ký.
+- auth_problem: KHÔNG đăng nhập, KHÔNG bấm cấp quyền OAuth. Việc đăng bài vẫn làm tiếp: Content đăng YouTube qua Studio trên Chrome
+  của anh (đã đăng nhập sẵn) theo playbooks/dang-youtube-chrome.md. Không có gì khác để làm thì chỉ ghi nhật ký.
 
 Công cụ của agent (chạy bằng {py} tools\\agent.py ...):
 - `timer add <2h|1d|ISO> <loại> "<ghi chú>"` — tự hẹn việc sau (vd. sau khi đăng bài NN: `timer add 2d check_stats "Đọc Analytics bài NN"`).
@@ -594,12 +605,19 @@ def queue_msg(c, kind, body, urgent=0, src_day=False):
     c.commit()
 
 
-def toast(title, text):
+def toast(title, text, sticky=False):
+    """sticky: thông báo nằm trên màn hình tới khi anh bấm tắt (dùng cho alert/ask — 18/12 anh lỡ tin token hỏng)."""
+    from xml.sax.saxutils import escape
+    scen = ' scenario="reminder"' if sticky else ""
+    xml = (f'<toast{scen}><visual><binding template="ToastGeneric">'
+           f'<text>{escape(title)}</text><text>{escape(text)}</text></binding></visual>'
+           + ('<actions><action activationType="system" arguments="dismiss" content=""/></actions>' if sticky else "")
+           + "</toast>")
+    ps_xml = xml.replace("'", "''")          # chuỗi nháy đơn PowerShell: chỉ cần nhân đôi dấu '
     ps = ("[Windows.UI.Notifications.ToastNotificationManager,Windows.UI.Notifications,ContentType=WindowsRuntime]>$null;"
-          "$x=[Windows.UI.Notifications.ToastNotificationManager]::GetTemplateContent(2);"
-          "$t=$x.GetElementsByTagName('text');"
-          f"$t.Item(0).AppendChild($x.CreateTextNode({json.dumps(title)}))>$null;"
-          f"$t.Item(1).AppendChild($x.CreateTextNode({json.dumps(text)}))>$null;"
+          "[Windows.Data.Xml.Dom.XmlDocument,Windows.Data.Xml.Dom.XmlDocument,ContentType=WindowsRuntime]>$null;"
+          "$x=New-Object Windows.Data.Xml.Dom.XmlDocument;"
+          f"$x.LoadXml('{ps_xml}');"
           "[Windows.UI.Notifications.ToastNotificationManager]::CreateToastNotifier("
           "'{1AC14E77-02E7-4E5D-B744-2EB1AE5198B7}\\WindowsPowerShell\\v1.0\\powershell.exe').Show("
           "[Windows.UI.Notifications.ToastNotification]::new($x))")
@@ -618,7 +636,7 @@ def dispatch(c):
         if m["kind"] == "msg" and sent_today >= MAX_MSG_PER_DAY:
             continue                      # để mai gửi
         title = {"ask": f"Agent hỏi anh (#{m['id']})", "alert": "Agent cần anh"}.get(m["kind"], "AI Dùng Ngay")
-        toast(title, m["body"])
+        toast(title, m["body"], sticky=m["kind"] in ("alert", "ask"))
         OUTBOX_MD.parent.mkdir(exist_ok=True)
         with OUTBOX_MD.open("a", encoding="utf-8") as f:
             extra = f"  → trả lời: `python tools\\agent.py answer {m['id']} \"...\"`" if m["kind"] == "ask" else ""
@@ -785,6 +803,7 @@ def web_state(nr=5, nl=10):
         d["hint"], d["actions"] = run_actions(c, d, latest, lock)
     return {
         "now": NOW().isoformat(), "gap": CYCLE_GAP, "paused": paused(c),
+        "auth_bad": (c.execute("SELECT v FROM kv WHERE k='auth_bad'").fetchone() or [None])[0],
         "stages": [{"type": t, "team": STAGE_LABEL[t][0], "name": STAGE_LABEL[t][1]} for t in CYCLE_TYPES],
         "rounds": rounds, "runs": runs, "running": lock,
         "total_rounds": c.execute("SELECT COUNT(*) FROM rounds").fetchone()[0],

@@ -21,6 +21,8 @@
   nav a:hover { background: var(--panel2); color: var(--text); }
   nav a.on { background: var(--panel2); color: var(--cyan); box-shadow: inset 0 -2px 0 var(--cyan); }
   .grow { flex: 1; }
+  .alertbar { background: #7f1d1d; color: #fee2e2; border-bottom: 1px solid #ef4444; padding: 10px 20px; font-size: 14px; }
+  .alertbar code { background: rgba(0,0,0,.35); padding: 1px 6px; border-radius: 4px; }
   .pill { padding: 4px 12px; border-radius: 999px; font-size: 13px; background: var(--panel2); border: 1px solid var(--line); }
   .pill.run { border-color: var(--run); color: #bfdbfe; }
   .pill.run::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%;
@@ -131,6 +133,7 @@
   <button class="btn" id="nextBtn" style="display:none">Chạy việc tiếp ngay</button>
   <button class="btn ghost" id="pauseBtn">Dừng agent</button>
 </header>
+<div id="alertBar" class="alertbar" style="display:none"></div>
 <main>
   <section class="page" id="p-agent">
     <h2>Vòng đang chạy</h2>
@@ -433,6 +436,9 @@ function renderHeader() {
     stat.className = "pill";
     stat.textContent = run ? `Đã bấm dừng · đang làm nốt việc dở · ${mins(run.started)}` : `Đã dừng từ ${dmhm(s.paused)}`;
   }
+  const bar = document.getElementById("alertBar");
+  bar.style.display = s.auth_bad ? "" : "none";
+  if (s.auth_bad) bar.innerHTML = `⚠ Token YouTube hỏng từ ${dmhm(s.auth_bad)}. Anh chạy <code>.venv\\Scripts\\python tools\\upload.py login</code> trong thư mục me-youtube. Trong lúc chờ, agent đăng YouTube qua Chrome.`;
   document.getElementById("nextBtn").style.display = !run && !s.paused && s.timers.some(t => s.stages.some(x => x.type === t.type)) ? "" : "none";
   const pb = document.getElementById("pauseBtn");
   pb.textContent = s.paused ? "Bật lại agent" : "Dừng agent";
