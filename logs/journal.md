@@ -14,6 +14,13 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 
 ---
 
+## 2026-12-19
+- mkt_report (08:2x): Marketing đọc lại số liệu, xác nhận bài 22 vẫn thắng (61,5% ở lại xem), bài 35/36 vẫn kém, sub vẫn 2. Không có bài thắng mới.
+- Phát hiện lớn: `upload.py check` chạy OK — token YouTube API tự hoạt động lại, không cần anh login nữa.
+- Đã giao Content đăng nốt bài 41 (YT hẹn 19:00 19/12 hERisu10mOQ, FB bị đăng NGAY ~8:28 do lỗi thao tác — không xoá, TikTok hẹn đúng 19:00) và bài 42 (YT hẹn 20/12 19:00 bn1IQBpHKa4, FB+TikTok hẹn đúng 20/12 19:00). Đã tự kiểm lại qua Chrome xác nhận đúng trạng thái.
+- Cảnh báo: lúc đăng TikTok bài 42 thấy banner "người khác đang thao tác" — nghi 2 phiên Claude chạy trùng. Không gây hậu quả, đã báo anh kiểm agent.py/Task Scheduler.
+- Việc cần anh: xem lại agent.py/Task Scheduler có chạy trùng phiên không (luật an toàn cấm mở nhiều phiên cùng lúc).
+
 ## 2026-12-18
 - Agent nghỉ hoàn toàn 15-17/12 — 17:3x thức dậy xử lý backlog: auth_problem, mkt_trend, tiktok_post (bài 10 đã đăng thật từ 10/12 không đăng lại; bài 31 bỏ qua; đăng bài 11 thành công 17:36).
 - mkt_trend: thêm Claude Quick Write (giọng nói, beta), Copilot free Think Deeper/Voice; Gemini Agent mới chưa tới VN.

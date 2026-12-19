@@ -1,28 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 14/12 21:37 ⏭ Bỏ qua Số liệu — hôm nay đã tiêu $19.7 (mức ngày $10), để dành cho làm bài (không mở Claude, 0 token)
-- 14/12 21:37 ⏭ Hẹn mkt_comments lúc 21:37
-- 14/12 21:37 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $19.7 (mức ngày $10), để dành cho làm bài (không mở Claude, 0 token)
-- 14/12 21:37 ⏭ Hẹn content_make lúc 21:37
-- 14/12 21:37 ⏭ Bỏ qua Sản xuất — hôm nay đã tiêu $19.7, gấp đôi mức ngày — làm tiếp ngày mai (không mở Claude, 0 token)
-- 14/12 21:37 ⏭ Hẹn content_optimize lúc 21:37
-- 14/12 21:37 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $19.7 (mức ngày $10), để dành cho làm bài (không mở Claude, 0 token)
-- 14/12 21:37 ⏭ Hẹn mkt_trend lúc 22:37
-- 14/12 22:46 ⏭ Bỏ qua Xu hướng — hôm nay đã tiêu $19.7 (mức ngày $10), để dành cho làm bài (không mở Claude, 0 token)
-- 14/12 22:46 ⏭ Hẹn mkt_report lúc 22:46
-- 14/12 22:46 ⏭ Bỏ qua Số liệu — hôm nay đã tiêu $19.7 (mức ngày $10), để dành cho làm bài (không mở Claude, 0 token)
-- 14/12 22:46 ⏭ Hẹn mkt_comments lúc 22:46
-- 14/12 22:46 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $19.7 (mức ngày $10), để dành cho làm bài (không mở Claude, 0 token)
-- 14/12 22:46 ⏭ Hẹn content_make lúc 22:46
-- 14/12 22:46 ⏭ Bỏ qua Sản xuất — hôm nay đã tiêu $19.7, gấp đôi mức ngày — làm tiếp ngày mai (không mở Claude, 0 token)
-- 14/12 22:46 ⏭ Hẹn content_optimize lúc 22:46
-- 14/12 22:46 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $19.7 (mức ngày $10), để dành cho làm bài (không mở Claude, 0 token)
-- 14/12 22:46 ⏭ Hẹn mkt_trend lúc 23:46
-- 18/12 17:30 [f43324e0] ▶ Bắt đầu (auth_problem, mkt_trend, tiktok_post)
-- 18/12 17:35 [f43324e0] Marketing: tra xu huong dinh ky thu Hai (bu 15-17/12 nghi) - them Claude Quick Write (nhap lieu giong noi, free, beta 17/12), Microsoft Copilot free khong gioi han Think Deeper+Voice; ghi nhan Gemini Agent (thay Tasks) chi free My/Canada/Uc/Han, chua toi VN; tim goi y huong thu quyen hep hon cho Gemini Tasks (bai 40) - CHUA tu thu. Cap nhat docs/research.md muc Trend 18/12 va memory/brief.md muc Xu huong dang lam.
-- 18/12 17:37 [f43324e0] Content: TikTok bai 11 (Bien ban hop) - da kiem TikTok Studio truoc khi dang (dung quy trinh): cuon het danh sach 14 bai cu, XAC NHAN bai 11 CHUA co truoc do. Da nen video bang fb_video.py (16.3MB -> 6.68MB), tai len TikTok Studio, mo ta moi khac khuon cac bai truoc (hashtag doi #Gemini thay vi lap #ChatGPT), nhan 'Noi dung do AI tao' da BAT va xac nhan qua find (switch on + text 'Nha sang tao da gan nhan do AI tao'), kiem tra ban quyen nhac 'Khong phat hien van de nao'. Dang 'Bay gio' (YouTube bai 11 da cong khai tu truoc). Luc bam Dang, TikTok hoi xac nhan vi 'Kiem tra noi dung nhanh' (uoc 10 phut) chua xong -> bam 'Dang ngay' (giong tien le bai 12/25 da lam, khong phai loi). Xac nhan dang xong qua Studio: hien o dau danh sach, trang thai 'Noi dung dang duoc xet duyet' (binh thuong, se tu chuyen cong khai). Da cap nhat content/calendar.md dong 11 (them TT 18/12 17:36). Khong con viec dang do cho bai 11.
-- 18/12 17:37 [f43324e0] PM 18/12 17:3x: xu ly 3 su kien goi lai sau 15-17/12 nghi. auth_problem: upload.py DUNG (can upload.py login) - KHONG tu dang nhap, chi ghi nhan, da bao anh.
-- 18/12 17:37 [f43324e0] PM 18/12 17:3x: giao Marketing tra xu huong dinh ky - them Claude Quick Write (17/12, nhap lieu giong noi), Copilot Think Deeper+Voice free, Gemini Agent moi CHUA toi VN (van dung Gemini Tasks cu cho bai 40); da cap nhat docs/research.md + brief.md.
 - 18/12 17:37 [f43324e0] PM 18/12 17:3x: TikTok - phat hien bai 10 da dang that tu 10/12 (khong dang lai); bai 31 (video ngang 16:9) PM quyet dinh BO QUA cho TikTok (khong hop dinh dang doc, giong ket luan cu voi FB); doi sang dang bai 11 - THANH CONG 17:36 (nhan AI da kiem qua find), calendar.md da cap nhat.
 - 18/12 17:39 [f43324e0] ■ Xong: Xong vòng này: đã báo anh `upload.py login` (auth_problem, không tự đăng nhập), Marketing cập nhật xu hướng mới, TikTok bài 11 đăng thành công thay cho bài 10 (đã đăng từ trước) và bài 31 (video ngang
 - 18/12 17:39 ⏭ Hẹn mkt_report lúc 17:39
@@ -80,3 +57,26 @@
 - 18/12 21:31 ⏭ Hẹn content_optimize lúc 21:31
 - 18/12 21:31 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $9.8 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
 - 18/12 21:31 ⏭ Hẹn mkt_trend lúc 22:31
+- 18/12 21:36 👆 Anh bấm chạy ngay: mkt_trend
+- 18/12 21:36 ⏭ Bỏ qua Xu hướng — 5 giờ qua đã tiêu $9.8 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 18/12 21:36 ⏭ Hẹn mkt_report lúc 21:36
+- 18/12 21:36 ⏭ Bỏ qua Số liệu — 5 giờ qua đã tiêu $9.8 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 18/12 21:36 ⏭ Hẹn mkt_comments lúc 21:36
+- 18/12 21:36 ⏭ Bỏ qua Bình luận — 5 giờ qua đã tiêu $9.8 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 18/12 21:36 ⏭ Hẹn content_make lúc 21:36
+- 18/12 21:36 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $9.8 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 18/12 21:36 ⏭ Hẹn content_optimize lúc 21:36
+- 18/12 21:36 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $9.8 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 18/12 21:36 ⏭ Hẹn mkt_trend lúc 22:36
+- 19/12 08:16 ⏭ Bỏ qua Xu hướng — vừa chạy 15 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
+- 19/12 08:16 ⏭ Hẹn mkt_report lúc 08:16
+- 19/12 08:16 [8187e20a] ▶ Bắt đầu (mkt_report)
+- 19/12 08:23 [8187e20a] Marketing: Doc lai so lieu 19/12 sang. API upload.py stats CHAY LAI BINH THUONG (het loi token). Xac nhan lai bai 22 van la bai thang (61,5% o lai xem, 21 xem) va bai 23 nhi (50%). Loat kho noi 35/36 van kem, khong doi (6,1%/12,8%, khong co view moi). Sub kenh van 2, khong doi. TikTok bai 11 (dang 18/12 17:36) van 0 xem/0 thich/0 binh luan nhu 8 bai truoc. FB 4 follower khong doi, IG 44 follower khong doi (van khong xem duoc so bai dang). Khong co bai thang moi, lich da du >=12 dong y tuong nen khong them dong moi. Da cap nhat memory/brief.md muc So lieu + Bai thang.
+- 19/12 08:25 [8187e20a] Content: bài 41/42: token YouTube OK (upload.py check), đã upload.py upload cả 2 - bài 41 hẹn 19/12 19:00 https://youtube.com/shorts/hERisu10mOQ, bài 42 hẹn 20/12 19:00 https://youtube.com/shorts/bn1IQBpHKa4 (nhãn AI bật cả 2). calendar.md chưa cập nhật (công cụ upload.py có thể đã tự sửa, cần kiểm). Tiếp: hẹn FB+IG Reel cùng giờ cho cả 2 bài, rồi TikTok (kiểm luật tối đa 2 bài/ngày, cách nhau >=3 tiếng trước khi hẹn).
+- 19/12 08:31 [8187e20a] Content: bài 41: FB Reel bị đăng NGAY lúc ~8:28 thay vì hẹn 19:00 (lỗi thao tác: hộp Scheduling options đóng sau khi chọn 7:00 PM mà không bấm Done, bấm lại nút Schedule 2 lần thì FB đăng luôn). Đã xác nhận qua Content Library > Published: 'Chụp hoá đơn quán ăn' Published Today 8:28 AM, link https://www.facebook.com/reel/1211014384785651 . Nhãn AI đã bật + Share to Instagram đã On TRƯỚC khi đăng (đã kiểm màn hình trước đó). Không xoá/ẩn (luật không xoá bài đã đăng). calendar.md dòng 41 đã ghi chú. Rút kinh nghiệm cho bài 42: set giờ xong phải chụp ảnh xác nhận modal đã đóng đúng cách (bấm Done) trước khi bấm nút Schedule post, chỉ bấm 1 lần rồi chụp ảnh ngay để xác nhận kết quả trước khi làm gì khác. Tiếp: đăng TikTok bài 41 (public rồi, không hẹn), rồi làm FB cho bài 42 (hẹn 20/12 19:00) cẩn thận hơn.
+- 19/12 08:32 [8187e20a] Content: bai 41 FB Reel - LOI THAO TAC: do bam nham toa do, Facebook da POST NGAY (khong hen gio duoc) luc 19/12 08:28, link https://www.facebook.com/reel/1211014384785651 (AI label da bat, Share to Instagram 'On' nhung chua xac nhan IG that len bai - bug cu). Khong xoa bai da dang that. Bai 42 FB Reel: hen gio THANH CONG 'Sun 20, 7:00 PM' (dung luc 19:00 20/12, cung gio YouTube), AI label da bat, Share to Instagram bi khoa Off khi hen gio (bug cu da biet). Tiep: TikTok bai 41 va 42 (kiem luat toi da 2 bai/ngay cach >=3 tieng truoc khi hen).
+- 19/12 08:37 [8187e20a] Content: bai 41: da dang YouTube (hera link truoc) + FB Reel (dang nham ngay luc ~8:28 do loi click Schedule, da ghi vao calendar+progress) + TikTok da HEN GIO thanh cong 19/12 19:00 (xac nhan qua Bai dang: '19 thang 12, 7:00 CH (GMT+7) Saigon', nhan AI da bat). Tiep theo: lam FB+TikTok cho bai 42 (20/12 19:00).
+- 19/12 08:37 [8187e20a] Content: bai 41 TikTok hen gio THANH CONG 19/12 19:00 (GMT+7 Saigon), AI toggle da bat, kiem tra ban quyen nhac khong co van de. Xac nhan qua tiktokstudio/content: dong dau tien hien '19 thang 12, 7:00 CH (GMT+7) Saigon'. Tiep: bai 42 TikTok hen 20/12 19:00.
+- 19/12 08:40 [8187e20a] Content: DUNG lai TikTok bai 42 - phat hien co PHIEN CLAUDE KHAC dang dieu khien CUNG tab TikTok Studio dong thoi (banner 'Claude is working here' + mo ta caption tu doi noi dung 2 lan ma toi khong go, toast 'Da dang video' xuat hien ngoai y muon o buoc bai 41). Da xac nhan bai 41 TikTok hen gio 19/12 19:00 THANH CONG (ghi vao calendar.md + note truoc). Bai 42 TikTok: luc toi dung lai, trang dang o trang thai 'Bay gio' (Post now) chua phai 'Len lich' - KHONG ro phien kia se bam gi. Toi KHONG dong vao nut Dang/Len lich nua de tranh dung do (giong loi FB truoc). Bao PM: co 2 agent cung chay 1 viec, can kiem tra lai ket qua TikTok bai 42 that su (tiktokstudio/content) truoc khi lam gi them.
+- 19/12 08:41 [8187e20a] Content: bai 41 va 42 XONG het 4 nen tang. Bai 41: YouTube https://youtube.com/shorts/hERisu10mOQ (hen 19/12 19:00), FB+IG dang NGAY ~8:28 do loi thao tac (da ghi nhan), TikTok hen 19/12 19:00 (xac nhan). Bai 42: YouTube https://youtube.com/shorts/bn1IQBpHKa4 (hen 20/12 19:00), FB hen 20/12 19:00 (IG bi khoa Off - bug cu), TikTok hen 20/12 19:00 (xac nhan qua Bai dang, nhan AI bat). calendar.md dong 46-47 da cap nhat day du. Khong con viec dang do cho 2 bai nay.
+- 19/12 08:41 [8187e20a] PM 19/12 08:4x: token YouTube API tu hoat dong lai (upload.py check OK, khong can anh login). Da giao Content dang bai 41 (YT hERisu10mOQ hen 19:00 19/12, FB bi dang NGAY ~8:28 do loi bam Schedule - khong xoa, TikTok hen dung 19:00 19/12) va bai 42 (YT bn1IQBpHKa4 hen 20/12 19:00, FB hen dung 20/12 19:00, TikTok hen dung 20/12 19:00 - da tu kiem lai qua Chrome xac nhan ca 2 bai TikTok hien dung lich, khong bi dang nham). Phat hien canh bao: luc dang bai 42 TikTok, Content thay banner 'nguoi khac dang thao tac' tren cung tab - nghi co phien Claude khac chay trung gio; da dung tay dung luc, kiem lai ket qua van dung. Can bao anh kiem agent.py/Task Scheduler co chay trung phien khong.

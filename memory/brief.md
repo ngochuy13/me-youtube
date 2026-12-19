@@ -1,23 +1,25 @@
-# Bản tin Marketing — 18/12 18:0x (số liệu mới qua Chrome; API `upload.py stats` BÁO LỖI token hết hạn — cần anh `upload.py login`, đã ghi nhận, KHÔNG tự đăng nhập)
+# Bản tin Marketing — 19/12 10:0x (số liệu đọc lại qua API + Chrome; API `upload.py stats` ĐÃ CHẠY LẠI bình thường sáng nay — báo anh kiểm, có thể token đã tự refresh hoặc anh đã login)
 
 ## Xu hướng đáng làm (giữ nguyên từ bản 18/12 trước, chưa tra lại lượt này)
 - ƯU TIÊN 1: Gemini Tasks free 190 nước (có VN) — bài 40 bị chặn màn xin quyền rộng, gợi ý thử chỉ bật Gmail tắt Calendar/Drive trước khi quyết.
 - Claude Quick Write (giọng nói → chữ, Free, beta) · Copilot free Think Deeper+Voice · Gemini Skills · Gemini nhớ hội thoại · Nano Banana 3 (nối 08/20) · Gemini Notebook flashcard (nối 23). Chi tiết: docs/research.md mục Trend.
 - Mùa lễ Noel/tổng kết năm — đã gán bài 20, 26, 29.
 
-## Bài thắng — 18/12: XÁC NHẬN bài 22 "chụp hoá đơn → bảng Excel"
-- Đọc qua YouTube Studio (Chrome): **bài 22 (6MLgRVagGU0) = 63,6% Ở lại xem** — cao nhất kênh từ trước đến nay, vượt mốc "tốt" 60% (CLAUDE.md). Bài 23 (NotebookLM hỏi đáp tài liệu) = 50% — tốt nhì. Cùng khuôn: **chụp ảnh/dán tài liệu THẬT → AI tự trích đúng cấu trúc (bảng/trả lời), không bịa**. View còn thấp (18-30, bài mới ít người biết) nhưng % ở lại xem là chỉ số chính, không chờ view cao mới kết luận.
-- **Sửa nhận định cũ:** ghi chú lịch "thắng: bài 13" cho loạt 37-39 là SAI — bài 35 (6,1% ở lại xem, 195 xem) và bài 36 (12,7%, 105 xem) đọc lần này xác nhận loạt "khó nói" vẫn kém như 13-15 (4,8-6,6%) dù view cao. Đề nghị Content xem lại 37-39 trước khi dựng tiếp.
-- **Đã thêm 3 dòng lịch mới (41-43, khung 19:00, 19-21/12)** cùng khuôn bài 22 — chụp ảnh thật → kết quả có cấu trúc, xen kẽ ChatGPT/Gemini/Claude, ghi rõ "THẮNG: bài 22" ở ghi chú (content/calendar.md).
+## Bài thắng — 19/12 sáng: XÁC NHẬN LẠI bài 22 (chưa có bài thắng mới)
+- Đọc lại qua YouTube Studio (Chrome): **bài 22 (6MLgRVagGU0) = 61,5% Ở lại xem** (21 xem, +3 so với 18/12; % gần như không đổi so với 63,6%) — vẫn cao nhất kênh, vẫn vượt mốc "tốt" 60%. Bài 23 (NotebookLM) = 6 xem, **50,0% ở lại xem** — ổn định, vẫn nhì. Không có bài nào khác vượt 2 bài này trong 24h qua.
+- Loạt "khó nói" xác nhận lại vẫn kém, KHÔNG đổi: bài 35 (Acnbwm-qPs8) 195 xem (không có view mới), **6,1% ở lại xem** — y hệt 18/12. Bài 36 (aPfUJANl-PA) 105 xem (không có view mới), **12,8% ở lại xem** — y hệt. Kết luận cũ đúng, giữ nguyên cảnh báo cho 37-39.
+- Bài 41, 42 (cùng khuôn bài 22, trạng thái "video xong") **chưa lên kênh** → chưa có số liệu để so sánh. Bài 43 vẫn "ý tưởng". Lịch hiện có 15 dòng "ý tưởng" phía trước (≥12, đủ luật) — **không thêm dòng lịch mới lượt này**.
+- **Tin quan trọng cho PM/Content:** `upload.py stats` (API) sáng nay chạy lại bình thường, không còn báo lỗi token — khác với tình trạng lỗi liên tục trước đó. Có thể anh đã `login` hoặc token tự refresh; đề nghị Content thử đăng bài 41/42 qua API/`upload.py upload` trước khi quay lại cách đăng tay qua Chrome.
 
-## Số liệu (đọc 18/12 qua YouTube Studio/Chrome, không qua API)
-- **Tốt nhất: bài 22** — 63,6% ở lại xem (18 xem, 1 like, tìm thấy qua Tìm kiếm). Nhì: bài 23 — 50% (6-30 xem).
-- **Kém nhất:** bài 25 (CV theo JD) 4,8% · bài 17 5,2% · bài 21 5,3% · bài 35 (khó nói) 6,1% · bài 18 6,4% · bài 16 7,1%. Bài 16/17/18/21 view khá cao (270-690, vào từ YouTube Tìm kiếm) nhưng % ở lại xem vẫn thấp — không phải bài thắng dù view cao.
-- Bài 35 (Acnbwm-qPs8): 195 xem, 6,1% ở lại xem, 0 sub, 0 like. Bài 36 (aPfUJANl-PA): 105 xem, 12,7% ở lại xem — nhỉnh hơn 35 nhưng vẫn dưới mốc ổn 40%.
-- Tổng kênh: **2 sub — vẫn không đổi** từ 09/12. 28 ngày gần nhất: 3,4K xem, 3,0 giờ xem.
-- TikTok (Studio, 8 bài gần nhất kể cả bài 11 vừa đăng 18/12 17:36): **toàn bộ 0 xem/0 thích/0 bình luận** — bất thường vẫn tiếp diễn, không tự hồi phục.
-- Facebook trang "Dev . AI Dùng Ngay": 4 follower trang; lượt xem Reel đọc nhanh dao động 3-236 (giao diện không gắn tên bài rõ, cần đọc kỹ hơn lượt sau).
-- Instagram @ngochuy13: 44 follower; **không xem được số bài viết** (phiên Chrome chưa đăng nhập IG, không tự đăng nhập theo luật an toàn) — chưa xác nhận lại tình trạng lỗi cross-post lượt này.
+## Số liệu (đọc 19/12 sáng — API `upload.py stats` đã chạy lại + đối chiếu Chrome Studio/TikTok/FB/IG)
+- **Tốt nhất: bài 22** — 61,5% ở lại xem, 21 xem (+3), 1 like — không đổi đáng kể so với 18/12, vẫn là bài thắng kênh.
+- **Nhì: bài 23** — 50,0% ở lại xem, 6 xem, 1 like — ổn định.
+- **Kém, không đổi:** bài 35 (6,1% ở lại xem, 195 xem) và bài 36 (12,8%, 105 xem) — cả 2 không có view mới trong 48h qua (Studio báo "Không đủ dữ liệu"), xác nhận loạt "khó nói" vẫn dừng kém, không tự cải thiện.
+- Các bài view cao cũ (16: 657 xem · 17: 539 xem, +1 sub trong kỳ · 18: 615 xem · 21: 262 xem · 25: 49 xem) — số liệu API khớp số Chrome đọc 18/12, không tăng/giảm bất thường; vẫn giữ kết luận cũ (% ở lại xem thấp dù view cao từ Tìm kiếm, không phải bài thắng).
+- Tổng kênh: **2 sub — xác nhận lại KHÔNG đổi** (Trang tổng quan Studio), dù API hiện +1 sub gắn với bài 17 trong kỳ đọc — tổng thực tế kênh vẫn 2. 28 ngày gần nhất: 3,4K xem, 2,9 giờ xem.
+- TikTok (Studio, kiểm cả bài 11 "ghi chú họp" đăng 18/12 17:36): **vẫn 0 xem/0 thích/0 bình luận** sau ~15 tiếng, cùng tình trạng bất thường như các bài trước — chưa tự hồi phục.
+- Facebook trang "Dev . AI Dùng Ngay": vẫn 4 follower (không đổi); lượt xem Reel đọc nhanh 3–237 (gần giống khoảng cũ 3–236) — chưa thấy bài nào bật hẳn lên.
+- Instagram @ngochuy13: vẫn 44 follower (không đổi); trang vẫn chỉ hiện follower, **không hiện lưới bài/số bài đăng** qua Chrome — chưa xác nhận được lỗi cross-post đã sửa hay chưa, giữ nguyên tình trạng đã báo anh.
 
 ## Khán giả hỏi gì (từ bình luận)
 - Đã kiểm 18/12 ~17:4x qua Chrome (API vẫn lỗi token): **YouTube 0 bình luận chưa phản hồi** (lọc "Chưa phản hồi" trống; các bình luận hiện có đều do kênh tự ghim mời bình luận từ khoá, không phải khán giả hỏi). **Facebook (Meta Business Suite):** cả trang chỉ có 1 bình luận, từ chính tài khoản cá nhân "Huy Phamm" (anh) thả 🙌 ở bài NotebookLM — không phải câu hỏi khán giả, không cần trả lời. **TikTok Studio:** 5 bài gần nhất vẫn 0 lượt xem/0 thích/0 bình luận — không có gì để trả lời. **Instagram:** Chrome chưa đăng nhập @ngochuy13 (hiện màn "Đăng nhập/Đăng ký") — không tự đăng nhập, không kiểm được bình luận, giữ nguyên tình trạng đã báo anh nhiều lượt.
