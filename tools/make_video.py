@@ -11,6 +11,9 @@ Ra:    output/01-prompt-4-phan.mp4 (+ thư mục output/01-prompt-4-phan/ chứa
   CHƯƠNG: tên chương (video dài) → ghi mốc thời gian vào mô tả YouTube.
   CLIP:  tên tệp quay màn hình trong content/clips/ → chiếu dưới chữ (chữ cảnh đó nên ≤ 3 dòng).
          Ảnh (.png) được đặt trong khung cửa sổ trình duyệt; mọi cảnh tĩnh có máy quay chậm (zoom/lia).
+  PHÓNG: điểm cần phóng to trên ảnh CLIP, theo lời đọc: "x,y[,độ phóng]; x,y…" — x,y là % từ góc trên trái,
+         vd "50,0,1; 30,60,1.8". Bỏ trống → tự đổi góc nhìn mỗi ~4 giây. (Không dùng cho hook và cảnh LỆNH.)
+  Shorts: cảnh giữa bài chỉ có CHỮ sẽ tự mượn 1 ảnh CLIP khác của bài, chữ hiện dần theo lời đọc.
 Bộ dựng: Remotion (tools/remotion, cần Node) nếu đã `npm i`; ENGINE=ffmpeg → bộ dựng PIL+ffmpeg cũ.
 Front-matter `theme: dem|giay|neon|chanh|rung|sang` chọn giao diện; bỏ trống → xoay vòng theo số bài.
 Front-matter `format: long` → video ngang 1920×1080 (video dài hằng tuần, 6–12 phút) + ảnh bìa thumb.png.
@@ -81,6 +84,55 @@ def font(path, size):
     return ImageFont.truetype(path, size)
 
 
+def parse_focus(s):
+    """"30,60,1.8; 50,0" → [[0.3, 0.6, 1.8], [0.5, 0.0, 1.5]]"""
+    out = []
+    for part in filter(str.strip, s.split(";")):
+        v = [float(x) for x in part.split(",")]
+        if len(v) not in (2, 3):
+            sys.exit(f"DỪNG: PHÓNG sai cú pháp \"{part.strip()}\" — cần x,y hoặc x,y,độ phóng")
+        out.append([min(max(v[0] / 100, 0), 1), min(max(v[1] / 100, 0), 1), max(v[2] if len(v) == 3 else 1.5, 1)])
+    return out
+
+
+def borrow_clips(scenes):
+    """{chỉ số cảnh: ảnh mượn} cho cảnh giữa bài chỉ có chữ: ảnh gần nhất (ưu tiên cảnh sau), khác ảnh vừa chiếu."""
+    out, prev = {}, ""
+    for i, sc in enumerate(scenes):
+        if 0 < i < len(scenes) - 1 and not sc["clip"] and not sc["prompt"]:
+            near = sorted((j for j, s in enumerate(scenes) if s["clip"] and is_image(s["clip"])),
+                          key=lambda j: (abs(j - i), j < i))
+            pool = [scenes[j]["clip"] for j in near]
+            pick = next((c for c in pool if c != prev), pool[0] if pool else "")
+            if pick:
+                out[i] = pick
+        prev = sc["clip"] or out.get(i, "") or prev
+    return out
+
+
+def line_times(lines, voice, speech):
+    """Giây hiện của từng dòng chữ: lúc lời đọc tới cụm 2 từ chung với dòng đó; không khớp → chia đều."""
+    norm = lambda x: re.findall(r"\w+", x.lower())
+    raw = voice.split()
+    pos, t = [], 0.15                       # ước lượng như phụ đề (Video.jsx · chunks)
+    tot = sum(len(w) + 2 for w in raw) or 1
+    for w in raw:
+        pos += [(n, t) for n in norm(w)]
+        t += max(speech - 0.15, 0) * (len(w) + 2) / tot
+    out = []
+    for i, ln in enumerate(lines):
+        if i == 0:
+            out.append(0.0)
+            continue
+        ws = norm(ln)
+        pairs = set(zip(ws, ws[1:]))
+        hit = next((a[1] for a, b in zip(pos, pos[1:]) if (a[0], b[0]) in pairs and a[1] > out[-1] + 0.8), None)
+        even = speech * i / len(lines)
+        at = hit if hit is not None else even
+        out.append(round(max(out[-1] + 0.3, min(at, speech * 0.7)), 2))
+    return out
+
+
 def parse(md: str):
     meta, body = {}, md
     m = re.match(r"---\n(.*?)\n---\n(.*)", md, re.S)
@@ -93,7 +145,7 @@ def parse(md: str):
     scenes = []
     for block in re.split(r"^## ", body, flags=re.M)[1:]:
         name, *lines = block.strip().splitlines()
-        sc = {"name": name.strip(), "text": [], "prompt": "", "voice": "", "hold": 0.0, "clip": "", "chapter": ""}
+        sc = {"name": name.strip(), "text": [], "prompt": "", "voice": "", "hold": 0.0, "clip": "", "chapter": "", "focus": []}
         key = None
         for ln in lines:
             if ln.startswith("CHỮ:"):
@@ -109,6 +161,8 @@ def parse(md: str):
                 key, sc["chapter"] = None, ln[7:].strip()
             elif ln.startswith("CLIP:"):
                 key, sc["clip"] = None, ln[5:].strip()
+            elif ln.startswith("PHÓNG:"):
+                key, sc["focus"] = None, parse_focus(ln[6:])
             elif ln.startswith("GIỮ:"):
                 key, sc["hold"] = None, float(ln[4:].strip())
             elif key == "text" and ln.strip():
@@ -417,16 +471,23 @@ def render_remotion(name, theme, scenes, timing, work, music, out, long):
         shutil.rmtree(pub)
     pub.mkdir()
     items = []
+    borrowed = {} if long else borrow_clips(scenes)
     for i, (sc, (wav, dur, speech)) in enumerate(zip(scenes, timing)):
         audio = ""
         if sc["voice"] and wav and Path(wav).exists():
             audio = f"a{i:02d}{Path(wav).suffix}"
             shutil.copy(wav, pub / audio)
-        clip = ""
-        if sc["clip"]:
-            clip = sc["clip"]
+        clip = sc["clip"] or borrowed.get(i, "")
+        if clip:
             shutil.copy(CLIP_DIR / clip, pub / clip)
-        items.append({"dur": round(dur, 3), "text": sc["text"], "prompt": sc["prompt"], "clip": clip,
+        live = {}                           # Shorts, cảnh giữa bài: chữ theo lời + ảnh đổi góc nhìn
+        if not long and 0 < i < len(scenes) - 1 and not sc["prompt"]:
+            live["lineAt"] = line_times(sc["text"], sc["voice"], speech)
+            if clip and is_image(clip):
+                with Image.open(CLIP_DIR / clip) as im:
+                    live["imgW"], live["imgH"] = im.size
+                live["focus"] = sc["focus"]
+        items.append({**live, "dur": round(dur, 3), "text": sc["text"], "prompt": sc["prompt"], "clip": clip,
                       "clipIsImage": bool(clip) and is_image(clip), "audio": audio,
                       "voice": sc["voice"], "speech": round(speech, 3)})
     mus = ""

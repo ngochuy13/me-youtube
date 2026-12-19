@@ -13,6 +13,7 @@
     - hình đứng yên ≥ 4 giây, im lặng giữa bài ≥ 1,5 giây
     - chữ hook > 2 dòng hoặc > 8 chữ/dòng, câu đọc đầu > 12 chữ (~2 giây)
     - Shorts ngoài 25–90 giây
+    - cảnh giữa bài chỉ có chữ (nên có CLIP riêng), hoặc dài > 10 giây mà không có PHÓNG
 Ghi output/NN-ten-qa.png: tờ ghép ~12 khung hình (giây 0, giây 1, đầu + cuối mỗi cảnh) có kẻ
 vùng an toàn đỏ (trên/dưới vạch là chỗ nút Like/chú thích của Shorts/Reels che) → agent PHẢI
 mở ảnh này xem: chữ tràn/bị cắt, chữ nằm dưới vạch dưới, câu lệnh đọc không rõ → sửa rồi dựng lại.
@@ -30,7 +31,7 @@ import imageio_ffmpeg
 from PIL import Image, ImageDraw, ImageFont, ImageStat
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from make_video import parse  # noqa: E402
+from make_video import borrow_clips, parse  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 FFMPEG = imageio_ffmpeg.get_ffmpeg_exe()
@@ -135,6 +136,19 @@ def lint_script(meta, scenes, warn, err):
         warn.append(f"Câu đọc đầu {len(hook['voice'].split())} chữ (nên ≤ 12, ~2 giây)")
 
 
+def lint_static(scenes, durs, warn):
+    """Shorts: cảnh giữa bài phải có hình đổi theo lời, không chỉ chữ đứng im (học từ explainer-video)."""
+    borrowed = borrow_clips(scenes)
+    for i, sc in enumerate(scenes[1:-1], 1):
+        if sc["prompt"]:
+            continue
+        if not sc["clip"]:
+            tam = f"bộ dựng mượn tạm {borrowed[i]}" if i in borrowed else "cảnh TRỐNG HÌNH"
+            warn.append(f"Cảnh '{sc['name']}' chỉ có chữ ({tam}) — nên thêm CLIP đúng ý cảnh")
+        if i < len(durs) and durs[i] > 10 and not sc["focus"]:
+            warn.append(f"Cảnh '{sc['name']}' dài {durs[i]:.1f}s — tách cảnh, hoặc thêm PHÓNG: trỏ chỗ đang nói")
+
+
 def check(script):
     script = Path(script)
     meta, scenes = parse(script.read_text(encoding="utf-8"))
@@ -181,6 +195,8 @@ def check(script):
             warn.append(f"Im lặng giữa bài {a:.1f}–{b:.1f}s")
 
     lint_script(meta, scenes, warn, err)
+    if not long:
+        lint_static(scenes, info.get("scenes") or [], warn)
 
     first = contact_sheet(video, sample_times(dur, info.get("scenes")), size, sheet)
     if first is not None and max(ImageStat.Stat(first.convert("L")).stddev) < 6:

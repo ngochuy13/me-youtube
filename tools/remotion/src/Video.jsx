@@ -1,5 +1,5 @@
 import {
-  AbsoluteFill, Audio, Img, OffthreadVideo, Series, interpolate, spring, staticFile,
+  AbsoluteFill, Audio, Easing, Img, OffthreadVideo, Series, interpolate, spring, staticFile,
   useCurrentFrame, useVideoConfig,
 } from "remotion";
 
@@ -88,8 +88,8 @@ const useEnter = (delay, anim, first) => {
   return { opacity: o, transform: tr };
 };
 
-const Line = ({ ln, i, t, anim, first, last }) => {
-  const st = useEnter(last ? i * 2 : 4 + i * 5, anim, first);
+const Line = ({ ln, i, t, anim, first, last, at }) => {
+  const st = useEnter(at != null ? 2 + Math.round(at * FPS) : last ? i * 2 : 4 + i * 5, anim, first);
   let size = 64, color = t.fg, weight = 700, s = ln;
   if (ln.startsWith("! ")) { size = 92; color = t.a2; s = ln.slice(2); }
   else if (ln.startsWith("> ")) { size = 110; color = t.a1; s = ln.slice(2); }
@@ -123,6 +123,46 @@ const Window = ({ t, clip, isImage, anim, maxW, maxH, first }) => {
         ) : (
           <OffthreadVideo src={staticFile(clip)} muted style={{ maxWidth: maxW - 8, maxHeight: maxH - 62 }} />
         )}
+      </div>
+    </div>
+  );
+};
+
+// ---------- cửa sổ ảnh "sống": đổi góc nhìn mỗi ~4 giây (hoặc theo PHÓNG: trong kịch bản) ----------
+const AUTO_FOCUS = [[0.5, 0, 1], [0.25, 0.35, 1.5], [0.7, 0.75, 1.5], [0.5, 0.5, 1.15]];
+
+const textHeight = (lines, W) => lines.reduce((sum, ln) => {
+  const size = ln.startsWith("> ") ? 110 : ln.startsWith("! ") ? 92 : 64;
+  const rows = Math.ceil((ln.replace(/^[!>] /, "").length * size * 0.62) / W);
+  return sum + rows * size * 1.22 + size * 0.45;
+}, 0);
+
+const LiveWindow = ({ t, sc, anim, maxW, maxH }) => {
+  const f = useCurrentFrame();
+  const st = useEnter(6, anim === "scale" ? "scale" : "up");
+  const n = Math.max(2, Math.round(sc.dur / 4));
+  const stops = sc.focus?.length ? sc.focus : Array.from({ length: n }, (_, i) => AUTO_FOCUS[i % AUTO_FOCUS.length]);
+  const step = (sc.dur * FPS) / stops.length;
+  const k = Math.min(Math.floor(f / step), stops.length - 1);
+  const prev = stops[Math.max(k - 1, 0)], cur = stops[k];
+  const mv = k === 0 ? 1 : interpolate(f - k * step, [0, 18], [0, 1], { ...clamp, easing: Easing.inOut(Easing.cubic) });
+  const at = (j) => prev[j] + (cur[j] - prev[j]) * mv;
+  // ảnh dọc/nhỏ: thu bề ngang khung để không phóng vỡ ảnh
+  const bw = Math.min(maxW - 8, sc.imgW * 1.6), ih = (bw * sc.imgH) / sc.imgW, bh = Math.min(maxH - 62, ih);
+  const z = at(2) * interpolate(f, [0, sc.dur * FPS], [1, 1.06], clamp);
+  const tx = Math.min(0, Math.max(bw - bw * z, bw / 2 - at(0) * bw * z));
+  const ty = Math.min(0, Math.max(bh - ih * z, bh / 2 - at(1) * ih * z));
+  return (
+    <div style={{ ...st, alignSelf: "center", borderRadius: 24, overflow: "hidden", background: t.dark ? "#2A2D36" : "#E5E7EB",
+      boxShadow: `0 30px 60px rgba(0,0,0,${t.dark ? 0.55 : 0.25})` }}>
+      <div style={{ height: 54, display: "flex", alignItems: "center", gap: 16, paddingLeft: 28 }}>
+        {["#FF5F57", "#FEBC2E", "#28C840"].map((c) => (
+          <div key={c} style={{ width: 18, height: 18, borderRadius: 9, background: c }} />
+        ))}
+      </div>
+      <div style={{ position: "relative", width: bw, height: bh, overflow: "hidden", margin: "0 4px 4px", borderRadius: "0 0 20px 20px" }}>
+        <Img src={staticFile(sc.clip)} style={{ position: "absolute", left: 0, top: 0, width: bw, height: ih,
+          transformOrigin: "0 0", transform: `translate(${tx}px, ${ty}px) scale(${z})` }} />
       </div>
     </div>
   );
@@ -212,10 +252,14 @@ const Scene = ({ sc, t, anim, long, first, last, loopClip }) => {
           <Prompt t={t} text={sc.prompt} anim={anim} dur={sc.dur} />
         ) : (
           <div style={{ flex: side ? "0 0 44%" : "0 0 auto" }}>
-            {sc.text.map((ln, i) => <Line key={i} ln={ln} i={i} t={t} anim={anim} first={first} last={last} />)}
+            {sc.text.map((ln, i) => <Line key={i} ln={ln} i={i} t={t} anim={anim} first={first} last={last}
+              at={sc.lineAt?.[i]} />)}
           </div>
         )}
-        {hasClip ? (
+        {hasClip && sc.imgW ? (
+          <LiveWindow t={t} sc={sc} anim={anim} maxW={W - 2 * M}
+            maxH={Math.min(700, Math.max(300, H - top - 470 - 30 - textHeight(sc.text, W - 2 * M)))} />
+        ) : hasClip ? (
           <Window t={t} clip={sc.clip} isImage={sc.clipIsImage} anim={anim} first={first}
             maxW={side ? W * 0.5 : W - 2 * M} maxH={side ? H - 360 : H - 1000} />
         ) : null}
