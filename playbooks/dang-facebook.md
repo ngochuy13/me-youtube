@@ -13,6 +13,7 @@ Dùng Chrome của anh (Claude in Chrome), 1 tab, đóng tab khi xong.
    - 2–4 dòng ✅ ngắn nêu người xem làm được gì sau bài này, mỗi dòng 1 kết quả cụ thể có số hoặc việc thật lấy từ chính bài (không chép dòng ✅ của bài khác) — dạng danh sách dễ lưu/chia sẻ;
    - "Câu lệnh mẫu:" kèm nguyên văn dòng `LỆNH:`;
    - 1 câu nói đã thử trên công cụ nào (bản miễn phí) + 1 câu rủ lưu hoặc gửi cho người cần, viết mới theo nội dung bài (đừng lặp nguyên câu của bài trước);
+   - **đợt thử affiliate (chỉ 2 bài):** bài có trong bảng trạng thái của `docs/affiliate-shopee.md` và cột "Gắn được chưa" ghi ĐƯỢC → thêm phần quảng cáo theo mục "Cách gắn" ở đó, để Share to Instagram tắt; các bài khác thì không;
    - `#MeoAI #ChatGPT #AI ` (có dấu cách cuối), rồi bấm Escape để đóng gợi ý hashtag.
 4. Đợi dòng dưới cùng báo "Your reel is safe to publish" (kiểm tra bản quyền, ~20 giây) → Next.
 5. Bật **Add AI label**. Bấm **Share to Instagram** (đang "Off") → bật công tắc cạnh tài khoản **ngochuy13** (anh duyệt 10/12/2026) → đóng hộp; dòng đó phải thành "On". Chỉ bật công tắc, không bấm "Linked accounts" hay đổi liên kết.
