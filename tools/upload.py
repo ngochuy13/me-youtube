@@ -239,6 +239,9 @@ def posted_ids():
     return ids
 
 
+MIN_VIEWS = 100     # dưới mức này không kết luận bài thắng/thua
+
+
 def stats():
     ids = posted_ids()
     if not ids:
@@ -250,9 +253,21 @@ def stats():
         metrics="views,shares,averageViewPercentage,subscribersGained,likes,comments",
         dimensions="video", filters="video==" + ",".join(ids),
     ).execute()
-    print("# | xem | chia sẻ | %xem | sub+ | like | bình luận")
-    for row in sorted(r.get("rows", []), key=lambda x: ids[x[0]]):
-        print(f"{ids[row[0]]} | " + " | ".join(str(round(v, 1)) for v in row[1:]))
+    rows = sorted(r.get("rows", []), key=lambda x: ids[x[0]])
+    avg = sum(x[1] for x in rows) / max(1, len(rows))
+    print("# | xem | chia sẻ | %xem | sub+ | like | bình luận | Shorts% | Tìm% | mức view")
+    for row in rows:
+        shorts = search = "-"
+        if row[1] >= 50:    # ít view thì tỉ lệ nguồn không có nghĩa, khỏi hỏi API
+            src = dict(ya.reports().query(
+                ids="channel==MINE", startDate="2026-12-01", endDate=dt.date.today().isoformat(),
+                metrics="views", dimensions="insightTrafficSourceType", filters="video==" + row[0],
+            ).execute().get("rows", []))
+            total = sum(src.values()) or 1
+            shorts, search = (round(100 * src.get(k, 0) / total) for k in ("SHORTS", "YT_SEARCH"))
+        level = "chưa đủ mẫu" if row[1] < MIN_VIEWS else "VƯỢT TRỘI" if row[1] >= 2 * avg else "thường"
+        print(f"{ids[row[0]]} | " + " | ".join(str(round(v, 1)) for v in row[1:]) + f" | {shorts} | {search} | {level}")
+    print(f"TB {avg:.0f} view/bài. VƯỢT TRỘI = ≥ {MIN_VIEWS} view và ≥ 2 lần TB; chỉ là THẮNG khi % ở lại xem (Studio) ≥ 40.")
 
 
 def comments(n=20):

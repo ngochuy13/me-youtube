@@ -18,8 +18,8 @@ Agent là **PM**. Nó không tự làm, mà giao việc cho 2 team (subagent c�
 
 | # | Sự kiện | Team | Việc |
 |---|---|---|---|
-| 1 | `mkt_trend` | Marketing | Tra xu hướng AI mới (có bản free ở VN) |
-| 2 | `mkt_report` | Marketing | Đọc số liệu video đã đăng (YouTube + Facebook + Instagram + TikTok): tăng/giảm tương tác, vì sao; tìm **bài thắng** (≥ 2 lần TB kênh) → ghi 'Bài thắng' trong brief + thêm 3–5 ý cùng khuôn vào lịch |
+| 1 | `mkt_trend` | Marketing | Tra web thật xu hướng AI mới (có bản free ở VN) → thêm 1–2 ý `TREND` vào lịch |
+| 2 | `mkt_report` | Marketing | Đọc số liệu video đã đăng (YouTube + Facebook + Instagram + TikTok): tăng/giảm tương tác, vì sao; **xếp loại bài** (thắng = ≥ 100 view, ≥ 2 lần TB kênh, ở lại xem ≥ 40%; xem `marketing.md`) → ghi brief, bài thắng thì thêm 3–4 ý cùng khuôn vào lịch |
 | 3 | `mkt_comments` | Marketing | Trả lời bình luận, gom câu hỏi khán giả, chốt đề xuất |
 | 4 | `content_make` | Content | Theo bản tin, chỉnh ý tưởng và làm + đăng video kế tiếp |
 | 5 | `content_optimize` | Content | Tối ưu bài cũ liên quan: tiêu đề/mô tả (`upload.py meta`, ≤ 2 video/ngày), nối link bài liên quan |
@@ -83,10 +83,10 @@ Nhật ký các lần chạy nằm ở `state/runs.log`. Tin agent gửi anh n�
 
 Đo vòng 2: 5 việc tốn ≈ $4 (giá API), mỗi phiên mở ra đã nặng sẵn ~57K token (khung hệ thống + toàn bộ tool), mà phần lớn việc trong vòng không có gì làm (0 bình luận, lịch đủ bài, xu hướng vừa xem 1 tiếng trước).
 - **Cửa chặn 0 token** (`gate()` trong `tools/agent.py`): trước khi mở Claude, Python tự kiểm. Không có việc thật → ghi `⏭ Bỏ qua … (0 token)` và vòng đi tiếp.
-  - Xu hướng: tối đa 1 lần/20 giờ · Số liệu: 1 lần/6 giờ · Tối ưu: 1 lần/20 giờ.
+  - Xu hướng: tối đa 1 lần/24 giờ · Số liệu: 1 lần/6 giờ · Tối ưu: 1 lần/20 giờ.
   - Bình luận: hỏi API YouTube; không có bình luận chưa trả lời và chưa tới 6 giờ (để xem Facebook) → bỏ qua.
   - Sản xuất (4 bài/ngày): bài chưa hẹn giờ sớm nhất còn xa hơn 36 giờ (`MAKE_AHEAD_H`) và đã có kịch bản → bỏ qua.
-  - Xu hướng chạy ngay (không chờ 20 giờ) khi lịch còn < 12 ý tưởng (`IDEAS_MIN`).
+  - Xu hướng chạy ngay (không chờ 24 giờ) khi lịch còn < 12 ý tưởng (`IDEAS_MIN`).
   - Anh bấm **Chạy lại ngay / Chạy việc tiếp ngay** trên trang theo dõi → không chặn lần đó.
 - **Phiên gọn** (`LEAN`): `--tools` chỉ những tool agent dùng, `--strict-mcp-config`, `--disable-slash-commands` → ngữ cảnh nền ~57K → ~37K (có Chrome).
 - Sửa ngưỡng: `STAGE_MIN_H` trong `tools/agent.py`.

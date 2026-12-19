@@ -59,18 +59,20 @@ BATCH_DELAY = {"user": 0, "answer": 0}
 # xong việc 5 thì nghỉ CYCLE_GAP phút rồi mới bắt đầu vòng mới.
 CYCLE_GAP = int(os.environ.get("AGENT_GAP_MIN", "60"))
 CYCLE = [
-    ("mkt_trend", "Giao team MARKETING — việc 1 (Xu hướng): tra xu hướng AI mới, ghi docs/research.md mục Trend, "
-                  "cập nhật phần 'Xu hướng đáng làm' trong memory/brief.md."),
+    ("mkt_trend", "Giao team MARKETING — việc 1 (Xu hướng): TRA WEB THẬT (2–4 lượt WebSearch) xu hướng AI mới, ghi docs/research.md mục Trend, "
+                  "cập nhật phần 'Xu hướng đáng làm' trong memory/brief.md. Chỉ được bỏ qua khi mục Trend đã tra trong 24 giờ qua. "
+                  "BẮT BUỘC có kết quả trong content/calendar.md: đưa 1–2 xu hướng dùng được miễn phí ở VN thành dòng 'ý tưởng' "
+                  "(ghi chú 'TREND dd/mm: <tên>'), kể cả khi lịch đã đủ ý; không có xu hướng nào hợp thì ghi rõ lý do vào brief."),
     ("mkt_report", "Giao team MARKETING — việc 2 (Số liệu): đọc số liệu các video đã đăng (YouTube + Facebook + Instagram + TikTok), so với lần "
                    "trước: bài nào tăng/giảm tương tác, vì sao; cập nhật phần 'Số liệu' trong memory/brief.md. Đọc cả các bài "
-                   "mới đăng trong 24h. TÌM BÀI THẮNG: bài có lượt xem ≥ 2 lần trung bình kênh (YouTube hoặc FB) hoặc % qua "
-                   "giây 3 cao nhất → ghi vào phần 'Bài thắng' của brief: khuôn chung (đề tài + kiểu hook), so với bài thua; "
-                   "nếu khuôn đó chưa có loạt tiếp theo trong content/calendar.md thì thêm 3–5 ý cùng khuôn (số mới, mỗi ngày "
-                   "tối đa 1 bài cùng khuôn, ưu tiên khung 19:00, dời bài cũ ra sau) và ghi rõ 'thắng: bài X' ở cột ghi chú."),
+                   "mới đăng trong 24h. XẾP LOẠI BÀI theo mục 'Xếp loại bài' trong .claude/agents/marketing.md (dưới 100 view KHÔNG được gọi "
+                   "là bài thắng, dù % ở lại xem cao) → ghi vào phần 'Bài thắng' của brief, kèm view trung bình theo nhóm đề tài. "
+                   "THẮNG mà chưa có loạt tiếp theo trong content/calendar.md thì thêm 3–4 ý cùng khuôn (số mới, mỗi ngày tối đa "
+                   "1 bài cùng khuôn), ghi 'thắng: bài X' ở cột ghi chú. Nguồn view: lấy đúng cột Shorts%/Tìm% của upload.py stats, không đoán."),
     ("mkt_comments", "Giao team MARKETING — việc 3 (Bình luận): trả lời mọi bình luận chưa trả lời (YouTube; Facebook, "
                      "Instagram, TikTok nếu được); gom câu hỏi khán giả; chốt 'Đề xuất cho Content' trong memory/brief.md."),
     ("content_make", "Giao team CONTENT — việc 4 (Sản xuất): theo memory/brief.md, chỉnh ý tưởng sắp tới trong lịch và làm "
-                     "+ đăng bài sớm nhất chưa hẹn giờ (dựng xong phải qua tools/qa_video.py và tự xem ảnh output/NN-*-qa.png): YouTube, rồi hẹn Reel FB (kèm Instagram) và TikTok cùng giờ; bài "
+                     "+ đăng bài chưa hẹn giờ có giờ đăng gần nhất PHÍA TRƯỚC (ý tưởng quá giờ chỉ để lấp khung trống; dựng xong phải qua tools/qa_video.py và tự xem ảnh output/NN-*-qa.png): YouTube, rồi hẹn Reel FB (kèm Instagram) và TikTok cùng giờ; bài "
                      "đã công khai mà chưa lên TikTok thì đăng TikTok ngay (playbooks/dang-tiktok.md)."),
     ("content_optimize", "Giao team CONTENT — việc 5 (Tối ưu): theo 'Bài cũ nên tối ưu' trong memory/brief.md, sửa tiêu đề/mô "
                          "tả (≤ 2 video/ngày), nối link bài liên quan. Không có gì đáng sửa thì viết sẵn kịch bản bài kế."),
@@ -380,7 +382,7 @@ def recover(c):
 LEAN = ["--strict-mcp-config", "--disable-slash-commands", "--tools",
         "Bash,PowerShell,Read,Edit,Write,Glob,Grep,Agent,WebSearch,WebFetch,ToolSearch"]
 # Bước của vòng cách lần chạy THẬT trước ít nhất bấy nhiêu giờ mới đáng mở phiên Claude (0 = chỉ theo điều kiện riêng).
-STAGE_MIN_H = {"mkt_trend": 20, "mkt_report": 12, "mkt_comments": 12, "content_make": 0, "content_optimize": 20}
+STAGE_MIN_H = {"mkt_trend": 24, "mkt_report": 12, "mkt_comments": 12, "content_make": 0, "content_optimize": 20}
 
 
 def hours_since_ok(c, typ):

@@ -14,7 +14,8 @@ from vieneu import Vieneu
 def main(ref, jobs_path):
     jobs = json.loads(open(jobs_path, encoding="utf-8").read())
     tts = Vieneu()
-    tts.add_voice("anh", ref, denoise=True)
+    # Mẫu đã sạch: khử ồn làm giọng kém giống anh hơn (so mẫu, anh chọn 19/12/2026)
+    tts.add_voice("anh", ref, denoise=False)
     for j in jobs:
         tts.save(tts.infer(j["text"], voice="anh"), j["out"])
         print("ok", j["out"], flush=True)
