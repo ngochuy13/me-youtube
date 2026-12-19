@@ -20,6 +20,7 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 - Đã giao Content đăng nốt bài 41 (YT hẹn 19:00 19/12 hERisu10mOQ, FB bị đăng NGAY ~8:28 do lỗi thao tác — không xoá, TikTok hẹn đúng 19:00) và bài 42 (YT hẹn 20/12 19:00 bn1IQBpHKa4, FB+TikTok hẹn đúng 20/12 19:00). Đã tự kiểm lại qua Chrome xác nhận đúng trạng thái.
 - Cảnh báo: lúc đăng TikTok bài 42 thấy banner "người khác đang thao tác" — nghi 2 phiên Claude chạy trùng. Không gây hậu quả, đã báo anh kiểm agent.py/Task Scheduler.
 - mkt_comments (13:4x): kiểm lại cả 4 nền tảng (cách lần trước 20h) — vẫn 0 bình luận khán giả thật, kể cả dưới bài 41 vừa đăng. Mẹo mới: Instagram kiểm được qua Meta Business Suite › Inbox › Instagram comments.
+- content_make (13:5x): bài 44 (từ vựng tiếng Anh, hook mới) làm trọn từ ý tưởng → đã hẹn giờ 20/12 12:00 cả 3 nền tảng: YouTube hYoSEtUqc0Q, FB (IG lỗi cross-post cũ khi hẹn giờ), TikTok (nhãn AI xác nhận qua find). Tự thử thật ChatGPT free 19/12, theme "giay".
 - Việc cần anh: xem lại agent.py/Task Scheduler có chạy trùng phiên không (luật an toàn cấm mở nhiều phiên cùng lúc).
 
 ## 2026-12-18

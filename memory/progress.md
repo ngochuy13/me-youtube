@@ -1,14 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 18/12 21:31 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $9.8 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 18/12 21:31 ⏭ Hẹn mkt_trend lúc 22:31
-- 18/12 21:36 👆 Anh bấm chạy ngay: mkt_trend
-- 18/12 21:36 ⏭ Bỏ qua Xu hướng — 5 giờ qua đã tiêu $9.8 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 18/12 21:36 ⏭ Hẹn mkt_report lúc 21:36
-- 18/12 21:36 ⏭ Bỏ qua Số liệu — 5 giờ qua đã tiêu $9.8 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 18/12 21:36 ⏭ Hẹn mkt_comments lúc 21:36
-- 18/12 21:36 ⏭ Bỏ qua Bình luận — 5 giờ qua đã tiêu $9.8 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 18/12 21:36 ⏭ Hẹn content_make lúc 21:36
 - 18/12 21:36 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $9.8 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
 - 18/12 21:36 ⏭ Hẹn content_optimize lúc 21:36
 - 18/12 21:36 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $9.8 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
@@ -80,3 +71,12 @@
 - 19/12 13:46 [f2ee52a6] ▶ Bắt đầu (mkt_comments)
 - 19/12 13:48 [f2ee52a6] Marketing: kiem binh luan 19/12 10:1x qua API YouTube (song, chay sach) + Chrome (Meta Business Suite FB+IG, TikTok Studio). Ket qua: 0 binh luan khan gia that can tra loi tren ca 4 nen tang, khong doi so voi lan kiem 18/12 17:4x (kem ca duoi bai 41 moi dang). FB van 1 binh luan cu cua chinh anh. Instagram lan nay dang nhap duoc qua Meta Business Suite (cach moi) - 0 binh luan. TikTok 7 bai van 0 view/0 thich/0 binh luan. Da cap nhat brief.md muc Khan gia hoi gi + De xuat cho Content.
 - 19/12 13:49 [f2ee52a6] PM vòng mkt_comments 19/12 13:4x: giao Marketing kiểm lại bình luận cả 4 nền tảng (cách lần trước 20h, token YouTube đã sống + bài 41 mới đăng) - 0 bình luận khán giả thật, không đổi. Mẹo mới: Instagram kiểm được qua Meta Business Suite > Inbox > Instagram comments. brief.md + board.md đã cập nhật.
+- 19/12 13:50 [f2ee52a6] ■ Xong: Vòng mkt_comments 19/12 13:4x xong: Marketing kiểm lại bình luận cả 4 nền tảng (YouTube, Facebook, Instagram qua Meta Business Suite, TikTok) — vẫn 0 bình luận khán giả thật, không có gì mới để trả lờ
+- 19/12 13:50 ⏭ Hẹn content_make lúc 13:50
+- 19/12 13:50 [7934c693] ▶ Bắt đầu (content_make)
+- 19/12 13:57 [7934c693] Content: bài 44: đã tự thử ChatGPT free (19/12, đoạn Anh mẫu onboard nhân viên -> 6 từ vựng + bài điền từ 5/5 đúng), ảnh thật content/clips/44-lenh-chatgpt.png, 44-tu-vung-ket-qua.png, 44-bai-tap-xong.png. Đã viết kịch bản content/scripts/44-tu-vung-tieng-anh.md (theme giay, hook hiện sẵn bài tập làm xong). Tiếp: make_video.py + qa_video.py.
+- 19/12 14:04 [7934c693] Content: bài 44: dựng xong (49.7s, QA OK không lỗi/cảnh báo, output/44-tu-vung-tieng-anh.mp4), YouTube đã HẸN GIỜ 20/12 12:00 https://youtube.com/shorts/hYoSEtUqc0Q (nhãn AI bật). Tiếp: hẹn FB Reel + TikTok cùng giờ 20/12 12:00.
+- 19/12 14:10 [7934c693] Content: bai 44: da hen gio FB Reel (trang Dev . AI Dung Ngay) 20/12 12:00, bat AI label; Share to Instagram bi khoa Off khi hen gio (bug cu, da ghi board). Tiep: hen gio TikTok cung gio.
+- 19/12 14:12 [7934c693] Content: bai 44: da hen gio TikTok 20/12 12:00 (Noi dung do AI tao da bat, kiem bang find OK). Du 3 nen tang: YT https://youtube.com/shorts/hYoSEtUqc0Q, FB Reel hen 20/12 12:00, TikTok hen 20/12 12:00. Tiep: cap nhat calendar.md dong 44.
+- 19/12 14:13 [7934c693] Content: bai 44 xong het: calendar.md dong 44 cap nhat du ghi chu FB+TT, dong tab Chrome. Bai 44 hoan tat ca 3 nen tang, hen 20/12 12:00. Chua lam optional TikTok backlog (bai 16/22/23) lan nay.
+- 19/12 14:14 [7934c693] PM vòng content_make 19/12 13:5x: giao Content làm bài 44 (từ vựng tiếng Anh, hook mới hiện sẵn kết quả) - xong trọn từ ý tưởng tới hẹn giờ cả 3 nền tảng 20/12 12:00 (YouTube hYoSEtUqc0Q, FB, TikTok nhãn AI xác nhận). board.md + journal.md đã cập nhật.
