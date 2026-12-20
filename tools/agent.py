@@ -12,6 +12,7 @@ tiến độ việc, tin đã gửi anh), content/calendar.md, logs/journal.md. 
 
 Lệnh:
   tick                         (Task Scheduler gọi) hẹn giờ → nguồn → worker → gửi tin
+  sprint <bài> <bài> … | off   làm liên tục, không nghỉ, tới khi các bài này hẹn giờ xong
   enqueue <loại> [ghi chú]     lịch ngoài thả sự kiện (1 lần/ngày/loại), vd. enqueue daily_run
   say "<lời nhắn>"             anh giao việc bất kỳ lúc nào → agent làm ở lần tick tới (≤ 15 phút)
   answer <id> "<trả lời>"      anh trả lời câu agent hỏi (ask)
@@ -102,8 +103,8 @@ def db():
     return c
 
 
-def schedule_stage(c, typ, minutes):
-    body = dict(CYCLE)[typ]
+def schedule_stage(c, typ, minutes, body=None):
+    body = body or dict(CYCLE)[typ]
     due = NOW() + dt.timedelta(minutes=minutes)
     c.execute("INSERT INTO timers(name,kind,due,every,type,body) VALUES(?,?,?,?,?,?)",
               (typ, "cycle", due.isoformat(), None, typ, body))
@@ -133,7 +134,7 @@ def new_round(c, ts):
     return c.execute("INSERT INTO rounds(started) VALUES(?)", (ts,)).lastrowid
 
 
-def advance_cycle(c, evs):
+def advance_cycle(c, evs, worked=True):
     """Gọi sau 1 lần chạy: bước nào xong hẳn (done/failed) → hẹn bước kế tiếp sau CYCLE_GAP phút."""
     for e in evs:
         if e["type"] not in CYCLE_TYPES:
@@ -141,6 +142,8 @@ def advance_cycle(c, evs):
         st = c.execute("SELECT status FROM events WHERE id=?", (e["id"],)).fetchone()["status"]
         if st in ("done", "failed"):
             if cycle_alive(c):      # 13/12/2026: sự kiện trùng không được đẻ thêm bước — vòng chỉ có 1 bước chờ
+                continue
+            if sprint_next(c, worked):
                 continue
             nxt = CYCLE_TYPES[(CYCLE_TYPES.index(e["type"]) + 1) % len(CYCLE_TYPES)]
             due = schedule_stage(c, nxt, CYCLE_GAP if nxt == CYCLE_TYPES[0] else 0)
@@ -296,6 +299,9 @@ Cách xử lý từng loại:
   4. Kiểm kết quả thật (bản tin đã cập nhật, tệp/ID video, bình luận đã trả lời). Thiếu/sai → giao lại 1 lần, vẫn hỏng → ghi board.
   5. Cập nhật memory/board.md (≤ 30 dòng, ghi đè): vòng hiện tại, team nào vừa làm gì, việc dở, quyết định cho việc kế.
 - check_stats: giao team marketing. Follow-up đăng bài/Reel (vd. publish_due): giao team content.
+- DỰNG VIDEO: chỉ dùng `{py} tools\\render.py start <kịch bản>` rồi `render.py wait <kịch bản>` (gọi lại tới khi XONG). KHÔNG chạy
+  make_video.py trực tiếp hay chạy nền: phiên tắt là bản dựng chết (bài 32 mất 3 lần). Nghi treo → xem `render.py status`;
+  KHÔNG kill tiến trình node/claude nào khác (node của gitnexus, ollama-local là công cụ máy anh, không phải bản dựng).
 - user: anh nhắn — làm theo (trong giới hạn CLAUDE.md). answer: anh trả lời câu em hỏi trước đó — làm tiếp.
 - auth_problem: KHÔNG đăng nhập, KHÔNG bấm cấp quyền OAuth. Việc đăng bài vẫn làm tiếp: Content đăng YouTube qua Studio trên Chrome
   của anh (đã đăng nhập sẵn) theo playbooks/dang-youtube-chrome.md. Không có gì khác để làm thì chỉ ghi nhật ký.
@@ -409,6 +415,69 @@ IDEAS_MIN = 12          # 4 bài/ngày → luôn giữ ≥ 3 ngày ý tưởng p
 MAKE_AHEAD_H = 36       # bài chưa hẹn giờ sớm nhất còn xa hơn bấy nhiêu giờ (và đã có kịch bản) → chưa cần làm
 
 
+# LÀM LIÊN TỤC (anh, 20/12/2026: "làm suốt cho tới khi xong hết, không được dừng nghỉ"): `agent.py sprint 45 32 …` →
+# chỉ chạy content_make nối nhau, không nghỉ giữa vòng, bỏ mức ngày + mức 5 giờ (vẫn giữ mức TUẦN), tới khi mọi bài trong
+# danh sách "đã hẹn giờ"/"đã đăng". SPRINT_STUCK phiên liền không xong thêm bài nào → tự tắt và báo anh (khỏi đốt token vô ích).
+SPRINT_STUCK = 5
+
+
+def sprint_get(c):
+    r = c.execute("SELECT v FROM kv WHERE k='sprint'").fetchone()
+    return json.loads(r[0]) if r else None
+
+
+def sprint_set(c, sp):
+    if sp:
+        c.execute("INSERT OR REPLACE INTO kv VALUES('sprint',?)", (json.dumps(sp),))
+    else:
+        c.execute("DELETE FROM kv WHERE k='sprint'")
+    c.commit()
+
+
+def sprint_left(ids):
+    """Các bài trong danh sách chưa hẹn giờ/chưa đăng, giữ thứ tự ưu tiên."""
+    st = {}
+    for ln in (ROOT / "content/calendar.md").read_text(encoding="utf-8").splitlines():
+        cells = [x.strip() for x in ln.split("|")]
+        if len(cells) > 6 and cells[1].isdigit():
+            st[int(cells[1])] = cells[5]
+    return [i for i in ids if not st.get(i, "ý tưởng").startswith(("đã hẹn giờ", "đã đăng"))]
+
+
+def sprint_body(left):
+    return ("CHẾ ĐỘ LÀM LIÊN TỤC (anh giao 20/12/2026: làm suốt tới khi xong hết). Giao team CONTENT làm TRỌN các bài còn lại, đúng thứ "
+            f"tự ưu tiên này: {', '.join(map(str, left))}. Mỗi phiên làm 1–2 bài, từ thử mẹo tới hẹn giờ đủ các nền tảng + cập nhật cột "
+            "trạng thái trong content/calendar.md; phiên sau tự chạy tiếp ngay. Bài đang dựng (render.py status) thì trong lúc chờ làm "
+            "bài kế, KHÔNG kết thúc phiên chỉ để đợi. Làm nhanh nhưng không bỏ bước thử thật, qa_video.py, kiểm trùng. Giờ đăng đã qua → "
+            "khung trống gần nhất phía trước, không đăng dồn. Bài 45, 46: theo docs/affiliate-shopee.md.")
+
+
+def sprint_next(c, worked):
+    """Sau 1 phiên content_make: còn bài → hẹn phiên kế ngay (True); xong/kẹt → tắt chế độ (False)."""
+    sp = sprint_get(c)
+    if not sp:
+        return False
+    left = sprint_left(sp["ids"])
+    if not left:
+        sprint_set(c, None)
+        note("🏁 Làm liên tục: xong hết các bài " + ", ".join(map(str, sp["ids"])))
+        queue_msg(c, "msg", "Agent làm liên tục xong: các bài " + ", ".join(map(str, sp["ids"])) + " đã hẹn giờ/đăng hết.")
+        return False
+    if worked:
+        sp["stuck"] = sp.get("stuck", 0) + 1 if left == sp.get("left") else 0
+    sp["left"] = left
+    if sp.get("stuck", 0) >= SPRINT_STUCK:
+        sprint_set(c, None)
+        note(f"⚠ Làm liên tục: {SPRINT_STUCK} phiên liền không xong thêm bài nào, tự tắt. Còn: {left}")
+        queue_msg(c, "alert", f"Agent kẹt: {SPRINT_STUCK} phiên liền không xong thêm bài nào, đã tắt chế độ làm liên tục. "
+                  f"Còn bài {', '.join(map(str, left))}. Xem state/runs.log.", urgent=1)
+        return False
+    sprint_set(c, sp)
+    schedule_stage(c, "content_make", 0 if worked else 60, sprint_body(left))
+    note(f"⏭ Làm liên tục: còn bài {', '.join(map(str, left))}" + ("" if worked else " (thử lại sau 60 phút)"))
+    return True
+
+
 # Ngân sách token (anh, 10/12/2026): hạn mức TUẦN của gói đặt lại 04:00 thứ Năm (giờ VN); hạn mức PHIÊN tính theo
 # khung 5 giờ, dùng chung với anh. Đo bằng cost ước tính của các phiên agent (đô API, chỉ để so tương đối).
 # 13/12/2026 anh: tuần này agent được dùng phần còn lại của gói tới thứ Ba (anh đi du lịch tới thứ Sáu) → 105.
@@ -438,13 +507,15 @@ def budget_gate(c, typ):
     why = None
     if week >= WEEK_USD:
         why = f"hết ngân sách tuần (${week:.0f}/${WEEK_USD:.0f}, đặt lại {ws + dt.timedelta(days=7):%d/%m %H:%M})"
+    elif typ == "content_make" and sprint_get(c):
+        return None                    # làm liên tục: chỉ còn mức tuần chặn
     elif win >= WINDOW_USD:
         why = f"5 giờ qua đã tiêu ${win:.1f} (mức ${WINDOW_USD:.0f}), chừa khung giờ cho anh"
     elif typ != "content_make" and today >= day:
         why = f"hôm nay đã tiêu ${today:.1f} (mức ngày ${day:.0f}), để dành cho làm bài"
     elif typ == "content_make" and today >= 2 * day:
         why = f"hôm nay đã tiêu ${today:.1f}, gấp đôi mức ngày — làm tiếp ngày mai"
-    if why:
+    if why and week >= WEEK_USD:      # mức ngày/5 giờ chỉ ghi sổ: 20/12 tin này chiếm hết 3 suất/ngày, tin lỗi không tới được anh
         queue_msg(c, "msg", "Agent đang tiết kiệm token: " + why.split(" (")[0] + ". Việc ít quan trọng tạm dừng; "
                   "bài đã hẹn giờ vẫn lên bình thường.", src_day=True)
     return why
@@ -459,6 +530,8 @@ def gate(c, typ):
         if typ == "content_make":
             when, st, _ = calendar_ahead()
             if when and st != "ý tưởng" and when > NOW() + dt.timedelta(hours=MAKE_AHEAD_H):
+                if sprint_get(c):
+                    return None
                 return f"đã hẹn giờ đủ tới {when:%d/%m %H:%M}, bài kế đã có kịch bản"
             return None
         if typ == "mkt_trend" and calendar_ahead()[2] < IDEAS_MIN:
@@ -526,7 +599,7 @@ def _work(c, force=False):
                 c.execute("UPDATE rounds SET ended=? WHERE id=(SELECT MAX(id) FROM rounds)", (NOW().isoformat(),))
             if any(e["type"] == CYCLE_TYPES[0] for e in evs):
                 new_round(c, NOW().isoformat())
-            advance_cycle(c, evs)
+            advance_cycle(c, evs, worked=False)
             c.commit()
             return "bỏ qua: " + "; ".join(why.values())
     resume = (c.execute("SELECT v FROM kv WHERE k='resume_session'").fetchone() or [None])[0]
@@ -546,7 +619,6 @@ def _work(c, force=False):
     cmd += ["--resume", resume, "--fork-session", "--session-id", sid] if resume else ["--session-id", sid]
     os.environ["AGENT_SESSION"] = sid
     kinds = ", ".join(sorted({e["type"] for e in evs}))
-    note(f"▶ Bắt đầu ({kinds}){' — nối lại phiên ' + resume[:8] if resume else ''}", sid)
     rnd = None
     if any(e["type"] in CYCLE_TYPES for e in evs):
         if any(e["type"] == CYCLE_TYPES[0] for e in evs) or not c.execute("SELECT 1 FROM rounds").fetchone():
@@ -557,6 +629,8 @@ def _work(c, force=False):
     run_id = c.execute("INSERT INTO runs(round,session,kinds,started) VALUES(?,?,?,?)",
                        (rnd, sid[:8], kinds, NOW().isoformat())).lastrowid
     c.commit()
+    # ghi sổ SAU khi có dòng runs, không thì trang web đồng bộ chen vào tạo dòng chạy trùng
+    note(f"▶ Bắt đầu ({kinds}){' — nối lại phiên ' + resume[:8] if resume else ''}", sid)
     meta = {}
     log(f"RUN {len(evs)} sự kiện: {kinds}")
     try:
@@ -632,6 +706,8 @@ def dispatch(c):
     today = NOW().strftime("%Y-%m-%d")
     sent_today = c.execute("SELECT COUNT(*) FROM outbox WHERE status='sent' AND kind='msg' AND sent>=?",
                            (today,)).fetchone()[0]
+    c.execute("UPDATE outbox SET status='expired' WHERE status='pending' AND kind='msg' AND created<?",
+              ((NOW() - dt.timedelta(hours=24)).isoformat(),))     # tin thường quá 1 ngày: hết ý nghĩa, đừng chiếm suất
     for m in c.execute("SELECT * FROM outbox WHERE status='pending' ORDER BY urgent DESC, id").fetchall():
         if quiet and not m["urgent"]:
             break
@@ -927,7 +1003,7 @@ def main():
         ensure_cycle(c)
         poll_sources(c)
         start = NOW()
-        for _ in range(len(CYCLE) + 3):   # chạy liền các việc đã chín (cả vòng), tối đa 5 tiếng
+        for _ in range(60 if sprint_get(c) else len(CYCLE) + 3):   # chạy liền các việc đã chín (cả vòng), tối đa 5 tiếng
             fire_timers(c)
             res = worker(c)
             dispatch(c)
@@ -943,6 +1019,24 @@ def main():
     elif cmd == "note":
         note(" ".join(a), os.environ.get("AGENT_SESSION", ""))
         print("Đã ghi tiến độ.")
+    elif cmd == "sprint":            # làm liên tục tới khi xong các bài này; `sprint off` = tắt, `sprint` = xem
+        if a[:1] == ["off"]:
+            sprint_set(c, None)
+            print("Đã tắt chế độ làm liên tục.")
+        elif a:
+            ids = [int(x) for x in a]
+            left = sprint_left(ids)
+            if not left:
+                sys.exit("Các bài này đã hẹn giờ/đăng hết.")
+            sprint_set(c, {"ids": ids, "left": left, "stuck": 0, "started": NOW().isoformat()})
+            c.execute("UPDATE timers SET status='done' WHERE status='active' AND kind='cycle'")
+            c.commit()
+            if not cycle_alive(c):   # đang có phiên chạy → nó xong sẽ tự nối
+                schedule_stage(c, "content_make", 0, sprint_body(left))
+            note("▶ Bật làm liên tục: bài " + ", ".join(map(str, left)))
+            print("Bật làm liên tục, còn:", left)
+        else:
+            print(sprint_get(c) or "đang tắt")
     elif cmd == "enqueue":           # lịch ngoài (vd. lịch 21:30 của app Claude) chỉ thả sự kiện, agent tự làm
         new = add_event(c, a[0], " ".join(a[1:]) or a[0], src=f"{a[0]}:{NOW():%Y-%m-%d}", delay=0)
         print(f"Đã thả {a[0]} vào hộp sự kiện." if new else f"{a[0]} hôm nay đã có trong hộp — bỏ qua.")

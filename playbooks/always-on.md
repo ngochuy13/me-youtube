@@ -41,6 +41,18 @@ Windows Task Scheduler có task **`AI-Dung-Ngay-Agent`**, chạy khi anh đăng 
 3. Có sự kiện đã chín thì chạy 1 phiên Claude (Sonnet, Chrome bật, tối đa 60 phút mỗi việc; task Windows cho phép 6 tiếng). Nếu lỗi thì 30 phút sau thử lại. Lỗi 3 lần thì bỏ bước đó, báo anh, rồi vẫn đi tiếp bước kế.
 4. Gửi tin trong hộp thư đi.
 
+## Phần canh: lỗi thì tự sửa và báo anh (anh giao 20/12/2026)
+
+Task Windows **`AI-Dung-Ngay-Canh`** chạy `tools\watchdog.py check` mỗi 5 phút, không tốn token. Nó kiểm: agent có im không, phiên có treo không, trang theo dõi, bản dựng video chết giữa chừng, Ollama, phiên lỗi liên tiếp, token YouTube.
+
+- Lỗi chạy lại được (agent im, web, dựng video, Ollama): tự chạy lại, tối đa 3 lần, rồi báo anh.
+- Lỗi phải xem mã: báo cho phiên Claude của anh đang chạy `watchdog.py wait`. Không có phiên nào nghe thì tự mở 1 phiên sửa (tối đa 3 lần/ngày, tính vào ngân sách tuần, không commit).
+- Đăng nhập, tiền, CAPTCHA: chỉ báo anh.
+- Xem: `watchdog.py status`. Thử đường báo tin: `watchdog.py test`.
+
+**Làm liên tục**: `agent.py sprint 45 32 …` bỏ giờ nghỉ và mức ngày/5 giờ cho tới khi xong các bài đó, vẫn giữ mức tuần. Tắt: `agent.py sprint off`.
+**Dựng video**: luôn qua `tools/render.py start|wait`, tách khỏi phiên Claude.
+
 ## Trang theo dõi trên máy
 
 `agent.py web` mở trang **http://127.0.0.1:8765** (chỉ máy này xem được). Trang tự làm mới 15 giây một lần.

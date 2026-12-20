@@ -1,10 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 19/12 13:50 [7934c693] ▶ Bắt đầu (content_make)
-- 19/12 13:57 [7934c693] Content: bài 44: đã tự thử ChatGPT free (19/12, đoạn Anh mẫu onboard nhân viên -> 6 từ vựng + bài điền từ 5/5 đúng), ảnh thật content/clips/44-lenh-chatgpt.png, 44-tu-vung-ket-qua.png, 44-bai-tap-xong.png. Đã viết kịch bản content/scripts/44-tu-vung-tieng-anh.md (theme giay, hook hiện sẵn bài tập làm xong). Tiếp: make_video.py + qa_video.py.
-- 19/12 14:04 [7934c693] Content: bài 44: dựng xong (49.7s, QA OK không lỗi/cảnh báo, output/44-tu-vung-tieng-anh.mp4), YouTube đã HẸN GIỜ 20/12 12:00 https://youtube.com/shorts/hYoSEtUqc0Q (nhãn AI bật). Tiếp: hẹn FB Reel + TikTok cùng giờ 20/12 12:00.
-- 19/12 14:10 [7934c693] Content: bai 44: da hen gio FB Reel (trang Dev . AI Dung Ngay) 20/12 12:00, bat AI label; Share to Instagram bi khoa Off khi hen gio (bug cu, da ghi board). Tiep: hen gio TikTok cung gio.
-- 19/12 14:12 [7934c693] Content: bai 44: da hen gio TikTok 20/12 12:00 (Noi dung do AI tao da bat, kiem bang find OK). Du 3 nen tang: YT https://youtube.com/shorts/hYoSEtUqc0Q, FB Reel hen 20/12 12:00, TikTok hen 20/12 12:00. Tiep: cap nhat calendar.md dong 44.
 - 19/12 14:13 [7934c693] Content: bai 44 xong het: calendar.md dong 44 cap nhat du ghi chu FB+TT, dong tab Chrome. Bai 44 hoan tat ca 3 nen tang, hen 20/12 12:00. Chua lam optional TikTok backlog (bai 16/22/23) lan nay.
 - 19/12 14:14 [7934c693] PM vòng content_make 19/12 13:5x: giao Content làm bài 44 (từ vựng tiếng Anh, hook mới hiện sẵn kết quả) - xong trọn từ ý tưởng tới hẹn giờ cả 3 nền tảng 20/12 12:00 (YouTube hYoSEtUqc0Q, FB, TikTok nhãn AI xác nhận). board.md + journal.md đã cập nhật.
 - 19/12 14:14 [7934c693] ■ Xong: **Xong vòng content_make 19/12 ~13:5x:** Bài 44 (từ vựng tiếng Anh, hook mới) đã làm trọn từ ý tưởng tới đã hẹn giờ cả 3 nền tảng (YouTube, Facebook, TikTok) cho 20/12/2026 12:00. Đã cập nhật calendar
@@ -80,3 +75,8 @@
 - 20/12 15:34 ⏭ Hẹn content_optimize lúc 15:34
 - 20/12 15:34 [71dbae84] ▶ Bắt đầu (content_optimize)
 - 20/12 15:36 [71dbae84] PM vòng content_optimize 20/12 15:34: bỏ qua (brief.md không có bài cũ cần tối ưu khẩn). Kiểm tiến trình render bài 32 (PID 6536/16032): chạy 38 phút nhưng CPU chỉ 3.6s -> nghi TREO, ghi board để content_make kế tiếp kiểm/kill/chạy lại.
+- 20/12 15:36 [71dbae84] ■ Xong: Vòng content_optimize 20/12 15:34: **bỏ qua** — brief.md không có bài cũ nào cần tối ưu khẩn. Khi kiểm tình trạng, phát hiện tiến trình render bài 32 (video dài tuần 2) chạy 38 phút nhưng CPU chỉ 3.6s
+- 20/12 15:36 ⏭ Hẹn mkt_trend lúc 16:36
+- 20/12 15:38 ▶ Bật làm liên tục: bài 45, 32, 43, 46, 47, 20
+- 20/12 15:39 [b3d89c9c] ▶ Bắt đầu (content_make)
+- 20/12 15:50 [b3d89c9c] Content: bai 45: da tu thu ChatGPT free (tro chuyen tam thoi) 20/12 - chup anh bai Toan sai mau (3x-4=2x+9, sai dau o Buoc 1), ChatGPT chi dung buoc sai + quy tac, KHONG lo dap so. Da viet kich ban content/scripts/45-bai-lam-sai-buoc.md (theme neon). Tiep: render.py start/wait.

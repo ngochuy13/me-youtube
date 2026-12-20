@@ -23,3 +23,6 @@
 - 19/12 08:16 [msg] Loi khoa (lock) tools/agent.py chay trung 2 phien PM cung luc: da xay ra lan 2 trong sang nay (08:57 mkt_trend, 09:02 check_stats/mkt_report) - ca 2 lan deu trung ngau nhien ket qua nen khong hong gi, nhung neu lan toi roi vao content_make/upload co the dang trung video that (ton API + token gap doi). Anh xem lai ham lock trong tools/agent.py (vong tick cua agent.py web/dashboard co the khong dung chung kiem tra voi vong Task Scheduler) truoc khi em tu sua, vi ngoai pham vi viec duoc giao hom nay.
 - 19/12 08:16 [msg] Agent đang tiết kiệm token: hôm nay đã tiêu $3.7. Việc ít quan trọng tạm dừng; bài đã hẹn giờ vẫn lên bình thường.
 - 19/12 08:16 [msg] Agent đang tiết kiệm token: hôm nay đã tiêu $3.7, gấp đôi mức ngày — làm tiếp ngày mai. Việc ít quan trọng tạm dừng; bài đã hẹn giờ vẫn lên bình thường.
+- 20/12 15:34 [msg] Agent đang tiết kiệm token: hôm nay đã tiêu $5.8. Việc ít quan trọng tạm dừng; bài đã hẹn giờ vẫn lên bình thường.
+- 20/12 15:34 [msg] Agent đang tiết kiệm token: hôm nay đã tiêu $5.8, gấp đôi mức ngày — làm tiếp ngày mai. Việc ít quan trọng tạm dừng; bài đã hẹn giờ vẫn lên bình thường.
+- 20/12 15:34 [msg] Agent đang tiết kiệm token: 5 giờ qua đã tiêu $8.3. Việc ít quan trọng tạm dừng; bài đã hẹn giờ vẫn lên bình thường.

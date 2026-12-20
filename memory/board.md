@@ -2,9 +2,8 @@
 
 Vòng 20/12 15:34 — content_optimize, BỎ QUA. Lý do: brief.md không có mục "bài cũ nên tối ưu" khẩn (mục 2,3 Đề xuất cho Content
 ghi rõ "không cần sửa gấp" / là việc sản xuất tương lai, không phải sửa tiêu đề/mô tả bài đã đăng). Ưu tiên vẫn là bài 32 đang kẹt (xem dưới).
-TRA THÊM: tiến trình node render bài 32 (PID 6536/16032, bắt đầu 14:57:46) chạy ~38 phút nhưng CPU time chỉ 3.6s — nghi NGỒI TREO
-(hung), không phải đang render thật (so với lần trước CPU tăng dần là dấu hiệu chạy thật). Content vòng content_make kế tiếp: kiểm lại
-PID này còn sống không, nếu vẫn treo CPU ~0 thì kill và chạy lại (cân nhắc `ENGINE=ffmpeg` nếu Remotion tiếp tục treo) thay vì đợi thêm.
+ĐÍNH CHÍNH 20/12 15:40: PID 6536/16032 là công cụ gitnexus + ollama của máy anh, KHÔNG phải bản dựng, KHÔNG kill. Bản dựng bài 32 chết vì
+chạy nền trong phiên. Đã dựng lại bằng `tools/render.py` (tách phiên, phiên tắt vẫn chạy): xem `render.py wait content/scripts/32-tuan-2-sau-meo.md`.
 
 Vòng 20/12 (~14:5x–15:1x) — content_make, ĐANG CHẠY (chưa xong). Bài 32 (video dài tuần 2, lẽ ra đăng 20/12 10:00, đã trễ):
 phiên 19/12 21:18 bấm chạy nền `make_video.py` rồi báo "đang đợi" nhưng máy tắt/treo giữa chừng → tiến trình chết, KHÔNG có mp4.
