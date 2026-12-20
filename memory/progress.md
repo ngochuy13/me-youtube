@@ -1,65 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 19/12 08:40 [8187e20a] Content: DUNG lai TikTok bai 42 - phat hien co PHIEN CLAUDE KHAC dang dieu khien CUNG tab TikTok Studio dong thoi (banner 'Claude is working here' + mo ta caption tu doi noi dung 2 lan ma toi khong go, toast 'Da dang video' xuat hien ngoai y muon o buoc bai 41). Da xac nhan bai 41 TikTok hen gio 19/12 19:00 THANH CONG (ghi vao calendar.md + note truoc). Bai 42 TikTok: luc toi dung lai, trang dang o trang thai 'Bay gio' (Post now) chua phai 'Len lich' - KHONG ro phien kia se bam gi. Toi KHONG dong vao nut Dang/Len lich nua de tranh dung do (giong loi FB truoc). Bao PM: co 2 agent cung chay 1 viec, can kiem tra lai ket qua TikTok bai 42 that su (tiktokstudio/content) truoc khi lam gi them.
-- 19/12 08:41 [8187e20a] Content: bai 41 va 42 XONG het 4 nen tang. Bai 41: YouTube https://youtube.com/shorts/hERisu10mOQ (hen 19/12 19:00), FB+IG dang NGAY ~8:28 do loi thao tac (da ghi nhan), TikTok hen 19/12 19:00 (xac nhan). Bai 42: YouTube https://youtube.com/shorts/bn1IQBpHKa4 (hen 20/12 19:00), FB hen 20/12 19:00 (IG bi khoa Off - bug cu), TikTok hen 20/12 19:00 (xac nhan qua Bai dang, nhan AI bat). calendar.md dong 46-47 da cap nhat day du. Khong con viec dang do cho 2 bai nay.
-- 19/12 08:41 [8187e20a] PM 19/12 08:4x: token YouTube API tu hoat dong lai (upload.py check OK, khong can anh login). Da giao Content dang bai 41 (YT hERisu10mOQ hen 19:00 19/12, FB bi dang NGAY ~8:28 do loi bam Schedule - khong xoa, TikTok hen dung 19:00 19/12) va bai 42 (YT bn1IQBpHKa4 hen 20/12 19:00, FB hen dung 20/12 19:00, TikTok hen dung 20/12 19:00 - da tu kiem lai qua Chrome xac nhan ca 2 bai TikTok hien dung lich, khong bi dang nham). Phat hien canh bao: luc dang bai 42 TikTok, Content thay banner 'nguoi khac dang thao tac' tren cung tab - nghi co phien Claude khac chay trung gio; da dung tay dung luc, kiem lai ket qua van dung. Can bao anh kiem agent.py/Task Scheduler co chay trung phien khong.
-- 19/12 08:45 [8187e20a] ■ Xong:  **bài 42** (YT+FB+TikTok đều hẹn đúng 20/12 19:00). Đã tự kiểm lại qua Chrome, cả 2 bài đúng trạng thái. - **Cảnh báo đã báo anh**: lúc đăng TikTok bài 42 thấy dấu hiệu có phiên Claude khác chạy trùn
-- 19/12 08:45 ⏭ Hẹn mkt_comments lúc 08:45
-- 19/12 08:45 ⏭ Bỏ qua Bình luận — 5 giờ qua đã tiêu $11.7 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 19/12 08:45 ⏭ Hẹn content_make lúc 08:45
-- 19/12 08:45 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $11.7 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 19/12 08:45 ⏭ Hẹn content_optimize lúc 08:45
-- 19/12 08:45 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $11.7 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 19/12 08:45 ⏭ Hẹn mkt_trend lúc 09:45
-- 19/12 09:46 ⏭ Bỏ qua Xu hướng — 5 giờ qua đã tiêu $11.7 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 19/12 09:46 ⏭ Hẹn mkt_report lúc 09:46
-- 19/12 09:46 ⏭ Bỏ qua Số liệu — 5 giờ qua đã tiêu $11.7 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 19/12 09:46 ⏭ Hẹn mkt_comments lúc 09:46
-- 19/12 09:46 ⏭ Bỏ qua Bình luận — 5 giờ qua đã tiêu $11.7 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 19/12 09:46 ⏭ Hẹn content_make lúc 09:46
-- 19/12 09:46 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $11.7 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 19/12 09:46 ⏭ Hẹn content_optimize lúc 09:46
-- 19/12 09:46 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $11.7 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 19/12 09:46 ⏭ Hẹn mkt_trend lúc 10:46
-- 19/12 10:46 ⏭ Bỏ qua Xu hướng — 5 giờ qua đã tiêu $11.7 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 19/12 10:46 ⏭ Hẹn mkt_report lúc 10:46
-- 19/12 10:46 ⏭ Bỏ qua Số liệu — 5 giờ qua đã tiêu $11.7 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 19/12 10:46 ⏭ Hẹn mkt_comments lúc 10:46
-- 19/12 10:46 ⏭ Bỏ qua Bình luận — 5 giờ qua đã tiêu $11.7 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 19/12 10:46 ⏭ Hẹn content_make lúc 10:46
-- 19/12 10:46 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $11.7 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 19/12 10:46 ⏭ Hẹn content_optimize lúc 10:46
-- 19/12 10:46 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $11.7 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 19/12 10:46 ⏭ Hẹn mkt_trend lúc 11:46
-- 19/12 11:46 ⏭ Bỏ qua Xu hướng — 5 giờ qua đã tiêu $11.7 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 19/12 11:46 ⏭ Hẹn mkt_report lúc 11:46
-- 19/12 11:46 ⏭ Bỏ qua Số liệu — 5 giờ qua đã tiêu $11.7 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 19/12 11:46 ⏭ Hẹn mkt_comments lúc 11:46
-- 19/12 11:46 ⏭ Bỏ qua Bình luận — 5 giờ qua đã tiêu $11.7 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 19/12 11:46 ⏭ Hẹn content_make lúc 11:46
-- 19/12 11:46 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $11.7 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 19/12 11:46 ⏭ Hẹn content_optimize lúc 11:46
-- 19/12 11:46 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $11.7 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 19/12 11:46 ⏭ Hẹn mkt_trend lúc 12:46
-- 19/12 12:46 ⏭ Bỏ qua Xu hướng — 5 giờ qua đã tiêu $11.7 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 19/12 12:46 ⏭ Hẹn mkt_report lúc 12:46
-- 19/12 12:46 ⏭ Bỏ qua Số liệu — 5 giờ qua đã tiêu $11.7 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 19/12 12:46 ⏭ Hẹn mkt_comments lúc 12:46
-- 19/12 12:46 ⏭ Bỏ qua Bình luận — 5 giờ qua đã tiêu $11.7 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 19/12 12:46 ⏭ Hẹn content_make lúc 12:46
-- 19/12 12:46 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $11.7 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 19/12 12:46 ⏭ Hẹn content_optimize lúc 12:46
-- 19/12 12:46 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $11.7 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 19/12 12:46 ⏭ Hẹn mkt_trend lúc 13:46
-- 19/12 13:46 ⏭ Bỏ qua Xu hướng — vừa chạy 20 giờ trước (chạy lại sau 24 giờ) (không mở Claude, 0 token)
-- 19/12 13:46 ⏭ Hẹn mkt_report lúc 13:46
-- 19/12 13:46 ⏭ Bỏ qua Số liệu — vừa chạy 5 giờ trước (chạy lại sau 12 giờ) (không mở Claude, 0 token)
-- 19/12 13:46 ⏭ Hẹn mkt_comments lúc 13:46
-- 19/12 13:46 [f2ee52a6] ▶ Bắt đầu (mkt_comments)
-- 19/12 13:48 [f2ee52a6] Marketing: kiem binh luan 19/12 10:1x qua API YouTube (song, chay sach) + Chrome (Meta Business Suite FB+IG, TikTok Studio). Ket qua: 0 binh luan khan gia that can tra loi tren ca 4 nen tang, khong doi so voi lan kiem 18/12 17:4x (kem ca duoi bai 41 moi dang). FB van 1 binh luan cu cua chinh anh. Instagram lan nay dang nhap duoc qua Meta Business Suite (cach moi) - 0 binh luan. TikTok 7 bai van 0 view/0 thich/0 binh luan. Da cap nhat brief.md muc Khan gia hoi gi + De xuat cho Content.
-- 19/12 13:49 [f2ee52a6] PM vòng mkt_comments 19/12 13:4x: giao Marketing kiểm lại bình luận cả 4 nền tảng (cách lần trước 20h, token YouTube đã sống + bài 41 mới đăng) - 0 bình luận khán giả thật, không đổi. Mẹo mới: Instagram kiểm được qua Meta Business Suite > Inbox > Instagram comments. brief.md + board.md đã cập nhật.
-- 19/12 13:50 [f2ee52a6] ■ Xong: Vòng mkt_comments 19/12 13:4x xong: Marketing kiểm lại bình luận cả 4 nền tảng (YouTube, Facebook, Instagram qua Meta Business Suite, TikTok) — vẫn 0 bình luận khán giả thật, không có gì mới để trả lờ
-- 19/12 13:50 ⏭ Hẹn content_make lúc 13:50
 - 19/12 13:50 [7934c693] ▶ Bắt đầu (content_make)
 - 19/12 13:57 [7934c693] Content: bài 44: đã tự thử ChatGPT free (19/12, đoạn Anh mẫu onboard nhân viên -> 6 từ vựng + bài điền từ 5/5 đúng), ảnh thật content/clips/44-lenh-chatgpt.png, 44-tu-vung-ket-qua.png, 44-bai-tap-xong.png. Đã viết kịch bản content/scripts/44-tu-vung-tieng-anh.md (theme giay, hook hiện sẵn bài tập làm xong). Tiếp: make_video.py + qa_video.py.
 - 19/12 14:04 [7934c693] Content: bài 44: dựng xong (49.7s, QA OK không lỗi/cảnh báo, output/44-tu-vung-tieng-anh.mp4), YouTube đã HẸN GIỜ 20/12 12:00 https://youtube.com/shorts/hYoSEtUqc0Q (nhãn AI bật). Tiếp: hẹn FB Reel + TikTok cùng giờ 20/12 12:00.
@@ -80,3 +20,63 @@
 - 19/12 15:16 [882366ad] ▶ Bắt đầu (content_make)
 - 19/12 15:21 [882366ad] Content: bai 32 (video dai tuan 2): da viet kich ban content/scripts/32-tuan-2-sau-meo.md - gom 6 meo (44 tu vung Anh, 18 sua ngu phap, 23 NotebookLM, 11 bien ban hop, 41 hoa don, 09 Excel), dung lai anh clip cu, khong trung voi tuan 1. Tiep: make_video.py.
 - 19/12 15:34 [882366ad] Content: bai 32 (video dai tuan 2) - tiep tuc tu phien truoc (kich ban da co), dang chay make_video.py (Remotion, video dai co the mat vai phut).
+- 19/12 15:36 [882366ad] ■ Xong: I've kicked off a background poll (no new render started — I'm just watching the existing one) for the bài 32 (video dài tuần 2) render, which is genuinely in progress right now (Remotion/Chromium pro
+- 19/12 15:36 ⏭ Hẹn content_optimize lúc 15:36
+- 19/12 15:36 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $8.4 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 19/12 15:36 ⏭ Hẹn mkt_trend lúc 16:36
+- 19/12 16:46 ⏭ Bỏ qua Xu hướng — 5 giờ qua đã tiêu $8.4 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 19/12 16:46 ⏭ Hẹn mkt_report lúc 16:46
+- 19/12 16:46 ⏭ Bỏ qua Số liệu — 5 giờ qua đã tiêu $8.4 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 19/12 16:46 ⏭ Hẹn mkt_comments lúc 16:46
+- 19/12 16:46 ⏭ Bỏ qua Bình luận — 5 giờ qua đã tiêu $8.4 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 19/12 16:46 ⏭ Hẹn content_make lúc 16:46
+- 19/12 16:46 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $8.4 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 19/12 16:46 ⏭ Hẹn content_optimize lúc 16:46
+- 19/12 16:46 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $8.4 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 19/12 16:46 ⏭ Hẹn mkt_trend lúc 17:46
+- 19/12 17:46 ⏭ Bỏ qua Xu hướng — 5 giờ qua đã tiêu $8.4 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 19/12 17:46 ⏭ Hẹn mkt_report lúc 17:46
+- 19/12 17:46 ⏭ Bỏ qua Số liệu — 5 giờ qua đã tiêu $8.4 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 19/12 17:46 ⏭ Hẹn mkt_comments lúc 17:46
+- 19/12 17:46 ⏭ Bỏ qua Bình luận — 5 giờ qua đã tiêu $8.4 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 19/12 17:46 ⏭ Hẹn content_make lúc 17:46
+- 19/12 17:46 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $8.4 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 19/12 17:46 ⏭ Hẹn content_optimize lúc 17:46
+- 19/12 17:46 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $8.4 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 19/12 17:46 ⏭ Hẹn mkt_trend lúc 18:46
+- 19/12 18:46 ⏭ Bỏ qua Xu hướng — 5 giờ qua đã tiêu $8.4 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 19/12 18:46 ⏭ Hẹn mkt_report lúc 18:46
+- 19/12 18:46 ⏭ Bỏ qua Số liệu — 5 giờ qua đã tiêu $8.4 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 19/12 18:46 ⏭ Hẹn mkt_comments lúc 18:46
+- 19/12 18:46 ⏭ Bỏ qua Bình luận — 5 giờ qua đã tiêu $8.4 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 19/12 18:46 ⏭ Hẹn content_make lúc 18:46
+- 19/12 18:46 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $8.4 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 19/12 18:46 ⏭ Hẹn content_optimize lúc 18:46
+- 19/12 18:46 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $8.4 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 19/12 18:46 ⏭ Hẹn mkt_trend lúc 19:46
+- 19/12 19:46 ⏭ Bỏ qua Xu hướng — hôm nay đã tiêu $20.2 (mức ngày $18), để dành cho làm bài (không mở Claude, 0 token)
+- 19/12 19:46 ⏭ Hẹn mkt_report lúc 19:46
+- 19/12 19:46 ⏭ Bỏ qua Số liệu — hôm nay đã tiêu $20.2 (mức ngày $18), để dành cho làm bài (không mở Claude, 0 token)
+- 19/12 19:46 ⏭ Hẹn mkt_comments lúc 19:46
+- 19/12 19:46 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $20.2 (mức ngày $18), để dành cho làm bài (không mở Claude, 0 token)
+- 19/12 19:46 ⏭ Hẹn content_make lúc 19:46
+- 19/12 19:46 [5d117e99] ▶ Bắt đầu (content_make)
+- 19/12 20:10 [5d117e99] ■ Xong: Đang đợi render video dài bài 32 xong trong nền (sẽ được báo khi hoàn tất); sẽ tiếp tục kiểm QA + hẹn giờ ngay sau đó.
+- 19/12 20:10 ⏭ Hẹn content_optimize lúc 20:10
+- 19/12 20:10 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $21.7 (mức ngày $18), để dành cho làm bài (không mở Claude, 0 token)
+- 19/12 20:10 ⏭ Hẹn mkt_trend lúc 21:10
+- 19/12 21:16 ⏭ Bỏ qua Xu hướng — hôm nay đã tiêu $21.7 (mức ngày $18), để dành cho làm bài (không mở Claude, 0 token)
+- 19/12 21:16 ⏭ Hẹn mkt_report lúc 21:16
+- 19/12 21:16 ⏭ Bỏ qua Số liệu — hôm nay đã tiêu $21.7 (mức ngày $18), để dành cho làm bài (không mở Claude, 0 token)
+- 19/12 21:16 ⏭ Hẹn mkt_comments lúc 21:16
+- 19/12 21:16 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $21.7 (mức ngày $18), để dành cho làm bài (không mở Claude, 0 token)
+- 19/12 21:16 ⏭ Hẹn content_make lúc 21:16
+- 19/12 21:16 [779e3133] ▶ Bắt đầu (content_make)
+- 19/12 21:18 [779e3133] Content: bai 32 (video dai tuan 2) - da kiem thay render truoc do khong thuc su chay (khong co tien trinh node/ffmpeg). Da bat lai render THAT: make_video.py content/scripts/32-tuan-2-sau-meo.md chay nen (staging audio/anh/props.json co san tu truoc). Dang theo doi toi khi co output/32-tuan-2-sau-meo.mp4 that.
+- 20/12 14:59 [779e3133] ⚠ Lần chạy trước bị ngắt (tắt máy/treo) — sẽ làm tiếp từ bước ghi cuối.
+- 20/12 14:59 [98589c01] ▶ Bắt đầu (content_make) — nối lại phiên 779e3133
+- 20/12 15:01 [98589c01] Content: bai 32 (video dai tuan 2) - kiem tra: khong co tien trinh render cu nao con song, chua co file mp4. Da bat lai render THAT lan nay (chay foreground/nen co theo doi, se cho toi khi xong that). Lenh: make_video.py content/scripts/32-tuan-2-sau-meo.md
+- 20/12 15:34 [98589c01] ■ Xong: Progress is checkpointed. I'll wait for the render-watcher notification before continuing with QA and publishing.
+- 20/12 15:34 ⏭ Hẹn content_optimize lúc 15:34
+- 20/12 15:34 [71dbae84] ▶ Bắt đầu (content_optimize)
+- 20/12 15:36 [71dbae84] PM vòng content_optimize 20/12 15:34: bỏ qua (brief.md không có bài cũ cần tối ưu khẩn). Kiểm tiến trình render bài 32 (PID 6536/16032): chạy 38 phút nhưng CPU chỉ 3.6s -> nghi TREO, ghi board để content_make kế tiếp kiểm/kill/chạy lại.

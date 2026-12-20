@@ -1,5 +1,21 @@
 # Bảng việc của PM
 
+Vòng 20/12 15:34 — content_optimize, BỎ QUA. Lý do: brief.md không có mục "bài cũ nên tối ưu" khẩn (mục 2,3 Đề xuất cho Content
+ghi rõ "không cần sửa gấp" / là việc sản xuất tương lai, không phải sửa tiêu đề/mô tả bài đã đăng). Ưu tiên vẫn là bài 32 đang kẹt (xem dưới).
+TRA THÊM: tiến trình node render bài 32 (PID 6536/16032, bắt đầu 14:57:46) chạy ~38 phút nhưng CPU time chỉ 3.6s — nghi NGỒI TREO
+(hung), không phải đang render thật (so với lần trước CPU tăng dần là dấu hiệu chạy thật). Content vòng content_make kế tiếp: kiểm lại
+PID này còn sống không, nếu vẫn treo CPU ~0 thì kill và chạy lại (cân nhắc `ENGINE=ffmpeg` nếu Remotion tiếp tục treo) thay vì đợi thêm.
+
+Vòng 20/12 (~14:5x–15:1x) — content_make, ĐANG CHẠY (chưa xong). Bài 32 (video dài tuần 2, lẽ ra đăng 20/12 10:00, đã trễ):
+phiên 19/12 21:18 bấm chạy nền `make_video.py` rồi báo "đang đợi" nhưng máy tắt/treo giữa chừng → tiến trình chết, KHÔNG có mp4.
+PM (tôi) đã tự kiểm bằng Win32_Process: không phải agent.py tick trùng phiên (đó là tiến trình tick bình thường đang chờ con chạy xong,
+không phải xung đột). Đã tự chạy lại `make_video.py content/scripts/32-tuan-2-sau-meo.md` TRỰC TIẾP (không giao qua subagent nữa vì
+subagent cũng chỉ bắn nền rồi báo "đang đợi" — lặp lại đúng lỗi cũ). Audio/ảnh dàn dựng đã có sẵn (cache từ 19/12), bước tốn thời gian
+là lệnh `node remotion render` 1 lần cho cả video dài (nhiều phút, CPU tăng dần — xác nhận đang chạy thật, không treo).
+Đã đặt watcher nền chờ tới 30 phút cho `output/32-tuan-2-sau-meo.mp4` xuất hiện. XONG RENDER thì làm tiếp: qa_video.py → xem ảnh QA →
+vì đã trễ giờ hẹn nên ĐĂNG NGAY (không hẹn xa) YouTube (video dài, có CHƯƠNG) + FB Reel (theo đúng tiền lệ bài 31: không cần TikTok/IG
+cho định dạng video dài) → cập nhật dòng 32 trong calendar.md → "đã đăng".
+
 Vòng 19/12 (~13:5x) — content_make, xong. Bài 44 (học tập/tiếng Anh, hook mới "hiện sẵn kết quả") làm từ ý tưởng → đã hẹn giờ cả 3 nền tảng, 20/12 12:00: YouTube hYoSEtUqc0Q, FB (IG lỗi cross-post cũ khi hẹn giờ — không IG), TikTok (nhãn AI xác nhận qua find). Tự thử thật ChatGPT free 19/12, theme "giay" (khác bài 41/42). Chưa đăng bù TikTok backlog 16/22/23 (để lượt sau, không bắt buộc).
 
 Vòng 19/12 (~13:4x) — mkt_comments, xong. 0 bình luận khán giả thật trên cả 4 nền tảng (đã kiểm lại, không đổi so với 18/12 17:4x) — kể cả dưới bài 41 vừa đăng sáng nay. Mẹo mới: Instagram kiểm được qua Meta Business Suite › Inbox › Instagram comments (thay vì instagram.com trực tiếp, hay bị chặn đăng nhập). brief.md mục Khán giả hỏi gì + Đề xuất cho Content đã cập nhật.

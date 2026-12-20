@@ -14,6 +14,11 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 
 ---
 
+## 2026-12-20
+- content_optimize (15:34): bỏ qua — brief.md không có mục tối ưu khẩn (các gợi ý đều "không cần sửa gấp" hoặc là việc sản xuất tương lai).
+- Phát hiện: tiến trình render bài 32 (video dài tuần 2, nhiều lần bị ngắt từ 19/12) chạy 38 phút nhưng CPU chỉ 3.6s — nghi TREO, không phải đang render thật. Đã ghi board.md để vòng content_make kế tiếp kiểm/kill/chạy lại (cân nhắc ENGINE=ffmpeg nếu Remotion tiếp tục treo).
+- Việc cần anh: không có.
+
 ## 2026-12-19
 - mkt_report (08:2x): Marketing đọc lại số liệu, xác nhận bài 22 vẫn thắng (61,5% ở lại xem), bài 35/36 vẫn kém, sub vẫn 2. Không có bài thắng mới.
 - Phát hiện lớn: `upload.py check` chạy OK — token YouTube API tự hoạt động lại, không cần anh login nữa.
