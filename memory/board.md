@@ -1,5 +1,22 @@
 # Bảng việc của PM
 
+Vòng 20/12 21:01 — content_make, XONG. Bài 20 (thiệp Noel Gemini) đã HOÀN TẤT cả 3 nền tảng, hẹn 24/12 12:00:
+YouTube https://youtube.com/shorts/YiDp-hnKw6I, FB Reel hẹn (không affiliate, Share to Instagram tắt do lỗi cũ), TikTok hẹn
+(nhãn AI xác nhận). Dùng ảnh gia đình MẪU/minh hoạ (Nano Banana tạo, không phải ảnh thật anh Huy) vì agent không có ảnh thật —
+kịch bản ghi rõ. calendar.md dòng 20 = "đã hẹn giờ". **ĐỢT LÀM LIÊN TỤC 20/12 (45, 32, 43, 46, 47, 20) ĐÃ XONG TOÀN BỘ** —
+đã kiểm thực tế khớp report (calendar.md + progress.md). Không còn việc dở từ đợt này; lượt content_make kế tiếp quay lại
+chu trình bình thường (Marketing báo bản tin mới hoặc chọn ý tưởng kế trong calendar).
+
+--- lịch sử ---
+Vòng 20/12 16:44 — content_make (chế độ LÀM LIÊN TỤC, anh giao). Bài 45, 43 đã HOÀN TẤT cả 3 nền tảng (xem progress.md).
+Giao Content làm TRỌN bài 46 (vở ghi → đề cương 1 trang, hook "trước/sau cùng khung", theme khác 43 rung/45 neon/44 giay):
+tự thử mẹo thật → kịch bản → render.py → qa_video.py → đăng YouTube hẹn giờ + Facebook Reel **kèm affiliate vở Hồng Hà**
+(docs/affiliate-shopee.md: link https://s.shopee.vn/9fNMIQ85Jx, dòng đầu #QuangCao, chỉ nói đúng điều anh đã kể — vở bìa vàng
+có ở nhà anh, môn Văn/Sử/Địa, KHÔNG bịa trải nghiệm/độ bền, Share to Instagram TẮT) → TikTok (kiểm nhịp: 21/12 đã có TikTok
+12:00 + 19:00 nên bài 46 lên lịch 22/12 12:00 là ngày mới, không đụng nhịp) → cập nhật calendar.md dòng 46.
+Sau bài 46 xong, tiếp bài 47 rồi bài 20 (đã giao sẵn trong việc liên tục, không cần PM giao lại nếu còn hạn mức).
+Đang chờ Content làm (phiên def0f940), PM không tự làm thay.
+
 Vòng 20/12 15:34 — content_optimize, BỎ QUA. Lý do: brief.md không có mục "bài cũ nên tối ưu" khẩn (mục 2,3 Đề xuất cho Content
 ghi rõ "không cần sửa gấp" / là việc sản xuất tương lai, không phải sửa tiêu đề/mô tả bài đã đăng). Ưu tiên vẫn là bài 32 đang kẹt (xem dưới).
 ĐÍNH CHÍNH 20/12 15:40: PID 6536/16032 là công cụ gitnexus + ollama của máy anh, KHÔNG phải bản dựng, KHÔNG kill. Bản dựng bài 32 chết vì

@@ -17,6 +17,7 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 ## 2026-12-20
 - content_optimize (15:34): bỏ qua — brief.md không có mục tối ưu khẩn (các gợi ý đều "không cần sửa gấp" hoặc là việc sản xuất tương lai).
 - Phát hiện: tiến trình render bài 32 (video dài tuần 2, nhiều lần bị ngắt từ 19/12) chạy 38 phút nhưng CPU chỉ 3.6s — nghi TREO, không phải đang render thật. Đã ghi board.md để vòng content_make kế tiếp kiểm/kill/chạy lại (cân nhắc ENGINE=ffmpeg nếu Remotion tiếp tục treo).
+- content_make (đợt làm liên tục 15:3x–21:2x): làm trọn 6 bài 45, 32, 43, 46, 47, 20 — tất cả đã hẹn giờ/đăng đủ YouTube + Facebook + TikTok (bài 45, 46 kèm affiliate Shopee theo docs/affiliate-shopee.md; bài 32 video dài đăng ngay, không cần IG/TikTok). Bài 20 (thiệp Noel) dùng ảnh gia đình MẪU/minh hoạ vì agent không có ảnh thật. Đã kiểm thực tế khớp calendar.md — không còn việc dở từ đợt này.
 - Việc cần anh: không có.
 
 ## 2026-12-19

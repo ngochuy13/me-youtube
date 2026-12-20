@@ -1,44 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 19/12 14:13 [7934c693] Content: bai 44 xong het: calendar.md dong 44 cap nhat du ghi chu FB+TT, dong tab Chrome. Bai 44 hoan tat ca 3 nen tang, hen 20/12 12:00. Chua lam optional TikTok backlog (bai 16/22/23) lan nay.
-- 19/12 14:14 [7934c693] PM vòng content_make 19/12 13:5x: giao Content làm bài 44 (từ vựng tiếng Anh, hook mới hiện sẵn kết quả) - xong trọn từ ý tưởng tới hẹn giờ cả 3 nền tảng 20/12 12:00 (YouTube hYoSEtUqc0Q, FB, TikTok nhãn AI xác nhận). board.md + journal.md đã cập nhật.
-- 19/12 14:14 [7934c693] ■ Xong: **Xong vòng content_make 19/12 ~13:5x:** Bài 44 (từ vựng tiếng Anh, hook mới) đã làm trọn từ ý tưởng tới đã hẹn giờ cả 3 nền tảng (YouTube, Facebook, TikTok) cho 20/12/2026 12:00. Đã cập nhật calendar
-- 19/12 14:14 ⏭ Hẹn content_optimize lúc 14:14
-- 19/12 14:14 ⏭ Bỏ qua Tối ưu — vừa chạy 20 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
-- 19/12 14:14 ⏭ Hẹn mkt_trend lúc 15:14
-- 19/12 15:16 ⏭ Bỏ qua Xu hướng — vừa chạy 22 giờ trước (chạy lại sau 24 giờ) (không mở Claude, 0 token)
-- 19/12 15:16 ⏭ Hẹn mkt_report lúc 15:16
-- 19/12 15:16 ⏭ Bỏ qua Số liệu — vừa chạy 7 giờ trước (chạy lại sau 12 giờ) (không mở Claude, 0 token)
-- 19/12 15:16 ⏭ Hẹn mkt_comments lúc 15:16
-- 19/12 15:16 ⏭ Bỏ qua Bình luận — YouTube không có bình luận mới chưa trả lời (Facebook kiểm lại sau 11 giờ) (không mở Claude, 0 token)
-- 19/12 15:16 ⏭ Hẹn content_make lúc 15:16
-- 19/12 15:16 [882366ad] ▶ Bắt đầu (content_make)
-- 19/12 15:21 [882366ad] Content: bai 32 (video dai tuan 2): da viet kich ban content/scripts/32-tuan-2-sau-meo.md - gom 6 meo (44 tu vung Anh, 18 sua ngu phap, 23 NotebookLM, 11 bien ban hop, 41 hoa don, 09 Excel), dung lai anh clip cu, khong trung voi tuan 1. Tiep: make_video.py.
-- 19/12 15:34 [882366ad] Content: bai 32 (video dai tuan 2) - tiep tuc tu phien truoc (kich ban da co), dang chay make_video.py (Remotion, video dai co the mat vai phut).
-- 19/12 15:36 [882366ad] ■ Xong: I've kicked off a background poll (no new render started — I'm just watching the existing one) for the bài 32 (video dài tuần 2) render, which is genuinely in progress right now (Remotion/Chromium pro
-- 19/12 15:36 ⏭ Hẹn content_optimize lúc 15:36
-- 19/12 15:36 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $8.4 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 19/12 15:36 ⏭ Hẹn mkt_trend lúc 16:36
-- 19/12 16:46 ⏭ Bỏ qua Xu hướng — 5 giờ qua đã tiêu $8.4 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 19/12 16:46 ⏭ Hẹn mkt_report lúc 16:46
-- 19/12 16:46 ⏭ Bỏ qua Số liệu — 5 giờ qua đã tiêu $8.4 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 19/12 16:46 ⏭ Hẹn mkt_comments lúc 16:46
-- 19/12 16:46 ⏭ Bỏ qua Bình luận — 5 giờ qua đã tiêu $8.4 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 19/12 16:46 ⏭ Hẹn content_make lúc 16:46
-- 19/12 16:46 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $8.4 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 19/12 16:46 ⏭ Hẹn content_optimize lúc 16:46
-- 19/12 16:46 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $8.4 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 19/12 16:46 ⏭ Hẹn mkt_trend lúc 17:46
-- 19/12 17:46 ⏭ Bỏ qua Xu hướng — 5 giờ qua đã tiêu $8.4 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 19/12 17:46 ⏭ Hẹn mkt_report lúc 17:46
-- 19/12 17:46 ⏭ Bỏ qua Số liệu — 5 giờ qua đã tiêu $8.4 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 19/12 17:46 ⏭ Hẹn mkt_comments lúc 17:46
-- 19/12 17:46 ⏭ Bỏ qua Bình luận — 5 giờ qua đã tiêu $8.4 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 19/12 17:46 ⏭ Hẹn content_make lúc 17:46
-- 19/12 17:46 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $8.4 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 19/12 17:46 ⏭ Hẹn content_optimize lúc 17:46
-- 19/12 17:46 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $8.4 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 19/12 17:46 ⏭ Hẹn mkt_trend lúc 18:46
 - 19/12 18:46 ⏭ Bỏ qua Xu hướng — 5 giờ qua đã tiêu $8.4 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
 - 19/12 18:46 ⏭ Hẹn mkt_report lúc 18:46
 - 19/12 18:46 ⏭ Bỏ qua Số liệu — 5 giờ qua đã tiêu $8.4 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
@@ -80,3 +41,42 @@
 - 20/12 15:38 ▶ Bật làm liên tục: bài 45, 32, 43, 46, 47, 20
 - 20/12 15:39 [b3d89c9c] ▶ Bắt đầu (content_make)
 - 20/12 15:50 [b3d89c9c] Content: bai 45: da tu thu ChatGPT free (tro chuyen tam thoi) 20/12 - chup anh bai Toan sai mau (3x-4=2x+9, sai dau o Buoc 1), ChatGPT chi dung buoc sai + quy tac, KHONG lo dap so. Da viet kich ban content/scripts/45-bai-lam-sai-buoc.md (theme neon). Tiep: render.py start/wait.
+- 20/12 16:01 [b3d89c9c] Content: bai 43: da tu thu Claude.ai free (anh Huy da dang nhap) 20/12 - dung trang HTML lich tuan mau (10 dong, co 2 cho gach xoa sua: doi gio va doi ngay) chup qua Chrome, upload cho Claude, xin go lai thanh bang theo ngay. Ket qua dung ca 7 ngay, dung ca 2 cho sua, khong bia them, rieng dong thieu gio (T7 Don nha) Claude trung thuc bao thieu gio thay vi tu dat. Anh: content/clips/43-lich-mau.jpg, 43-lenh-claude.jpg, 43-ket-qua-bang.jpg
+- 20/12 16:01 [b3d89c9c] Content: bai 43: da viet kich ban content/scripts/43-lich-viet-tay.md (theme rung, khac bai 44 giay/45 neon lien ke). Nhan thay slot render ranh sau khi bai 32 xong (rc=0) nen da render.py start bai 45 (uu tien cao hon, dung thu tu PM giao) - dang cho render.py wait. CHUA render bai 43 (theo dung chi dao: cho den luot). Tiep theo: render.py wait bai 45 toi khi XONG, roi qa_video.py + hen gio, sau do moi toi luot bai 43.
+- 20/12 16:05 [b3d89c9c] Content: bai 32 (video dai tuan 2): QA OK (339s, chi canh bao cau doc dau dai - binh thuong cho video dai), kiem tra khong trung (calendar dong 32 van la y tuong, token check OK). Da dang YouTube CONG KHAI NGAY: https://youtube.com/watch?v=RGo0UaO7XX0. Tiep: kiem mo ta co CHUONG chua, dang Facebook Reel, cap nhat calendar.
+- 20/12 16:15 [b3d89c9c] Content: bai 32 (video dai tuan 2) XONG: YouTube cong khai https://youtube.com/watch?v=RGo0UaO7XX0 (tre gio hen 10:00 do ket render, mo ta co du CHUONG tu dong); FB dang 20/12 16:13 ban nen 720p 8,97MB facebook.com/reel/1741930397410912, nhan AI bat, Share to Instagram TAT (dung tien le bai 31 - video dai khong can IG/TikTok). Da cap nhat calendar.md dong 32 = da dang. Khong con viec do cho bai 32.
+- 20/12 16:16 [b3d89c9c] Content: bai 45: QA OK (47.5s, 2 canh muon tam anh - khong chan). Da hen gio YouTube 21/12 12:00: https://youtube.com/shorts/GBD7bY3jLT0, nhan AI bat. Tiep: nen video cho FB, dang Reel hen gio 21/12 12:00 kem affiliate de C02 (chi FB, theo docs/affiliate-shopee.md), TAT Share to Instagram.
+- 20/12 16:19 [b3d89c9c] Content: bai 45: da hen gio Facebook Reel 21/12 12:00 (kem affiliate de C02, dong dau bao Quang Cao #QuangCao, noi ro chua dung chua mua, co cach khong can mua). AI label bat, Share to Instagram da la Off san (dung yeu cau 2 bai affiliate). Tiep: kiem nhip TikTok truoc khi hen gio bai 45.
+- 20/12 16:22 [b3d89c9c] Content: bai 45: da hen gio TikTok 21/12 12:00 (xac nhan qua Bai dang: '21 thang 12, 12:00 CH (GMT+7) Saigon'), nhan Noi dung do AI tao da bat va kiem lai bang find (ref switch on), kiem tra ban quyen nhac + noi dung nhanh deu OK. Bai 45 XONG ca 3 nen tang (YouTube hen 21/12 12:00, FB+affiliate hen 21/12 12:00, TikTok hen 21/12 12:00). Tiep: cap nhat calendar.md dong 45.
+- 20/12 16:22 [b3d89c9c] Content: bai 45 HOAN TAT toan bo - da cap nhat content/calendar.md dong 45 (trang thai da hen gio, du link YouTube/FB AFF/TikTok). Chuyen sang bai 43 (lich viet tay).
+- 20/12 16:26 [b3d89c9c] Content: bai 43 (lich viet tay): da render XONG THAT (rc=0, 16:22-16:25, output/43-lich-viet-tay.mp4). Chua qa/dang theo chi dao PM (chi can bat dau dung trong luot nay). Lan sau: qa_video.py -> xem anh qa -> upload.py upload -> FB -> TikTok (kiem nhip 2 bai/ngay, 21/12 da co bai 45 luc 12:00 nen bai 43 19:00 cung ngay se la bai TikTok thu 2 cua 21/12, cach nhau 7h - OK).
+- 20/12 16:28 [b3d89c9c] Content: bai 43 (lich viet tay): QA video OK (50.1s, chi 1 canh bao cau doc dau hoi dai - khong chan), xem anh qa output/43-lich-viet-tay-qa.png khung 0 co du hook+ket qua, khong trong. Da upload.py upload: YouTube hen gio 21/12 19:00 https://youtube.com/shorts/oJ8MW-LgdE0, nhan AI bat. KHONG gan affiliate (dung bai 45,46). Tiep: hen gio Facebook Reel 21/12 19:00, sau do TikTok.
+- 20/12 16:33 [b3d89c9c] Content: bai 43 (lich viet tay): da hen gio Facebook Reel 21/12 19:00 (xac nhan qua Content Library > Scheduled: 'Dec 21, 2026, 7:00 PM'). AI label bat. Share to Instagram tu tat lai khi bam Schedule post (bug cu, da lam 2 lan deu bi, giong cac bai 35,36,40-44) - khong sua duoc, ghi FB hen (khong FB+IG). Tiep: hen gio TikTok cung gio 21/12 19:00 (bai thu 2 trong ngay, cach bai 45 luc 12:00 la 7 tieng - dung nhip).
+- 20/12 16:38 [b3d89c9c] Content: bai 43 (lich viet tay) XONG ca 3 nen tang, hen gio 21/12 19:00: YouTube https://youtube.com/shorts/oJ8MW-LgdE0 (hen gio, nhan AI on); FB Reel da hen 21/12 19:00 (thu lan 2 moi thanh cong, Instagram bi tat lai do bug cu da biet); TikTok da hen 21/12 19:00, nhan AI da bat va kiem lai bang find (ref_213 on). Tiep theo: cap nhat calendar.md dong 43 roi sang Phan B (kich ban bai 46).
+- 20/12 16:39 [b3d89c9c] ✖ Lỗi: quá 60 phút
+- 20/12 16:44 ⏭ Làm liên tục: còn bài 46, 47, 20
+- 20/12 16:44 [def0f940] ▶ Bắt đầu (content_make)
+- 20/12 16:47 [def0f940] ✖ Lỗi: You've hit your session limit · resets 7:50pm (Asia/Ho_Chi_Minh)
+- 20/12 16:49 ⏸ Gói Claude hết lượt, 19:52 20/12 tự làm tiếp.
+- 20/12 20:01 [57178a4c] ▶ Bắt đầu (content_make)
+- 20/12 20:05 [57178a4c] Content: bai 46: da tu thu that Gemini free (tro chuyen tam thoi) 20/12 - tao trang HTML ghi chu Su lon xon (co danh dau ? va cho ghi do), chup qua Chrome (content/clips/46-ghi-chu-truoc.png), xin Gemini go lai thanh de cuong 1 trang + liet ke rieng Phan con thieu/can hoi lai. Ket qua dung: sap dung thu tu y chinh-y phu, KHONG bia them kien thuc, phan thieu liet ke dung 4 cho da danh dau trong anh goc. Anh: 46-hook-truoc-sau.png (truoc+sau cung khung), 46-phan-thieu.png, 46-lenh-gemini.png. Tiep: viet kich ban content/scripts/46-vo-ghi-de-cuong.md (theme dem/chanh/sang, khac rung/neon/giay).
+- 20/12 20:07 [57178a4c] Content: bai 46: da viet kich ban content/scripts/46-vo-ghi-de-cuong.md (theme dem, khac rung/giay/neon lien ke; co GUI bien the vi 3 bai truoc 43/44/45 khong co). Tiep: render.py start + wait.
+- 20/12 20:22 [57178a4c] Content: bai 46: SUA LOI PHONG (do phong phai la he so vd 1.5/1.8, khong phai 170/180 - gay man hinh trang xoa trong QA lan 1; da sua lai tat ca dung he so, da render lai). QA OK (59.4s, chi 1 canh bao cau doc dau 13 chu - khong chan). Da upload.py upload: YouTube hen gio 22/12 12:00 https://youtube.com/shorts/QDcahhtymIg, nhan AI bat. Tiep: nen video, hen gio Facebook Reel 22/12 12:00 KEM AFFILIATE vo Hong Ha (docs/affiliate-shopee.md, Share to Instagram TAT).
+- 20/12 20:29 [57178a4c] Content: bai 46: da hen gio Facebook Reel 22/12 12:00 KEM AFFILIATE vo Hong Ha (dong dau #QuangCao + link, khong ghi gia, Share to Instagram TAT dung luat). Xac nhan tren Planner (Tue 22, 12:00 PM). Tiep: hen gio TikTok 22/12 12:00.
+- 20/12 20:33 [57178a4c] Content: bai 46: da hen gio TikTok 22/12 12:00 (nhip an toan, 21/12 da co TT 12:00+19:00, 22/12 la ngay moi). Nhan AI tao da bat va kiem qua find (ref_229 on) + xac nhan qua TikTok Studio Content (dong dau danh sach, nhan 22 thang 12, 12:00 CH GMT+7 Saigon). Bai 46 XONG CA 3 NEN TANG: YouTube https://youtube.com/shorts/QDcahhtymIg, FB Reel AFF hen 22/12 12:00, TikTok hen 22/12 12:00. Tiep: cap nhat calendar.md dong 46, roi lam bai 47.
+- 20/12 20:33 [57178a4c] Content: bai 46 HOAN TAT: da cap nhat content/calendar.md dong 46 voi day du link YouTube/FB AFF/TikTok. Chuyen sang bai 47 (Gemini Skills cham bai tieng Anh, hen 23/12 12:00, KHONG affiliate, theme khac 'dem').
+- 20/12 20:42 [57178a4c] Content: bai 47: da tu thu that Gemini Skills (free VN, khong can Copilot du phong) - tao ky nang cham-bai-viet-tieng-anh qua Tao cung Gemini, test 2 doan van loi that, ket qua dung ca 4 tieu chi (diem so, loi sua dung cau, 3 diem manh that, khong bia loi). Da viet kich ban content/scripts/47-cham-bai-tieng-anh.md (theme chanh, khac bai 46 dem), anh that luu o content/clips/47-*.jpg. Tiep: render.py start/wait roi qa_video.py.
+- 20/12 20:50 [57178a4c] bai 47: render XONG THAT (output/47-cham-bai-tieng-anh.mp4). Tiep: qa_video.py roi xem anh qa.
+- 20/12 20:51 [57178a4c] bai 47: QA OK (59.1s, 1 canh bao nhe cau doc dau 17 chu - khong chan), anh QA khung 0 co du hook+ket qua. Da upload.py upload: YouTube hen gio 23/12 12:00 https://youtube.com/shorts/OEMT2J1rvAo, nhan AI bat. Tiep: nen video, hen gio Facebook Reel 23/12 12:00 (KHONG affiliate).
+- 20/12 20:55 [57178a4c] bai 47: da hen gio Facebook Reel 23/12 12:00 (xac nhan qua Planner: 'December 23 at 12:00 PM'). KHONG gan affiliate (dung quy dinh, chi bai 45/46). AI label bat. Share to Instagram bi tat lai thanh Off sau khi bam Schedule (bug cu da biet, giong cac bai 42-44,46) - ghi FB hen (khong FB+IG). Tiep: hen gio TikTok 23/12 12:00.
+- 20/12 20:58 [57178a4c] bai 47: da hen gio TikTok 23/12 12:00 (xac nhan qua Bai dang: '23 thang 12, 12:00 CH (GMT+7) Saigon', dung ngay moi - 22/12 da co TT 12:00 (bai 46), khong dung nhip 2 bai/ngay). Nhan 'Noi dung do AI tao' da bat va kiem lai bang find (ref_213 on) truoc khi dang. Kiem tra ban quyen nhac OK. Bai 47 XONG CA 3 NEN TANG: YouTube https://youtube.com/shorts/OEMT2J1rvAo, FB hen 23/12 12:00 (khong affiliate, Share to Instagram bi tat lai do bug cu), TikTok hen 23/12 12:00. Tiep: cap nhat calendar.md dong 47.
+- 20/12 20:58 [57178a4c] bai 47 HOAN TAT toan bo: da cap nhat content/calendar.md dong 47 (trang thai da hen gio, du link YouTube/FB/TikTok). Chuyen sang bai 20 (GIANG SINH: thiep Noel tu anh gia dinh bang Gemini, hen 24/12 12:00).
+- 20/12 21:01 [57178a4c] ■ Xong: Hết 60 phút, đã xong bài 46, 47. Phiên kế làm tiếp ngay.
+- 20/12 21:01 ⏭ Làm liên tục: còn bài 20
+- 20/12 21:01 [d0301791] ▶ Bắt đầu (content_make)
+- 20/12 21:06 [d0301791] Content: bai 20: da tu thu that Gemini free (tro chuyen tam thoi) 20/12 - vi khong co anh gia dinh that cua anh Huy, da dung Nano Banana 3 tao 1 anh MINH HOA gia dinh 4 nguoi hoat hinh (khong phai nguoi that) lam anh mau demo, luu content/clips/20-gia-dinh-mau.png. Sau do dinh kem anh nay va xin Gemini bien thanh thiep Noel co chu tieng Viet (Giang Sinh An Lanh + Ca nha chuc ban mot mua le am ap). Ket qua DUNG: chu tieng Viet co dau chuan, khong sai chinh ta, khung thiep dep, tuyet roi nhe. Anh: content/clips/20-gia-dinh-mau.png (truoc), 20-thiep-ket-qua.png (sau/ket qua), 20-chu-giang-sinh.png (zoom chu). Tiep: viet kich ban content/scripts/20-thiep-noel.md (theme giay hoac sang, khac bai 47 chanh), ghi ro trong kich ban la dung anh mau minh hoa khong phai anh that.
+- 20/12 21:10 [d0301791] Content: bai 20: render XONG THAT (output/20-thiep-noel.mp4, 50.5s). QA OK (1 canh bao nhe cau doc dau 21 chu - khong chan), xem anh qa khung 0 co du hook+ket qua (thiep Noel), khong trong. Tiep: upload.py upload hen 24/12 12:00.
+- 20/12 21:11 [d0301791] Content: bai 20: da upload.py upload: YouTube hen gio 24/12/2026 12:00 https://youtube.com/shorts/YiDp-hnKw6I, nhan AI bat. KHONG affiliate (dung quy dinh, chi bai 45/46). Tiep: nen video cho FB, hen gio Facebook Reel 24/12 12:00 (KHONG affiliate).
+- 20/12 21:15 [d0301791] Content: bai 20: da hen gio Facebook Reel 24/12 12:00 (xac nhan qua Content Library: 'Dec 24, 2026, 12:00 PM'). KHONG gan affiliate (dung quy dinh). AI label bat. Share to Instagram tu tat lai thanh Off sau khi bam Schedule (bug cu da biet, giong cac bai 42-44,46,47) - ghi FB hen (khong FB+IG). Tiep: hen gio TikTok 24/12 12:00 (24/12 chua co bai TikTok nao khac, khong dung nhip).
+- 20/12 21:19 [d0301791] Content: bai 20: da hen gio TikTok 24/12 12:00, nhan AI da xac nhan qua find (ref_211 on, Nha sang tao da gan nhan do AI tao), kiem tra ban quyen nhac: khong phat hien van de. Ca 3 nen tang xong: YouTube hYiDp-hnKw6I hen 24/12 12:00, FB hen 24/12 12:00 (khong affiliate, Share to Instagram tat do loi cu), TikTok hen 24/12 12:00. Tiep theo: cap nhat calendar.md dong 20 sang 'da hen gio'.
+- 20/12 21:20 [d0301791] Content: bai 20 (THIEP NOEL) HOAN TAT - bai CUOI trong dot lam lien tuc 20/12 (45,32,43,46,47,20). calendar.md dong 20 da cap nhat 'da hen gio' voi day du 3 link/xac nhan. Bao cao PM xong.
