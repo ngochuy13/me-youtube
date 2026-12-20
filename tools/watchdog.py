@@ -119,6 +119,24 @@ def check_render(_c):
     yield f"render:{s['name']}", f"Video {s['name']} {why}.", "auto", lambda: render.start(str(files[0])) == 0
 
 
+def ollama_load_error(log=None, minutes=20):
+    """Lần nạp model gần nhất trong `minutes` phút bị hỏng (20/12: CUDA không hợp driver) → lý do; nạp lại được rồi thì None."""
+    log = log or Path(os.environ["LOCALAPPDATA"]) / "Ollama/server.log"
+    try:
+        with open(log, "rb") as f:
+            f.seek(max(0, os.path.getsize(log) - 300_000))
+            lines = f.read().decode("utf-8", "replace").splitlines()
+    except OSError:
+        return None
+    for ln in reversed(lines):
+        if '| 200 |' in ln and "POST" in ln:
+            return None
+        if 'msg="Load failed"' in ln:
+            t = dt.datetime.fromisoformat(ln[5:24])
+            return ln.split("error=", 1)[-1].strip('"')[:150] if NOW() - t < dt.timedelta(minutes=minutes) else None
+    return None
+
+
 def check_ollama(_c):
     lnk = Path(os.environ["APPDATA"]) / "Microsoft/Windows/Start Menu/Programs/Startup/Ollama.lnk"
     if lnk.exists() and uptime_min() > 10 and not http_ok("http://127.0.0.1:11434/api/version"):
@@ -126,6 +144,9 @@ def check_ollama(_c):
             os.startfile(lnk)
             return True
         yield "ollama", "Ollama (Qwen trên máy) không trả lời.", "auto", fix
+    bad = ollama_load_error()
+    if bad:
+        yield "ollama-model", f"Ollama trả lời nhưng nạp model bị sập: {bad}", "claude", None
 
 
 def check_queue(c):
@@ -136,7 +157,7 @@ def check_queue(c):
                      "SELECT 1 FROM runs r WHERE r.id>runs.id AND r.ok=1 AND r.kinds<>'self_fix') ORDER BY id DESC LIMIT 1",
                      ((NOW() - dt.timedelta(days=1)).isoformat(),)).fetchone()
     if last:
-        n = c.execute("SELECT COUNT(*) FROM runs WHERE ok=0 AND id>COALESCE((SELECT MAX(id) FROM runs WHERE ok=1 AND kinds<>'self_fix'),0)"
+        n = c.execute("SELECT COUNT(DISTINCT COALESCE(session,id)) FROM runs WHERE ok=0 AND id>COALESCE((SELECT MAX(id) FROM runs WHERE ok=1 AND kinds<>'self_fix'),0)"
                       ).fetchone()[0]
         what = " ".join((last["summary"] or "không rõ").split())[:200]
         yield ("agent-loi" if n < 3 else "agent-loi-3"), f"Agent lỗi {n} lần liền ({last['kinds']}): {what}", \

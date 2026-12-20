@@ -44,6 +44,7 @@ PROGRESS = ROOT / "memory/progress.md"    # sổ tiến độ: tắt máy giữa
 RUN_LOG = STATE / "runs.log"
 PY = ROOT / ".venv/Scripts/python.exe"
 WORKER_TIMEOUT = 60 * 60          # 1 phiên tối đa 60 phút
+CUT_USD_MIN = 0.08                # phiên bị cắt vì hết giờ không trả về chi phí → ước theo phút để mức tuần không đếm thiếu
 MAX_MSG_PER_DAY = 3
 AUTH_NAG_H = 3                    # token hỏng → nhắc anh lại sau bấy nhiêu giờ
 QUIET = (23, 7)                   # giờ im lặng
@@ -578,6 +579,28 @@ def worker(c, force=False):
         release_lock()
 
 
+def limit_reset(text):
+    """Claude báo hết lượt của gói ("hit your session limit · resets 7:50pm") → giờ chạy lại được; không phải thì None."""
+    if not re.search(r"hit your .{0,30}limit|usage limit reached", text or "", re.I):
+        return None
+    n = NOW()
+    m = re.search(r"resets\s+(?:([A-Z][a-z]{2})[a-z]*\s+(\d{1,2}),?\s+(?:at\s+)?)?(\d{1,2})(?::(\d\d))?\s*([ap])m", text, re.I)
+    if not m:
+        return n + dt.timedelta(hours=1)
+    mon, day, h, mi, ap = m.groups()
+    t = n.replace(hour=int(h) % 12 + (12 if ap.lower() == "p" else 0), minute=int(mi or 0), second=0, microsecond=0)
+    if mon:
+        months = "jan feb mar apr may jun jul aug sep oct nov dec".split()
+        if mon.lower() not in months:
+            return n + dt.timedelta(hours=1)
+        t = t.replace(month=months.index(mon.lower()) + 1, day=int(day))
+        if t < n - dt.timedelta(days=1):
+            t = t.replace(year=t.year + 1)
+    elif t <= n:
+        t += dt.timedelta(days=1)
+    return max(t, n) + dt.timedelta(minutes=2)
+
+
 def _work(c, force=False):
     q = "SELECT * FROM events WHERE status='pending'" + ("" if force else " AND ready<=?")
     evs = c.execute(q + " ORDER BY id", () if force else (NOW().isoformat(),)).fetchall()
@@ -647,23 +670,37 @@ def _work(c, force=False):
             summary = (r.stdout or r.stderr)[-400:]
     except subprocess.TimeoutExpired:
         ok, summary = False, "quá 60 phút"
+        meta = {"total_cost_usd": round(WORKER_TIMEOUT / 60 * CUT_USD_MIN, 2)}
+        sp = sprint_get(c)
+        if sp and "content_make" in kinds:      # làm liên tục: hết giờ nhưng có xong bài → không phải lỗi, phiên kế làm tiếp ngay
+            left = sprint_left(sp["ids"])
+            won = [i for i in sp.get("left", sp["ids"]) if i not in left]
+            if won:
+                ok, summary = True, f"Hết 60 phút, đã xong bài {', '.join(map(str, won))}. Phiên kế làm tiếp ngay."
     if resume and not ok and "No conversation found" in summary:   # phiên cũ mất → lần sau chạy phiên mới
         log("phiên cũ không còn, lần sau chạy mới")
-    note(("■ Xong: " if ok else "✖ Lỗi: ") + summary.replace("\n", " ")[:200], sid)
+    wait = None if ok else limit_reset(summary)      # hết lượt của gói: không phải lỗi, chờ đúng giờ mở lại
+    if wait:
+        summary = f"Gói Claude hết lượt, {wait:%H:%M %d/%m} tự làm tiếp."
+        queue_msg(c, "alert", summary + " Bài đã hẹn giờ vẫn lên bình thường.")
+    note(("■ Xong: " if ok else "⏸ " if wait else "✖ Lỗi: ") + summary.replace("\n", " ")[:200], sid)
     log(("OK " if ok else "LỖI ") + summary.replace("\n", " ")[:400])
     if ok:
         c.execute(f"UPDATE events SET status='done', done=? WHERE id IN ({','.join('?' * len(ids))})",
                   [NOW().isoformat()] + ids)
+    elif wait:
+        c.execute(f"UPDATE events SET status='pending', tries=tries-1, ready=? WHERE id IN ({','.join('?' * len(ids))})",
+                  [wait.isoformat()] + ids)
     else:  # thử lại lần sau; hỏng 3 lần → bỏ và báo anh
         c.execute(f"UPDATE events SET status=CASE WHEN tries>=3 THEN 'failed' ELSE 'pending' END, "
                   f"ready=? WHERE id IN ({','.join('?' * len(ids))})",
-                  [(NOW() + dt.timedelta(minutes=30)).isoformat()] + ids)
+                  [(NOW() + dt.timedelta(minutes=0 if sprint_get(c) and summary == "quá 60 phút" else 30)).isoformat()] + ids)
         if any(e["tries"] + 1 >= 3 for e in evs):
             queue_msg(c, "alert", f"Agent chạy lỗi 3 lần ({summary[:120]}). Xem state/runs.log.", urgent=1)
     commits = git("log", "--format=%h %s", f"{head0}..HEAD") if head0 else ""
     files = git("diff", "--name-only", head0, "HEAD") if head0 else ""
     c.execute("UPDATE runs SET ended=?, ok=?, summary=?, cost=?, turns=?, commits=?, files=? WHERE id=?",
-              (NOW().isoformat(), int(ok), (meta.get("result") or summary)[:8000], meta.get("total_cost_usd"),
+              (NOW().isoformat(), -1 if wait else int(ok), (summary if wait else meta.get("result") or summary)[:8000], meta.get("total_cost_usd"),
                meta.get("num_turns"), commits, files, run_id))
     if ok and rnd and any(e["type"] == CYCLE_TYPES[-1] for e in evs):
         c.execute("UPDATE rounds SET ended=? WHERE id=?", (NOW().isoformat(), rnd))
