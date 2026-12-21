@@ -1,6 +1,7 @@
 # Bản tin Marketing — 21/12 13:2x (cập nhật mục Bài thắng + Số liệu + Bình luận 13:28; Xu hướng giữ nguyên bản 21/12 13:1x)
 
 ## Xu hướng đáng làm (xếp theo ưu tiên — cập nhật 21/12, web search 2 lượt)
+- [script 21/12 16:48, qwen3:8b, chưa kiểm] Điều khiển Mac bằng Gemini (có free VN) · Đọc chính tả và dịch trực tiếp (có free VN) · Claude Quick Write và dịch trực tiếp (chưa rõ free VN) · ChatGPT cập nhật mới (không free VN) — chi tiết `docs/scout/trend.md`
 - ƯU TIÊN 1 (giữ): Gemini Tasks free 190 nước (có VN) — bài 40 vẫn chờ anh duyệt màn xin quyền rộng; gợi ý thử chỉ bật Gmail tắt Calendar/Drive trước khi quyết. Không có tin mới hơn từ 18/12.
 - MỚI: **Claude Sheets** + Claude Whiteboards — Anthropic mở free cho mọi người dùng từ 17-18/12/2026, tạo/sửa bảng tính ngay trong chat Claude. Hợp nhóm "Excel/bảng" đang thấp nhất kênh (24 view TB) — góc mới (dùng Claude thay ChatGPT/Gemini). Đã thêm ý tưởng bài 48 (21/12 21:30). Tự thử trên claude.ai trước khi dựng.
 - MỚI: **NotebookLM Data Tables** — so sánh nhiều tài liệu thành bảng trong vài chục giây, hợp nhóm học tập (đang cao nhất kênh, 417 view TB), khác góc bài 23 (hỏi đáp tài liệu). Đã thêm ý tưởng bài 49 (22/12 07:00).
@@ -10,14 +11,18 @@
 - Mùa lễ Noel/tổng kết năm — đã gán bài 20, 26, 29.
 
 ## Bài thắng — 21/12 13:2x: VẪN CHƯA CÓ BÀI THẮNG, "đề tài hút view" mở rộng 3→6 bài
+- Script 21/12 16:44: ỨNG VIÊN THẮNG chờ Claude đọc % ở lại xem Studio: bài 41 (603 view, tương tác None%), bài 42 (656 view, tương tác None%), bài 44 (544 view, tương tác None%)
 - **Đề tài hút view (đổi hook, không làm loạt mới):** bài 16(669 view),17(541),18(615) + **MỚI 41(603, 4,3% ở lại xem),42(656, 5,0%),44(544, 6,0%)** — 94–97% view từ Trang Shorts, ở lại xem 4–7%. 41/42/44 đăng liền 3 ngày 19–20/12 giống hệt mẫu 16/17/18 cùng ngày 13/12 → nghi sóng đẩy thuật toán theo đợt, không do đề tài (41,42 = ảnh; 44 = tiếng Anh, vẫn cùng % ở lại xem thấp). Hook vẫn là nút thắt chính.
 - **Đáng theo dõi, chưa kết luận:** bài 45 "chấm bài sai bước" — 169 view (mới 1h), ở lại xem 25,4% (gấp 4-6 lần nhóm trên, vẫn <40%) — Content theo dõi thêm, chưa làm loạt.
 - Chưa đủ mẫu, không đổi: bài 22 (24 view), 23 (6 view).
 - TB view/nhóm (TB kênh mới 203/bài): **ảnh 342 (4: 08,22,41,42)** mới nổi · học tập/tiếng Anh 386 (6: 15,16,18,21,44,45) · email khó nói 222 (5) · câu lệnh 54 (6) · Excel/bảng 24 (4). Bài view cao trong nhóm ảnh/học tập đăng sát ngày nhau → có thể do đợt đẩy, chưa chắc do đề tài.
 
-## Số liệu (đọc 21/12 13:2x — `upload.py stats` + Data API viewCount + Chrome Studio cho 41/42/44/45)
-- Bài 16/17/18/21/25/35/36/22/23 (cũ): view gần như không đổi so 19/12, giữ nguyên kết luận cũ (ở lại xem thấp hoặc chưa đủ mẫu). Sub tổng kênh: `stats` không in số tổng kỳ này, cần Studio Trang tổng quan nếu cần số chính xác.
-- TikTok (8 bài tới 24/12, có 3 bài mới 20-21/12): vẫn 0 xem/0 thích/0 bình luận toàn bộ dù YouTube cùng kỳ có bài hàng trăm view. Facebook vẫn 4 follower (view Reel 2–206, không đột biến như YouTube); Instagram vẫn 44 follower, chưa hiện lưới bài.
+## Số liệu
+- Script gom 21/12 16:50 (0 token), bảng đủ: `docs/scout/report.md`. TB 160 view/bài.
+- Không bài nào tăng view so với lần gom trước.
+- Tương tác cao nhất (≥100 view): bài 04 (205 view, tương tác 15.6%), bài 16 (670 view, tương tác 10.5%)
+- Tương tác thấp nhất (≥100 view): bài 13 (209 view, tương tác 5.7%), bài 15 (124 view, tương tác 6.5%) → hook yếu
+- TB view theo nhóm: học tập/tiếng Anh 266 · ảnh 228 · email/tin nhắn 186 · khác 134 · câu lệnh 63 · Excel/bảng 19
 
 ## Khán giả hỏi gì (từ bình luận)
 - Kiểm lại 21/12 13:28 (cách lần trước ~3 ngày, sau khi bài 41/42/44 lên trăm view và bài 45 mới đăng): **vẫn không đổi** — 0 bình luận khán giả thật cần trả lời trên cả 4 nền tảng, dù view đã tăng mạnh.

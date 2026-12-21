@@ -1,14 +1,15 @@
 # Bảng việc của PM
 
-Vòng 21/12 13:3x — content_make (bài 48 Claude Sheets), XONG (có sự cố đã xử lý). PM lỡ giao bài 48 cho Content
-2 LẦN (lần 1 kiểm quá sớm lúc agent nền chưa kịp ghi gì, tưởng nhầm là thất bại, giao lại lần 2 trong khi lần 1 vẫn
-đang chạy) → 2 phiên Content cùng làm 1 bài song song. Phiên 2 (giao lại) đã tự thử mẹo/viết kịch bản/render/QA/
-đăng YouTube+FB trước; phiên 1 phát hiện trùng lúc đang render thì TỰ DỪNG — KHÔNG có bài đăng trùng ở nền tảng
-nào (đã kiểm: chỉ 1 video YouTube, 1 lịch FB). Kết quả bài 48: Claude Sheets đúng như mô tả (công thức SUM thật,
-tự cập nhật) — YouTube https://youtube.com/shorts/xlz6fVRWqXI (hẹn 21:30), FB hẹn 21:30 (Share-to-Instagram lại
-bị tắt khi Schedule — bug cũ), TikTok CHƯA đăng (nhịp 2 bài/ngày đã dùng hết: bài 45 12:00 + bài 43 19:00) — xếp
-bù khung trống ≥3h sau. calendar.md dòng 48 → "đã hẹn giờ". BÀI HỌC: giao Agent chạy nền thì chờ notification
-thật, đừng kiểm file ngay sau vài chục giây rồi vội giao lại — dễ ra 2 phiên song song.
+Vòng 21/12 18:3x — content_make (bài 49 NotebookLM Data Tables + bù TikTok bài 48), XONG, không trùng/không lỗi.
+Bài 49: tự thử thật trên NotebookLM (Data Tables so sánh 3 nguồn), hook đổi hướng trước/sau lộn xộn→có cấu trúc
+(tránh khuôn 16/17/18/41/42/44 theo cảnh báo brief) — YouTube https://youtube.com/shorts/RFp5DHMLMww hẹn 22/12
+07:00, FB hẹn 22/12 07:00 (IG tắt — bug cũ), TikTok hẹn 23/12 19:00. Bài 48 TikTok bù: hẹn 22/12 07:00. Content
+TỰ PHÁT HIỆN xung đột nhịp: bài 46 đã chiếm sẵn TikTok 22/12 12:00 trước khi PM giao việc — nếu thêm cả bài 48+49
+vào 22/12 sẽ thành 3 bài/ngày (vi phạm luật 2 bài/ngày); đã tự xếp lại: 22/12 = bài 48(07:00)+46(12:00), 23/12 =
+bài 47(12:00, có sẵn)+49(19:00) — cả 2 ngày đúng 2 bài, cách ≥3h. calendar.md dòng 48, 49 → "đã hẹn giờ".
+BÀI HỌC: trước khi giao Content hẹn TikTok bài mới, PM nên tự soát calendar.md xem khung ngày đó đã có bài nào
+hẹn sẵn chưa, để không đưa gợi ý giờ sai cho Content (lần này Content tự sửa đúng, không hỏng gì, nhưng PM nên
+soát trước lần sau để đỡ phải tự sửa giữa chừng).
 
 Vòng 21/12 13:2x — mkt_report + mkt_comments, XONG. VẪN CHƯA CÓ BÀI THẮNG (luật: ≥100 view + ≥2 lần TB + ≥40% ở
 lại xem). "Đề tài hút view" (view cao, ở lại xem <7%) mở rộng 6 bài: 16/17/18/41/42/44 — nghi sóng đẩy thuật toán
