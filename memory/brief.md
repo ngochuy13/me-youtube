@@ -1,4 +1,4 @@
-# Bản tin Marketing — 21/12 13:1x (chỉ cập nhật mục Xu hướng; tra web mới, 3 ngày sau lần 18/12)
+# Bản tin Marketing — 21/12 13:2x (cập nhật mục Bài thắng + Số liệu; Xu hướng giữ nguyên bản 21/12 13:1x)
 
 ## Xu hướng đáng làm (xếp theo ưu tiên — cập nhật 21/12, web search 2 lượt)
 - ƯU TIÊN 1 (giữ): Gemini Tasks free 190 nước (có VN) — bài 40 vẫn chờ anh duyệt màn xin quyền rộng; gợi ý thử chỉ bật Gmail tắt Calendar/Drive trước khi quyết. Không có tin mới hơn từ 18/12.
@@ -9,20 +9,15 @@
 - Giữ nguyên (chưa có tin mới hơn 18/12): Copilot free Think Deeper+Voice · Gemini Skills (nối bài 47) · Gemini nhớ hội thoại · Nano Banana 3 (nối 08/20) · Gemini Notebook flashcard (nối 23).
 - Mùa lễ Noel/tổng kết năm — đã gán bài 20, 26, 29.
 
-## Bài thắng — 19/12 trưa: CHƯA CÓ BÀI THẮNG (sửa lại theo luật xếp loại mới, marketing.md)
-- **Đề tài hút view (giữ đề tài, đổi hook):** bài 16 (668 view), 18 (615), 17 (539) — 91–97% view từ **Trang Shorts**, không phải Tìm kiếm; ở lại xem chỉ ~5–7%. Cả 3 đăng chiều 13/12 nên có thể do ngày đó được đẩy → thử lại bằng bài 44–47, mỗi bài 1 ngày.
-- **Chưa đủ mẫu, KHÔNG làm thêm loạt:** bài 22 (61,5% ở lại xem nhưng mới 19 view), bài 23 (50%, 6 view). Bài 41, 42 đã hẹn giờ là phép thử cho khuôn này; bài 43 chờ số của chúng.
-- View trung bình theo nhóm: học tập/tiếng Anh 417 (4 bài) · email/tin nhắn khó nói 222 (5) · sửa ảnh 86 (1) · câu lệnh 54 (6) · Excel/bảng/hoá đơn 24 (4).
+## Bài thắng — 21/12 13:2x: VẪN CHƯA CÓ BÀI THẮNG, "đề tài hút view" mở rộng 3→6 bài
+- **Đề tài hút view (đổi hook, không làm loạt mới):** bài 16(669 view),17(541),18(615) + **MỚI 41(603, 4,3% ở lại xem),42(656, 5,0%),44(544, 6,0%)** — 94–97% view từ Trang Shorts, ở lại xem 4–7%. 41/42/44 đăng liền 3 ngày 19–20/12 giống hệt mẫu 16/17/18 cùng ngày 13/12 → nghi sóng đẩy thuật toán theo đợt, không do đề tài (41,42 = ảnh; 44 = tiếng Anh, vẫn cùng % ở lại xem thấp). Hook vẫn là nút thắt chính.
+- **Đáng theo dõi, chưa kết luận:** bài 45 "chấm bài sai bước" — 169 view (mới 1h), ở lại xem 25,4% (gấp 4-6 lần nhóm trên, vẫn <40%) — Content theo dõi thêm, chưa làm loạt.
+- Chưa đủ mẫu, không đổi: bài 22 (24 view), 23 (6 view).
+- TB view/nhóm (TB kênh mới 203/bài): **ảnh 342 (4: 08,22,41,42)** mới nổi · học tập/tiếng Anh 386 (6: 15,16,18,21,44,45) · email khó nói 222 (5) · câu lệnh 54 (6) · Excel/bảng 24 (4). Bài view cao trong nhóm ảnh/học tập đăng sát ngày nhau → có thể do đợt đẩy, chưa chắc do đề tài.
 
-## Số liệu (đọc 19/12 sáng — API `upload.py stats` đã chạy lại + đối chiếu Chrome Studio/TikTok/FB/IG)
-- **% ở lại xem cao nhất (chưa đủ mẫu): bài 22** — 61,5% ở lại xem, 21 xem (+3), 1 like — không đổi đáng kể so với 18/12, chưa kết luận được.
-- **Nhì: bài 23** — 50,0% ở lại xem, 6 xem, 1 like — ổn định.
-- **Kém, không đổi:** bài 35 (6,1% ở lại xem, 195 xem) và bài 36 (12,8%, 105 xem) — cả 2 không có view mới trong 48h qua (Studio báo "Không đủ dữ liệu"), xác nhận loạt "khó nói" vẫn dừng kém, không tự cải thiện.
-- Các bài view cao cũ (16: 657 xem · 17: 539 xem, +1 sub trong kỳ · 18: 615 xem · 21: 262 xem · 25: 49 xem) — số liệu API khớp số Chrome đọc 18/12, không tăng/giảm bất thường; vẫn giữ kết luận cũ (% ở lại xem thấp; view đến từ Trang Shorts).
-- Tổng kênh: **2 sub — xác nhận lại KHÔNG đổi** (Trang tổng quan Studio), dù API hiện +1 sub gắn với bài 17 trong kỳ đọc — tổng thực tế kênh vẫn 2. 28 ngày gần nhất: 3,4K xem, 2,9 giờ xem.
-- TikTok (Studio, kiểm cả bài 11 "ghi chú họp" đăng 18/12 17:36): **vẫn 0 xem/0 thích/0 bình luận** sau ~15 tiếng, cùng tình trạng bất thường như các bài trước — chưa tự hồi phục.
-- Facebook trang "Dev . AI Dùng Ngay": vẫn 4 follower (không đổi); lượt xem Reel đọc nhanh 3–237 (gần giống khoảng cũ 3–236) — chưa thấy bài nào bật hẳn lên.
-- Instagram @ngochuy13: vẫn 44 follower (không đổi); trang vẫn chỉ hiện follower, **không hiện lưới bài/số bài đăng** qua Chrome — chưa xác nhận được lỗi cross-post đã sửa hay chưa, giữ nguyên tình trạng đã báo anh.
+## Số liệu (đọc 21/12 13:2x — `upload.py stats` + Data API viewCount + Chrome Studio cho 41/42/44/45)
+- Bài 16/17/18/21/25/35/36/22/23 (cũ): view gần như không đổi so 19/12, giữ nguyên kết luận cũ (ở lại xem thấp hoặc chưa đủ mẫu). Sub tổng kênh: `stats` không in số tổng kỳ này, cần Studio Trang tổng quan nếu cần số chính xác.
+- TikTok (8 bài tới 24/12, có 3 bài mới 20-21/12): vẫn 0 xem/0 thích/0 bình luận toàn bộ dù YouTube cùng kỳ có bài hàng trăm view. Facebook vẫn 4 follower (view Reel 2–206, không đột biến như YouTube); Instagram vẫn 44 follower, chưa hiện lưới bài.
 
 ## Khán giả hỏi gì (từ bình luận)
 - Kiểm lại 19/12 ~10:1x (cách lần trước ~20 tiếng, API YouTube đã sống lại): **đã kiểm lại, không đổi** so với 18/12 17:4x — vẫn 0 bình luận khán giả thật cần trả lời trên cả 4 nền tảng.
@@ -36,7 +31,7 @@
 - Chưa làm lượt này (ngoài phạm vi việc được giao).
 
 ## Đề xuất cho Content
-1. **Làm bài 44–47 (học tập/tiếng Anh) với hook mới**, mỗi ngày 1 bài khung 12:00 từ 20/12. Không thêm bài khuôn 22/23 cho tới khi bài 41, 42 có ≥ 100 view.
+1. Bài 41,42,44 đã có đủ view (544-656) nhưng ở lại xem chỉ 4,3-6,0% → xác nhận "đề tài hút view", đổi hook khi làm bài 46/47 (đã hẹn giờ, không sửa kịch bản nữa) và các bài sau; không thêm bài khuôn 22/23.
 2. **Xem lại loạt khó nói 37-39** trước khi dựng tiếp — bài 35, 36 xác nhận % ở lại xem vẫn thấp (6,1-12,7%), cùng vấn đề bài 13-15; cân nhắc đổi hook hoặc tạm dừng loạt.
 3. Bài 16/17/18/21/25 — % ở lại xem thấp (4,8-7,1%) dù một số view cao nhờ Trang Shorts; không cần sửa gấp nhưng tránh lặp khuôn hook tương tự khi làm bài mới.
 4. TikTok 0 view kéo dài kể cả bài mới đăng hôm nay — cân nhắc báo anh kiểm lại "Trạng thái tài khoản" trong app.

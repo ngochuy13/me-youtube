@@ -1,10 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 19/12 18:46 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $8.4 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 19/12 18:46 ⏭ Hẹn mkt_trend lúc 19:46
-- 19/12 19:46 ⏭ Bỏ qua Xu hướng — hôm nay đã tiêu $20.2 (mức ngày $18), để dành cho làm bài (không mở Claude, 0 token)
-- 19/12 19:46 ⏭ Hẹn mkt_report lúc 19:46
-- 19/12 19:46 ⏭ Bỏ qua Số liệu — hôm nay đã tiêu $20.2 (mức ngày $18), để dành cho làm bài (không mở Claude, 0 token)
 - 19/12 19:46 ⏭ Hẹn mkt_comments lúc 19:46
 - 19/12 19:46 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $20.2 (mức ngày $18), để dành cho làm bài (không mở Claude, 0 token)
 - 19/12 19:46 ⏭ Hẹn content_make lúc 19:46
@@ -80,3 +75,8 @@
 - 21/12 13:13 [6874c5de] ▶ Bắt đầu (mkt_trend)
 - 21/12 13:16 [6874c5de] Marketing: tra xu huong 21/12 xong (web search 2 luot, qua 3 ngay tu 18/12). Tim moi: Claude Sheets/Whiteboards mo free 17-18/12 (hop nhom Excel/bang dang thap nhat kenh), NotebookLM Data Tables (so sanh tai lieu, hop nhom hoc tap cao nhat kenh), Claude Voice Mode nang cap. Khong theo: Gemini Agent moi va Computer Use Mac (chua toi VN / khong phai web). Da ghi docs/research.md muc Trend, them y tuong bai 48 (21/12 21:30, Claude Sheets) va bai 49 (22/12 07:00, NotebookLM Data Tables) vao content/calendar.md, cap nhat brief.md muc Xu huong.
 - 21/12 13:17 [6874c5de] mkt_trend xong: tra web 2 luot (qua 24h tu 18/12), 3 tin moi (Claude Sheets+Whiteboards free 17-18/12, NotebookLM Data Tables, Claude Voice Mode nang cap). Da ghi research.md, brief.md, them 2 dong y tuong calendar.md: bai 48 (21/12 21:30 Claude Sheets) va bai 49 (22/12 07:00 NotebookLM Data Tables). Tiep theo: Content tu thu 2 meo nay qua Chrome truoc khi viet kich ban.
+- 21/12 13:17 [6874c5de] ■ Xong: Xong vòng mkt_trend: Marketing tra lại xu hướng (3 tin mới — Claude Sheets, NotebookLM Data Tables, Claude Voice Mode), thêm 2 ý tưởng vào lịch (bài 48, 49), cập nhật research.md/brief.md, đã kiểm khớ
+- 21/12 13:17 ⏭ Hẹn mkt_report lúc 13:17
+- 21/12 13:17 [68d5f2bf] ▶ Bắt đầu (mkt_report)
+- 21/12 13:24 [68d5f2bf] Marketing: đọc số liệu 21/12 13:2x — bài 41(603 view),42(656),44(544) vừa public đều có ở lại xem chỉ 4-6% (Studio), giống bài 16/17/18: đề tài hút view mở rộng 3->6 bài, vẫn CHƯA CÓ BÀI THẮNG. Bài 45 mới (169 view, 25,4% ở lại xem) đáng theo dõi. TikTok vẫn 0 view toàn bộ. Đã cập nhật memory/brief.md mục Bài thắng + Số liệu, không sửa calendar.md (không có bài thắng đủ điều kiện để làm loạt).
+- 21/12 13:25 [68d5f2bf] Marketing: doc so lieu 21/12 13:2x xong. Van CHUA CO BAI THANG. 'De tai hut view' mo rong 3->6 bai: 41(603v,4.3%),42(656v,5.0%),44(544v,6.0%) giong het mau 16/17/18 - nghi song day thuat toan hon la do de tai. Dang theo doi: bai 45 'cham bai sai buoc' 169 view/25.4% o lai xem (moi 1h, chua ket luan). TikTok van 0 view toan bo 8 bai. Da cap nhat brief.md (Bai thang, So lieu), KHONG sua calendar.md vi khong co bai thang du dieu kien. Tiep theo: Content doi hook khi lam bai moi, khong lap khuon 16/17/18/41/42/44.

@@ -26,3 +26,4 @@
 - 20/12 15:34 [msg] Agent đang tiết kiệm token: hôm nay đã tiêu $5.8. Việc ít quan trọng tạm dừng; bài đã hẹn giờ vẫn lên bình thường.
 - 20/12 15:34 [msg] Agent đang tiết kiệm token: hôm nay đã tiêu $5.8, gấp đôi mức ngày — làm tiếp ngày mai. Việc ít quan trọng tạm dừng; bài đã hẹn giờ vẫn lên bình thường.
 - 20/12 15:34 [msg] Agent đang tiết kiệm token: 5 giờ qua đã tiêu $8.3. Việc ít quan trọng tạm dừng; bài đã hẹn giờ vẫn lên bình thường.
+- 21/12 13:17 [msg] Agent làm liên tục xong: các bài 45, 32, 43, 46, 47, 20 đã hẹn giờ/đăng hết.

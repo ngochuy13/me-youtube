@@ -181,4 +181,5 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 
 ## 2026-12-21
 - 13:1x mkt_trend: tra web lại (quá 24h từ 18/12), 3 tin mới (Claude Sheets+Whiteboards free 17-18/12, NotebookLM Data Tables, Claude Voice Mode nâng cấp). Thêm 2 ý tưởng calendar.md: bài 48 (21/12 21:30, Claude Sheets, nhóm Excel/bảng yếu nhất kênh), bài 49 (22/12 07:00, NotebookLM Data Tables, nhóm học tập mạnh nhất). Content cần tự thử 2 mẹo này qua Chrome trước khi viết kịch bản.
+- 13:2x mkt_report: đọc lại số liệu 4 nền tảng, vẫn CHƯA CÓ BÀI THẮNG. "Đề tài hút view" (view cao, ở lại xem <40%) mở rộng 3→6 bài: thêm 41 (603v, 4,3%), 42 (656v, 5,0%), 44 (544v, 6,0%) — nghi sóng đẩy thuật toán, không do đề tài. Đáng theo dõi: bài 45 169v/25,4% ở lại xem (mới 1h, chưa kết luận). TikTok vẫn 0 view toàn bộ 8 bài. Không sửa calendar.md (không có bài thắng đủ điều kiện).
 
