@@ -1,6 +1,7 @@
 """Dựng video TÁCH khỏi phiên Claude: phiên tắt thì bản dựng vẫn chạy tiếp (19–20/12/2026 bài 32 chết 3 lần vì chạy nền trong phiên).
 
   render.py start <kịch bản> [--force]   bắt đầu dựng (chỉ 1 bản mỗi lúc); đã có mp4 mới hơn kịch bản → báo XONG luôn
+                                         trước khi dựng: tools/review_script.py soát kịch bản; lần đầu có lỗi → mã 3, sửa rồi start lại
   render.py wait  <kịch bản> [giây]      chờ tối đa N giây (mặc định 540): XONG (mã 0) · ĐANG DỰNG (mã 2) · LỖI (mã 1)
   render.py status                       bản nào đang dựng
 """
@@ -61,6 +62,10 @@ def start(script, force=False):
     if finished(p, mp4) and not force:
         print(f"XONG sẵn: {mp4}")
         return 0
+    if not force:                         # 21/12/2026: phiên mới (Haiku) soát kịch bản trước khi tốn công dựng
+        from review_script import gate
+        if not gate(p):
+            return 3
     mp4.parent.mkdir(exist_ok=True)
     cmd = [str(PY), "-X", "utf8", str(Path(__file__).resolve()), "_run", str(p)]
     with lg.open("w", encoding="utf-8") as f:

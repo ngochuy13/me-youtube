@@ -50,6 +50,10 @@ AUTH_NAG_H = 3                    # token hỏng → nhắc anh lại sau bấy 
 QUIET = (23, 7)                   # giờ im lặng
 NOWIN = getattr(subprocess, "CREATE_NO_WINDOW", 0)   # chạy ngầm, không bật cửa sổ đen
 MODEL = os.environ.get("AGENT_MODEL", "sonnet")
+# 21/12/2026 (anh duyệt): việc nhẹ — script đã gom sẵn, Claude chỉ đọc + viết ngắn — chạy Haiku cho rẻ.
+# Lần đầu mới dùng Haiku; Haiku hỏng thì lần thử lại tự về MODEL (Sonnet). Dựng/tối ưu bài luôn MODEL.
+LIGHT_MODEL = os.environ.get("AGENT_LIGHT_MODEL", "haiku")
+LIGHT_KINDS = {"mkt_comments", "mkt_report"}
 
 # Sự kiện nào đợi gom bao lâu trước khi đánh thức Claude (phút).
 BATCH_DELAY = {"user": 0, "answer": 0}
@@ -305,7 +309,8 @@ Cách xử lý từng loại:
   5. Cập nhật memory/board.md (≤ 30 dòng, ghi đè): vòng hiện tại, team nào vừa làm gì, việc dở, quyết định cho việc kế.
 - check_stats: giao team marketing. Follow-up đăng bài/Reel (vd. publish_due): giao team content.
 - DỰNG VIDEO: chỉ dùng `{py} tools\\render.py start <kịch bản>` rồi `render.py wait <kịch bản>` (gọi lại tới khi XONG). KHÔNG chạy
-  make_video.py trực tiếp hay chạy nền: phiên tắt là bản dựng chết (bài 32 mất 3 lần). Nghi treo → xem `render.py status`;
+  make_video.py trực tiếp hay chạy nền: phiên tắt là bản dựng chết (bài 32 mất 3 lần). `start` trả mã 3 + danh sách lỗi = phiên
+  soát kịch bản (Haiku, chỉ báo) thấy lỗi: sửa kịch bản theo lỗi đúng, bỏ qua lỗi sai, rồi start lại (lần 2 không chặn nữa). Nghi treo → xem `render.py status`;
   KHÔNG kill tiến trình node/claude nào khác (node của gitnexus, ollama-local là công cụ máy anh, không phải bản dựng).
 - user: anh nhắn — làm theo (trong giới hạn CLAUDE.md). answer: anh trả lời câu em hỏi trước đó — làm tiếp.
 - auth_problem: KHÔNG đăng nhập, KHÔNG bấm cấp quyền OAuth. Việc đăng bài vẫn làm tiếp: Content đăng YouTube qua Studio trên Chrome
@@ -658,7 +663,9 @@ def _work(c, force=False):
     exe = shutil.which("claude") or str(Path.home() / ".local/bin/claude.exe")
     # Lời nhắc đi qua stdin (không qua dòng lệnh) để khỏi vỡ dấu ngoặc/xuống dòng trên Windows.
     # Nối lại phiên bị ngắt (giữ nguyên ngữ cảnh) nếu có; phiên mới luôn có id riêng để lần sau nối được.
-    cmd = [exe, "-p", "--permission-mode", "auto", "--model", MODEL, "--chrome", "--output-format", "json"] + LEAN
+    light = all(e["type"] in LIGHT_KINDS and not e["tries"] for e in evs) and LIGHT_MODEL
+    model = LIGHT_MODEL if light else MODEL
+    cmd = [exe, "-p", "--permission-mode", "auto", "--model", model, "--chrome", "--output-format", "json"] + LEAN
     cmd += ["--resume", resume, "--fork-session", "--session-id", sid] if resume else ["--session-id", sid]
     os.environ["AGENT_SESSION"] = sid
     kinds = ", ".join(sorted({e["type"] for e in evs}))
@@ -673,7 +680,7 @@ def _work(c, force=False):
                        (rnd, sid[:8], kinds, NOW().isoformat())).lastrowid
     c.commit()
     # ghi sổ SAU khi có dòng runs, không thì trang web đồng bộ chen vào tạo dòng chạy trùng
-    note(f"▶ Bắt đầu ({kinds}){' — nối lại phiên ' + resume[:8] if resume else ''}", sid)
+    note(f"▶ Bắt đầu ({kinds}, {model}){' — nối lại phiên ' + resume[:8] if resume else ''}", sid)
     meta = {}
     log(f"RUN {len(evs)} sự kiện: {kinds}")
     try:

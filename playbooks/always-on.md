@@ -97,6 +97,8 @@ Nhật ký các lần chạy nằm ở `state/runs.log`. Tin agent gửi anh n�
 - **Cửa chặn 0 token** (`gate()` trong `tools/agent.py`): trước khi mở Claude, Python tự kiểm. Không có việc thật → ghi `⏭ Bỏ qua … (0 token)` và vòng đi tiếp.
   - **Marketing đi qua `tools/scout.py` trước (21/12/2026, anh: tiết kiệm token tối đa để dựng video):** script gom số liệu YouTube (API, 6 giờ/lần), tin AI 7 ngày (Google News + Qwen 8B trên máy, hoặc Gemini API free nếu `.env` có `GEMINI_API_KEY`; 12 giờ/lần), bình luận YouTube → ghi `docs/scout/*.md` + brief. Claude chỉ mở khi script báo `CLAUDE:` (ứng viên thắng cần số Studio, bình luận cần trả lời), khi lịch < 12 ý, hoặc theo nhịp: Xu hướng + Số liệu 1 lần/tuần (168 giờ: đọc tab Nghiên cứu Studio, FB/IG/TikTok), Bình luận 72 giờ (FB/IG/TikTok). Script lỗi → để Claude làm như cũ.
   - Tối ưu: 1 lần/20 giờ.
+  - **Model theo việc (21/12/2026, anh duyệt, học sơ đồ AI SDLC):** Bình luận + Số liệu chạy **Haiku** (`LIGHT_KINDS`, team Marketing `model: inherit` theo PM); Haiku hỏng thì lần thử lại tự về Sonnet. Xu hướng, dựng, tối ưu giữ Sonnet.
+  - **Soát kịch bản trước khi dựng:** `render.py start` gọi `tools/review_script.py` — phiên Claude MỚI, Haiku, không tool, cwd ngoài repo, chỉ đọc kịch bản + luật rồi BÁO lỗi (không sửa), ~$0.04/bài, kết quả nhớ theo nội dung tệp. Lần đầu có lỗi → chặn (mã 3) để sửa; lần sau chỉ cảnh báo; soát lỗi/hết lượt → không chặn.
   - Sản xuất (4 bài/ngày): bài chưa hẹn giờ sớm nhất còn xa hơn 36 giờ (`MAKE_AHEAD_H`) và đã có kịch bản → bỏ qua.
   - Xu hướng chạy ngay (không chờ 1 tuần) khi lịch còn < 12 ý tưởng (`IDEAS_MIN`).
   - Anh bấm **Chạy lại ngay / Chạy việc tiếp ngay** trên trang theo dõi → không chặn lần đó.
