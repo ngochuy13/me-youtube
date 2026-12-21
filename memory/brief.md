@@ -1,8 +1,12 @@
-# Bản tin Marketing — 19/12 10:0x (số liệu đọc lại qua API + Chrome; API `upload.py stats` ĐÃ CHẠY LẠI bình thường sáng nay — báo anh kiểm, có thể token đã tự refresh hoặc anh đã login)
+# Bản tin Marketing — 21/12 13:1x (chỉ cập nhật mục Xu hướng; tra web mới, 3 ngày sau lần 18/12)
 
-## Xu hướng đáng làm (giữ nguyên từ bản 18/12 trước, chưa tra lại lượt này)
-- ƯU TIÊN 1: Gemini Tasks free 190 nước (có VN) — bài 40 bị chặn màn xin quyền rộng, gợi ý thử chỉ bật Gmail tắt Calendar/Drive trước khi quyết.
-- Claude Quick Write (giọng nói → chữ, Free, beta) · Copilot free Think Deeper+Voice · Gemini Skills · Gemini nhớ hội thoại · Nano Banana 3 (nối 08/20) · Gemini Notebook flashcard (nối 23). Chi tiết: docs/research.md mục Trend.
+## Xu hướng đáng làm (xếp theo ưu tiên — cập nhật 21/12, web search 2 lượt)
+- ƯU TIÊN 1 (giữ): Gemini Tasks free 190 nước (có VN) — bài 40 vẫn chờ anh duyệt màn xin quyền rộng; gợi ý thử chỉ bật Gmail tắt Calendar/Drive trước khi quyết. Không có tin mới hơn từ 18/12.
+- MỚI: **Claude Sheets** + Claude Whiteboards — Anthropic mở free cho mọi người dùng từ 17-18/12/2026, tạo/sửa bảng tính ngay trong chat Claude. Hợp nhóm "Excel/bảng" đang thấp nhất kênh (24 view TB) — góc mới (dùng Claude thay ChatGPT/Gemini). Đã thêm ý tưởng bài 48 (21/12 21:30). Tự thử trên claude.ai trước khi dựng.
+- MỚI: **NotebookLM Data Tables** — so sánh nhiều tài liệu thành bảng trong vài chục giây, hợp nhóm học tập (đang cao nhất kênh, 417 view TB), khác góc bài 23 (hỏi đáp tài liệu). Đã thêm ý tưởng bài 49 (22/12 07:00).
+- MỚI: Claude Voice Mode nâng cấp (17/12) — ra lệnh bằng giọng để Claude tự làm việc (không chỉ gõ chữ), 50 ngôn ngữ — cần tự thử xác nhận tiếng Việt trước khi lên bài riêng, chưa gán bài.
+- Không theo: Gemini Agent bản mới (chỉ Mỹ/Canada/Úc/Hàn, chưa tới VN); Gemini Computer Use trên Mac (chỉ Mỹ/Ấn/Nhật/Hàn, app máy tính không tự thử bằng Chrome được).
+- Giữ nguyên (chưa có tin mới hơn 18/12): Copilot free Think Deeper+Voice · Gemini Skills (nối bài 47) · Gemini nhớ hội thoại · Nano Banana 3 (nối 08/20) · Gemini Notebook flashcard (nối 23).
 - Mùa lễ Noel/tổng kết năm — đã gán bài 20, 26, 29.
 
 ## Bài thắng — 19/12 trưa: CHƯA CÓ BÀI THẮNG (sửa lại theo luật xếp loại mới, marketing.md)

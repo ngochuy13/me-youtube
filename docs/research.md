@@ -49,6 +49,14 @@ Nguồn: tìm trên YouTube (đã đăng nhập) với 3 truy vấn `mẹo chatg
 - Nguồn: momenticmarketing.com/ai-updates, warigonganga.substack.com (tuần 30/11–04/12), vietnamnet.vn (thị phần Gemini), vietnamnet.vn (người Việt dùng Gemini làm gì).
 - **Lặp lại mỗi thứ Hai:** tra nhanh tính năng mới của ChatGPT/Gemini có bản free ở VN, đổi tối đa 2 bài "ý tưởng" trong tuần tới.
 
+### Cập nhật 21/12/2026 (web search, 3 ngày sau lần tra trước)
+
+- **MỚI: Claude (Anthropic) mở free "Claude Sheets" và "Claude Whiteboards" cho mọi người dùng Free, từ 17-18/12/2026** — tạo/sửa bảng tính ngay trong khung chat Claude (không cần mở Excel/Sheets riêng), và bảng trắng để vẽ sơ đồ/ý tưởng. Hợp nhóm "Excel/bảng" (đang thấp nhất kênh, 24 view TB) với góc mới "dùng Claude thay vì ChatGPT/Gemini để làm bảng tính" — tự thử trên claude.ai (Free) trước khi lên kịch bản. Đã thêm ý tưởng bài 48. Nguồn: superpowerdaily.com, pricingsaas.com (tra 21/12/2026).
+- **Claude Voice Mode nâng cấp (17/12/2026):** ngoài gõ bằng giọng nói (Quick Write, đã ghi 18/12), giờ có thể RA LỆNH bằng giọng để Claude tự làm việc (viết tài liệu, cập nhật bảng tính) ngay cả khi đang nói chuyện, hỗ trợ 50 ngôn ngữ (từ 15) — khả năng cao có tiếng Việt, cần tự thử xác nhận trước khi lên bài riêng. Nguồn: techcrunch.com, cnbc.com (tra 21/12/2026).
+- **NotebookLM — thêm "Data Tables"**: tải nhiều tài liệu lên, xin so sánh → NotebookLM tự trích xuất thành bảng so sánh có cấu trúc trong vài chục giây (thay vì tự làm 30-60 phút) — hợp mẹo "so sánh 2 cách làm" và nhóm học tập (đang cao nhất kênh, 417 view TB); khác góc với bài 23 (hỏi đáp tài liệu) nên không trùng ý. Đã thêm ý tưởng bài 49. Nguồn: notebooktools.com, geeky-gadgets.com (tra 21/12/2026).
+- **Không theo:** Gemini Agent bản thiết kế lại (14/12) vẫn CHƯA tới Việt Nam (chỉ Mỹ/Canada/Úc/Hàn) — xác nhận lại kết luận 18/12; Gemini "Computer Use" trên máy Mac miễn phí (15/12) chỉ ở Mỹ/Ấn Độ/Nhật/Hàn, lại là ứng dụng máy tính riêng (không phải web, không tự thử bằng Chrome được) — không theo.
+- Không có tin mới về ChatGPT/Copilot/Gemini Skills/Gemini Tasks kể từ 18/12 ngoài các mục đã ghi — giữ nguyên ưu tiên 1 (Gemini Tasks đọc hộp mail, bài 40 đang chờ duyệt quyền).
+
 ### Cập nhật 13/12/2026 (web search, 4 ngày sau lần tra trước)
 
 - **Gemini Tasks mở miễn phí 190 nước kể từ 02/12/2026, có Việt Nam** (trước đó chỉ ở Mỹ từ 17/11): bật ở app Gemini, gạt "Chat" sang "Task", nhờ Gemini tự đọc hộp mail và **soạn sẵn câu trả lời cho các email chưa trả lời trong tuần** (ví dụ có sẵn), hoặc canh giá vé, theo dõi hoá đơn. Khớp đúng khuôn thắng "AI làm hộ việc ngại làm" — ưu tiên cao nhất, làm mẫu "nhờ Gemini đọc hộp mail, soạn trả lời hộ trong X giây". Nguồn: 200lab.io, cafef.vn, cellphones.com.vn (tra 13/12/2026).

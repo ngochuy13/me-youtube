@@ -179,3 +179,6 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 - Anh tự làm trong Studio: Video liên quan = bài 31 cho Short 01–06, màn hình kết thúc bài 31, ẩn livestream 2023.
 - Video dài tuần 2: nội dung mới 8–10 phút (không gom lại Short), tiêu đề theo từ khoá tìm kiếm, Short mồi trước 1 ngày trỏ sang. Mỗi lần đăng Short mới: thêm vào playlist PLVXVGu6Q68DI.
 
+## 2026-12-21
+- 13:1x mkt_trend: tra web lại (quá 24h từ 18/12), 3 tin mới (Claude Sheets+Whiteboards free 17-18/12, NotebookLM Data Tables, Claude Voice Mode nâng cấp). Thêm 2 ý tưởng calendar.md: bài 48 (21/12 21:30, Claude Sheets, nhóm Excel/bảng yếu nhất kênh), bài 49 (22/12 07:00, NotebookLM Data Tables, nhóm học tập mạnh nhất). Content cần tự thử 2 mẹo này qua Chrome trước khi viết kịch bản.
+

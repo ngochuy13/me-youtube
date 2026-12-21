@@ -1,5 +1,13 @@
 # Bảng việc của PM
 
+Vòng 21/12 13:1x — mkt_trend, XONG. Marketing tra web thật (2 lượt, quá 24h từ lần 18/12), tìm 3 tin mới: Claude Sheets+Whiteboards
+(free từ 17-18/12), NotebookLM Data Tables, Claude Voice Mode nâng cấp (chưa gán bài, cần tự thử tiếng Việt trước). Đã ghi
+docs/research.md mục "Cập nhật 21/12/2026", brief.md mục Xu hướng đã cập nhật, thêm 2 dòng ý tưởng calendar.md: bài 48
+(21/12 21:30, Claude Sheets, nhóm Excel/bảng đang yếu nhất kênh) và bài 49 (22/12 07:00, NotebookLM Data Tables, nhóm học tập
+đang mạnh nhất). Đã kiểm thực tế khớp report. Việc dở: bài 48/49 chưa tự thử mẹo qua Chrome — Content phải tự thử trước khi
+viết kịch bản (luật chất lượng).
+
+--- lịch sử ---
 Vòng 20/12 21:01 — content_make, XONG. Bài 20 (thiệp Noel Gemini) đã HOÀN TẤT cả 3 nền tảng, hẹn 24/12 12:00:
 YouTube https://youtube.com/shorts/YiDp-hnKw6I, FB Reel hẹn (không affiliate, Share to Instagram tắt do lỗi cũ), TikTok hẹn
 (nhãn AI xác nhận). Dùng ảnh gia đình MẪU/minh hoạ (Nano Banana tạo, không phải ảnh thật anh Huy) vì agent không có ảnh thật —

@@ -1,13 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 19/12 18:46 ⏭ Bỏ qua Xu hướng — 5 giờ qua đã tiêu $8.4 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 19/12 18:46 ⏭ Hẹn mkt_report lúc 18:46
-- 19/12 18:46 ⏭ Bỏ qua Số liệu — 5 giờ qua đã tiêu $8.4 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 19/12 18:46 ⏭ Hẹn mkt_comments lúc 18:46
-- 19/12 18:46 ⏭ Bỏ qua Bình luận — 5 giờ qua đã tiêu $8.4 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 19/12 18:46 ⏭ Hẹn content_make lúc 18:46
-- 19/12 18:46 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $8.4 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 19/12 18:46 ⏭ Hẹn content_optimize lúc 18:46
 - 19/12 18:46 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $8.4 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
 - 19/12 18:46 ⏭ Hẹn mkt_trend lúc 19:46
 - 19/12 19:46 ⏭ Bỏ qua Xu hướng — hôm nay đã tiêu $20.2 (mức ngày $18), để dành cho làm bài (không mở Claude, 0 token)
@@ -80,3 +72,11 @@
 - 20/12 21:15 [d0301791] Content: bai 20: da hen gio Facebook Reel 24/12 12:00 (xac nhan qua Content Library: 'Dec 24, 2026, 12:00 PM'). KHONG gan affiliate (dung quy dinh). AI label bat. Share to Instagram tu tat lai thanh Off sau khi bam Schedule (bug cu da biet, giong cac bai 42-44,46,47) - ghi FB hen (khong FB+IG). Tiep: hen gio TikTok 24/12 12:00 (24/12 chua co bai TikTok nao khac, khong dung nhip).
 - 20/12 21:19 [d0301791] Content: bai 20: da hen gio TikTok 24/12 12:00, nhan AI da xac nhan qua find (ref_211 on, Nha sang tao da gan nhan do AI tao), kiem tra ban quyen nhac: khong phat hien van de. Ca 3 nen tang xong: YouTube hYiDp-hnKw6I hen 24/12 12:00, FB hen 24/12 12:00 (khong affiliate, Share to Instagram tat do loi cu), TikTok hen 24/12 12:00. Tiep theo: cap nhat calendar.md dong 20 sang 'da hen gio'.
 - 20/12 21:20 [d0301791] Content: bai 20 (THIEP NOEL) HOAN TAT - bai CUOI trong dot lam lien tuc 20/12 (45,32,43,46,47,20). calendar.md dong 20 da cap nhat 'da hen gio' voi day du 3 link/xac nhan. Bao cao PM xong.
+- 20/12 21:21 [d0301791] ■ Xong: Đã xong và push lên main. Tóm tắt: giao team Content làm trọn bài 20 (thiệp Noel từ Gemini, dùng ảnh gia đình mẫu minh hoạ vì không có ảnh thật) — đã hẹn giờ 24/12 12:00 cả YouTube, Facebook, TikTok, 
+- 20/12 21:21 🏁 Làm liên tục: xong hết các bài 45, 32, 43, 46, 47, 20
+- 20/12 21:21 ⏭ Hẹn content_optimize lúc 21:21
+- 20/12 21:21 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $10.0 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 20/12 21:21 ⏭ Hẹn mkt_trend lúc 22:21
+- 21/12 13:13 [6874c5de] ▶ Bắt đầu (mkt_trend)
+- 21/12 13:16 [6874c5de] Marketing: tra xu huong 21/12 xong (web search 2 luot, qua 3 ngay tu 18/12). Tim moi: Claude Sheets/Whiteboards mo free 17-18/12 (hop nhom Excel/bang dang thap nhat kenh), NotebookLM Data Tables (so sanh tai lieu, hop nhom hoc tap cao nhat kenh), Claude Voice Mode nang cap. Khong theo: Gemini Agent moi va Computer Use Mac (chua toi VN / khong phai web). Da ghi docs/research.md muc Trend, them y tuong bai 48 (21/12 21:30, Claude Sheets) va bai 49 (22/12 07:00, NotebookLM Data Tables) vao content/calendar.md, cap nhat brief.md muc Xu huong.
+- 21/12 13:17 [6874c5de] mkt_trend xong: tra web 2 luot (qua 24h tu 18/12), 3 tin moi (Claude Sheets+Whiteboards free 17-18/12, NotebookLM Data Tables, Claude Voice Mode nang cap). Da ghi research.md, brief.md, them 2 dong y tuong calendar.md: bai 48 (21/12 21:30 Claude Sheets) va bai 49 (22/12 07:00 NotebookLM Data Tables). Tiep theo: Content tu thu 2 meo nay qua Chrome truoc khi viet kich ban.
