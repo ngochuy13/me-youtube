@@ -1,4 +1,4 @@
-# Bản tin Marketing — 21/12 13:2x (cập nhật mục Bài thắng + Số liệu; Xu hướng giữ nguyên bản 21/12 13:1x)
+# Bản tin Marketing — 21/12 13:2x (cập nhật mục Bài thắng + Số liệu + Bình luận 13:28; Xu hướng giữ nguyên bản 21/12 13:1x)
 
 ## Xu hướng đáng làm (xếp theo ưu tiên — cập nhật 21/12, web search 2 lượt)
 - ƯU TIÊN 1 (giữ): Gemini Tasks free 190 nước (có VN) — bài 40 vẫn chờ anh duyệt màn xin quyền rộng; gợi ý thử chỉ bật Gmail tắt Calendar/Drive trước khi quyết. Không có tin mới hơn từ 18/12.
@@ -20,12 +20,12 @@
 - TikTok (8 bài tới 24/12, có 3 bài mới 20-21/12): vẫn 0 xem/0 thích/0 bình luận toàn bộ dù YouTube cùng kỳ có bài hàng trăm view. Facebook vẫn 4 follower (view Reel 2–206, không đột biến như YouTube); Instagram vẫn 44 follower, chưa hiện lưới bài.
 
 ## Khán giả hỏi gì (từ bình luận)
-- Kiểm lại 19/12 ~10:1x (cách lần trước ~20 tiếng, API YouTube đã sống lại): **đã kiểm lại, không đổi** so với 18/12 17:4x — vẫn 0 bình luận khán giả thật cần trả lời trên cả 4 nền tảng.
-- **YouTube** (API `upload.py comments 50`, token sống, chạy sạch không lỗi): 0 bình luận chưa phản hồi — kể cả dưới bài 41 vừa đăng (hERisu10mOQ, FB ~8:28 sáng nay). Chưa đủ thời gian để có bình luận khán giả thật.
-- **Facebook** (Meta Business Suite › Inbox › Facebook comments): vẫn đúng 1 bình luận duy nhất trên toàn trang — "Huy Phamm 🙌" (tài khoản cá nhân của anh) ở bài NotebookLM 14/12, nay hiện "4 ngày trước" — không phải khán giả, không trả lời thêm.
-- **Instagram** (mới: đăng nhập được qua Meta Business Suite › Inbox › Instagram comments, khác lần trước không vào được @ngochuy13 trực tiếp): "No comments" — 0 bình luận trên mọi bài Instagram.
-- **TikTok Studio** (trang Bình luận + danh sách bài): 7 bài gần nhất (kể cả bài hẹn 19/12 19:00 và 20/12 19:00) đều 0 lượt xem/0 thích/0 bình luận — không đổi so với các lần kiểm trước.
-- Kết luận: chưa có câu hỏi khán giả thật nào để Content làm bài trả lời riêng. Mẹo đăng nhập Instagram qua Meta Business Suite (thay vì instagram.com trực tiếp) — dùng cách này cho lần kiểm sau.
+- Kiểm lại 21/12 13:28 (cách lần trước ~3 ngày, sau khi bài 41/42/44 lên trăm view và bài 45 mới đăng): **vẫn không đổi** — 0 bình luận khán giả thật cần trả lời trên cả 4 nền tảng, dù view đã tăng mạnh.
+- **YouTube** (API `upload.py comments 50`, chạy sạch, exit 0): 0 bình luận chưa phản hồi — kể cả dưới bài 41(603v), 42(656v), 44(544v), 45(169v, mới ~1-2h).
+- **Facebook** (Meta Business Suite › Inbox › Facebook comments): post NotebookLM 14/12 nay hiện "2 comments" nhưng cả 2 đều không phải khán giả mới — bình luận gốc "Huy Phamm 🙌" (tài khoản cá nhân anh, 6 ngày trước) + 1 reply của chính trang trả lời bình luận đó (16 giờ trước, có vẻ đã trả lời từ lượt trước). Không có thread Facebook comments nào khác xuất hiện trong danh sách.
+- **Instagram** (Meta Business Suite › Inbox › Instagram comments): "No comments" — vẫn 0 bình luận trên mọi bài.
+- **TikTok Studio** (trang tổng quan + Bình luận mới nhất): "Chưa có bình luận nào"; mọi bài (tới bài hẹn 24/12) đều 0 lượt xem/0 thích/0 bình luận — follower kênh vẫn 0.
+- Kết luận: view tăng trên YouTube chưa kéo theo bình luận khán giả thật ở bất kỳ nền tảng nào — chưa có câu hỏi/mong muốn nào để Content làm bài trả lời riêng lượt này.
 
 ## Đi giao lưu (anh tự đăng)
 - Chưa làm lượt này (ngoài phạm vi việc được giao).
@@ -36,4 +36,4 @@
 3. Bài 16/17/18/21/25 — % ở lại xem thấp (4,8-7,1%) dù một số view cao nhờ Trang Shorts; không cần sửa gấp nhưng tránh lặp khuôn hook tương tự khi làm bài mới.
 4. TikTok 0 view kéo dài kể cả bài mới đăng hôm nay — cân nhắc báo anh kiểm lại "Trạng thái tài khoản" trong app.
 5. Bài mới ưu tiên theo trend: Gemini Tasks đọc hộp mail (bài 40, đang chờ duyệt quyền), Gemini Skills, Gemini nhớ hội thoại, NotebookLM flashcard, Nano Banana tách nền.
-6. Không có bình luận khán giả nào cần bài trả lời riêng lượt này (19/12 10:1x, đã kiểm lại cả 4 nền tảng, không đổi so với 18/12) — ưu tiên vẫn là tăng lượt xem thật (mục 1-3) để có tương tác khai thác. TikTok vẫn 0 view/0 bình luận kể cả bài mới hẹn giờ — đã báo anh nhiều lượt, không tự xử lý thêm.
+6. Không có bình luận khán giả nào cần bài trả lời riêng lượt này (kiểm 21/12 13:28, cả 4 nền tảng, kể cả dưới bài 41/42/44/45 đang có view cao) — view tăng chưa kéo theo tương tác bình luận; ưu tiên vẫn là tăng lượt xem thật + sửa hook (mục 1-3), chưa có tín hiệu khán giả để đổi hướng đề tài. TikTok vẫn 0 view/0 bình luận toàn bộ — đã báo anh nhiều lượt, không tự xử lý thêm.

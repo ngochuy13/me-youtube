@@ -1,9 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 19/12 19:46 ⏭ Hẹn mkt_comments lúc 19:46
-- 19/12 19:46 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $20.2 (mức ngày $18), để dành cho làm bài (không mở Claude, 0 token)
-- 19/12 19:46 ⏭ Hẹn content_make lúc 19:46
-- 19/12 19:46 [5d117e99] ▶ Bắt đầu (content_make)
 - 19/12 20:10 [5d117e99] ■ Xong: Đang đợi render video dài bài 32 xong trong nền (sẽ được báo khi hoàn tất); sẽ tiếp tục kiểm QA + hẹn giờ ngay sau đó.
 - 19/12 20:10 ⏭ Hẹn content_optimize lúc 20:10
 - 19/12 20:10 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $21.7 (mức ngày $18), để dành cho làm bài (không mở Claude, 0 token)
@@ -80,3 +76,7 @@
 - 21/12 13:17 [68d5f2bf] ▶ Bắt đầu (mkt_report)
 - 21/12 13:24 [68d5f2bf] Marketing: đọc số liệu 21/12 13:2x — bài 41(603 view),42(656),44(544) vừa public đều có ở lại xem chỉ 4-6% (Studio), giống bài 16/17/18: đề tài hút view mở rộng 3->6 bài, vẫn CHƯA CÓ BÀI THẮNG. Bài 45 mới (169 view, 25,4% ở lại xem) đáng theo dõi. TikTok vẫn 0 view toàn bộ. Đã cập nhật memory/brief.md mục Bài thắng + Số liệu, không sửa calendar.md (không có bài thắng đủ điều kiện để làm loạt).
 - 21/12 13:25 [68d5f2bf] Marketing: doc so lieu 21/12 13:2x xong. Van CHUA CO BAI THANG. 'De tai hut view' mo rong 3->6 bai: 41(603v,4.3%),42(656v,5.0%),44(544v,6.0%) giong het mau 16/17/18 - nghi song day thuat toan hon la do de tai. Dang theo doi: bai 45 'cham bai sai buoc' 169 view/25.4% o lai xem (moi 1h, chua ket luan). TikTok van 0 view toan bo 8 bai. Da cap nhat brief.md (Bai thang, So lieu), KHONG sua calendar.md vi khong co bai thang du dieu kien. Tiep theo: Content doi hook khi lam bai moi, khong lap khuon 16/17/18/41/42/44.
+- 21/12 13:26 [68d5f2bf] ■ Xong: Xong vòng mkt_report: Marketing đọc lại số liệu 4 nền tảng — vẫn chưa có bài thắng, nhóm "đề tài hút view" mở rộng 3→6 bài (thêm 41, 42, 44, nghi do sóng đẩy thuật toán chứ không phải đề tài), bài 45 
+- 21/12 13:26 ⏭ Hẹn mkt_comments lúc 13:26
+- 21/12 13:26 [8abc7c70] ▶ Bắt đầu (mkt_comments)
+- 21/12 13:29 [8abc7c70] Marketing: kiểm bình luận 21/12 13:28 (YouTube API, Facebook+Instagram qua Meta Business Suite, TikTok Studio) — vẫn 0 bình luận khán giả thật trên cả 4 nền tảng dù bài 41/42/44/45 đã lên view cao; không có gì cần trả lời. Đã cập nhật memory/brief.md mục Khán giả hỏi gì + Đề xuất cho Content.
