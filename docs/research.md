@@ -49,6 +49,13 @@ Nguồn: tìm trên YouTube (đã đăng nhập) với 3 truy vấn `mẹo chatg
 - Nguồn: momenticmarketing.com/ai-updates, warigonganga.substack.com (tuần 30/11–04/12), vietnamnet.vn (thị phần Gemini), vietnamnet.vn (người Việt dùng Gemini làm gì).
 - **Lặp lại mỗi thứ Hai:** tra nhanh tính năng mới của ChatGPT/Gemini có bản free ở VN, đổi tối đa 2 bài "ý tưởng" trong tuần tới.
 
+### Cập nhật 22/12/2026 (từ `docs/scout/trend.md` script 21/12 16:48 + web search 1 lần + Studio tab Nghiên cứu)
+
+- Kiểm 4 ứng viên của script (chưa kiểm, chọn từ tiêu đề): **Gemini điều khiển Mac** — loại, trùng kết luận 18/12 (chỉ Mỹ/Ấn/Nhật/Hàn, và dù có VN thì cũng là máy Mac, kênh demo trên Windows/Chrome là chính). **ChatGPT điều khiển máy tính** — loại, không free VN (script ghi đúng).
+- **Claude Quick Write (đọc chính tả) + dịch trực tiếp** — web search xác nhận: Quick Write (gõ bằng giọng nói vào BẤT KỲ app nào trên máy) đang beta trên **Claude Desktop** (app riêng cho Windows/macOS/Linux, không phải trang claude.ai trong Chrome), có ở gói **Free**, hỗ trợ 60+ ngôn ngữ (chưa thấy nguồn liệt kê rõ tiếng Việt có trong danh sách hay không). Dịch trực tiếp (2 người nói 2 ngôn ngữ, Claude dịch lại bằng giọng) đang beta **trên điện thoại** (iPhone/Android), cũng không phải Chrome. Nguồn: siliconangle.com, forbes.com, technology.org, claude.com/changelog (tra 22/12/2026).
+- **Kết luận: không ứng viên nào đạt đủ 3 điều kiện để thành ý tưởng lượt này** (miễn phí + dùng được ở VN + **tự thử/quay màn hình bằng Chrome** theo đúng quy trình dựng hiện tại) — 2 tính năng Claude đều là app desktop/điện thoại riêng, không mở trong tab Chrome nên không quay demo bằng Chrome được; Gemini Mac không hợp đối tượng. Không ép thêm dòng ý tưởng vào lịch lượt này.
+- Tab Nghiên cứu Studio (chỉ có mục "Video được xem nhiều hơn thường lệ" trong ngách của kênh, không hiện được "Tìm kiếm chủ đề"): khán giả cùng ngách đang chú ý **Claude Skills/Duet, mẹo tiết kiệm token Claude, "Đừng dùng Gemini kiểu cũ" (mẹo tăng tốc), Gemini Agent vừa mở free ở Hàn Quốc 15/12 (VN CHƯA có)** — không có tín hiệu mới ngoài các trend đã ghi (Claude Sheets, NotebookLM Data Tables, Gemini Tasks...); giữ nguyên ưu tiên cũ.
+
 ### Cập nhật 21/12/2026 (web search, 3 ngày sau lần tra trước)
 
 - **MỚI: Claude (Anthropic) mở free "Claude Sheets" và "Claude Whiteboards" cho mọi người dùng Free, từ 17-18/12/2026** — tạo/sửa bảng tính ngay trong khung chat Claude (không cần mở Excel/Sheets riêng), và bảng trắng để vẽ sơ đồ/ý tưởng. Hợp nhóm "Excel/bảng" (đang thấp nhất kênh, 24 view TB) với góc mới "dùng Claude thay vì ChatGPT/Gemini để làm bảng tính" — tự thử trên claude.ai (Free) trước khi lên kịch bản. Đã thêm ý tưởng bài 48. Nguồn: superpowerdaily.com, pricingsaas.com (tra 21/12/2026).

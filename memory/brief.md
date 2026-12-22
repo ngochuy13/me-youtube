@@ -1,14 +1,14 @@
-# Bản tin Marketing — 21/12 13:2x (cập nhật mục Bài thắng + Số liệu + Bình luận 13:28; Xu hướng giữ nguyên bản 21/12 13:1x)
+# Bản tin Marketing — 22/12 (cập nhật mục Xu hướng; các mục khác giữ nguyên bản 21/12 13:2x)
 
-## Xu hướng đáng làm (xếp theo ưu tiên — cập nhật 21/12, web search 2 lượt)
-- [script 21/12 16:48, qwen3:8b, chưa kiểm] Điều khiển Mac bằng Gemini (có free VN) · Đọc chính tả và dịch trực tiếp (có free VN) · Claude Quick Write và dịch trực tiếp (chưa rõ free VN) · ChatGPT cập nhật mới (không free VN) — chi tiết `docs/scout/trend.md`
+## Xu hướng đáng làm (xếp theo ưu tiên — cập nhật 22/12: kiểm 4 ứng viên script + web search 1 lượt + tab Nghiên cứu Studio)
+- **Không thêm ý tưởng mới lượt này** — 4 ứng viên của script (`docs/scout/trend.md`, chưa kiểm) đều không đạt đủ 3 điều kiện (free + dùng được ở VN + tự thử/quay bằng Chrome): Gemini điều khiển Mac (loại, trùng kết luận 18/12 — chỉ vài nước, lại là máy Mac trong khi kênh demo trên Windows/Chrome); ChatGPT điều khiển máy tính (loại, không free VN); **Claude Quick Write** (đọc chính tả vào bất kỳ app nào) xác nhận đang beta trên **Claude Desktop** (app riêng, không phải tab Chrome) dù có ở gói Free, 60+ ngôn ngữ chưa rõ tiếng Việt; **Claude dịch trực tiếp** đang beta trên **điện thoại** (iPhone/Android), cũng không quay bằng Chrome được. Chi tiết: `docs/research.md` mục Trend 22/12.
+- Tab Nghiên cứu Studio (22/12): không có tín hiệu mới ngoài các trend đã ghi — khán giả cùng ngách đang chú ý Claude Skills/Duet, mẹo tiết kiệm token, Gemini Agent vừa free ở Hàn Quốc (VN CHƯA có).
 - ƯU TIÊN 1 (giữ): Gemini Tasks free 190 nước (có VN) — bài 40 vẫn chờ anh duyệt màn xin quyền rộng; gợi ý thử chỉ bật Gmail tắt Calendar/Drive trước khi quyết. Không có tin mới hơn từ 18/12.
-- MỚI: **Claude Sheets** + Claude Whiteboards — Anthropic mở free cho mọi người dùng từ 17-18/12/2026, tạo/sửa bảng tính ngay trong chat Claude. Hợp nhóm "Excel/bảng" đang thấp nhất kênh (24 view TB) — góc mới (dùng Claude thay ChatGPT/Gemini). Đã thêm ý tưởng bài 48 (21/12 21:30). Tự thử trên claude.ai trước khi dựng.
-- MỚI: **NotebookLM Data Tables** — so sánh nhiều tài liệu thành bảng trong vài chục giây, hợp nhóm học tập (đang cao nhất kênh, 417 view TB), khác góc bài 23 (hỏi đáp tài liệu). Đã thêm ý tưởng bài 49 (22/12 07:00).
-- MỚI: Claude Voice Mode nâng cấp (17/12) — ra lệnh bằng giọng để Claude tự làm việc (không chỉ gõ chữ), 50 ngôn ngữ — cần tự thử xác nhận tiếng Việt trước khi lên bài riêng, chưa gán bài.
-- Không theo: Gemini Agent bản mới (chỉ Mỹ/Canada/Úc/Hàn, chưa tới VN); Gemini Computer Use trên Mac (chỉ Mỹ/Ấn/Nhật/Hàn, app máy tính không tự thử bằng Chrome được).
+- Claude Sheets (bài 48 đã làm), NotebookLM Data Tables (bài 49 đã làm) — không có tin mới.
+- Claude Voice Mode nâng cấp (17/12) — ra lệnh bằng giọng để Claude tự làm việc, 50 ngôn ngữ — vẫn CHƯA xác nhận tiếng Việt, chưa gán bài; Quick Write/dịch trực tiếp (bản cập nhật 22/12) cũng cùng họ tính năng này nhưng vướng app riêng, không demo được bằng Chrome.
 - Giữ nguyên (chưa có tin mới hơn 18/12): Copilot free Think Deeper+Voice · Gemini Skills (nối bài 47) · Gemini nhớ hội thoại · Nano Banana 3 (nối 08/20) · Gemini Notebook flashcard (nối 23).
 - Mùa lễ Noel/tổng kết năm — đã gán bài 20, 26, 29.
+- Lưu ý PM: lịch hiện chỉ còn 11 dòng "ý tưởng" (dưới ngưỡng 12) nhưng lượt trend này không có xu hướng nào đủ chuẩn để thêm — cần việc "giữ kho ý tưởng" (mục 5 marketing.md, không gắn trend) để bù nếu muốn giữ ≥12.
 
 ## Bài thắng — 21/12 13:2x: VẪN CHƯA CÓ BÀI THẮNG, "đề tài hút view" mở rộng 3→6 bài
 - Script 21/12 16:44: ỨNG VIÊN THẮNG chờ Claude đọc % ở lại xem Studio: bài 41 (603 view, tương tác None%), bài 42 (656 view, tương tác None%), bài 44 (544 view, tương tác None%)

@@ -1,5 +1,13 @@
 # Bảng việc của PM
 
+Vòng 22/12 — mkt_trend, XONG (không thêm bài). 4 ứng viên trend.md (chưa kiểm) đều loại: Gemini Mac (trùng
+kết luận cũ, không hợp đối tượng Windows/Chrome), ChatGPT điều khiển máy (không free VN), Claude Quick
+Write + dịch trực tiếp (xác nhận beta trên app Desktop/điện thoại riêng — KHÔNG mở được trong tab Chrome
+nên không tự thử/quay theo đúng quy trình dựng). Tab Nghiên cứu Studio: không tín hiệu mới. Đã ghi
+docs/research.md + brief.md. CẢNH BÁO: lịch còn 11 dòng "ý tưởng" (dưới ngưỡng 12) — không phải do thiếu
+trend, cần việc riêng "giữ kho ý tưởng" (không gắn trend, mục 5 marketing.md) hoặc PM tự nghĩ thêm 1-2 ý
+lượt sau để bù.
+
 Vòng 21/12 19:0x — content_optimize, XONG. Brief không có bài cũ nào đủ điều kiện sửa tiêu đề/mô tả/nối link
 (chưa có bài thắng, đề xuất brief chỉ nói đổi hook cho bài MỚI, bài 07 đã "hết cách sửa") → không sửa video nào.
 Theo đúng chỉ dẫn, chuyển viết kịch bản bài kế: bài 29 "Luyện phỏng vấn AI đóng vai nhà tuyển dụng" — tự thử thật

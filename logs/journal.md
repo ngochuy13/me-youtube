@@ -179,6 +179,11 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 - Anh tự làm trong Studio: Video liên quan = bài 31 cho Short 01–06, màn hình kết thúc bài 31, ẩn livestream 2023.
 - Video dài tuần 2: nội dung mới 8–10 phút (không gom lại Short), tiêu đề theo từ khoá tìm kiếm, Short mồi trước 1 ngày trỏ sang. Mỗi lần đăng Short mới: thêm vào playlist PLVXVGu6Q68DI.
 
+## 2026-12-22
+- mkt_trend: giao Marketing kiểm 4 ứng viên trend.md (chưa kiểm) — tất cả loại: Gemini điều khiển Mac (không hợp đối tượng Windows/Chrome), ChatGPT điều khiển máy (không free VN), Claude Quick Write + dịch trực tiếp (xác nhận beta trên app Desktop/điện thoại riêng — không mở được trong tab Chrome để tự thử/quay). Tab Nghiên cứu Studio: không tín hiệu mới. Không ép thêm bài — đúng luật chất lượng. Đã ghi docs/research.md + brief.md.
+- Cảnh báo còn treo: lịch chỉ còn 11 dòng "ý tưởng" (dưới ngưỡng 12) — cần việc riêng "giữ kho ý tưởng" lượt sau để bù, không gắn trend.
+- Việc cần anh: không có.
+
 ## 2026-12-21
 - 13:1x mkt_trend: tra web lại (quá 24h từ 18/12), 3 tin mới (Claude Sheets+Whiteboards free 17-18/12, NotebookLM Data Tables, Claude Voice Mode nâng cấp). Thêm 2 ý tưởng calendar.md: bài 48 (21/12 21:30, Claude Sheets, nhóm Excel/bảng yếu nhất kênh), bài 49 (22/12 07:00, NotebookLM Data Tables, nhóm học tập mạnh nhất). Content cần tự thử 2 mẹo này qua Chrome trước khi viết kịch bản.
 - 13:2x mkt_report: đọc lại số liệu 4 nền tảng, vẫn CHƯA CÓ BÀI THẮNG. "Đề tài hút view" (view cao, ở lại xem <40%) mở rộng 3→6 bài: thêm 41 (603v, 4,3%), 42 (656v, 5,0%), 44 (544v, 6,0%) — nghi sóng đẩy thuật toán, không do đề tài. Đáng theo dõi: bài 45 169v/25,4% ở lại xem (mới 1h, chưa kết luận). TikTok vẫn 0 view toàn bộ 8 bài. Không sửa calendar.md (không có bài thắng đủ điều kiện).
