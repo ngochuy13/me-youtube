@@ -1,5 +1,12 @@
 # Bảng việc của PM
 
+Vòng 22/12 15:47 — content_make, XONG. Khung 21:30 hôm nay (trống vì 19:00 đã dùng cho bài 51) lấp bằng
+bài 19 "Lộ trình học 30 ngày" (Gemini free, tự thử thật 2 lần, theme chanh — khác bài 51 dùng neon).
+YouTube hẹn 22/12 21:30 https://youtube.com/shorts/1tweLVLYJcM, FB Reel hẹn cùng giờ (IG bug cũ ép Off khi
+Schedule, không sửa được — không phải lỗi mới). TikTok: 22-24/12 đã đủ nhịp 2 bài/ngày → xếp đúng thứ tự
+hàng tồn PM duyệt trước (16→22→23→19): bài 16 hẹn 25/12 12:00; bài 22, 23, 19 còn chờ lượt sau (khung
+26/12 trở đi).
+
 Vòng 22/12 10:05 — content_make, XONG. Bài 29 (Luyện phỏng vấn) hoàn tất cả 3 nền tảng: YouTube đã công
 khai https://youtube.com/shorts/4rxRKfRfwNM, FB Reel+IG đăng NGAY, TikTok hẹn 24/12 19:00 (nhịp đủ, cách
 bài 20 7 tiếng). Bài 50 (Copilot Think Deeper+Voice) BỊ CHẶN THẬT: copilot.microsoft.com/bing.com/m365
@@ -24,7 +31,8 @@ Việc dở — ƯU TIÊN lượt sau:
 2. Chờ anh trả lời `ask` bài 40 (quyền Gemini Tasks, hỏi 14/12) và `ask` TikTok bài 05 trùng 2 lần (hỏi 11/12).
 3. Đổi hook mọi bài mới, tránh khuôn 16/17/18/41/42/44; loạt khó nói 37-39 cân nhắc đổi hook/khuôn trước khi dựng
    (35/36 cũng ở lại xem thấp 6-13%).
-4. Hàng đợi TikTok còn lại: bài 16, 22, 23 — xếp nhịp tối đa 2 bài/ngày, cách ≥3h (25/12 đã có bài 51 19:00).
+4. Hàng đợi TikTok còn lại: bài 22, 23, rồi 19 — xếp nhịp tối đa 2 bài/ngày, cách ≥3h (25/12 đã có bài 16
+   12:00 + bài 51 19:00, xem khung 26/12 trở đi).
 5. Bài 07: 0 view tuyệt đối, hết cách sửa — không làm thêm. TikTok 0 view/0 bình luận toàn bộ từ 13/12 — đã báo
    anh nhiều lượt, không tự xử lý thêm.
 6. Lịch còn 11 dòng "ý tưởng" (mất bài 29/50/51 khỏi hàng chờ) — mkt_trend lượt sau cần bù lại ≥12 nếu tụt dưới ngưỡng.

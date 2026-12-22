@@ -19,11 +19,11 @@
 - TB view/nhóm (TB kênh mới 203/bài): **ảnh 342 (4: 08,22,41,42)** mới nổi · học tập/tiếng Anh 386 (6: 15,16,18,21,44,45) · email khó nói 222 (5) · câu lệnh 54 (6) · Excel/bảng 24 (4). Bài view cao trong nhóm ảnh/học tập đăng sát ngày nhau → có thể do đợt đẩy, chưa chắc do đề tài.
 
 ## Số liệu
-- Script gom 22/12 08:38 (0 token), bảng đủ: `docs/scout/report.md`. TB 180 view/bài.
-- Tăng nhiều nhất từ lần trước: bài 43 +581, bài 48 +156, bài 44 +10
+- Script gom 22/12 15:47 (0 token), bảng đủ: `docs/scout/report.md`. TB 170 view/bài.
+- Tăng nhiều nhất từ lần trước: bài 46 +4, bài 12 +1
 - Tương tác cao nhất (≥100 view): bài 04 (205 view, tương tác 15.6%), bài 16 (673 view, tương tác 10.5%)
 - Tương tác thấp nhất (≥100 view): bài 13 (209 view, tương tác 5.7%), bài 15 (124 view, tương tác 6.5%) → hook yếu
-- TB view theo nhóm: ảnh 311 · học tập/tiếng Anh 268 · email/tin nhắn 186 · khác 136 · câu lệnh 63 · Excel/bảng 58
+- TB view theo nhóm: ảnh 311 · học tập/tiếng Anh 268 · email/tin nhắn 186 · khác 103 · câu lệnh 63 · Excel/bảng 58
 
 ## Khán giả hỏi gì (từ bình luận)
 - Kiểm lại 21/12 13:28 (cách lần trước ~3 ngày, sau khi bài 41/42/44 lên trăm view và bài 45 mới đăng): **vẫn không đổi** — 0 bình luận khán giả thật cần trả lời trên cả 4 nền tảng, dù view đã tăng mạnh.
