@@ -1,6 +1,7 @@
 # Bản tin Marketing — 22/12 (cập nhật mục Xu hướng; các mục khác giữ nguyên bản 21/12 13:2x)
 
 ## Xu hướng đáng làm (xếp theo ưu tiên — cập nhật 22/12: kiểm 4 ứng viên script + web search 1 lượt + tab Nghiên cứu Studio)
+- [script 22/12 21:18, qwen3:8b, chưa kiểm] Tạo truyện tranh trên NotebookLM (có free VN) · Thử miễn phí các phiên bản Pro AI (có free VN) — chi tiết `docs/scout/trend.md`
 - **Không thêm ý tưởng mới lượt này** — 4 ứng viên của script (`docs/scout/trend.md`, chưa kiểm) đều không đạt đủ 3 điều kiện (free + dùng được ở VN + tự thử/quay bằng Chrome): Gemini điều khiển Mac (loại, trùng kết luận 18/12 — chỉ vài nước, lại là máy Mac trong khi kênh demo trên Windows/Chrome); ChatGPT điều khiển máy tính (loại, không free VN); **Claude Quick Write** (đọc chính tả vào bất kỳ app nào) xác nhận đang beta trên **Claude Desktop** (app riêng, không phải tab Chrome) dù có ở gói Free, 60+ ngôn ngữ chưa rõ tiếng Việt; **Claude dịch trực tiếp** đang beta trên **điện thoại** (iPhone/Android), cũng không quay bằng Chrome được. Chi tiết: `docs/research.md` mục Trend 22/12.
 - Tab Nghiên cứu Studio (22/12): không có tín hiệu mới ngoài các trend đã ghi — khán giả cùng ngách đang chú ý Claude Skills/Duet, mẹo tiết kiệm token, Gemini Agent vừa free ở Hàn Quốc (VN CHƯA có).
 - ƯU TIÊN 1 (giữ): Gemini Tasks free 190 nước (có VN) — bài 40 vẫn chờ anh duyệt màn xin quyền rộng; gợi ý thử chỉ bật Gmail tắt Calendar/Drive trước khi quyết. Không có tin mới hơn từ 18/12.

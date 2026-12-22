@@ -1,40 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 22/12 10:05 ⏭ Bỏ qua Số liệu — script đã làm, 0 token Claude: số liệu đã gom lúc 08:38 (Claude kiểm lại sau 147 giờ) (không mở Claude, 0 token)
-- 22/12 10:05 ⏭ Hẹn mkt_comments lúc 10:05
-- 22/12 10:05 ⏭ Bỏ qua Bình luận — script đã làm, 0 token Claude: YouTube không có bình luận mới chưa trả lời (Claude kiểm lại sau 51 giờ) (không mở Claude, 0 token)
-- 22/12 10:05 ⏭ Hẹn content_make lúc 10:05
-- 22/12 10:05 [f0386ca0] ▶ Bắt đầu (content_make, sonnet)
-- 22/12 10:09 [f0386ca0] Content: bai 29 (Luyen phong van) - da dang FB Reel NGAY (khong hen gio, vi YouTube da cong khai): xac nhan that tren trang Dev . AI Dung Ngay (profile.php?id=100093430483860), nhan AI content hien, Share to Instagram bat san 'On' mac dinh khi dang ngay. Chua xac nhan IG @ngochuy13 co bai (kiem sau). Tiep: hen TikTok bai 29 vao 24/12 (chon gio trong, cach bai 20 TikTok hen 24/12 12:00 >=3 tieng).
-- 22/12 10:11 [f0386ca0] Content: bai 29 (Luyen phong van) - da hen TikTok 24/12 19:00 (xac nhan qua TikTok Studio Bai dang: '24 thang 12, 7:00 CH (GMT+7) Saigon'), Noi dung do AI tao da bat (xac nhan qua find: switch on + text 'Nha sang tao da gan nhan do AI tao'), kiem tra ban quyen nhac: khong phat hien van de. Cach bai 20 (TikTok hen 24/12 12:00) dung 7 tieng, cach bai 47 (23/12 12:00) >=3 tieng. VIEC 1 XONG CA 3 NEN TANG: YouTube cong khai https://youtube.com/shorts/4rxRKfRfwNM, FB+IG dang NGAY, TikTok hen 24/12 19:00. Tiep: cap nhat calendar.md dong 29.
-- 22/12 10:13 [f0386ca0] Content: bai 50 (Copilot Think Deeper+Voice) - BI CHAN khi tu thu that bang Chrome: copilot.microsoft.com, bing.com/chat, m365.cloud.microsoft/chat deu redirect ve trang dang nhap bat buoc (khong con che do khach/guest chat nhu truoc). Trang dang nhap yeu cau tai khoan Microsoft that (email/dien thoai + mat khau, hoac Google/Apple) - KHONG co san sẵn dang nhap trong Chrome cua anh, va luat an toan cam nhap mat khau/OAuth thay anh. KHONG the tu thu mẹo that -> KHONG viet kich ban/dung video cho bai nay (vi pham luat chat luong 'moi meo phai tu thu lai duoc'). Giong truong hop bai 40 (Gemini Tasks) bi chan OAuth truoc day. Chua dong video cho khung 19:00 hom nay. Bao PM/anh quyet dinh: (a) anh tu dang nhap Microsoft 1 lan de em thu tiep, hoac (b) doi y tuong khac cho khung 19:00/21:30 (vd bai 51 Gemini nho hoi thoai da co san 21:30, hoac 1 y tuong con lai trong calendar).
-- 22/12 10:16 [f0386ca0] Content: bai 51: da doi gio lich 21:30 -> 19:00 (lap khung bai 50 bi chan). Tiep: tu thu that Gemini nho hoi thoai bang Chrome.
-- 22/12 10:22 [f0386ca0] Content: bai 51 (Gemini nho hoi thoai) - da tu thu THAT 22/12/2026 tren gemini.google.com bang Chrome, PHAT HIEN QUAN TRONG: Gemini free KHONG tu dong nho qua cuoc tro chuyen MOI du cong tac Bo nho (Settings > Tri thong minh ca nhan) dang BAT. Test 1: cuoc tro chuyen A noi ten/nghe/so thich (Minh Khang, barista, tap ve rosetta, du lieu demo) -> Gemini xac nhan da ghi nho. Cuoc tro chuyen B (MOI, URL khac) hoi lai -> Gemini tra loi dung nguyen van 'day la luot trao doi dau tien cua minh nen minh chua biet ten, nghe nghiep hay mau hinh ban dang tap ve' - KHONG nho gi. Kiem tra kha nang Settings/Tom tat bo nho: trang nay CO cap nhat thong tin (ten Lan tu 1 cuoc chat khac) nhung cuoc tro chuyen MOI tiep theo van tra loi KHONG co thong tin ca nhan nao - xac nhan 2 lan doc lap. Ket luan: mep 'noi 1 lan, Gemini nho mai, khoi go lai' SAI SU THAT voi hanh vi thuc te quan sat duoc hom nay - KHONG viet kich ban/dung video, de khung 19:00 trong luot nay. Anh that: content/clips/51-noi-so-thich.png, 51-hoi-lai-khong-nho.png, 51-bo-nho-bat.png, 51-tom-tat-bo-nho.png. Da doi gio lich 21:30->19:00 (buoc 1, giu nguyen). Bao PM quyet dinh huong tiep theo.
-- 22/12 10:23 [f0386ca0] Content: bai 51: da cap nhat calendar.md dong 51 ghi ro phat hien 'khong tu nho duoc' + 4 anh that, khung 19:00 de trong lan nay (khong dung/khong dang). Dong 50 giu nguyen khong dong vao. Viec bai 51 DUNG o day, cho PM quyet dinh.
-- 22/12 10:25 [f0386ca0] Content: bai 51 (Gemini nho hoi thoai) - DOC LAP kiem tra lai (phien rieng, co the trung Chrome voi phien f0386ca0 dang chay song song, cung thay du lieu 'Lan' da luu) TRUOC KHI biet phien kia da xong: tu lam lai tu dau tren gemini.google.com 22/12/2026 - (1) noi 1 cau that + 'ghi nho giup minh' trong 1 cuoc chat -> Gemini xac nhan trong CAU DO nhung noi ro 'chua co bo nho dai han nao duoc cung cap trong phien nay'; (2) vao Cai dat > Tri thong minh ca nhan > Tom tat bo nho, go thang vao o 'Them hoac xoa thong tin chi tiet' -> LUU NGAY that (toast 'Da luu thong tin cua ban: ten Lan, lam content video ngan...', trang Tom tat bo nho hien du Ten/Sang tao noi dung/Huong dan); (3) nhung mo CUOC TRO CHUYEN MOI roi hoi thang 'Ban biet nhung gi ve toi?' -> Gemini tra loi KHONG biet gi ca du bo nho da luu that trong Settings (xac nhan). KET LUAN TRUNG KHOP 100% voi phat hien cua f0386ca0 (10:22-23): mep goc 'noi 1 lan, Gemini nho mai, khoi go lai' SAI SU THAT khi tu thu lai dung ban hien tai - khong dang. Khung 19:00 van de TRONG, calendar.md dong 51 giu nguyen ghi chu cua f0386ca0. DE XUAT huong thay the THAT va KIEM CHUNG DUOC (chua tu viet kich ban, cho PM duyet): doi dua tren phat hien that 'cach xem & tu SUA ngay nhung gi Gemini dang nho ve ban trong Cai dat > Tri thong minh ca nhan > Tom tat bo nho (luu tuc thi, co xac nhan)' - khac voi y tuong goc nhung van dung chu de + co that 100%. Chua render/dang gi. Bao PM quyet dinh.
-- 22/12 10:31 [f0386ca0] Content: bai 51: PM duyet huong moi (xem & tu sua Tom tat bo nho, THAT 100%, khong can test lai hanh vi nho/khong nho). Da chup them 1 anh moi content/clips/51-gop-ngay.png (go thang vao o 'Them hoac xoa thong tin chi tiet' -> toast xac nhan luu ngay + bang tom tat cap nhat tuc thi, xac nhan doc lap lan 3). Da viet kich ban content/scripts/51-gemini-nho-hoi-thoai.md (theme neon - khac bai 46 dem/48 sang/49 rung/29 giay; hook neu ket qua 'Gemini dang nho gi ve ban? Xem & sua ngay 10 giay', KHONG dung lai hook sai su that cu). Tiep: render.py start.
-- 22/12 10:45 [f0386ca0] Content: bai 51: sua loi dang (API 400 'invalid video description' do dung ky tu '>' trong mo ta/tool/tested - doi het sang mui ten '→'), sua ca loi soat kich ban (LENH thieu vi du cu the -> dung dung cau da go that 'Minh thich viet kich ban video ngan vao buoi toi, khoang 21 gio.'). Render lai XONG, QA sach. Da upload.py hen gio YouTube 22/12 19:00: https://youtube.com/shorts/1s3_rHJQvUA (nhan AI bat). Tiep: hen FB Reel (kem IG) cung gio 19:00.
-- 22/12 10:48 [f0386ca0] Content: bai 51: da hen FB Reel 22/12 19:00 (xac nhan qua Content Library > Scheduled: 'Dec 22, 2026, 7:00 PM', dung caption/cau lenh mau), nhan AI label bat, Share to Instagram bi khoa Off sau khi chon Schedule (loi cu da biet tu cac bai truoc, khong sua duoc). Tiep: hen TikTok vao 25/12 (theo lenh PM, vi 22-24/12 da du nhip 2 bai/ngay).
-- 22/12 10:53 [f0386ca0] Content: bài 51 đăng TikTok xong - hẹn giờ 25/12 19:00 (GMT+7), bật Noi dung do AI tao (xac nhan on qua find + preview 'Nha sang tao da gan nhan do AI tao'), kiem tra ban quyen nhac + noi dung nhanh deu 'Khong phat hien van de nao'. Tiep: cap nhat content/calendar.md dong 51.
-- 22/12 10:53 [f0386ca0] Content: bai 51 xong toan bo - da cap nhat content/calendar.md dong 51 (y chinh/hook theo huong moi da duyet, trang thai 'da dang', du 3 link YT/FB/TT). Khong con viec do cho bai 51.
-- 22/12 10:56 [f0386ca0] ■ Xong: anh, không tự xử lý. Bài 51 ban đầu "Gemini nhớ mãi" được Content tự kiểm 2 lần độc lập và phát hiện **sai sự thật** (Gemini không tự nhớ qua chat mới) — đã đổi sang mẹo thật "xem & sửa Tóm tắt bộ nhớ
-- 22/12 10:56 ⏭ Hẹn content_optimize lúc 10:56
-- 22/12 10:56 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $15.7 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 22/12 10:56 ⏭ Hẹn mkt_trend lúc 11:56
-- 22/12 12:01 ⏭ Bỏ qua Xu hướng — script đã làm, 0 token Claude: xu hướng đã tra lúc 08:31 (Claude kiểm lại sau 166 giờ) (không mở Claude, 0 token)
-- 22/12 12:01 ⏭ Hẹn mkt_report lúc 12:01
-- 22/12 12:01 ⏭ Bỏ qua Số liệu — script đã làm, 0 token Claude: số liệu đã gom lúc 08:38 (Claude kiểm lại sau 145 giờ) (không mở Claude, 0 token)
-- 22/12 12:01 ⏭ Hẹn mkt_comments lúc 12:01
-- 22/12 12:01 ⏭ Bỏ qua Bình luận — script đã làm, 0 token Claude: YouTube không có bình luận mới chưa trả lời (Claude kiểm lại sau 49 giờ) (không mở Claude, 0 token)
-- 22/12 12:01 ⏭ Hẹn content_make lúc 12:01
-- 22/12 12:01 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $15.7 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 22/12 12:01 ⏭ Hẹn content_optimize lúc 12:01
-- 22/12 12:01 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $15.7 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 22/12 12:01 ⏭ Hẹn mkt_trend lúc 13:01
-- 22/12 13:16 ⏭ Bỏ qua Xu hướng — script đã làm, 0 token Claude: xu hướng đã tra lúc 08:31 (Claude kiểm lại sau 165 giờ) (không mở Claude, 0 token)
-- 22/12 13:16 ⏭ Hẹn mkt_report lúc 13:16
-- 22/12 13:16 ⏭ Bỏ qua Số liệu — script đã làm, 0 token Claude: số liệu đã gom lúc 08:38 (Claude kiểm lại sau 144 giờ) (không mở Claude, 0 token)
-- 22/12 13:16 ⏭ Hẹn mkt_comments lúc 13:16
 - 22/12 13:16 ⏭ Bỏ qua Bình luận — script đã làm, 0 token Claude: YouTube không có bình luận mới chưa trả lời (Claude kiểm lại sau 48 giờ) (không mở Claude, 0 token)
 - 22/12 13:16 ⏭ Hẹn content_make lúc 13:16
 - 22/12 13:16 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $15.7 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
@@ -80,3 +45,38 @@
 - 22/12 17:55 [128a2554] Content: bài 28 (Lịch trình du lịch Đà Lạt, ChatGPT free, theme giay) xong YouTube (https://youtube.com/shorts/nQokCXldJGU, hẹn 23/12 07:00) + FB Reel hẹn 23/12 07:00 (IG Off do bug cũ ép tắt khi Schedule, không phải lỗi mới). Tiếp theo: kiểm TikTok Studio xem 23/12 07:00 đã đủ nhịp 2 bài/ngày chưa trước khi hẹn TikTok cho bài 28.
 - 22/12 17:56 [128a2554] Content: bài 28 hoàn tất YouTube (hẹn 23/12 07:00) + FB Reel (hẹn 23/12 07:00, IG Off do bug cũ). TikTok: kiểm Studio thấy 23-26/12 đã đủ nhịp 2 bài/ngày (hàng đợi bài 22/23/19 + các bài khác) → chưa hẹn bài 28, để lượt sau xếp hàng đợi theo đúng thứ tự. calendar.md dòng 28 đã cập nhật đủ 3 cột trạng thái. Việc dở: không còn — cả 2 việc PM giao (bù TikTok 22/23, bài mới khung 23/12 07:00) đã xong phần có thể làm.
 - 22/12 17:57 [128a2554] PM: vong content_make 17:16 xong - kiem that progress/calendar/file truoc khi ghi board. Da cap nhat board.md + journal.md.
+- 22/12 17:57 [128a2554] ■ Xong: Vòng content_make 22/12 17:16 xong, đã xác minh thật (progress.md + calendar.md + file) rồi mới ghi board: bù TikTok bài 22 (hẹn 26/12 12:00) + bài 23 (26/12 19:00), và lấp khung 23/12 07:00 bằng bài 
+- 22/12 17:57 ⏭ Hẹn content_optimize lúc 17:57
+- 22/12 17:57 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $12.3 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 22/12 17:57 ⏭ Hẹn mkt_trend lúc 18:57
+- 22/12 19:01 ⏭ Bỏ qua Xu hướng — 5 giờ qua đã tiêu $12.3 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 22/12 19:01 ⏭ Hẹn mkt_report lúc 19:01
+- 22/12 19:01 ⏭ Bỏ qua Số liệu — script đã làm, 0 token Claude: số liệu đã gom lúc 15:47 (Claude kiểm lại sau 138 giờ) (không mở Claude, 0 token)
+- 22/12 19:01 ⏭ Hẹn mkt_comments lúc 19:01
+- 22/12 19:01 ⏭ Bỏ qua Bình luận — script đã làm, 0 token Claude: YouTube không có bình luận mới chưa trả lời (Claude kiểm lại sau 42 giờ) (không mở Claude, 0 token)
+- 22/12 19:01 ⏭ Hẹn content_make lúc 19:01
+- 22/12 19:01 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $12.3 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 22/12 19:01 ⏭ Hẹn content_optimize lúc 19:01
+- 22/12 19:01 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $12.3 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 22/12 19:01 ⏭ Hẹn mkt_trend lúc 20:01
+- 22/12 20:16 ⏭ Bỏ qua Xu hướng — 5 giờ qua đã tiêu $12.3 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 22/12 20:16 ⏭ Hẹn mkt_report lúc 20:16
+- 22/12 20:16 ⏭ Bỏ qua Số liệu — script đã làm, 0 token Claude: số liệu đã gom lúc 15:47 (Claude kiểm lại sau 137 giờ) (không mở Claude, 0 token)
+- 22/12 20:16 ⏭ Hẹn mkt_comments lúc 20:16
+- 22/12 20:16 ⏭ Bỏ qua Bình luận — script đã làm, 0 token Claude: YouTube không có bình luận mới chưa trả lời (Claude kiểm lại sau 41 giờ) (không mở Claude, 0 token)
+- 22/12 20:16 ⏭ Hẹn content_make lúc 20:16
+- 22/12 20:16 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $12.3 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 22/12 20:16 ⏭ Hẹn content_optimize lúc 20:16
+- 22/12 20:16 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $12.3 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 22/12 20:16 ⏭ Hẹn mkt_trend lúc 21:16
+- 22/12 21:18 ⏭ Bỏ qua Xu hướng — hôm nay đã tiêu $28.0 (mức ngày $18), để dành cho làm bài (không mở Claude, 0 token)
+- 22/12 21:18 ⏭ Hẹn mkt_report lúc 21:18
+- 22/12 21:18 ⏭ Bỏ qua Số liệu — script đã làm, 0 token Claude: số liệu đã gom lúc 15:47 (Claude kiểm lại sau 136 giờ) (không mở Claude, 0 token)
+- 22/12 21:18 ⏭ Hẹn mkt_comments lúc 21:18
+- 22/12 21:18 ⏭ Bỏ qua Bình luận — script đã làm, 0 token Claude: YouTube không có bình luận mới chưa trả lời (Claude kiểm lại sau 40 giờ) (không mở Claude, 0 token)
+- 22/12 21:18 ⏭ Hẹn content_make lúc 21:18
+- 22/12 21:18 [96b9f4ee] ▶ Bắt đầu (content_make, sonnet)
+- 22/12 21:31 [96b9f4ee] Content: bài 19 TikTok hẹn giờ 27/12 12:00 (GMT+7), nhãn AI đã bật & xác nhận qua find; đã kiểm chứng trên trang Bài đăng TikTok Studio.
+- 22/12 21:31 [96b9f4ee] Content: bài 28 TikTok hẹn giờ 27/12 19:00 (GMT+7), nhãn AI đã bật & xác nhận qua find; đã kiểm chứng trên trang Bài đăng TikTok Studio (ảnh bìa + mô tả đúng). VIỆC 2 xong, chuyển sang VIỆC 1 (bài 24).
+- 22/12 21:34 [96b9f4ee] Content: bài 24 (podcast tài liệu, NotebookLM/Gemini Notebook) - đã tự thử thật 22/12 qua Chrome, xác nhận hỗ trợ Tiếng Việt (mặc định) + tạo được podcast 16:20; kịch bản content/scripts/24-podcast-tai-lieu.md viết xong (theme dem), 3 ảnh content/clips/24-*.png; tiếp theo: render.
+- 22/12 21:48 [96b9f4ee] Content: bài 24 (podcast tài liệu, Gemini Notebook) dựng+QA xong (output/24-podcast-tai-lieu.mp4, qa_video sạch, ảnh output/24-podcast-tai-lieu-qa.png đã soi), đăng YouTube hẹn 23/12 19:00: https://youtube.com/shorts/D7px14DeBiE. FB Reel đã hẹn cùng giờ 23/12 19:00 (xác nhận qua Content Library > Scheduled, nhãn AI bật, IG Off do bug cũ khi hẹn giờ). TikTok: nhịp 23-27/12 đã đủ 2 bài/ngày (bài 47,49,20,29,16,51,22,23,19,28) → xếp backlog, mở lại 28/12. Việc tiếp theo: khi làm bài kế, dựng xong có thể hẹn TikTok bài 24 vào 28/12.
