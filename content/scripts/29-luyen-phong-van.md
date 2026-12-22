@@ -56,5 +56,5 @@ CHỮ:
 Mẹo 29/30 · mẹo tiếp theo mai
 ! Lưu lại để dùng
 Bình luận "PHONGVAN" nhận bộ 10 câu hỏi thường gặp
-ĐỌC: Lưu lại để dùng trước buổi phỏng vấn tiếp theo. Bạn sắp phỏng vấn cho vị trí gì — bình luận "PHONGVAN" để nhận bộ 10 câu hỏi thường gặp theo ngành.
+ĐỌC: Lưu lại để dùng. Bạn sắp phỏng vấn vị trí gì — bình luận PHONGVAN để nhận bộ 10 câu hỏi thường gặp.
 GỬI: Bộ 10 câu hỏi phỏng vấn thường gặp theo 3 nhóm ngành (dịch vụ/chăm sóc khách hàng, văn phòng/hành chính, kỹ thuật/IT) kèm 1 câu lệnh mẫu để luyện từng câu với AI, và gợi ý cách trả lời theo cấu trúc STAR.

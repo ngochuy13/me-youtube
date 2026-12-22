@@ -6,9 +6,10 @@
 - ƯU TIÊN 1 (giữ): Gemini Tasks free 190 nước (có VN) — bài 40 vẫn chờ anh duyệt màn xin quyền rộng; gợi ý thử chỉ bật Gmail tắt Calendar/Drive trước khi quyết. Không có tin mới hơn từ 18/12.
 - Claude Sheets (bài 48 đã làm), NotebookLM Data Tables (bài 49 đã làm) — không có tin mới.
 - Claude Voice Mode nâng cấp (17/12) — ra lệnh bằng giọng để Claude tự làm việc, 50 ngôn ngữ — vẫn CHƯA xác nhận tiếng Việt, chưa gán bài; Quick Write/dịch trực tiếp (bản cập nhật 22/12) cũng cùng họ tính năng này nhưng vướng app riêng, không demo được bằng Chrome.
-- Giữ nguyên (chưa có tin mới hơn 18/12): Copilot free Think Deeper+Voice · Gemini Skills (nối bài 47) · Gemini nhớ hội thoại · Nano Banana 3 (nối 08/20) · Gemini Notebook flashcard (nối 23).
+- Giữ nguyên (chưa có tin mới hơn 18/12): Gemini Skills (nối bài 47) · Nano Banana 3 (nối 08/20) · Gemini Notebook flashcard (nối 23).
 - Mùa lễ Noel/tổng kết năm — đã gán bài 20, 26, 29.
-- Lưu ý PM: lịch hiện chỉ còn 11 dòng "ý tưởng" (dưới ngưỡng 12) nhưng lượt trend này không có xu hướng nào đủ chuẩn để thêm — cần việc "giữ kho ý tưởng" (mục 5 marketing.md, không gắn trend) để bù nếu muốn giữ ≥12.
+- **Cập nhật 22/12 (việc "giữ kho ý tưởng", không WebSearch/Chrome thêm — dùng lại kết luận đã có trong research.md):** 2 xu hướng còn treo đều đạt free + VN + tự thử bằng Chrome (web app, không phải app riêng) → đã gán bài: **Copilot free Think Deeper+Voice** → bài 50 (22/12 19:00); **Gemini nhớ hội thoại** → bài 51 (22/12 21:30). Cả 2 dùng qua trình duyệt (copilot.microsoft.com, gemini.google.com), không vướng OAuth/app riêng như Quick Write/Computer Use đã loại trước đó.
+- Lịch sau khi thêm bài 50, 51: 13 dòng "ý tưởng" (đủ ngưỡng ≥12).
 
 ## Bài thắng — 21/12 13:2x: VẪN CHƯA CÓ BÀI THẮNG, "đề tài hút view" mở rộng 3→6 bài
 - Script 21/12 16:44: ỨNG VIÊN THẮNG chờ Claude đọc % ở lại xem Studio: bài 41 (603 view, tương tác None%), bài 42 (656 view, tương tác None%), bài 44 (544 view, tương tác None%)
@@ -18,11 +19,11 @@
 - TB view/nhóm (TB kênh mới 203/bài): **ảnh 342 (4: 08,22,41,42)** mới nổi · học tập/tiếng Anh 386 (6: 15,16,18,21,44,45) · email khó nói 222 (5) · câu lệnh 54 (6) · Excel/bảng 24 (4). Bài view cao trong nhóm ảnh/học tập đăng sát ngày nhau → có thể do đợt đẩy, chưa chắc do đề tài.
 
 ## Số liệu
-- Script gom 21/12 16:50 (0 token), bảng đủ: `docs/scout/report.md`. TB 160 view/bài.
-- Không bài nào tăng view so với lần gom trước.
-- Tương tác cao nhất (≥100 view): bài 04 (205 view, tương tác 15.6%), bài 16 (670 view, tương tác 10.5%)
+- Script gom 22/12 08:38 (0 token), bảng đủ: `docs/scout/report.md`. TB 180 view/bài.
+- Tăng nhiều nhất từ lần trước: bài 43 +581, bài 48 +156, bài 44 +10
+- Tương tác cao nhất (≥100 view): bài 04 (205 view, tương tác 15.6%), bài 16 (673 view, tương tác 10.5%)
 - Tương tác thấp nhất (≥100 view): bài 13 (209 view, tương tác 5.7%), bài 15 (124 view, tương tác 6.5%) → hook yếu
-- TB view theo nhóm: học tập/tiếng Anh 266 · ảnh 228 · email/tin nhắn 186 · khác 134 · câu lệnh 63 · Excel/bảng 19
+- TB view theo nhóm: ảnh 311 · học tập/tiếng Anh 268 · email/tin nhắn 186 · khác 136 · câu lệnh 63 · Excel/bảng 58
 
 ## Khán giả hỏi gì (từ bình luận)
 - Kiểm lại 21/12 13:28 (cách lần trước ~3 ngày, sau khi bài 41/42/44 lên trăm view và bài 45 mới đăng): **vẫn không đổi** — 0 bình luận khán giả thật cần trả lời trên cả 4 nền tảng, dù view đã tăng mạnh.

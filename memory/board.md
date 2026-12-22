@@ -1,12 +1,16 @@
 # Bảng việc của PM
 
-Vòng 22/12 — mkt_trend, XONG (không thêm bài). 4 ứng viên trend.md (chưa kiểm) đều loại: Gemini Mac (trùng
+Vòng 22/12 09:49 — mkt_trend (event lặp lại y hệt việc 08:37, KHÔNG chạy lại WebSearch/Studio — tốn token
+vô ích vì chưa gì mới trong 1h). Giao hẹp Marketing làm mục 5 "Giữ kho ý tưởng": dùng 2 trend đã xác nhận
+free+VN trong brief nhưng chưa gán bài (Copilot Think Deeper+Voice, Gemini nhớ hội thoại) → thêm bài 50
+(22/12 19:00) + bài 51 (22/12 21:30) vào calendar.md, đã kiểm đúng vị trí/định dạng. Lịch 11→13 dòng "ý
+tưởng", đủ ngưỡng ≥12. brief.md đã cập nhật (2 trend đánh dấu đã gán bài). XONG, đã commit.
+
+Vòng 22/12 08:37 — mkt_trend, XONG (không thêm bài). 4 ứng viên trend.md (chưa kiểm) đều loại: Gemini Mac (trùng
 kết luận cũ, không hợp đối tượng Windows/Chrome), ChatGPT điều khiển máy (không free VN), Claude Quick
 Write + dịch trực tiếp (xác nhận beta trên app Desktop/điện thoại riêng — KHÔNG mở được trong tab Chrome
 nên không tự thử/quay theo đúng quy trình dựng). Tab Nghiên cứu Studio: không tín hiệu mới. Đã ghi
-docs/research.md + brief.md. CẢNH BÁO: lịch còn 11 dòng "ý tưởng" (dưới ngưỡng 12) — không phải do thiếu
-trend, cần việc riêng "giữ kho ý tưởng" (không gắn trend, mục 5 marketing.md) hoặc PM tự nghĩ thêm 1-2 ý
-lượt sau để bù.
+docs/research.md + brief.md.
 
 Vòng 21/12 19:0x — content_optimize, XONG. Brief không có bài cũ nào đủ điều kiện sửa tiêu đề/mô tả/nối link
 (chưa có bài thắng, đề xuất brief chỉ nói đổi hook cho bài MỚI, bài 07 đã "hết cách sửa") → không sửa video nào.

@@ -180,8 +180,8 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 - Video dài tuần 2: nội dung mới 8–10 phút (không gom lại Short), tiêu đề theo từ khoá tìm kiếm, Short mồi trước 1 ngày trỏ sang. Mỗi lần đăng Short mới: thêm vào playlist PLVXVGu6Q68DI.
 
 ## 2026-12-22
-- mkt_trend: giao Marketing kiểm 4 ứng viên trend.md (chưa kiểm) — tất cả loại: Gemini điều khiển Mac (không hợp đối tượng Windows/Chrome), ChatGPT điều khiển máy (không free VN), Claude Quick Write + dịch trực tiếp (xác nhận beta trên app Desktop/điện thoại riêng — không mở được trong tab Chrome để tự thử/quay). Tab Nghiên cứu Studio: không tín hiệu mới. Không ép thêm bài — đúng luật chất lượng. Đã ghi docs/research.md + brief.md.
-- Cảnh báo còn treo: lịch chỉ còn 11 dòng "ý tưởng" (dưới ngưỡng 12) — cần việc riêng "giữ kho ý tưởng" lượt sau để bù, không gắn trend.
+- 08:3x mkt_trend: giao Marketing kiểm 4 ứng viên trend.md (chưa kiểm) — tất cả loại: Gemini điều khiển Mac (không hợp đối tượng Windows/Chrome), ChatGPT điều khiển máy (không free VN), Claude Quick Write + dịch trực tiếp (xác nhận beta trên app Desktop/điện thoại riêng — không mở được trong tab Chrome để tự thử/quay). Tab Nghiên cứu Studio: không tín hiệu mới. Không ép thêm bài — đúng luật chất lượng. Đã ghi docs/research.md + brief.md.
+- 09:49 mkt_trend (event lặp lại, không WebSearch/Studio lại): giao Marketing việc hẹp "giữ kho ý tưởng" — dùng 2 trend đã xác nhận free+VN sẵn trong brief (Copilot Think Deeper+Voice, Gemini nhớ hội thoại) thêm bài 50 (22/12 19:00) + bài 51 (22/12 21:30) vào calendar.md. Lịch 11→13 dòng "ý tưởng", đủ ngưỡng ≥12. Đã sửa xong, không cần bù thêm.
 - Việc cần anh: không có.
 
 ## 2026-12-21

@@ -1,21 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 21/12 13:53 [7c6eb186] Content: bai 48 (Claude Sheets) XONG trong luot nay - da cap nhat content/calendar.md dong 48 thanh day du: YouTube https://youtube.com/shorts/xlz6fVRWqXI (hen 21/12 21:30, nhan AI bat), FB hen 21/12 21:30 (xac nhan qua Content Library Scheduled, Share to Instagram bi tat lai - bug cu), TikTok CHUA dang hom nay vi nhip 2 bai/ngay da dung het (bai 45 12:00 + bai 43 19:00, cach bai 43 chi 2,5 tieng) - se xep bu khung trong sau. Kich ban: content/scripts/48-claude-sheets.md. Clip that: content/clips/48-cau-lenh.png, 48-ket-qua-bang.png, 48-cong-thuc-tong.png, 48-khung-chat-day-du.jpg. Video: output/48-claude-sheets.mp4 (qua QA sach). Viec dong luot: bai 49 (NotebookLM Data Tables, 22/12 07:00) van o trang thai y tuong, chua lam - de luot sau.
-- 21/12 13:55 [7c6eb186] ■ Xong: Vòng content_make bài 48 (Claude Sheets) xong — YouTube https://youtube.com/shorts/xlz6fVRWqXI hẹn 21:30, FB hẹn 21:30, TikTok hoãn đúng nhịp. Sự cố: PM vô tình giao trùng 2 phiên Content cho cùng bài 48 (do kiểm file quá sớm), không ai đăng chồng, đã ghi bài học vào board.md.
-- 21/12 13:56 [7c6eb186] ■ Xong: Xong vòng content_make. Tóm tắt: bài 48 (Claude Sheets) đã đăng YouTube (hẹn 21:30) và hẹn Facebook Reel cùng giờ, TikTok hoãn đúng luật nhịp (2 bài/ngày đã dùng hết). Có sự cố nội bộ — em vô tình gia
-- 21/12 13:56 ⏭ Hẹn content_optimize lúc 13:56
-- 21/12 13:56 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $9.7 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 21/12 13:56 ⏭ Hẹn mkt_trend lúc 14:56
-- 21/12 15:01 ⏭ Bỏ qua Xu hướng — 5 giờ qua đã tiêu $9.7 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 21/12 15:01 ⏭ Hẹn mkt_report lúc 15:01
-- 21/12 15:01 ⏭ Bỏ qua Số liệu — 5 giờ qua đã tiêu $9.7 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 21/12 15:01 ⏭ Hẹn mkt_comments lúc 15:01
-- 21/12 15:01 ⏭ Bỏ qua Bình luận — 5 giờ qua đã tiêu $9.7 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 21/12 15:01 ⏭ Hẹn content_make lúc 15:01
-- 21/12 15:01 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $9.7 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 21/12 15:01 ⏭ Hẹn content_optimize lúc 15:01
-- 21/12 15:01 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $9.7 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 21/12 15:01 ⏭ Hẹn mkt_trend lúc 16:01
 - 21/12 15:31 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $9.7 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
 - 21/12 16:01 ⏭ Bỏ qua Xu hướng — 5 giờ qua đã tiêu $9.7 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
 - 21/12 16:01 ⏭ Hẹn mkt_report lúc 16:01
@@ -80,3 +64,19 @@
 - 22/12 08:31 [0fddeffb] ▶ Bắt đầu (mkt_trend, sonnet)
 - 22/12 08:37 [0fddeffb] Marketing: tra xu huong 22/12 - kiem 4 ung vien script (Gemini dieu khien Mac, ChatGPT dieu khien may tinh, Claude Quick Write doc chinh ta, Claude dich truc tiep) + web search 1 lan + tab Nghien cuu Studio. Ca 4 deu KHONG dat du 3 dieu kien (free + VN + tu thu bang Chrome): 2 tinh nang Claude la app desktop/dien thoai rieng (khong mo trong tab Chrome), Gemini Mac khong hop doi tuong, ChatGPT khong free VN. KHONG them dong y tuong moi vao calendar.md lan nay (dung quy dinh khong ep guong ep). Da ghi vao docs/research.md muc Trend 22/12 va memory/brief.md. Luu y: lich con 11 dong y tuong (duoi nguong 12) nhung khong phai do thieu trend - can viec 'giu kho y tuong' rieng de bu.
 - 22/12 08:37 [0fddeffb] Xu hướng 22/12: 4 ứng viên trend.md đều loại (Gemini Mac/ChatGPT không hợp hoặc không free VN; Claude Quick Write + dịch trực tiếp là app Desktop/điện thoại riêng, không quay bằng Chrome được) — không thêm bài, ghi research.md+brief.md. Lịch còn 11 ý tưởng, cần bù lượt sau.
+- 22/12 08:38 [0fddeffb] ■ Xong:  không free VN, Claude Quick Write/dịch trực tiếp là app Desktop/điện thoại riêng — không quay bằng Chrome được) nên không ép thêm bài vào lịch, đúng luật chất lượng. Đã cập nhật `docs/research.md`, `
+- 22/12 08:38 ⏭ Hẹn mkt_report lúc 08:38
+- 22/12 08:38 ⏭ Bỏ qua Số liệu — script đã làm, 0 token Claude: đã cập nhật số liệu 33 bài, không có ứng viên thắng mới (Claude kiểm lại sau 149 giờ) (không mở Claude, 0 token)
+- 22/12 08:38 ⏭ Hẹn mkt_comments lúc 08:38
+- 22/12 08:38 ⏭ Bỏ qua Bình luận — script đã làm, 0 token Claude: YouTube không có bình luận mới chưa trả lời (Claude kiểm lại sau 53 giờ) (không mở Claude, 0 token)
+- 22/12 08:38 ⏭ Hẹn content_make lúc 08:38
+- 22/12 08:38 [70c13a4d] ▶ Bắt đầu (content_make, sonnet)
+- 22/12 08:47 [70c13a4d] Content: bài 29 (Luyện phỏng vấn): render XONG THẬT output/29-luyen-phong-van.mp4. Đã sửa kịch bản cảnh ket (rút ĐỌC ngắn lại, soát kịch bản chặn lỗi thiếu CLIP/ĐỌC>10s). Tiếp: qa_video.py + xem ảnh qa.
+- 22/12 08:48 [70c13a4d] Content: bài 29 (Luyện phỏng vấn) - QA sạch (xem ảnh qa.png: khung 0 hiện đủ kết quả 7,5/10, không trống; các cảnh có ảnh đúng ý, không tràn chữ). Đã upload.py check OK (token hợp lệ) và upload.py upload ... now: đăng CÔNG KHAI NGAY https://youtube.com/shorts/4rxRKfRfwNM (nhãn AI bật) vì giờ hẹn cũ 16/12 21:30 đã quá hạn rất lâu. Tiếp: hẹn FB Reel (kèm IG) + TikTok cùng giờ ~22/12.
+- 22/12 08:49 [70c13a4d] ■ Xong: Đã giao việc cho team Content (dựng + đăng bài 29, sau đó xử lý nhịp TikTok tồn đọng nếu còn dư sức). Đang chờ team làm xong để kiểm kết quả, cập nhật board và commit — sẽ báo khi có kết quả.
+- 22/12 08:49 ⏭ Hẹn content_optimize lúc 08:49
+- 22/12 08:49 ⏭ Bỏ qua Tối ưu — vừa chạy 14 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
+- 22/12 08:49 ⏭ Hẹn mkt_trend lúc 09:49
+- 22/12 10:01 [09e06f02] ▶ Bắt đầu (mkt_trend, sonnet)
+- 22/12 10:03 [09e06f02] Marketing: giữ kho ý tưởng - lịch chỉ còn 11 dòng ý tưởng, đã thêm bài 50 (Copilot free Think Deeper+Voice, 22/12 19:00) và bài 51 (Gemini nhớ hội thoại, 22/12 21:30) vào calendar.md theo 2 trend chưa gán bài trong brief, không WebSearch/Chrome lại. Lịch nay 13 dòng ý tưởng, đủ ngưỡng 12.
+- 22/12 10:04 [09e06f02] PM: xong mkt_trend 09:49 (viec hep giu kho y tuong, khong WebSearch/Studio lai) - them bai 50 (Copilot) + 51 (Gemini nho hoi thoai) vao calendar.md, lich 11->13 dong y tuong. Da cap nhat board/brief/journal, commit.
