@@ -53,6 +53,7 @@ Bỏ 18, 44 (học tiếng Anh cho người Việt — vô nghĩa với người
 
 1. [x] Cài Chatterbox (`.venv-en-tts`, torch cu124, GPU) — 22/12 xong; `tools/clone_tts_en.py`, kịch bản ghi `lang: en` là bộ dựng tự dùng. Còn chờ anh nghe, duyệt giọng.
 2. [x] EN-01 (`content/en/scripts/en01-notes-to-quiz.md`) dựng xong 22/12, QA đạt 34,9s → chờ anh xem trước.
-3. [ ] Anh chọn cách đăng (cấp OAuth kênh mới hay đăng qua Chrome).
+3. [x] Đăng qua Chrome (anh chọn 22/12). Công cụ tải tệp chỉ nhận < 10 MB → nén bản riêng vào `output/yt/` (libx264 2000k, aac 128k, faststart). Xong phải chuyển Studio về kênh VN.
+   - EN-01 đã hẹn **23/12/2026 08:00** (GMT+7): https://youtube.com/shorts/ZEcMXP36XE0 — Giáo dục, có dùng AI, không dành cho trẻ em.
 4. [ ] Làm 4 bài còn lại, đăng 1 bài/ngày 08:00.
 5. [ ] 14 ngày sau bài cuối: đọc số liệu, quyết định theo luật trên.
