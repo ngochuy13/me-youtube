@@ -73,6 +73,11 @@ VOICE_SPEED = 1.0     # length_scale của Piper: <1 nhanh hơn
 VOICE_DIR, CLIP_DIR, MUSIC_DIR = ROOT / "content/voice", ROOT / "content/clips", ROOT / "content/music"
 CLONE_REF = VOICE_DIR / "_ref.wav"   # đoạn 3–8 giây giọng anh, cắt từ _mau-giong.*
 TTS_PY = ROOT / ".venv-tts/Scripts/python.exe"
+# Kênh tiếng Anh (docs/en-pilot.md): front-matter `lang: en` → giọng anh nói tiếng Anh (Chatterbox, .venv-en-tts)
+EN_TTS_PY = ROOT / ".venv-en-tts/Scripts/python.exe"
+LABELS = {"vi": {"brand": "MẸO AI DÙNG NGAY", "prompt": "CÂU LỆNH MẪU · chụp lại"},
+          "en": {"brand": "COPY THIS PROMPT", "prompt": "COPY THIS PROMPT · screenshot it"}}
+LANG = {"code": "vi"}
 AUDIO_EXT = (".m4a", ".wav", ".mp3", ".aac", ".ogg", ".opus", ".flac", ".webm", ".3gp", ".amr")
 CLIP_W, CLIP_H, CLIP_Y = 960, 820, 680   # khung clip quay màn hình
 CLIP_X = None         # None = giữa; video dài: clip bên phải, chữ bên trái
@@ -212,7 +217,7 @@ def text_x(d, s, f, box_w=None):
 
 
 def brand(draw, idx, total):
-    label, f = "MẸO AI DÙNG NGAY", font(fpath("fb"), 40)
+    label, f = LABELS[LANG["code"]]["brand"], font(fpath("fb"), 40)
     head = T["head"]
     if head == "pill":
         tw = draw.textlength(label, font=f)
@@ -292,7 +297,7 @@ def render_prompt(sc, idx, total, out, seed=""):
     d = ImageDraw.Draw(img)
     brand(d, idx, total)
     lf = font(fpath("fb"), 52)
-    label = "CÂU LỆNH MẪU · chụp lại"
+    label = LABELS[LANG["code"]]["prompt"]
     d.text((text_x(d, label, lf), SAFE_TOP + 20), label, font=lf, fill=T["a2"])
     f = font(fpath("fr"), 50)
     pad = 50
@@ -342,7 +347,8 @@ def clone_all(scenes, work):
     if jobs:
         jp = work / "clone_jobs.json"
         jp.write_text(json.dumps(jobs, ensure_ascii=False), encoding="utf-8")
-        subprocess.run([str(TTS_PY), str(ROOT / "tools/clone_tts.py"), str(CLONE_REF), str(jp)],
+        py, tool = ((EN_TTS_PY, "tools/clone_tts_en.py") if LANG["code"] == "en" else (TTS_PY, "tools/clone_tts.py"))
+        subprocess.run([str(py), str(ROOT / tool), str(CLONE_REF), str(jp)],
                        check=True, capture_output=True, env={**os.environ, "PYTHONUTF8": "1"})
     out = []
     for j in jobs_all:
@@ -489,14 +495,14 @@ def render_remotion(name, theme, scenes, timing, work, music, out, long):
                 live["focus"] = sc["focus"]
         items.append({**live, "dur": round(dur, 3), "text": sc["text"], "prompt": sc["prompt"], "clip": clip,
                       "clipIsImage": bool(clip) and is_image(clip), "audio": audio,
-                      "voice": sc["voice"], "speech": round(speech, 3)})
+                      "voice": sc["voice"], "speech": round(speech, 3), "promptLabel": LABELS[LANG["code"]]["prompt"]})
     mus = ""
     if music:
         mus = "music" + Path(music).suffix
         shutil.copy(MUSIC_DIR / music, pub / mus)
     th = dict(THEMES[theme])
     th["font"] = FAMILY.get(Path(th["fr"]).stem, "Arial")
-    props = {"width": W, "height": H, "long": long, "anim": ANIM.get(theme, "up"), "brand": "MẸO AI DÙNG NGAY",
+    props = {"width": W, "height": H, "long": long, "anim": ANIM.get(theme, "up"), "brand": LABELS[LANG["code"]]["brand"],
              "theme": th, "music": mus or None, "musicVol": MUSIC_VOL, "scenes": items}
     pf = work / "props.json"
     pf.write_text(json.dumps(props, ensure_ascii=False), encoding="utf-8")
@@ -512,6 +518,7 @@ def build(script_path: Path):
     if long:
         use_long()
     name = script_path.stem
+    LANG["code"] = "en" if meta.get("lang") == "en" else "vi"
     if not long:
         h = scenes[0] if scenes else {}
         if not (h.get("clip") and h.get("text")):
@@ -527,7 +534,7 @@ def build(script_path: Path):
     if rec:
         voices = split_recording(rec, sum(1 for s in scenes if s["voice"]), work)
         print(f"Giọng thật: {rec.name}")
-    elif CLONE_REF.exists() and TTS_PY.exists():
+    elif CLONE_REF.exists() and (EN_TTS_PY if LANG["code"] == "en" else TTS_PY).exists():
         voices = clone_all(scenes, work)
         print("Giọng nhân bản của anh (AI) → phải gắn nhãn.")
     else:

@@ -169,7 +169,7 @@ const LiveWindow = ({ t, sc, anim, maxW, maxH }) => {
 };
 
 // ---------- câu lệnh mẫu: gõ chữ từng ký tự ----------
-const Prompt = ({ t, text, anim, dur }) => {
+const Prompt = ({ t, text, anim, dur, label }) => {
   const f = useCurrentFrame();
   const head = useEnter(2, anim);
   const box = useEnter(8, "scale");
@@ -179,7 +179,7 @@ const Prompt = ({ t, text, anim, dur }) => {
   return (
     <div>
       <div style={{ ...head, fontFamily: t.font, fontWeight: 700, fontSize: 52, color: t.a2, marginBottom: 40,
-        textAlign: t.align }}>CÂU LỆNH MẪU · chụp lại</div>
+        textAlign: t.align }}>{label || "CÂU LỆNH MẪU · chụp lại"}</div>
       <div style={{ ...box, background: t.box, color: t.boxfg, border: `4px solid ${t.a1}`, borderRadius: 28,
         padding: 50, fontFamily: t.font, fontSize: 50, lineHeight: 1.36, whiteSpace: "pre-wrap",
         boxShadow: `14px 14px 0 ${t.bg2}` }}>
@@ -249,7 +249,7 @@ const Scene = ({ sc, t, anim, long, first, last, loopClip }) => {
         flexDirection: side ? "row" : "column", gap: side ? 60 : 30,
         justifyContent: hasClip || sc.prompt ? "flex-start" : "center", alignItems: side ? "center" : "stretch" }}>
         {sc.prompt ? (
-          <Prompt t={t} text={sc.prompt} anim={anim} dur={sc.dur} />
+          <Prompt t={t} text={sc.prompt} anim={anim} dur={sc.dur} label={sc.promptLabel} />
         ) : (
           <div style={{ flex: side ? "0 0 44%" : "0 0 auto" }}>
             {sc.text.map((ln, i) => <Line key={i} ln={ln} i={i} t={t} anim={anim} first={first} last={last}
