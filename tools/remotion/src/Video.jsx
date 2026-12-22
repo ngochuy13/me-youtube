@@ -232,6 +232,152 @@ const Captions = ({ t, voice, speech, long }) => {
   );
 };
 
+
+// ---------- KIỂU HOẠT HÌNH (style: anim, thử từ 22/12/2026) ----------
+// Góp ý người xem: chữ nhiều + ảnh chụp trình duyệt thì người lướt Shorts không đọc. Kiểu này: nhân vật robot
+// tự vẽ (không bản quyền) nói theo lời đọc, biểu tượng lớn, bong bóng chat chứa câu trả lời THẬT của AI, ít chữ.
+// Robot linh vật kiểu chibi (22/12/2026, anh: "dễ thương hơn"): đầu to tròn, mặt màn hình tối,
+// mắt to long lanh, má hồng, ăng-ten trái tim. Màu cố định để kênh có 1 linh vật nhận ra được.
+const Robot = ({ t, talking, wave, size = 300 }) => {
+  const f = useCurrentFrame();
+  const INK = "#1E293B", BODY = "#FFFFFF", SKY = "#7DD3FC", EYE = "#5EEAD4", PINK = "#FB7185";
+  const hop = Math.abs(Math.sin(f / 9));
+  const bob = -hop * 12;
+  const squash = 1 + (1 - hop) * 0.03;
+  const tilt = Math.sin(f / 22) * 4;
+  const blink = f % 90 < 4 ? 0.1 : 1;
+  const open = talking ? 3 + Math.abs(Math.sin(f / 2.4)) * 8 : 0;
+  const armR = wave ? -70 + Math.sin(f / 3.5) * 30 : Math.sin(f / 14) * 8;
+  const armL = Math.sin(f / 14 + 1) * -8;
+  const beat = 1 + 0.12 * Math.max(0, Math.sin(f / 5));
+  const happy = wave && !talking;
+  const eye = (cx) => happy
+    ? <path d={`M${cx - 13} ${102} Q${cx} ${84} ${cx + 13} ${102}`} stroke={EYE} strokeWidth="7" fill="none" strokeLinecap="round" />
+    : <g>
+        <ellipse cx={cx} cy="98" rx="14" ry={18 * blink} fill={EYE} />
+        {blink > 0.5 && <circle cx={cx + 5} cy="91" r="5.5" fill="#FFFFFF" />}
+        {blink > 0.5 && <circle cx={cx - 5} cy="106" r="2.5" fill="#FFFFFF" opacity="0.8" />}
+      </g>;
+  return (
+    <svg width={size} height={size * 1.15} viewBox="0 0 200 230"
+      style={{ transform: `translateY(${bob}px) scaleY(${squash})`, transformOrigin: "50% 100%", overflow: "visible" }}>
+      <ellipse cx="100" cy="226" rx={46 - hop * 8} ry="6" fill="#000" opacity={0.12 + (1 - hop) * 0.08} />
+      <ellipse cx="80" cy="214" rx="17" ry="10" fill={SKY} stroke={INK} strokeWidth="5" />
+      <ellipse cx="120" cy="214" rx="17" ry="10" fill={SKY} stroke={INK} strokeWidth="5" />
+      <g transform={`rotate(${armL} 60 172)`}><ellipse cx="50" cy="186" rx="12" ry="19" fill={BODY} stroke={INK} strokeWidth="5" /></g>
+      <g transform={`rotate(${armR} 140 172)`}><ellipse cx="150" cy="186" rx="12" ry="19" fill={BODY} stroke={INK} strokeWidth="5" /></g>
+      <rect x="58" y="152" width="84" height="62" rx="30" fill={BODY} stroke={INK} strokeWidth="5" />
+      <path d="M100 196 C88 186 88 176 96 176 C99 176 100 179 100 180 C100 179 101 176 104 176 C112 176 112 186 100 196 Z"
+        fill={PINK} transform={`translate(100 186) scale(${beat}) translate(-100 -186)`} />
+      <g transform={`rotate(${tilt} 100 150)`}>
+        <line x1="100" y1="42" x2="100" y2="20" stroke={INK} strokeWidth="5" strokeLinecap="round" />
+        <path d="M100 24 C84 12 86 0 95 0 C98 0 100 3 100 4 C100 3 102 0 105 0 C114 0 116 12 100 24 Z"
+          fill={PINK} stroke={INK} strokeWidth="3" transform={`translate(100 12) scale(${beat}) translate(-100 -12)`} />
+        <circle cx="20" cy="102" r="15" fill={SKY} stroke={INK} strokeWidth="5" />
+        <circle cx="180" cy="102" r="15" fill={SKY} stroke={INK} strokeWidth="5" />
+        <rect x="22" y="40" width="156" height="122" rx="58" fill={BODY} stroke={INK} strokeWidth="5" />
+        <rect x="40" y="60" width="120" height="84" rx="40" fill={INK} />
+        <ellipse cx="66" cy="72" rx="14" ry="6" fill="#FFFFFF" opacity="0.18" transform="rotate(-20 66 72)" />
+        {eye(76)}
+        {eye(124)}
+        <ellipse cx="57" cy="122" rx="11" ry="6.5" fill={PINK} opacity="0.75" />
+        <ellipse cx="143" cy="122" rx="11" ry="6.5" fill={PINK} opacity="0.75" />
+        {talking
+          ? <ellipse cx="100" cy="124" rx="8" ry={open} fill={PINK} />
+          : <path d="M91 119 Q100 129 109 119" stroke={EYE} strokeWidth="5" fill="none" strokeLinecap="round" />}
+      </g>
+    </svg>
+  );
+};
+
+const Icons = ({ t, icons, first, big }) => {
+  const f = useCurrentFrame();
+  const toks = icons.split(/\s+/).filter(Boolean);
+  return (
+    <div style={{ display: "flex", justifyContent: "center", alignItems: "center", gap: 30 }}>
+      {toks.map((x, i) => {
+        const arrow = /^[→➜>\-=+]+$/.test(x);
+        const s = first ? 1 : spring({ frame: f - 4 - i * 7, fps: FPS, config: { damping: 9, mass: 0.6 } });
+        const wob = Math.sin(f / 10 + i * 1.7) * (arrow ? 0 : 6);
+        const dx = arrow ? Math.sin(f / 5) * 10 : 0;
+        return (
+          <div key={i} style={{ fontSize: arrow ? (big ? 120 : 90) : big ? 250 : 180, color: t.a1, fontWeight: 900,
+            fontFamily: "Segoe UI Emoji, Apple Color Emoji, Noto Color Emoji, sans-serif", lineHeight: 1,
+            transform: `translate(${dx}px, ${wob}px) scale(${s}) rotate(${wob / 2}deg)`,
+            filter: `drop-shadow(0 18px 24px rgba(0,0,0,${t.dark ? 0.45 : 0.18}))` }}>{x}</div>
+        );
+      })}
+    </div>
+  );
+};
+
+const Bubble = ({ t, me, children, delay, first }) => {
+  const f = useCurrentFrame();
+  const s = first ? 1 : spring({ frame: f - delay, fps: FPS, config: { damping: 13, mass: 0.6 } });
+  return (
+    <div style={{ alignSelf: me ? "flex-end" : "flex-start", maxWidth: "88%", opacity: Math.min(1, s * 1.5),
+      transform: `scale(${0.6 + 0.4 * s})`, transformOrigin: me ? "100% 100%" : "0% 100%",
+      background: me ? t.a1 : t.box, color: me ? t.bg : t.boxfg, fontFamily: t.font, fontWeight: me ? 800 : 600,
+      fontSize: me ? 54 : 50, lineHeight: 1.3, padding: "28px 40px",
+      borderRadius: me ? "44px 44px 10px 44px" : "44px 44px 44px 10px",
+      border: me ? "none" : `4px solid ${t.a1}`, boxShadow: `0 18px 36px rgba(0,0,0,${t.dark ? 0.4 : 0.15})` }}>
+      {children}
+    </div>
+  );
+};
+
+const Reply = ({ t, lines, dur, speech, first, delay }) => {
+  const f = useCurrentFrame();
+  const a = delay + 14, b = Math.max(a + lines.length * 8, Math.min(speech || dur, dur) * FPS * 0.8);
+  const at = (i) => a + ((b - a) * i) / lines.length;   // dòng i hiện dần theo lời đọc
+  const dots = !first && f >= delay && f < a;
+  return (
+    <Bubble t={t} delay={delay} first={first}>
+      {dots ? (
+        <span style={{ display: "inline-flex", gap: 16, padding: "10px 6px" }}>
+          {[0, 1, 2].map((k) => (
+            <span key={k} style={{ width: 26, height: 26, borderRadius: 13, background: t.a2,
+              opacity: 0.35 + 0.65 * Math.max(0, Math.sin(f / 4 - k)) }} />
+          ))}
+        </span>
+      ) : lines.map((ln, i) => (first || f >= at(i)) ? (
+        <div key={i} style={{ marginBottom: i < lines.length - 1 ? 10 : 0,
+          opacity: first ? 1 : interpolate(f, [at(i), at(i) + 6], [0, 1], clamp) }}>{ln}</div>
+      ) : null)}
+    </Bubble>
+  );
+};
+
+const AnimScene = ({ sc, t, anim, first, last }) => {
+  const f = useCurrentFrame();
+  const M = 80;
+  const talking = !!sc.voice && f / FPS > 0.1 && f / FPS < sc.speech;
+  const chat = !!(sc.ask || sc.reply?.length);
+  const textOnly = !chat && !sc.icons && !sc.prompt;
+  return (
+    <AbsoluteFill>
+      {sc.audio ? <Audio src={staticFile(sc.audio)} /> : null}
+      <div style={{ position: "absolute", left: M, right: M, top: 290, bottom: 820, display: "flex", flexDirection: "column",
+        gap: 40, justifyContent: chat || sc.prompt ? "flex-start" : "center" }}>
+        {sc.prompt ? (
+          <Prompt t={t} text={sc.prompt} anim={anim} dur={sc.dur} label={sc.promptLabel} />
+        ) : sc.text.length ? (
+          <div>{sc.text.map((ln, i) => <Line key={i} ln={ln} i={i} t={t} anim={anim} first={first} last={last} />)}</div>
+        ) : null}
+        {sc.icons ? <Icons t={t} icons={sc.icons} first={first} big={!chat && !sc.text.length} /> : null}
+        {sc.ask ? <Bubble t={t} me delay={6} first={first}>{sc.ask}</Bubble> : null}
+        {sc.reply?.length ? <Reply t={t} lines={sc.reply} dur={sc.dur} speech={sc.speech} first={first}
+          delay={sc.ask ? 22 : 6} /> : null}
+      </div>
+      <div style={{ position: "absolute", ...(chat ? { right: 50 } : { left: 50 }), bottom: 430,
+        filter: `drop-shadow(0 20px 26px rgba(0,0,0,${t.dark ? 0.5 : 0.25}))` }}>
+        <Robot t={t} talking={talking} wave={last || (first && f < 40)} />
+      </div>
+      {sc.voice ? <Captions t={t} voice={sc.voice} speech={sc.speech} long={false} /> : null}
+    </AbsoluteFill>
+  );
+};
+
 // ---------- 1 cảnh ----------
 // last + loopClip: cảnh kết không có clip → hiện lại ảnh kết quả của hook bên dưới chữ, để cảnh kết
 // không trống nửa dưới và cuối video khớp với đầu (video tự lặp mượt) — anh góp ý 12/12/2026.
@@ -283,8 +429,12 @@ export const Video = (p) => {
       <Series>
         {p.scenes.map((sc, i) => (
           <Series.Sequence key={i} durationInFrames={frames[i]}>
-            <Scene sc={sc} t={t} anim={p.anim} long={p.long} first={i === 0 && !p.long}
-              last={i === p.scenes.length - 1 && i > 0 && !p.long} loopClip={loopClip} />
+            {p.style === "anim" ? (
+              <AnimScene sc={sc} t={t} anim={p.anim} first={i === 0} last={i === p.scenes.length - 1 && i > 0} />
+            ) : (
+              <Scene sc={sc} t={t} anim={p.anim} long={p.long} first={i === 0 && !p.long}
+                last={i === p.scenes.length - 1 && i > 0 && !p.long} loopClip={loopClip} />
+            )}
           </Series.Sequence>
         ))}
       </Series>

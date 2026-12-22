@@ -17,6 +17,10 @@ Ra:    output/01-prompt-4-phan.mp4 (+ thư mục output/01-prompt-4-phan/ chứa
 Bộ dựng: Remotion (tools/remotion, cần Node) nếu đã `npm i`; ENGINE=ffmpeg → bộ dựng PIL+ffmpeg cũ.
 Front-matter `theme: dem|giay|neon|chanh|rung|sang` chọn giao diện; bỏ trống → xoay vòng theo số bài.
 Front-matter `format: long` → video ngang 1920×1080 (video dài hằng tuần, 6–12 phút) + ảnh bìa thumb.png.
+Front-matter `style: anim` → KIỂU HOẠT HÌNH (thử từ 22/12/2026): nhân vật robot hoạt hình + bong bóng chat, ít chữ,
+  không cần ảnh chụp Chrome. Thêm các dòng: HÌNH: 1–3 biểu tượng lớn ("🧾 → 📊"); HỎI: bong bóng người dùng;
+  ĐÁP: bong bóng AI (nhiều dòng, hoặc `@thu [n]` = n dòng câu trả lời thật từ tools/try_prompt.py);
+  MẪU: dữ liệu giả để try_prompt.py thử câu lệnh (không hiện lên video). Hook chỉ cần CHỮ ≤ 5 chữ + HÌNH/ĐÁP.
 Front-matter thêm `music: tên.mp3` (trong content/music/, nhạc YouTube Audio Library) → nhạc nền ≈ -20 dB.
 
 GIỌNG THẬT: đặt bản thu ở content/voice/<tên-kịch-bản>.m4a (hoặc .wav/.mp3…), đọc lần lượt
@@ -150,7 +154,8 @@ def parse(md: str):
     scenes = []
     for block in re.split(r"^## ", body, flags=re.M)[1:]:
         name, *lines = block.strip().splitlines()
-        sc = {"name": name.strip(), "text": [], "prompt": "", "voice": "", "hold": 0.0, "clip": "", "chapter": "", "focus": []}
+        sc = {"name": name.strip(), "text": [], "prompt": "", "voice": "", "hold": 0.0, "clip": "", "chapter": "", "focus": [],
+              "icons": "", "ask": "", "reply": [], "sample": ""}
         key = None
         for ln in lines:
             if ln.startswith("CHỮ:"):
@@ -158,6 +163,17 @@ def parse(md: str):
                 rest = ln[4:].strip()
                 if rest:
                     sc["text"].append(rest)
+            elif ln.startswith("ĐÁP:"):          # kiểu hoạt hình: bong bóng AI trả lời (`@thu` = lấy câu trả lời thật)
+                key = "reply"
+                rest = ln[4:].strip()
+                if rest:
+                    sc["reply"].append(rest)
+            elif ln.startswith("MẪU:"):          # dữ liệu giả để tools/try_prompt.py thử câu lệnh (không hiện lên video)
+                key, sc["sample"] = "sample", ln[4:].strip()
+            elif ln.startswith("HỎI:"):          # kiểu hoạt hình: bong bóng người dùng hỏi
+                key, sc["ask"] = None, ln[4:].strip()
+            elif ln.startswith("HÌNH:"):         # kiểu hoạt hình: 1–3 biểu tượng lớn, vd "🧾 → 📊"
+                key, sc["icons"] = None, ln[5:].strip()
             elif ln.startswith("LỆNH:"):
                 key, sc["prompt"] = None, ln[5:].strip()
             elif ln.startswith("ĐỌC:"):
@@ -170,8 +186,11 @@ def parse(md: str):
                 key, sc["focus"] = None, parse_focus(ln[6:])
             elif ln.startswith("GIỮ:"):
                 key, sc["hold"] = None, float(ln[4:].strip())
-            elif key == "text" and ln.strip():
-                sc["text"].append(ln.strip())
+            elif key in ("text", "reply") and ln.strip():
+                sc[key].append(ln.strip())
+            elif key == "sample":
+                sc["sample"] += "\n" + ln
+        sc["sample"] = sc["sample"].strip()
         scenes.append(sc)
     return meta, scenes
 
@@ -470,14 +489,27 @@ def use_remotion():
     return os.environ.get("ENGINE", "remotion") != "ffmpeg" and REMOTION_CLI.exists() and shutil.which("node")
 
 
-def render_remotion(name, theme, scenes, timing, work, music, out, long):
+def load_replies(name, scenes):
+    """`ĐÁP: @thu [n]` → n dòng đầu (mặc định 6) câu trả lời THẬT trong content/tested/<tên>.md (tools/try_prompt.py)."""
+    for sc in scenes:
+        if sc["reply"] and sc["reply"][0].startswith("@thu"):
+            f = ROOT / "content/tested" / f"{name}.md"
+            if not f.exists():
+                sys.exit(f"DỪNG: chưa thử câu lệnh — chạy tools/try_prompt.py cho {name} trước (ĐÁP: @thu)")
+            n = int((sc["reply"][0][4:].strip() or "6"))
+            ans = f.read_text(encoding="utf-8").split("## Đáp", 1)[-1]
+            lines = [re.sub(r"[*#`]+", "", x).strip() for x in ans.splitlines()]
+            sc["reply"] = [x for x in lines if x][:n]
+
+
+def render_remotion(name, theme, scenes, timing, work, music, out, long, anim=False):
     """Dựng bằng Remotion: chữ bay vào, gõ câu lệnh, phụ đề chạy theo lời, cửa sổ trình duyệt động."""
     pub = work / "pub"
     if pub.exists():
         shutil.rmtree(pub)
     pub.mkdir()
     items = []
-    borrowed = {} if long else borrow_clips(scenes)
+    borrowed = {} if long or anim else borrow_clips(scenes)
     for i, (sc, (wav, dur, speech)) in enumerate(zip(scenes, timing)):
         audio = ""
         if sc["voice"] and wav and Path(wav).exists():
@@ -487,7 +519,9 @@ def render_remotion(name, theme, scenes, timing, work, music, out, long):
         if clip:
             shutil.copy(CLIP_DIR / clip, pub / clip)
         live = {}                           # Shorts, cảnh giữa bài: chữ theo lời + ảnh đổi góc nhìn
-        if not long and 0 < i < len(scenes) - 1 and not sc["prompt"]:
+        if anim:
+            live = {"icons": sc["icons"], "ask": sc["ask"], "reply": sc["reply"]}
+        elif not long and 0 < i < len(scenes) - 1 and not sc["prompt"]:
             live["lineAt"] = line_times(sc["text"], sc["voice"], speech)
             if clip and is_image(clip):
                 with Image.open(CLIP_DIR / clip) as im:
@@ -503,7 +537,7 @@ def render_remotion(name, theme, scenes, timing, work, music, out, long):
     th = dict(THEMES[theme])
     th["font"] = FAMILY.get(Path(th["fr"]).stem, "Arial")
     props = {"width": W, "height": H, "long": long, "anim": ANIM.get(theme, "up"), "brand": LABELS[LANG["code"]]["brand"],
-             "theme": th, "music": mus or None, "musicVol": MUSIC_VOL, "scenes": items}
+             "style": "anim" if anim else "", "theme": th, "music": mus or None, "musicVol": MUSIC_VOL, "scenes": items}
     pf = work / "props.json"
     pf.write_text(json.dumps(props, ensure_ascii=False), encoding="utf-8")
     r = subprocess.run([shutil.which("node"), str(REMOTION_CLI), "render", "src/index.jsx", "Video", str(out),
@@ -519,7 +553,15 @@ def build(script_path: Path):
         use_long()
     name = script_path.stem
     LANG["code"] = "en" if meta.get("lang") == "en" else "vi"
-    if not long:
+    anim = meta.get("style") == "anim"
+    if anim:
+        load_replies(name, scenes)
+    if not long and anim:
+        h = scenes[0] if scenes else {}
+        if not (h.get("text") and (h.get("icons") or h.get("reply") or h.get("clip"))):
+            sys.exit("DỪNG: kiểu hoạt hình — cảnh đầu phải có CHỮ (≤ 5 chữ, nêu KẾT QUẢ) + HÌNH: hoặc ĐÁP: "
+                     "để khung 0 có hình (CLAUDE.md mục 3 · Hook).")
+    elif not long:
         h = scenes[0] if scenes else {}
         if not (h.get("clip") and h.get("text")):
             sys.exit("DỪNG: cảnh đầu (## hook) phải có CHỮ (câu nêu KẾT QUẢ) + CLIP (ảnh kết quả/trước-sau). "
@@ -544,7 +586,9 @@ def build(script_path: Path):
         if sc["clip"] and not (CLIP_DIR / sc["clip"]).exists():
             sys.exit(f"DỪNG: thiếu clip content/clips/{sc['clip']}")
     remo = use_remotion()
-    print("Bộ dựng:", "Remotion" if remo else "ffmpeg")
+    if anim and not remo:
+        sys.exit("DỪNG: kiểu hoạt hình (style: anim) chỉ dựng được bằng Remotion")
+    print("Bộ dựng:", "Remotion" if remo else "ffmpeg", "· hoạt hình" if anim else "")
     parts, vi, chapters, timing = [], 0, [], []
     for i, sc in enumerate(scenes):
         png, mp4 = work / f"{i:02d}.png", work / f"{i:02d}.mp4"
@@ -573,7 +617,7 @@ def build(script_path: Path):
     total = sum(d for _, d in parts)
     music = meta.get("music")
     if remo:
-        render_remotion(name, theme, scenes, timing, work, music, final, long)
+        render_remotion(name, theme, scenes, timing, work, music, final, long, anim)
     else:
         lst = work / "list.txt"
         lst.write_text("".join(f"file '{p.as_posix()}'\n" for p, _ in parts), encoding="utf-8")
@@ -587,7 +631,7 @@ def build(script_path: Path):
         else:
             ff("-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", final)
     info = {"ai_voice": rec is None, "voice": "thu" if rec else ("nhan-ban" if voices else "piper"), "clips": sum(1 for s in scenes if s["clip"]),
-            "music": music or None, "theme": theme, "engine": "remotion" if remo else "ffmpeg", "duration": round(total, 1), "long": long, "chapters": chapters,
+            "music": music or None, "style": "anim" if anim else "", "theme": theme, "engine": "remotion" if remo else "ffmpeg", "duration": round(total, 1), "long": long, "chapters": chapters,
             "scenes": [round(d, 2) for _, d in parts]}
     if long:
         render_thumb(meta, final.with_name(f"{name}-thumb.png"))

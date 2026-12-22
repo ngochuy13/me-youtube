@@ -136,6 +136,20 @@ def lint_script(meta, scenes, warn, err):
         warn.append(f"Câu đọc đầu {len(hook['voice'].split())} chữ (nên ≤ 12, ~2 giây)")
 
 
+def lint_anim(scenes, warn):
+    """Kiểu hoạt hình (style: anim): hook ≤ 5 chữ, mỗi cảnh ≤ 2 dòng chữ, cảnh giữa có HÌNH/HỎI/ĐÁP (góp ý 22/12/2026)."""
+    h = scenes[0]
+    words = sum(len(ln.lstrip("!> ").split()) for ln in h["text"])
+    if words > 5:
+        warn.append(f"Hook kiểu hoạt hình {words} chữ (nên ≤ 5)")
+    for sc in scenes:
+        if len(sc["text"]) > 2:
+            warn.append(f"Cảnh '{sc['name']}' {len(sc['text'])} dòng chữ (kiểu hoạt hình nên ≤ 2)")
+    for sc in scenes[1:-1]:
+        if not (sc["prompt"] or sc["icons"] or sc["ask"] or sc["reply"]):
+            warn.append(f"Cảnh '{sc['name']}' chỉ có chữ — thêm HÌNH:/HỎI:/ĐÁP:")
+
+
 def lint_static(scenes, durs, warn):
     """Shorts: cảnh giữa bài phải có hình đổi theo lời, không chỉ chữ đứng im (học từ explainer-video)."""
     borrowed = borrow_clips(scenes)
@@ -196,7 +210,10 @@ def check(script):
 
     lint_script(meta, scenes, warn, err)
     if not long:
-        lint_static(scenes, info.get("scenes") or [], warn)
+        if meta.get("style") == "anim":
+            lint_anim(scenes, warn)
+        else:
+            lint_static(scenes, info.get("scenes") or [], warn)
 
     first = contact_sheet(video, sample_times(dur, info.get("scenes")), size, sheet)
     if first is not None and max(ImageStat.Stat(first.convert("L")).stddev) < 6:

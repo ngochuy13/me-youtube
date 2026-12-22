@@ -8,7 +8,7 @@
 **Khán giả:** người đi làm, sinh viên Việt Nam dùng AI (ChatGPT, Claude, Gemini, Copilot…) nhưng chưa khai thác hết; cần 1 mẹo làm theo được ngay trong 1 phút, miễn phí hoặc có bản free.
 **Thời gian giao việc:** từ **09/12/2026** (anh bảo đăng luôn, không hẹn xa), bài 30 ngày 04/01/2027
 **Màu kênh:** nền tối `#0F172A`, chữ nhấn xanh ngọc `#22D3EE`, phụ vàng `#FACC15` · **Giọng đọc:** **giọng nhân bản của anh** (VieNeu-TTS, mẫu 7 giây `content/voice/_ref.wav`, không khử ồn, anh chọn 19/12/2026; mẫu cũ: `_ref-cu-4s8.wav`) — `make_video.py` tự dùng; luôn bật nhãn AI. Bản thu tay `content/voice/NN-*.m4a` nếu có thì được ưu tiên.
-**Tự động từ đầu tới cuối:** em tự viết kịch bản → tự thử mẹo trên công cụ thật bằng Chrome → tự chụp cảnh màn hình thật bằng Chrome → dựng → đăng YouTube + Facebook Reels (kèm Instagram) + TikTok → đọc số liệu → tối ưu bài sau. Anh không phải thu hay quay gì.
+**Tự động từ đầu tới cuối:** em tự viết kịch bản → tự thử câu lệnh bằng AI free trên máy (`tools/try_prompt.py`, từ 22/12/2026 không chụp ảnh Chrome nữa) → dựng hoạt hình → đăng YouTube + Facebook Reels (kèm Instagram) + TikTok → đọc số liệu → tối ưu bài sau. Anh không phải thu hay quay gì.
 
 ### Chủ đề "Mẹo AI dùng ngay" — phạm vi
 - **Trong chủ đề:** câu lệnh (prompt) mẫu cho việc thật (email, Excel, CV, học, tóm tắt, dịch); tính năng ít người biết của công cụ AI phổ biến; công cụ AI miễn phí giải quyết 1 việc cụ thể; so sánh nhanh 2 cách làm.
@@ -59,6 +59,7 @@ Không bài nào được đăng chỉ để đủ số. Trước khi đăng, t�
 
 > Cập nhật 09/12/2026 theo `docs/research.md`.
 
+- **Kiểu dựng mặc định từ 22/12/2026: hoạt hình, ít chữ, không ảnh chụp Chrome** (`style: anim`, cú pháp đầu `tools/make_video.py`, lý do ở mục 6). Các luật về `CLIP:` bên dưới chỉ áp cho bài kiểu cũ.
 - **Hook 2 giây đầu (quan trọng nhất — số liệu 10/12: 76–92% người xem lướt qua ngay):**
   - **Khung 0 không được trống**: cảnh `## hook` bắt buộc có `CHỮ:` + `CLIP:` (ảnh KẾT QUẢ hoặc trước/sau). Bộ dựng hiện cảnh đầu đủ ngay từ khung 0, chữ to ×1,3; thiếu CLIP thì `make_video.py` dừng.
   - Câu hook nêu **kết quả người xem sẽ có**, không nêu vấn đề hay mẹo "thiếu gì". Đừng chép câu hook của bài cũ; mỗi bài chọn 1 hướng, không lặp hướng của bài liền trước: (a) việc + thời gian ngắn lại; (b) trước/sau: thứ lộn xộn → thứ dùng được; (c) việc ngại làm → AI làm hộ; (d) con số cụ thể người xem nhận được (số trang, số ý, số tiền); (e) cái ít ai biết công cụ làm được. Tối đa 2 dòng chữ, ≤ 8 chữ/dòng (`qa_video.py` báo nếu vượt).
@@ -134,6 +135,7 @@ Không bài nào được đăng chỉ để đủ số. Trước khi đăng, t�
 - 19/12/2026: **Không để cảnh chỉ có chữ đứng im** (học từ repo explainer-video, anh duyệt "sửa đi"): bài Shorts thường có 2 cảnh giữa chỉ có chữ, cảnh đứng im tới 12 giây. Bộ dựng giờ cho chữ hiện theo lời đọc, ảnh đổi góc nhìn mỗi ~4 giây, cảnh thiếu `CLIP:` mượn tạm ảnh khác của bài; `qa_video.py` cảnh báo để thêm ảnh đúng ý. Chưa có số liệu chứng minh tăng "ở lại xem": so các bài dựng sau mốc này với bài cũ, chỉ kết luận khi bài đủ ≥ 100 view.
 - 21/12/2026: **Để dành token cho dựng video** (anh: "tiết kiệm token nhất có thể"): việc gom của Marketing (số liệu YouTube, tin AI mới, bình luận YouTube) do `tools/scout.py` làm bằng API + Qwen trên máy (Gemini API free nếu anh thêm khoá), 0 token Claude. Phiên Claude Marketing chỉ mở khi script gắn cờ hoặc tuần 1 lần (tab Nghiên cứu Studio, FB/IG/TikTok). Không chạy trình duyệt chat Gemini/ChatGPT bản free để thay (không có API, dễ vỡ, tốn token Chrome hơn).
 - 21/12/2026: **Chia model theo việc** (anh gửi sơ đồ "AI SDLC — who does what", duyệt "làm cả 2"): việc nhẹ (bình luận, số liệu tuần) chạy Haiku, hỏng thì thử lại bằng Sonnet; dựng/tối ưu giữ Sonnet. Thêm **người soát kịch bản**: phiên mới Haiku chỉ đọc kịch bản + luật mục 3, chỉ báo lỗi không sửa, chạy tự động trong `render.py start` (~$0.04/bài). Không dùng Opus lên kế hoạch, không chạy worktree song song (tốn gấp đôi, kênh làm từng bài).
+- 22/12/2026: **Bỏ ảnh chụp Chrome, chuyển sang kiểu hoạt hình, bớt chữ** (anh chuyển góp ý người xem: "chữ nhiều quá, người lướt Shorts không đọc, không nhìn cái demo trình duyệt"; anh: "bỏ luôn phần chụp màn hình demo trên browser để tiết kiệm token"). Bài mới viết từ nay dùng `style: anim`: robot hoạt hình tự vẽ nhép theo lời đọc + biểu tượng lớn (`HÌNH:`) + bong bóng chat (`HỎI:`/`ĐÁP:`), hook ≤ 5 chữ, mỗi cảnh ≤ 2 dòng chữ, phần còn lại để phụ đề. **Mẹo câu lệnh:** thử bằng `tools/try_prompt.py` (Qwen trên máy / Gemini API free, 0 token Claude, không mở Chrome), `ĐÁP: @thu` hiện đúng câu trả lời thật, `tested:` ghi đúng model đã thử, nói "dùng được trên ChatGPT/Gemini/Claude" chỉ với câu lệnh chữ thông thường. **Mẹo tính năng riêng của 1 công cụ** (nút/chế độ mới): vẫn phải kiểm tra trên công cụ thật nhưng chỉ đọc chữ (`get_page_text`/`find`), không chụp ảnh; không kiểm được thì không làm. Luật "hook có CLIP", "cảnh giữa có CLIP" ở mục 3 không áp cho bài `style: anim`. Bài cũ đã dựng giữ nguyên. Bài thử đầu: `content/scripts/90-hoat-hinh-ghi-chu-hop.md`. Đo: so "ở lại xem" bài anim với bài cũ khi đủ ≥ 100 view; kém hơn rõ thì báo anh.
 - 22/12/2026: **Thử kênh tiếng Anh** (anh: user nước ngoài nhiều hơn): kênh riêng **Copy This Prompt AI · @copythisprompt** (`UCqvVfny9f-mPHoEwIU7Yl7A`), 5 bài làm lại bằng tiếng Anh từ bài thắng, 1 bài/ngày 08:00 VN, đo sau 14 ngày. Kế hoạch + luật dừng/mở rộng: `docs/en-pilot.md`. Chưa đưa vào vòng agent. Làm gì trên kênh mới bằng Chrome xong phải chuyển Studio về kênh VN.
 
 ## Bản đồ repo
@@ -147,6 +149,7 @@ Không bài nào được đăng chỉ để đủ số. Trước khi đăng, t�
 | `playbooks/upload-youtube.md` | Các bước đăng bài + cài OAuth |
 | `playbooks/thu-am-quay-man-hinh.md` | (Dự phòng) anh tự thu giọng/quay tay |
 | `tools/clone_tts.py` | Đọc lời bằng giọng nhân bản |
+| `tools/try_prompt.py` | Thử câu lệnh của kịch bản bằng Qwen trên máy/Gemini free → `content/tested/` (cho `ĐÁP: @thu`) |
 | `tools/qa_video.py` | Kiểm tra video trước khi đăng (lỗi/cảnh báo + tờ ghép khung hình) |
 | `playbooks/daily-run.md` | Các bước chuẩn bị/đăng 1 bài (khối ```steps```) |
 | `playbooks/dang-facebook.md` | Cách đăng Reel lên trang Facebook (kèm Instagram) |

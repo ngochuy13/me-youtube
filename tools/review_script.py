@@ -31,7 +31,8 @@ RULES = """Luật kịch bản Shorts kênh "Dev · AI Dùng Ngay" (mẹo AI ng�
 6. Nếu có lời rủ bình luận 1 từ thì phải có mục `GỬI:` với nội dung thật để gửi.
 7. Tiêu đề ≤ 60 ký tự, nói việc cụ thể + kết quả; không kiểu "3 mẹo ChatGPT…". Mô tả có 3 hashtag, có #Shorts.
 8. Cảnh giữa bài có `CLIP:` đúng ý cảnh; không cảnh nào chỉ có chữ quá ~10 giây.
-9. Đúng chủ đề mẹo AI dùng ngay, có bản miễn phí; không tin tức chung chung, không hù doạ "AI thay bạn"."""
+9. Đúng chủ đề mẹo AI dùng ngay, có bản miễn phí; không tin tức chung chung, không hù doạ "AI thay bạn".
+10. Kịch bản có `style: anim` (kiểu hoạt hình) thì KHÔNG cần `CLIP:` ở bất kỳ cảnh nào (bỏ luật 1 và 8 về CLIP): hook cần `CHỮ:` ≤ 5 chữ + `HÌNH:` hoặc `ĐÁP:`; cảnh giữa nên có `HÌNH:`/`HỎI:`/`ĐÁP:`, ít chữ (≤ 2 dòng `CHỮ:` mỗi cảnh); `ĐÁP: @thu` = câu trả lời thật đã thử bằng tools/try_prompt.py, hợp lệ."""
 
 ASK = """Em là người SOÁT kịch bản, chỉ báo lỗi, KHÔNG viết lại kịch bản. Đối chiếu kịch bản dưới đây với luật.
 Chỉ báo lỗi CHẮC CHẮN vi phạm luật, mỗi lỗi 1 dòng ngắn tiếng Việt, chỉ rõ chỗ (cảnh/dòng) và cách sửa.
