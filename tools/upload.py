@@ -240,6 +240,49 @@ def posted_ids():
 
 
 MIN_VIEWS = 100     # dưới mức này không kết luận bài thắng/thua
+# Chấm bài theo PHẢN ỨNG = like + người bình luận (anh chốt 23/12/2026: không chấm theo view).
+WIN_REACT, RETRY_REACT = 3, 2
+
+
+def reactions(y, vids):
+    """{video: (view, like, số NGƯỜI XEM đã bình luận)} — số trực tiếp; bỏ bình luận của chính kênh (vd. bình luận ghim)."""
+    ch = y.channels().list(part="id", mine=True).execute()["items"][0]["id"]
+    fans, tok = {}, None
+    while True:
+        r = y.commentThreads().list(part="snippet", allThreadsRelatedToChannelId=ch, maxResults=100, pageToken=tok).execute()
+        for t in r.get("items", []):
+            s = t["snippet"]["topLevelComment"]["snippet"]
+            who = s.get("authorChannelId", {}).get("value") or s.get("authorDisplayName")
+            if who != ch:
+                fans.setdefault(s.get("videoId"), set()).add(who)
+        tok = r.get("nextPageToken")
+        if not tok:
+            break
+    out, vids = {}, list(vids)
+    for i in range(0, len(vids), 50):
+        for it in y.videos().list(part="statistics", id=",".join(vids[i:i + 50])).execute().get("items", []):
+            s = it["statistics"]
+            out[it["id"]] = (int(s.get("viewCount", 0)), int(s.get("likeCount", 0)), len(fans.get(it["id"], ())))
+    return out
+
+
+def rate(views, react):
+    """Tỉ lệ phản ứng: % người xem có like/bình luận."""
+    return 100 * react / views if views else 0.0
+
+
+def grade(views, react, avg):
+    """Xếp loại 1 bài. avg = tỉ lệ phản ứng chung của kênh (tổng phản ứng / tổng view), để bài nhiều view không tự thắng."""
+    if views < MIN_VIEWS:
+        return "chưa đủ mẫu"
+    if not react:
+        return "KHÔNG PHẢN ỨNG"
+    if rate(views, react) >= avg:
+        if react >= WIN_REACT:
+            return "THẮNG"
+        if react >= RETRY_REACT:
+            return "ĐÁNG THỬ LẠI"
+    return "thường"
 
 
 def stats():
@@ -250,24 +293,29 @@ def stats():
     ya = build("youtubeAnalytics", "v2", credentials=creds(), cache_discovery=False)
     r = ya.reports().query(
         ids="channel==MINE", startDate="2026-12-01", endDate=dt.date.today().isoformat(),
-        metrics="views,shares,averageViewPercentage,subscribersGained,likes,comments",
+        metrics="views,shares,averageViewPercentage,subscribersGained",
         dimensions="video", filters="video==" + ",".join(ids),
     ).execute()
-    rows = sorted(r.get("rows", []), key=lambda x: ids[x[0]])
-    avg = sum(x[1] for x in rows) / max(1, len(rows))
-    print("# | xem | chia sẻ | %xem | sub+ | like | bình luận | Shorts% | Tìm% | mức view")
-    for row in rows:
+    an = {x[0]: x[1:] for x in r.get("rows", [])}      # Analytics trễ 1–2 ngày: bài mới chưa có → "-"
+    live = reactions(yt(), ids)
+    avg = rate(sum(x[0] for x in live.values()), sum(x[1] + x[2] for x in live.values()))
+    rows = sorted(live.items(), key=lambda x: -(x[1][1] + x[1][2]))
+    print("# | like | bình luận (người xem) | phản ứng% | xếp loại | xem | chia sẻ | %xem | sub+ | Shorts% | Tìm%")
+    for v, (views, likes, fans) in rows:
         shorts = search = "-"
-        if row[1] >= 50:    # ít view thì tỉ lệ nguồn không có nghĩa, khỏi hỏi API
+        a = an.get(v)
+        if a and a[0] >= 50:    # ít view thì tỉ lệ nguồn không có nghĩa, khỏi hỏi API
             src = dict(ya.reports().query(
                 ids="channel==MINE", startDate="2026-12-01", endDate=dt.date.today().isoformat(),
-                metrics="views", dimensions="insightTrafficSourceType", filters="video==" + row[0],
+                metrics="views", dimensions="insightTrafficSourceType", filters="video==" + v,
             ).execute().get("rows", []))
             total = sum(src.values()) or 1
             shorts, search = (round(100 * src.get(k, 0) / total) for k in ("SHORTS", "YT_SEARCH"))
-        level = "chưa đủ mẫu" if row[1] < MIN_VIEWS else "VƯỢT TRỘI" if row[1] >= 2 * avg else "thường"
-        print(f"{ids[row[0]]} | " + " | ".join(str(round(v, 1)) for v in row[1:]) + f" | {shorts} | {search} | {level}")
-    print(f"TB {avg:.0f} view/bài. VƯỢT TRỘI = ≥ {MIN_VIEWS} view và ≥ 2 lần TB; chỉ là THẮNG khi % ở lại xem (Studio) ≥ 40.")
+        more = " | ".join(str(round(x, 1)) for x in a[1:]) if a else "- | - | -"
+        print(f"{ids[v]} | {likes} | {fans} | {rate(views, likes + fans):.1f} | {grade(views, likes + fans, avg)} | "
+              f"{views} | {more} | {shorts} | {search}")
+    print(f"Phản ứng chung của kênh: {avg:.2f}% người xem. THẮNG = ≥ {WIN_REACT} like+bình luận và tỉ lệ ≥ mức chung "
+          f"(cần ≥ {MIN_VIEWS} view mới xếp loại).")
 
 
 def comments(n=20):

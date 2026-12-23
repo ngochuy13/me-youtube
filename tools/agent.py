@@ -73,11 +73,11 @@ CYCLE = [
                   "BẮT BUỘC có kết quả trong content/calendar.md: đưa 1–2 xu hướng dùng được miễn phí ở VN thành dòng 'ý tưởng' "
                   "(ghi chú 'TREND dd/mm: <tên>'), kể cả khi lịch đã đủ ý; không có xu hướng nào hợp thì ghi rõ lý do vào brief."),
     ("mkt_report", "Giao team MARKETING — việc 2 (Số liệu): số liệu YouTube script đã gom sẵn ở docs/scout/report.md + mục 'Số liệu' "
-                   "của brief (0 token) — KHÔNG chạy lại upload.py stats. Chrome mở Studio lấy % 'Ở lại xem' CHỈ cho bài brief ghi "
-                   "'ỨNG VIÊN THẮNG', đọc xong chạy `tools/scout.py checked <số bài>`; Facebook/Instagram/TikTok xem 1 lần mỗi nơi. XẾP LOẠI BÀI theo mục 'Xếp loại bài' trong .claude/agents/marketing.md (dưới 100 view KHÔNG được gọi "
-                   "là bài thắng, dù % ở lại xem cao) → ghi vào phần 'Bài thắng' của brief, kèm view trung bình theo nhóm đề tài. "
+                   "của brief (0 token) — KHÔNG chạy lại upload.py stats. CHẤM BÀI THEO LIKE + BÌNH LUẬN của người xem, KHÔNG theo view "
+                   "(script đã xếp loại sẵn). Facebook/Instagram/TikTok xem 1 lần mỗi nơi, cũng ghi like + bình luận. XẾP LOẠI BÀI theo mục 'Xếp loại bài' trong .claude/agents/marketing.md (view cao mà không ai "
+                   "like/bình luận KHÔNG phải bài thắng) → ghi vào phần 'Bài thắng' của brief, kèm tỉ lệ phản ứng theo nhóm đề tài. "
                    "THẮNG mà chưa có loạt tiếp theo trong content/calendar.md thì thêm 3–4 ý cùng khuôn (số mới, mỗi ngày tối đa "
-                   "1 bài cùng khuôn), ghi 'thắng: bài X' ở cột ghi chú. Nguồn view: lấy đúng cột Shorts%/Tìm% của upload.py stats, không đoán."),
+                   "1 bài cùng khuôn), ghi 'thắng: bài X' ở cột ghi chú, rồi chạy `tools/scout.py checked <số bài>`. Nguồn view: lấy đúng cột Shorts%/Tìm% của upload.py stats, không đoán."),
     ("mkt_comments", "Giao team MARKETING — việc 3 (Bình luận): trả lời mọi bình luận chưa trả lời (YouTube; Facebook, "
                      "Instagram, TikTok nếu được); gom câu hỏi khán giả; chốt 'Đề xuất cho Content' trong memory/brief.md "
                      "(đọc mục 'Số liệu' + 'Xu hướng' script đã cập nhật trong brief, không gom lại)."),

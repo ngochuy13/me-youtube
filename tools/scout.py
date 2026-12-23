@@ -6,7 +6,7 @@ Model tóm tắt: Gemini API bản free nếu .env có GEMINI_API_KEY, không c�
   scout.py report     số liệu YouTube (Analytics + Data API) → docs/scout/report.md + brief "Số liệu"/"Bài thắng"
   scout.py trend      tin AI 7 ngày qua (Google News RSS) → docs/scout/trend.md + đầu mục "Xu hướng đáng làm"
   scout.py comments   bình luận YouTube chưa trả lời
-  scout.py checked 41 42   Claude đã đọc % ở lại xem Studio của các bài này
+  scout.py checked 41 42   Claude đã xử lý (làm loạt tiếp theo) các bài THẮNG này
   thêm --force để bỏ qua giờ chờ.
 
 Dòng cuối in ra: "CLAUDE: <lý do>" khi cần Claude làm tiếp (quyết định/đăng/trả lời), "OK: <kết quả>" khi script đã đủ.
@@ -32,9 +32,8 @@ EVERY_H = {"report": 6, "trend": 12, "comments": 0}
 OLLAMA = os.environ.get("OLLAMA_HOST", "http://127.0.0.1:11434")
 QWEN = os.environ.get("SCOUT_QWEN", "qwen3:8b")
 GROUPS = ["học tập/tiếng Anh", "email/tin nhắn", "Excel/bảng", "ảnh", "câu lệnh", "khác"]
-# Proxy cho "Ở lại xem" của Studio: engagedViews/views (API). Lệch thang so với Studio (bài 22: API 41% ↔ Studio 61%,
-# bài 36: 16% ↔ 13%) nên chỉ dùng để LỌC; bài VƯỢT TRỘI có proxy ≥ mức này mới cần Claude mở Studio lấy số thật.
-ENG_CHECK = 20
+# Xếp loại bài: upload.grade() — theo like + bình luận của người xem, KHÔNG theo view (anh chốt 23/12/2026).
+# `giữ chân%` = engagedViews/views (API), gần giống "Ở lại xem" của Studio nhưng lệch thang → chỉ để đoán hook yếu/mạnh.
 
 
 def env(k):
@@ -138,14 +137,11 @@ def report(force=False):
     yd = build("youtube", "v3", credentials=cr, cache_discovery=False)
     an = {}
     r = ya.reports().query(ids="channel==MINE", startDate="2026-12-01", endDate=dt.date.today().isoformat(),
-                           metrics="views,engagedViews,shares,likes,comments,subscribersGained",
+                           metrics="views,engagedViews,shares,subscribersGained",
                            dimensions="video", filters="video==" + ",".join(ids)).execute()
     for row in r.get("rows", []):
         an[row[0]] = row[1:]
-    live, vids = {}, list(ids)
-    for i in range(0, len(vids), 50):                     # Analytics trễ ~2 ngày → view tức thời lấy từ Data API
-        for it in yd.videos().list(part="statistics", id=",".join(vids[i:i + 50])).execute().get("items", []):
-            live[it["id"]] = int(it["statistics"].get("viewCount", 0))
+    live = u.reactions(yd, ids)                           # Analytics trễ ~2 ngày → view/like/bình luận lấy trực tiếp
     prev = st.get("views", {})
     tt = titles()
     groups = st.setdefault("groups", {})
@@ -164,55 +160,64 @@ def report(force=False):
             print(f"(chưa phân nhóm được: {e})", file=sys.stderr)
     rows = []
     for v, n in sorted(ids.items(), key=lambda x: x[1]):
-        a = an.get(v, [0] * 6)
-        views = max(live.get(v, 0), int(a[0]))
+        a = an.get(v, [0] * 4)
+        lv, likes, fans = live.get(v, (0, 0, 0))
+        views = max(lv, int(a[0]))
         eng = round(100 * a[1] / a[0], 1) if a[0] else None
         rows.append({"n": n, "v": v, "views": views, "delta": views - prev.get(n, views), "eng": eng,
-                     "shares": int(a[2]), "likes": int(a[3]), "cmt": int(a[4]), "sub": int(a[5]),
+                     "shares": int(a[2]), "likes": likes, "cmt": fans, "react": likes + fans,
+                     "rate": u.rate(views, likes + fans), "sub": int(a[3]),
                      "group": groups.get(n, "?"), "title": tt.get(n, "")})
-    avg = sum(x["views"] for x in rows) / len(rows)
+    tot_v, tot_r = sum(x["views"] for x in rows), sum(x["react"] for x in rows)
+    avg = u.rate(tot_v, tot_r)
     for x in rows:
-        x["level"] = "chưa đủ mẫu" if x["views"] < 100 else "VƯỢT TRỘI" if x["views"] >= 2 * avg else "thường"
-    checked = st.setdefault("checked", {})                 # bài Claude đã xem % ở lại xem thật: {số: view lúc xem}
-    need = [x for x in rows if x["level"] == "VƯỢT TRỘI" and x["eng"] is not None and x["eng"] >= ENG_CHECK
-            and x["views"] >= 2 * checked.get(x["n"], 0)]
+        x["level"] = u.grade(x["views"], x["react"], avg)
+    won = st.setdefault("won", {})                         # bài THẮNG Claude đã xử lý: {số: phản ứng lúc xử lý}
+    need = [x for x in rows if x["level"] == "THẮNG" and x["react"] >= 2 * won.get(x["n"], 0)]
+    rows.sort(key=lambda x: (-x["react"], -x["rate"], x["n"]))
     # ---- ghi bảng đầy đủ (Claude chỉ đọc khi cần) + mục brief ngắn
     OUT.mkdir(parents=True, exist_ok=True)
     gstat = {}
     for x in rows:
-        gstat.setdefault(x["group"], []).append(x["views"])
+        g = gstat.setdefault(x["group"], [0, 0, 0])
+        g[0] += x["views"]
+        g[1] += x["react"]
+        g[2] += 1
+    by_group = " · ".join(f"{g} {u.rate(v, r):.2f}% ({r} phản ứng / {v} view, {k} bài)"
+                          for g, (v, r, k) in sorted(gstat.items(), key=lambda kv: -u.rate(kv[1][0], kv[1][1])))
+    cmts = sum(x["cmt"] for x in rows)
+    total = f"{tot_r} phản ứng ({tot_r - cmts} like + {cmts} bình luận) / {tot_v} view = {avg:.2f}%"
     lines = [f"# Số liệu YouTube — script gom {NOW():%d/%m %H:%M} (0 token Claude)", "",
-             f"TB {avg:.0f} view/bài · {len(rows)} bài. `tương tác%` = engagedViews/views của API: GẦN GIỐNG chứ không "
-             "bằng 'Ở lại xem' Studio (lệch thang) — chỉ dùng để lọc, kết luận THẮNG vẫn cần số Studio.", "",
-             "| # | view | +so lần trước | tương tác% | chia sẻ | like | bình luận | sub+ | nhóm | mức | tiêu đề |",
-             "|---|---|---|---|---|---|---|---|---|---|---|"]
+             f"Cả kênh: {total} · {len(rows)} bài. **Chấm bài theo phản ứng = like + bình luận của người xem** (đã bỏ bình luận "
+             f"của chính kênh), không theo view. THẮNG = ≥ {u.WIN_REACT} phản ứng và tỉ lệ ≥ mức chung; ĐÁNG THỬ LẠI = "
+             f"{u.RETRY_REACT} phản ứng, tỉ lệ ≥ mức chung; dưới {u.MIN_VIEWS} view chưa xếp loại. `giữ chân%` = engagedViews/views "
+             "của API, chỉ để đoán hook (không bằng 'Ở lại xem' Studio).", "",
+             "| # | like | bình luận | phản ứng% | xếp loại | view | +so lần trước | giữ chân% | chia sẻ | sub+ | nhóm | tiêu đề |",
+             "|---|---|---|---|---|---|---|---|---|---|---|---|"]
     for x in rows:
-        lines.append(f"| {x['n']} | {x['views']} | {x['delta']:+d} | {x['eng'] if x['eng'] is not None else '-'} | "
-                     f"{x['shares']} | {x['likes']} | {x['cmt']} | {x['sub']} | {x['group']} | {x['level']} | {x['title'][:60]} |")
-    lines += ["", "TB view theo nhóm: " + " · ".join(f"{g} {sum(v) / len(v):.0f} ({len(v)} bài)"
-                                                      for g, v in sorted(gstat.items(), key=lambda kv: -sum(kv[1]) / len(kv[1])))]
+        lines.append(f"| {x['n']} | {x['likes']} | {x['cmt']} | {x['rate']:.1f} | {x['level']} | {x['views']} | {x['delta']:+d} | "
+                     f"{x['eng'] if x['eng'] is not None else '-'} | {x['shares']} | {x['sub']} | {x['group']} | {x['title'][:60]} |")
+    lines += ["", "Phản ứng theo nhóm: " + by_group]
     (OUT / "report.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
-    up = sorted(rows, key=lambda x: -x["delta"])[:3]
-    hi = sorted([x for x in rows if x["views"] >= 100 and x["eng"] is not None], key=lambda x: -x["eng"])[:2]
-    lo = sorted([x for x in rows if x["views"] >= 100 and x["eng"] is not None], key=lambda x: x["eng"])[:2]
-    fmt = lambda x: f"bài {x['n']} ({x['views']} view, tương tác {x['eng'] if x['eng'] is not None else 'chưa có'}%)"  # noqa: E731
-    ups = ", ".join(f"bài {x['n']} {x['delta']:+d}" for x in up if x["delta"] > 0)
-    sec = [f"- Script gom {NOW():%d/%m %H:%M} (0 token), bảng đủ: `docs/scout/report.md`. TB {avg:.0f} view/bài.",
-           f"- Tăng nhiều nhất từ lần trước: {ups}" if ups else "- Không bài nào tăng view so với lần gom trước.",
-           "- Tương tác cao nhất (≥100 view): " + ", ".join(map(fmt, hi)),
-           "- Tương tác thấp nhất (≥100 view): " + ", ".join(map(fmt, lo)) + " → hook yếu",
-           "- TB view theo nhóm: " + " · ".join(f"{g} {sum(v) / len(v):.0f}" for g, v in
-                                                 sorted(gstat.items(), key=lambda kv: -sum(kv[1]) / len(kv[1])))]
+    fmt = lambda x: f"bài {x['n']} ({x['likes']} like, {x['cmt']} bình luận / {x['views']} view)"  # noqa: E731
+    pick = lambda lv: ", ".join(fmt(x) for x in rows if x["level"] == lv) or "chưa có"  # noqa: E731
+    dead = sorted([x for x in rows if x["level"] == "KHÔNG PHẢN ỨNG"], key=lambda x: -x["views"])[:5]
+    sec = [f"- Script gom {NOW():%d/%m %H:%M} (0 token), bảng đủ: `docs/scout/report.md`. Cả kênh: {total}.",
+           "- THẮNG (theo like + bình luận): " + pick("THẮNG"),
+           "- Đáng thử lại: " + pick("ĐÁNG THỬ LẠI"),
+           "- Có view mà không ai phản ứng: " + (", ".join(fmt(x) for x in dead) or "không có"),
+           "- Phản ứng theo nhóm: " + by_group]
     set_section("Số liệu", sec)
     if need:
-        set_section("Bài thắng", [f"- Script {NOW():%d/%m %H:%M}: ỨNG VIÊN THẮNG chờ Claude đọc % ở lại xem Studio: "
+        set_section("Bài thắng", [f"- Script {NOW():%d/%m %H:%M}: BÀI THẮNG MỚI chờ Claude làm loạt tiếp theo: "
                                   + ", ".join(fmt(x) for x in need)], mode="top")
+    st["reacts"] = {x["n"]: x["react"] for x in rows}
     st["views"] = {x["n"]: x["views"] for x in rows}
     st["report_at"] = NOW().isoformat()
-    save(st, ["views", "report_at", "groups", "checked"])
+    save(st, ["views", "reacts", "report_at", "groups", "won"])
     if need:
-        return "CLAUDE", "ứng viên thắng cần số Studio: bài " + ", ".join(x["n"] for x in need)
-    return "OK", f"đã cập nhật số liệu {len(rows)} bài, không có ứng viên thắng mới"
+        return "CLAUDE", "bài thắng mới theo like + bình luận: bài " + ", ".join(x["n"] for x in need)
+    return "OK", f"đã cập nhật số liệu {len(rows)} bài, không có bài thắng mới"
 
 
 # ---------------------------------------------------------------- xu hướng
@@ -318,12 +323,12 @@ def comments(force=False):
 
 
 def checked(*nums):
-    """Claude đã đọc % ở lại xem thật trên Studio cho các bài này → không gắn cờ lại tới khi view gấp đôi."""
+    """Claude đã xử lý các bài THẮNG này → không gắn cờ lại tới khi số phản ứng gấp đôi."""
     st = load()
     for n in nums:
         n = f"{int(n):02d}"
-        st.setdefault("checked", {})[n] = st.get("views", {}).get(n, 0)
-    save(st, ["checked"])
+        st.setdefault("won", {})[n] = st.get("reacts", {}).get(n, 0)
+    save(st, ["won"])
     print("OK: đã ghi nhận bài " + ", ".join(nums))
 
 
