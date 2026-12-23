@@ -133,6 +133,8 @@ def prepare(script, now=""):
     prompt = next((s["prompt"] for s in scenes if s["prompt"]), "")
     title = meta["title"][:100]
     desc = meta.get("description", "")
+    if long:                            # video dài: đủ mọi câu lệnh, không chỉ câu đầu
+        prompt = "\n\n".join(s["prompt"] for s in scenes if s["prompt"])
     if prompt:
         desc += f"\n\nCâu lệnh mẫu:\n{prompt}"
     ch = info.get("chapters") or []

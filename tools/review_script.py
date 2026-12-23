@@ -25,14 +25,15 @@ NOWIN = getattr(subprocess, "CREATE_NO_WINDOW", 0)
 RULES = """Luật kịch bản Shorts kênh "Dev · AI Dùng Ngay" (mẹo AI người đi làm/sinh viên Việt làm theo được ngay):
 1. Cảnh `## hook` có cả dòng `CHỮ:` và `CLIP:`. Chữ hook nêu KẾT QUẢ người xem có (thời gian, tiền, điểm, đỡ ngại), không nêu vấn đề, không mở bằng tên tính năng/công cụ; (độ dài chữ qa_video.py đã đếm, đừng báo). ĐƯỢC PHÉP kiểu trước/sau: dòng 1 tả cách cũ lộn xộn, dòng 2 là kết quả — không tính là lỗi.
 2. Câu đọc đầu tiên ngắn (≤ 2 giây), vào thẳng kết quả; không "xin chào", không giới thiệu kênh.
-3. Có 1 câu lệnh (prompt) người xem dán vào là chạy, hiện NGUYÊN VĂN trên màn hình và có trong mô tả.
+3. Có 1 câu lệnh (prompt) người xem dán vào là chạy, hiện NGUYÊN VĂN trên màn hình và có trong mô tả (upload.py tự chép `LỆNH:` vào mô tả, đừng báo thiếu).
 4. Có tên công cụ + ngày tự thử lại; có nguồn. Không hứa quá sự thật ("kiếm tiền tự động", "100%", "triệu view").
 5. Câu kết: 1 câu hỏi thật GẮN VỚI CHÍNH MẸO của bài (không chung chung), có "Mẹo NN/30" hoặc hứa mẹo tiếp theo; không "nhớ like và sub".
 6. Nếu có lời rủ bình luận 1 từ thì phải có mục `GỬI:` với nội dung thật để gửi.
 7. Tiêu đề ≤ 60 ký tự, nói việc cụ thể + kết quả; không kiểu "3 mẹo ChatGPT…". Mô tả có 3 hashtag, có #Shorts.
 8. Cảnh giữa bài có `CLIP:` đúng ý cảnh; không cảnh nào chỉ có chữ quá ~10 giây.
 9. Đúng chủ đề mẹo AI dùng ngay, có bản miễn phí; không tin tức chung chung, không hù doạ "AI thay bạn".
-10. Kịch bản có `style: anim` (kiểu hoạt hình) thì KHÔNG cần `CLIP:` ở bất kỳ cảnh nào (bỏ luật 1 và 8 về CLIP): hook cần `CHỮ:` ≤ 5 chữ + `HÌNH:` hoặc `ĐÁP:`; cảnh giữa nên có `HÌNH:`/`HỎI:`/`ĐÁP:`, ít chữ (≤ 2 dòng `CHỮ:` mỗi cảnh); `ĐÁP: @thu` = câu trả lời thật đã thử bằng tools/try_prompt.py, hợp lệ."""
+10. Kịch bản có `style: anim` (kiểu hoạt hình) thì KHÔNG cần `CLIP:` ở bất kỳ cảnh nào (bỏ luật 1 và 8 về CLIP): hook cần `CHỮ:` ≤ 5 chữ + `HÌNH:` hoặc `ĐÁP:`; cảnh giữa nên có `HÌNH:`/`HỎI:`/`ĐÁP:`, ít chữ (≤ 2 dòng `CHỮ:` mỗi cảnh); `ĐÁP: @thu` = câu trả lời thật đã thử bằng tools/try_prompt.py, hợp lệ.
+11. Kịch bản có `format: long` (video dài ngang, KHÔNG phải Shorts) thì bỏ luật về "Mẹo NN/30", #Shorts và câu đọc đầu ≤ 2 giây; tiêu đề được tới 70 ký tự; các `LỆNH:` tự được chép vào mô tả, đừng báo thiếu."""
 
 ASK = """Em là người SOÁT kịch bản, chỉ báo lỗi, KHÔNG viết lại kịch bản. Đối chiếu kịch bản dưới đây với luật.
 Chỉ báo lỗi CHẮC CHẮN vi phạm luật, mỗi lỗi 1 dòng ngắn tiếng Việt, chỉ rõ chỗ (cảnh/dòng) và cách sửa.

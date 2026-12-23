@@ -5,7 +5,7 @@ Bài đăng ngay (`upload ... now`) thì chọn "Publish now" thay vì hẹn gi�
 
 Dùng Chrome của anh (Claude in Chrome), 1 tab, đóng tab khi xong.
 
-1. Tệp: `.venv\Scripts\python tools\fb_video.py output\NN-*.mp4` → in ra đường dẫn để tải (tệp ≥ 9,5 MB thì tự nén bản riêng vào `output/fb/`, vì công cụ tải tệp giới hạn 10 MB).
+1. Tệp: `.venv\Scripts\python tools\fb_video.py output\NN-*.mp4` → in ra đường dẫn để tải (tệp ≥ 9,5 MB thì tự nén bản riêng vào `output/fb/`, vì công cụ tải tệp giới hạn 10 MB; video dài > 90 giây tự hạ xuống 720p, khoảng 1 phút).
 2. Mở https://www.facebook.com/reels/create (đang ở hồ sơ cá nhân thì chuyển sang trang trước). `find` ô chọn tệp bị ẩn → `file_upload` tệp ở bước 1.
 3. Bấm vào ô mô tả, gõ chú thích:
    - tiêu đề (bỏ `#Shorts`);

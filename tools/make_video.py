@@ -16,7 +16,8 @@ Ra:    output/01-prompt-4-phan.mp4 (+ thư mục output/01-prompt-4-phan/ chứa
   Shorts: cảnh giữa bài chỉ có CHỮ sẽ tự mượn 1 ảnh CLIP khác của bài, chữ hiện dần theo lời đọc.
 Bộ dựng: Remotion (tools/remotion, cần Node) nếu đã `npm i`; ENGINE=ffmpeg → bộ dựng PIL+ffmpeg cũ.
 Front-matter `theme: dem|giay|neon|chanh|rung|sang` chọn giao diện; bỏ trống → xoay vòng theo số bài.
-Front-matter `format: long` → video ngang 1920×1080 (video dài hằng tuần, 6–12 phút) + ảnh bìa thumb.png.
+Front-matter `format: long` → video ngang 1920×1080 (video dài hằng tuần, 3–12 phút) + ảnh bìa thumb.png.
+  Kèm `style: anim` → ảnh bìa robot: `thumb: DÒNG 1 | DÒNG 2`, `thumb_hoi:` (câu hỏi), `thumb_dap:` (câu trả lời thật, ngắn).
 Front-matter `style: anim` → KIỂU HOẠT HÌNH (thử từ 22/12/2026): nhân vật robot hoạt hình + bong bóng chat, ít chữ,
   không cần ảnh chụp Chrome. Thêm các dòng: HÌNH: 1–3 biểu tượng lớn ("🧾 → 📊"); HỎI: bong bóng người dùng;
   ĐÁP: bong bóng AI (nhiều dòng, hoặc `@thu [n]` = n dòng câu trả lời thật từ tools/try_prompt.py);
@@ -461,6 +462,19 @@ def use_long():
     CLIP_X, CLIP_W, CLIP_H, CLIP_Y, TEXT_W_CLIP = 760, 1060, 700, 260, 560
 
 
+def render_thumb_anim(meta, theme, work, out):
+    """Ảnh bìa robot + kết quả: `thumb: DÒNG 1 | DÒNG 2`, `thumb_hoi:`, `thumb_dap:` (câu trả lời THẬT, ngắn)."""
+    th = dict(THEMES[theme])
+    th["font"] = FAMILY.get(Path(th["fr"]).stem, "Arial")
+    pf = work / "thumb.json"
+    pf.write_text(json.dumps({"theme": th, "lines": [x.strip() for x in meta.get("thumb", meta["title"]).split("|")][:3],
+                              "ask": meta.get("thumb_hoi", ""), "reply": meta.get("thumb_dap", "")}, ensure_ascii=False), encoding="utf-8")
+    r = subprocess.run([shutil.which("node"), str(REMOTION_CLI), "still", "src/index.jsx", "Thumb", str(out), "--frame=0",
+                        f"--props={pf}", "--log=error"], cwd=REMOTION_DIR)
+    if r.returncode:
+        sys.exit("DỪNG: dựng ảnh bìa lỗi")
+
+
 def render_thumb(meta, out):
     global W, H
     W0, H0 = W, H
@@ -520,7 +534,7 @@ def render_remotion(name, theme, scenes, timing, work, music, out, long, anim=Fa
             shutil.copy(CLIP_DIR / clip, pub / clip)
         live = {}                           # Shorts, cảnh giữa bài: chữ theo lời + ảnh đổi góc nhìn
         if anim:
-            live = {"icons": sc["icons"], "ask": sc["ask"], "reply": sc["reply"]}
+            live = {"icons": sc["icons"], "ask": sc["ask"], "reply": sc["reply"], "chapter": sc["chapter"]}
         elif not long and 0 < i < len(scenes) - 1 and not sc["prompt"]:
             live["lineAt"] = line_times(sc["text"], sc["voice"], speech)
             if clip and is_image(clip):
@@ -634,10 +648,11 @@ def build(script_path: Path):
             "music": music or None, "style": "anim" if anim else "", "theme": theme, "engine": "remotion" if remo else "ffmpeg", "duration": round(total, 1), "long": long, "chapters": chapters,
             "scenes": [round(d, 2) for _, d in parts]}
     if long:
-        render_thumb(meta, final.with_name(f"{name}-thumb.png"))
+        thumb = final.with_name(f"{name}-thumb.png")
+        render_thumb_anim(meta, theme, work, thumb) if anim else render_thumb(meta, thumb)
     final.with_suffix(".json").write_text(json.dumps(info, ensure_ascii=False), encoding="utf-8")
     print(f"{final}  {total:.1f}s  {len(parts)} cảnh  {info}")
-    lo, hi = (360, 720) if long else (30, 45)
+    lo, hi = (180, 720) if long else (30, 45)
     if not lo <= total <= hi:
         print(f"CẢNH BÁO: ngoài khung {lo}–{hi} giây")
     print("Tiếp theo: tools/qa_video.py " + str(script_path) + " (bắt buộc trước khi đăng)")

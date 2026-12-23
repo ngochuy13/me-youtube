@@ -22,7 +22,7 @@ $env:PYTHONUTF8=1; .venv\Scripts\python tools\make_video.py content\scripts\NN-t
 Báo "Giọng thật: …" là đã dùng giọng anh. Báo "DỪNG: … chỗ nghỉ" → đọc lại, nghỉ rõ hơn.
 Giọng thật → `upload.py` tự **tắt** nhãn nội dung tổng hợp; giọng AI → tự **bật**.
 
-## 4. Video dài Chủ nhật (8–10 phút, ~1 tiếng làm)
+## 4. Video dài Chủ nhật (cách CŨ, chỉ khi anh muốn tự quay; từ 23/12/2026 xem CLAUDE.md mục 3)
 
 Khác Short ở chỗ: dài, nhiều cảnh (~20–30 dòng `ĐỌC:`), chia **chương** (mỗi chương 1 mẹo). Làm theo thứ tự này:
 

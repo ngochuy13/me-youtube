@@ -1,5 +1,5 @@
-import { Composition } from "remotion";
-import { Video } from "./Video";
+import { Composition, Still } from "remotion";
+import { Thumb, Video } from "./Video";
 
 const FPS = 30;
 const sample = {
@@ -12,6 +12,7 @@ const sample = {
 };
 
 export const Root = () => (
+  <>
   <Composition
     id="Video"
     component={Video}
@@ -26,4 +27,7 @@ export const Root = () => (
       durationInFrames: Math.max(1, props.scenes.reduce((s, c) => s + Math.round(c.dur * FPS), 0)),
     })}
   />
+  <Still id="Thumb" component={Thumb} width={1280} height={720}
+    defaultProps={{ theme: sample.theme, lines: ["220 TRANG", "HỎI LÀ RA"], ask: "Hỏi?", reply: "Đáp" }} />
+  </>
 );

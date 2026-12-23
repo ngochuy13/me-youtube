@@ -25,13 +25,14 @@ const Background = ({ t }) => {
   );
 };
 
-const Header = ({ t, brand, starts, total, long }) => {
+const Header = ({ t, brand, starts, total, long, chapters }) => {
   const f = useCurrentFrame();
   const { width: W, durationInFrames } = useVideoConfig();
   const M = long ? 90 : 90, top = long ? 60 : 130;
   const idx = starts.filter((s) => s <= f).length - 1;
   const prog = f / durationInFrames;
-  const center = t.align === "center";
+  const chap = (chapters || []).slice(0, idx + 1).filter(Boolean).pop() || "";   // video dài: tên chương đang nói
+  const center = t.align === "center" && !chap;
   const label = { fontFamily: t.font, fontWeight: 700, fontSize: 40, letterSpacing: 2 };
   if (t.head === "pill") {
     return (
@@ -49,7 +50,8 @@ const Header = ({ t, brand, starts, total, long }) => {
   const barW = W - 2 * M;
   return (
     <div style={{ position: "absolute", left: M, top, width: barW }}>
-      <div style={{ ...label, color: t.a1, textAlign: center ? "center" : "left" }}>{brand}</div>
+      <div style={{ ...label, color: t.a1, textAlign: center ? "center" : "left", display: chap ? "flex" : "block",
+        justifyContent: "space-between" }}>{brand}{chap ? <span style={{ color: t.fg, letterSpacing: 0 }}>{chap}</span> : null}</div>
       {t.head === "line" ? (
         <div style={{ marginTop: 22, height: 8, borderRadius: 4, background: t.box }}>
           <div style={{ width: `${prog * 100}%`, height: 8, borderRadius: 4, background: t.a1 }} />
@@ -220,7 +222,7 @@ const Captions = ({ t, voice, speech, long }) => {
     <div style={{ position: "absolute", left: 0, right: 0, bottom: long ? 60 : 330, display: "flex",
       justifyContent: "center", transform: `scale(${0.9 + 0.1 * pop})` }}>
       <div style={{ background: t.dark ? "rgba(0,0,0,0.6)" : "rgba(255,255,255,0.88)", borderRadius: 22,
-        padding: "14px 30px", fontFamily: t.font, fontWeight: 800, fontSize: long ? 46 : 58, maxWidth: "86%",
+        padding: "14px 30px", fontFamily: t.font, fontWeight: 700, fontSize: long ? 46 : 58, maxWidth: "86%",
         textAlign: "center", lineHeight: 1.25 }}>
         {g.map((wd, i) => (
           <span key={i} style={{ color: sec >= wd.s ? (sec < wd.e ? t.a2 : t.fg) : (t.dark ? "#94A3B8" : "#6B7280") }}>
@@ -301,7 +303,7 @@ const Icons = ({ t, icons, first, big }) => {
         const wob = Math.sin(f / 10 + i * 1.7) * (arrow ? 0 : 6);
         const dx = arrow ? Math.sin(f / 5) * 10 : 0;
         return (
-          <div key={i} style={{ fontSize: arrow ? (big ? 120 : 90) : big ? 250 : 180, color: t.a1, fontWeight: 900,
+          <div key={i} style={{ fontSize: arrow ? (big ? 120 : 90) : big ? 250 : 180, color: t.a1, fontWeight: 700,
             fontFamily: "Segoe UI Emoji, Apple Color Emoji, Noto Color Emoji, sans-serif", lineHeight: 1,
             transform: `translate(${dx}px, ${wob}px) scale(${s}) rotate(${wob / 2}deg)`,
             filter: `drop-shadow(0 18px 24px rgba(0,0,0,${t.dark ? 0.45 : 0.18}))` }}>{x}</div>
@@ -317,7 +319,7 @@ const Bubble = ({ t, me, children, delay, first, small }) => {
   return (
     <div style={{ alignSelf: me ? "flex-end" : "flex-start", maxWidth: "88%", opacity: Math.min(1, s * 1.5),
       transform: `scale(${0.6 + 0.4 * s})`, transformOrigin: me ? "100% 100%" : "0% 100%",
-      background: me ? t.a1 : t.box, color: me ? t.bg : t.boxfg, fontFamily: t.font, fontWeight: me ? 800 : 600,
+      background: me ? t.a1 : t.box, color: me ? t.bg : t.boxfg, fontFamily: t.font, fontWeight: me ? 700 : 600,
       fontSize: me ? 54 : small ? 38 : 50, lineHeight: 1.3, padding: "28px 40px",
       borderRadius: me ? "44px 44px 10px 44px" : "44px 44px 44px 10px",
       border: me ? "none" : `4px solid ${t.a1}`, boxShadow: `0 18px 36px rgba(0,0,0,${t.dark ? 0.4 : 0.15})` }}>
@@ -349,17 +351,20 @@ const Reply = ({ t, lines, dur, speech, first, delay }) => {
   );
 };
 
-const AnimScene = ({ sc, t, anim, first, last }) => {
+// flip: video dài (16:9) đổi robot trái/phải giữa các cảnh cho đỡ đứng im
+const AnimScene = ({ sc, t, anim, first, last, long, flip }) => {
   const f = useCurrentFrame();
   const M = 80;
   const talking = !!sc.voice && f / FPS > 0.1 && f / FPS < sc.speech;
   const chat = !!(sc.ask || sc.reply?.length);
-  const textOnly = !chat && !sc.icons && !sc.prompt;
+  const box = long ? { [flip ? "right" : "left"]: 540, [flip ? "left" : "right"]: 90, top: 190, bottom: 190 }
+    : { left: M, right: M, top: 290, bottom: 820 };
+  const bot = long ? { [flip ? "right" : "left"]: 90, bottom: 190 } : { ...(chat ? { right: 50 } : { left: 50 }), bottom: 430 };
   return (
     <AbsoluteFill>
       {sc.audio ? <Audio src={staticFile(sc.audio)} /> : null}
-      <div style={{ position: "absolute", left: M, right: M, top: 290, bottom: 820, display: "flex", flexDirection: "column",
-        gap: 40, justifyContent: chat || sc.prompt ? "flex-start" : "center" }}>
+      <div style={{ position: "absolute", ...box, display: "flex", flexDirection: "column",
+        gap: long ? 30 : 40, justifyContent: !long && (chat || sc.prompt) ? "flex-start" : "center" }}>
         {sc.prompt ? (
           <Prompt t={t} text={sc.prompt} anim={anim} dur={sc.dur} label={sc.promptLabel} />
         ) : sc.text.length ? (
@@ -370,11 +375,11 @@ const AnimScene = ({ sc, t, anim, first, last }) => {
         {sc.reply?.length ? <Reply t={t} lines={sc.reply} dur={sc.dur} speech={sc.speech} first={first}
           delay={sc.ask ? 22 : 6} /> : null}
       </div>
-      <div style={{ position: "absolute", ...(chat ? { right: 50 } : { left: 50 }), bottom: 430,
+      <div style={{ position: "absolute", ...bot,
         filter: `drop-shadow(0 20px 26px rgba(0,0,0,${t.dark ? 0.5 : 0.25}))` }}>
-        <Robot t={t} talking={talking} wave={last || (first && f < 40)} />
+        <Robot t={t} talking={talking} wave={last || (first && f < 40)} size={long ? 400 : 300} />
       </div>
-      {sc.voice ? <Captions t={t} voice={sc.voice} speech={sc.speech} long={false} /> : null}
+      {sc.voice ? <Captions t={t} voice={sc.voice} speech={sc.speech} long={long} /> : null}
     </AbsoluteFill>
   );
 };
@@ -426,12 +431,13 @@ export const Video = (p) => {
   return (
     <AbsoluteFill>
       <Background t={t} />
-      <Header t={t} brand={p.brand} starts={starts} total={p.scenes.length} long={p.long} />
+      <Header t={t} brand={p.brand} starts={starts} total={p.scenes.length} long={p.long}
+        chapters={p.long ? p.scenes.map((s) => s.chapter) : null} />
       <Series>
         {p.scenes.map((sc, i) => (
           <Series.Sequence key={i} durationInFrames={frames[i]}>
             {p.style === "anim" ? (
-              <AnimScene sc={sc} t={t} anim={p.anim} first={i === 0} last={i === p.scenes.length - 1 && i > 0} />
+              <AnimScene sc={sc} t={t} anim={p.anim} long={p.long} flip={i % 2 === 1} first={i === 0} last={i === p.scenes.length - 1 && i > 0} />
             ) : (
               <Scene sc={sc} t={t} anim={p.anim} long={p.long} first={i === 0 && !p.long}
                 last={i === p.scenes.length - 1 && i > 0 && !p.long} loopClip={loopClip} />
@@ -446,3 +452,24 @@ export const Video = (p) => {
     </AbsoluteFill>
   );
 };
+
+// Độ đậm tối đa 700: 800+ làm Windows chọn Arial Black, phông này thiếu chữ có dấu tiếng Việt.
+// ---------- ảnh bìa video dài: robot + KẾT QUẢ thật, không chỉ chữ (CTR 0,7–1,2% ở bài 31, 32) ----------
+export const Thumb = ({ theme: t, lines, ask, reply }) => (
+  <AbsoluteFill style={{ background: `linear-gradient(120deg, ${t.bg} 0%, ${t.bg2} 100%)`, overflow: "hidden" }}>
+    <div style={{ position: "absolute", width: 760, height: 760, borderRadius: "50%", background: t.a1, opacity: 0.22, right: -160, top: 40 }} />
+    <div style={{ position: "absolute", left: 50, top: 30, width: 860 }}>
+      {lines.map((ln, i) => (
+        <div key={i} style={{ fontFamily: t.font, fontWeight: 700, fontSize: 142, lineHeight: 1.12, whiteSpace: "nowrap",
+          color: i === lines.length - 1 ? t.a2 : t.fg, textShadow: `0 6px 18px ${t.dark ? "rgba(0,0,0,.6)" : "transparent"}` }}>{ln}</div>
+      ))}
+    </div>
+    <div style={{ position: "absolute", left: 50, bottom: 40, width: 800, display: "flex", flexDirection: "column", gap: 18 }}>
+      {ask ? <div style={{ alignSelf: "flex-start", background: t.a1, color: t.bg, fontFamily: t.font, fontWeight: 700,
+        fontSize: 48, whiteSpace: "nowrap", padding: "16px 32px", borderRadius: "36px 36px 36px 8px" }}>{ask}</div> : null}
+      {reply ? <div style={{ alignSelf: "flex-end", background: "#FFFFFF", color: "#111827", fontFamily: t.font, fontWeight: 700,
+        fontSize: 76, whiteSpace: "nowrap", padding: "18px 36px", borderRadius: "36px 36px 8px 36px", border: `6px solid ${t.a2}` }}>{reply}</div> : null}
+    </div>
+    <div style={{ position: "absolute", right: 20, bottom: 60 }}><Robot t={t} wave size={410} /></div>
+  </AbsoluteFill>
+);
