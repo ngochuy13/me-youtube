@@ -311,14 +311,14 @@ const Icons = ({ t, icons, first, big }) => {
   );
 };
 
-const Bubble = ({ t, me, children, delay, first }) => {
+const Bubble = ({ t, me, children, delay, first, small }) => {
   const f = useCurrentFrame();
   const s = first ? 1 : spring({ frame: f - delay, fps: FPS, config: { damping: 13, mass: 0.6 } });
   return (
     <div style={{ alignSelf: me ? "flex-end" : "flex-start", maxWidth: "88%", opacity: Math.min(1, s * 1.5),
       transform: `scale(${0.6 + 0.4 * s})`, transformOrigin: me ? "100% 100%" : "0% 100%",
       background: me ? t.a1 : t.box, color: me ? t.bg : t.boxfg, fontFamily: t.font, fontWeight: me ? 800 : 600,
-      fontSize: me ? 54 : 50, lineHeight: 1.3, padding: "28px 40px",
+      fontSize: me ? 54 : small ? 38 : 50, lineHeight: 1.3, padding: "28px 40px",
       borderRadius: me ? "44px 44px 10px 44px" : "44px 44px 44px 10px",
       border: me ? "none" : `4px solid ${t.a1}`, boxShadow: `0 18px 36px rgba(0,0,0,${t.dark ? 0.4 : 0.15})` }}>
       {children}
@@ -330,9 +330,10 @@ const Reply = ({ t, lines, dur, speech, first, delay }) => {
   const f = useCurrentFrame();
   const a = delay + 14, b = Math.max(a + lines.length * 8, Math.min(speech || dur, dur) * FPS * 0.8);
   const at = (i) => a + ((b - a) * i) / lines.length;   // dòng i hiện dần theo lời đọc
+  // > 6 dòng (vd. thực đơn 7 ngày) thì chữ nhỏ lại, không thì bong bóng đè robot và phụ đề
   const dots = !first && f >= delay && f < a;
   return (
-    <Bubble t={t} delay={delay} first={first}>
+    <Bubble t={t} delay={delay} first={first} small={lines.length > 6}>
       {dots ? (
         <span style={{ display: "inline-flex", gap: 16, padding: "10px 6px" }}>
           {[0, 1, 2].map((k) => (
