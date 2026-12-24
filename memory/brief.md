@@ -40,6 +40,6 @@
 1. Bài 41,42,44 đã có đủ view (544-656) nhưng ở lại xem chỉ 4,3-6,0% → xác nhận "đề tài hút view", đổi hook khi làm bài 46/47 (đã hẹn giờ, không sửa kịch bản nữa) và các bài sau; không thêm bài khuôn 22/23.
 2. **Xem lại loạt khó nói 37-39** trước khi dựng tiếp — bài 35, 36 xác nhận % ở lại xem vẫn thấp (6,1-12,7%), cùng vấn đề bài 13-15; cân nhắc đổi hook hoặc tạm dừng loạt.
 3. Bài 16/17/18/21/25 — % ở lại xem thấp (4,8-7,1%) dù một số view cao nhờ Trang Shorts; không cần sửa gấp nhưng tránh lặp khuôn hook tương tự khi làm bài mới.
-4. TikTok 0 view kéo dài kể cả bài mới đăng hôm nay — cân nhắc báo anh kiểm lại "Trạng thái tài khoản" trong app.
+4. TikTok 0 view toàn bộ gần 30 bài. **Đã gửi phản hồi cho TikTok 24/12 (Studio → Phản hồi) — KHÔNG gửi lại**, chờ thông báo trong app. Người lạ vẫn mở được kênh và xem được video; anh cần tự xem "Trạng thái tài khoản" trong app điện thoại.
 5. Bài mới ưu tiên theo trend: Gemini Tasks đọc hộp mail (bài 40, đang chờ duyệt quyền), Gemini Skills, Gemini nhớ hội thoại, NotebookLM flashcard, Nano Banana tách nền.
 6. Không có bình luận khán giả nào cần bài trả lời riêng lượt này (kiểm 21/12 13:28, cả 4 nền tảng, kể cả dưới bài 41/42/44/45 đang có view cao) — view tăng chưa kéo theo tương tác bình luận; ưu tiên vẫn là tăng lượt xem thật + sửa hook (mục 1-3), chưa có tín hiệu khán giả để đổi hướng đề tài. TikTok vẫn 0 view/0 bình luận toàn bộ — đã báo anh nhiều lượt, không tự xử lý thêm.

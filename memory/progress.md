@@ -1,27 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 24/12 10:34 ✖ Dây chuyền bài 55, nghiệm thu: Nghiệm thu chưa đạt: 18.5s: khung thuộc cảnh lenh có hộp CÂU LỆNH MẪU hiện đầy đủ nhưng phụ đề dưới robot bị trống hoàn toàn — không có cụm chữ nào, trong khi phần lời đọc 'Gemini hay Claude' của ĐỌC chưa kịp hiện rồi biến mất luôn, không xuất hiện lại ở khung sau nào → sửa: thêm lại cụm phụ đề còn 
-- 24/12 10:39 ✔ Dây chuyền bài 26: đã hẹn giờ 31/12 12:00, nghiệm thu bởi AI sonnet ($0.18). Đã hẹn giờ 31/12/2026 12:00: https://youtube.com/shorts/_oSB48YqpvE · nhãn AI: bật
-- 24/12 10:46 [a604d7dd] ▶ Bắt đầu (pipe_fix, pipe_posted, sonnet)
-- 24/12 10:51 [a604d7dd] Bài 55: sửa 2 lỗi nghiệm thu trả về — (1) thêm cụm 'chỗ nào bạn hay dùng cũng được' vào ĐỌC cảnh lenh để lấp khoảng phụ đề trống 18.5s; (2) rút ngắn ĐỌC hook còn 'Một bài, AI ra năm bài luyện' (soát kịch bản lần 1 chặn vì hook >2s). pipeline.py add lại: SOÁT ĐẠT ($0.054), đang chạy nền (thử câu lệnh → dựng → kiểm tra → nghiệm thu → hẹn giờ). Tiếp theo: theo dõi pipeline.py status 55.
-- 24/12 10:55 ✔ Dây chuyền bài 55: đã hẹn giờ 25/12 12:00, nghiệm thu bởi AI sonnet ($0.45). Đã hẹn giờ 25/12/2026 12:00: https://youtube.com/shorts/bj0Lr_NzJ-I · nhãn AI: bật
-- 24/12 10:55 [a604d7dd] Content: bài 26 đã hẹn Reel FB 31/12/2026 12:00 (xác nhận qua Content Library > Scheduled, đứng đầu danh sách); nhãn AI label đã bật; Share to Instagram bật lúc soạn nhưng bị tắt khi chọn Schedule (bug cũ, ghi FB hẹn không FB+IG); tiếp theo: đăng TikTok cùng giờ
-- 24/12 10:55 Bài 40: 24/12 kiểm trên Chrome — Google Workspace đã kết nối, nhưng hộp quyền Gemini Tasks vẫn hiện; chưa bấm, chờ anh đồng ý. Bài 50: anh sẽ tự đăng nhập Microsoft.
-- 24/12 10:58 [a604d7dd] Content: bài 26 TikTok hẹn giờ 31/12/2026 12:00 (GMT+7), nhãn AI đã bật & xác nhận qua find; đã kiểm chứng trên trang Bài đăng TikTok Studio. Đã cập nhật cột ghi chú calendar.md (dòng bài 26) cho cả FB và TT. XONG việc được giao.
-- 24/12 10:59 [a604d7dd] ■ Xong: Xong vòng này: bài 55 sửa lỗi nghiệm thu (phụ đề trống + hook dài), dây chuyền đã hẹn YouTube 25/12 12:00; bài 26 đã hẹn Reel FB + TikTok 31/12 12:00. Đã commit + push. Việc dở cho lượt sau: chờ pipe_
-- 24/12 10:59 [87c4043c] ▶ Bắt đầu (pipe_posted, sonnet)
-- 24/12 11:02 PM: bài 40 và 50 hết bị chặn, đã thử thật 24/12 và viết lại kịch bản kiểu hoạt hình; đưa vào dây chuyền (40: 26/12 12:00, 50: 28/12 19:00). Dòng chờ anh ở tasks.md đã xoá.
-- 24/12 11:04 [87c4043c] Content: bài 55 Reel FB đã hẹn giờ 25/12/2026 12:00 THÀNH CÔNG (xác nhận qua Content Library > Scheduled, đúng vị trí giữa bài 51 19h và bài 54 07h). Nhãn AI: bật. Share to Instagram: bật lúc soạn nhưng tự tắt về Off khi chọn Schedule (bug cũ đã biết, không phải lỗi mới) -> ghi FB hẹn, không FB+IG. Tiếp theo: hẹn TikTok 28/12 19:00.
-- 24/12 11:08 [87c4043c] Content: bài 55 TikTok đã hẹn giờ 28/12/2026 19:00 (GMT+7) THÀNH CÔNG - xác nhận qua TikTok Studio trang Bài đăng: '28 tháng 12, 7:00 CH (GMT+7) Saigon', đúng dưới bài 54 (28/12 12:00), cách nhau 7 tiếng, đủ luật tối đa 2 bài/ngày. Nhãn AI tạo đã bật và xác nhận qua find (ref_213 on, kèm nhãn 'Nhà sáng tạo đã gắn nhãn do AI tạo'). Kiểm tra bản quyền nhạc: Không phát hiện vấn đề nào. Hoàn tất cả 3 nền tảng cho bài 55.
-- 24/12 11:08 ✔ Dây chuyền bài 50: đã hẹn giờ 28/12 19:00, nghiệm thu bởi AI sonnet ($0.14). Đã hẹn giờ 28/12/2026 19:00: https://youtube.com/shorts/nhbk7hrdGbI · nhãn AI: bật
-- 24/12 11:09 [87c4043c] PM: xac nhan that bai 55 da xong ca 3 nen tang (YT 25/12 12:00, FB 25/12 12:00, TT 28/12 19:00), nhan AI bat ca hai, calendar.md dong 55 khop bao cao Content. Da cap nhat board.md, luu y bai 50 (YT da hen 28/12 19:00) khi lam TT sau phai tranh trung khung 28/12 19:00.
-- 24/12 11:10 [87c4043c] ■ Xong: Xong vòng này — bài 55 đã hoàn tất cả 3 nền tảng (YouTube 25/12 12:00, FB 25/12 12:00, TikTok 28/12 19:00, nhãn AI bật cả hai), đã kiểm thật khớp báo cáo của Content, commit + push thành công. Không c
-- 24/12 11:10 [7c3d47d6] ▶ Bắt đầu (pipe_posted, sonnet)
-- 24/12 11:12 ✔ Dây chuyền bài 40: đã hẹn giờ 26/12 12:00, nghiệm thu bởi AI sonnet ($0.12). Đã hẹn giờ 26/12/2026 12:00: https://youtube.com/shorts/rIAv7qbI_Gk · nhãn AI: bật
-- 24/12 11:16 [7c3d47d6] Content: bài 50 - đã hẹn Reel FB 28/12 19:00 (xác nhận Content Library Scheduled, nhãn AI bật, IG Off do bug cũ) và TikTok 29/12 12:00 (28/12 đã đủ nhịp 2 bài - bài 54+55, nhãn AI tạo bật và xác nhận qua find, bản quyền nhạc sạch). calendar.md dòng 50 đã cập nhật đủ 2 cột. Không còn việc dở cho bài 50.
-- 24/12 11:21 [7c3d47d6] Content: bài 40 - Reel FB đã hẹn giờ THÀNH CÔNG 26/12/2026 12:00 (xác nhận qua Content Library > Scheduled: 'Nhờ Gemini lọc mail chưa đọc, soạn sẵn nháp trả lời' đúng vị trí giữa bài 27 19h và bài 55 12h). Nhãn AI: bật. Share to Instagram: bật lúc soạn nhưng tự tắt về Off khi chọn Schedule (bug cũ đã biết). Tiếp theo: hẹn TikTok 29/12 19:00 (tránh trùng 26/12 đã đủ 2 bài và 29/12 12:00 đã có bài 50).
-- 24/12 11:24 [7c3d47d6] Content: bài 40 - HOÀN TẤT cả 3 nền tảng. YouTube hẹn 26/12 12:00 (đã có từ trước). FB Reel hẹn 26/12 12:00 (xác nhận Content Library > Scheduled, nhãn AI bật, IG Off do bug cũ khi chọn Schedule). TikTok hẹn 29/12 19:00 (xác nhận TikTok Studio Bài đăng: '29 tháng 12, 7:00 CH (GMT+7) Saigon', cách bài 50 lúc 29/12 12:00 đúng 7 tiếng, không trùng 26/12 đã đủ 2 bài). Nhãn AI tạo bật + xác nhận qua find (ref_213 on). Bản quyền nhạc: không phát hiện vấn đề. calendar.md dòng 40 đã cập nhật đủ 3 cột. Không còn việc dở cho bài 40.
-- 24/12 11:25 [7c3d47d6] PM: xac nhan that bai 50 (YT 28/12 19:00, FB 28/12 19:00, TT 29/12 12:00) va bai 40 (YT 26/12 12:00, FB 26/12 12:00, TT 29/12 19:00) da xong ca 3 nen tang, calendar.md khop bao cao Content. Bai 40 la viec dot tu phien truoc (khong co su kien pipe_posted rieng, phat hien qua ra calendar). Da cap nhat board.md.
 - 24/12 11:25 [7c3d47d6] ■ Xong: Xong vòng này: bài 50 và bài 40 (bài 40 là việc dở sót từ phiên trước, phát hiện khi rà calendar) đều đã hoàn tất cả 3 nền tảng — YouTube (có sẵn), Reel FB + TikTok vừa hẹn, nhãn AI bật, đã kiểm thật 
 - 24/12 11:25 [c89e0d29] ▶ Bắt đầu (pipe_posted, sonnet)
 - 24/12 11:25 [c89e0d29] PM: sự kiện pipe_posted bài 40 là trùng lặp - calendar.md dòng 40 đã khớp đủ 3 nền tảng (YT 26/12 12:00, FB 26/12 12:00, TT 29/12 19:00) từ phiên trước. Bỏ qua, không giao team.
@@ -80,3 +58,25 @@
 - 24/12 17:05 [92a7a1b0] Content: bài 30 - Reel FB đã hẹn giờ THÀNH CÔNG 24/12/2026 21:30 (xác nhận qua Content Library > Scheduled, đúng vị trí giữa bài 51 25/12 07:00 và bài 27 24/12 19:00). Nhãn AI: bật. Share to Instagram: bật lúc soạn nhưng bị khoá Off (không bấm được) khi chọn Schedule - bug cũ đã biết, không phải lỗi mới. Tiếp theo: hẹn TikTok 30/12/2026.
 - 24/12 17:08 [92a7a1b0] Content: bài 30 - TikTok đã hẹn giờ 30/12/2026 12:00 (GMT+7) THÀNH CÔNG - xác nhận qua TikTok Studio trang Bài đăng: '30 tháng 12, 12:00 CH (GMT+7) Saigon', không trùng ngày nào khác (24-29/12 đã đủ nhịp 2 bài/ngày, 30/12 trước đó trống hoàn toàn). Nhãn AI tạo đã bật và xác nhận qua find (ref_213 on). Kiểm tra bản quyền nhạc: Không phát hiện vấn đề nào. Hoàn tất cả 2 nền tảng còn lại cho bài 30 (YouTube đã có sẵn 24/12 21:30). Tiếp theo: cập nhật dòng bài 30 trong content/calendar.md.
 - 24/12 17:12 [92a7a1b0] PM: bài 30 pipe_posted xong — kiểm thật khớp Reel FB 24/12 21:30 + TikTok 30/12 12:00 trong calendar.md, không có việc dở
+- 24/12 17:12 [92a7a1b0] ■ Xong: Xong vòng này: bài 30 đã hoàn tất cả 3 nền tảng — YouTube (24/12 21:30, đã lên trước đó), Reel FB (24/12 21:30), TikTok (30/12 12:00, xếp sau vì 24–29/12 đã kín nhịp 2 bài/ngày). Đã kiểm thật khớp cal
+- 24/12 18:01 ⏭ Bỏ qua Xu hướng — hôm nay đã tiêu $31.4 (mức ngày $15), để dành cho làm bài (không mở Claude, 0 token)
+- 24/12 18:01 ⏭ Hẹn mkt_report lúc 18:01
+- 24/12 18:01 ⏭ Bỏ qua Số liệu — script đã làm, 0 token Claude: số liệu đã gom lúc 14:17 (Claude kiểm lại sau 91 giờ) (không mở Claude, 0 token)
+- 24/12 18:01 ⏭ Hẹn mkt_comments lúc 18:01
+- 24/12 18:01 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $31.4 (mức ngày $15), để dành cho làm bài (không mở Claude, 0 token)
+- 24/12 18:01 ⏭ Hẹn content_make lúc 18:01
+- 24/12 18:01 ⏭ Bỏ qua Sản xuất — hôm nay đã tiêu $31.4, gấp đôi mức ngày — làm tiếp ngày mai (không mở Claude, 0 token)
+- 24/12 18:01 ⏭ Hẹn content_optimize lúc 18:01
+- 24/12 18:01 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $31.4 (mức ngày $15), để dành cho làm bài (không mở Claude, 0 token)
+- 24/12 18:01 ⏭ Hẹn mkt_trend lúc 19:01
+- 24/12 19:16 ⏭ Bỏ qua Xu hướng — hôm nay đã tiêu $31.4 (mức ngày $15), để dành cho làm bài (không mở Claude, 0 token)
+- 24/12 19:16 ⏭ Hẹn mkt_report lúc 19:16
+- 24/12 19:16 ⏭ Bỏ qua Số liệu — script đã làm, 0 token Claude: số liệu đã gom lúc 14:17 (Claude kiểm lại sau 90 giờ) (không mở Claude, 0 token)
+- 24/12 19:16 ⏭ Hẹn mkt_comments lúc 19:16
+- 24/12 19:16 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $31.4 (mức ngày $15), để dành cho làm bài (không mở Claude, 0 token)
+- 24/12 19:16 ⏭ Hẹn content_make lúc 19:16
+- 24/12 19:16 ⏭ Bỏ qua Sản xuất — hôm nay đã tiêu $31.4, gấp đôi mức ngày — làm tiếp ngày mai (không mở Claude, 0 token)
+- 24/12 19:16 ⏭ Hẹn content_optimize lúc 19:16
+- 24/12 19:16 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $31.4 (mức ngày $15), để dành cho làm bài (không mở Claude, 0 token)
+- 24/12 19:16 ⏭ Hẹn mkt_trend lúc 20:16
+- 24/12 19:41 Đã gửi phản hồi TikTok hỏi vì sao 0 view (24/12). Không gửi lại; chờ thông báo trong app.
