@@ -1,8 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 22/12 21:34 [96b9f4ee] Content: bài 24 (podcast tài liệu, NotebookLM/Gemini Notebook) - đã tự thử thật 22/12 qua Chrome, xác nhận hỗ trợ Tiếng Việt (mặc định) + tạo được podcast 16:20; kịch bản content/scripts/24-podcast-tai-lieu.md viết xong (theme dem), 3 ảnh content/clips/24-*.png; tiếp theo: render.
-- 22/12 21:48 [96b9f4ee] Content: bài 24 (podcast tài liệu, Gemini Notebook) dựng+QA xong (output/24-podcast-tai-lieu.mp4, qa_video sạch, ảnh output/24-podcast-tai-lieu-qa.png đã soi), đăng YouTube hẹn 23/12 19:00: https://youtube.com/shorts/D7px14DeBiE. FB Reel đã hẹn cùng giờ 23/12 19:00 (xác nhận qua Content Library > Scheduled, nhãn AI bật, IG Off do bug cũ khi hẹn giờ). TikTok: nhịp 23-27/12 đã đủ 2 bài/ngày (bài 47,49,20,29,16,51,22,23,19,28) → xếp backlog, mở lại 28/12. Việc tiếp theo: khi làm bài kế, dựng xong có thể hẹn TikTok bài 24 vào 28/12.
-- 22/12 21:50 [96b9f4ee] ■ Xong: D7px14DeBiE, FB Reel hẹn cùng giờ, TikTok dời sang 28/12 (23-27/12 đã đủ nhịp 2 bài/ngày). - Bù xong TikTok tồn đọng: bài 19 → 27/12 12:00, bài 28 → 27/12 19:00. - Đã cập nhật calendar.md, progress.md
 - 22/12 21:50 ⏭ Hẹn content_optimize lúc 21:50
 - 22/12 21:50 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $14.6 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
 - 22/12 21:50 ⏭ Hẹn mkt_trend lúc 22:50
@@ -80,3 +77,6 @@
 - 24/12 11:08 [87c4043c] Content: bài 55 TikTok đã hẹn giờ 28/12/2026 19:00 (GMT+7) THÀNH CÔNG - xác nhận qua TikTok Studio trang Bài đăng: '28 tháng 12, 7:00 CH (GMT+7) Saigon', đúng dưới bài 54 (28/12 12:00), cách nhau 7 tiếng, đủ luật tối đa 2 bài/ngày. Nhãn AI tạo đã bật và xác nhận qua find (ref_213 on, kèm nhãn 'Nhà sáng tạo đã gắn nhãn do AI tạo'). Kiểm tra bản quyền nhạc: Không phát hiện vấn đề nào. Hoàn tất cả 3 nền tảng cho bài 55.
 - 24/12 11:08 ✔ Dây chuyền bài 50: đã hẹn giờ 28/12 19:00, nghiệm thu bởi AI sonnet ($0.14). Đã hẹn giờ 28/12/2026 19:00: https://youtube.com/shorts/nhbk7hrdGbI · nhãn AI: bật
 - 24/12 11:09 [87c4043c] PM: xac nhan that bai 55 da xong ca 3 nen tang (YT 25/12 12:00, FB 25/12 12:00, TT 28/12 19:00), nhan AI bat ca hai, calendar.md dong 55 khop bao cao Content. Da cap nhat board.md, luu y bai 50 (YT da hen 28/12 19:00) khi lam TT sau phai tranh trung khung 28/12 19:00.
+- 24/12 11:10 [87c4043c] ■ Xong: Xong vòng này — bài 55 đã hoàn tất cả 3 nền tảng (YouTube 25/12 12:00, FB 25/12 12:00, TikTok 28/12 19:00, nhãn AI bật cả hai), đã kiểm thật khớp báo cáo của Content, commit + push thành công. Không c
+- 24/12 11:10 [7c3d47d6] ▶ Bắt đầu (pipe_posted, sonnet)
+- 24/12 11:12 ✔ Dây chuyền bài 40: đã hẹn giờ 26/12 12:00, nghiệm thu bởi AI sonnet ($0.12). Đã hẹn giờ 26/12/2026 12:00: https://youtube.com/shorts/rIAv7qbI_Gk · nhãn AI: bật
