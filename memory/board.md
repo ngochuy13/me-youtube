@@ -1,5 +1,9 @@
 # Bảng việc của PM
 
+Vòng 24/12 17:01 — pipe_posted bài 30: giao Content hẹn Reel FB (24/12 21:30, IG Off — bug cũ) + TikTok
+(30/12 12:00, 24-29/12 đã kín nhịp 2 bài/ngày). ĐÃ KIỂM THẬT calendar.md dòng 30 khớp báo cáo, commit
+10e6140. XONG cả 3 nền tảng.
+
 Vòng 24/12 ~16:4x — content_make bài 30 (ý tưởng dùng được cuối cùng sau khi 26/55 đã xong; 37-39/34 vẫn
 chờ, không tự mở lại): PM viết kịch bản content/scripts/30-tro-ly-ca-nhan.md (gộp mẹo 30 ngày thành 1
 câu lệnh "trợ lý cá nhân", style anim, theme neon — không trùng theme bài 52/20/27 lân cận), dời

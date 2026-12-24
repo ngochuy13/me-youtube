@@ -1,6 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 24/12 10:33 ⏭ Làm liên tục: còn bài 55, 26 (thử lại sau 60 phút)
 - 24/12 10:34 ✖ Dây chuyền bài 55, nghiệm thu: Nghiệm thu chưa đạt: 18.5s: khung thuộc cảnh lenh có hộp CÂU LỆNH MẪU hiện đầy đủ nhưng phụ đề dưới robot bị trống hoàn toàn — không có cụm chữ nào, trong khi phần lời đọc 'Gemini hay Claude' của ĐỌC chưa kịp hiện rồi biến mất luôn, không xuất hiện lại ở khung sau nào → sửa: thêm lại cụm phụ đề còn 
 - 24/12 10:39 ✔ Dây chuyền bài 26: đã hẹn giờ 31/12 12:00, nghiệm thu bởi AI sonnet ($0.18). Đã hẹn giờ 31/12/2026 12:00: https://youtube.com/shorts/_oSB48YqpvE · nhãn AI: bật
 - 24/12 10:46 [a604d7dd] ▶ Bắt đầu (pipe_fix, pipe_posted, sonnet)
@@ -80,3 +79,4 @@
 - 24/12 17:01 [92a7a1b0] ▶ Bắt đầu (pipe_posted, sonnet)
 - 24/12 17:05 [92a7a1b0] Content: bài 30 - Reel FB đã hẹn giờ THÀNH CÔNG 24/12/2026 21:30 (xác nhận qua Content Library > Scheduled, đúng vị trí giữa bài 51 25/12 07:00 và bài 27 24/12 19:00). Nhãn AI: bật. Share to Instagram: bật lúc soạn nhưng bị khoá Off (không bấm được) khi chọn Schedule - bug cũ đã biết, không phải lỗi mới. Tiếp theo: hẹn TikTok 30/12/2026.
 - 24/12 17:08 [92a7a1b0] Content: bài 30 - TikTok đã hẹn giờ 30/12/2026 12:00 (GMT+7) THÀNH CÔNG - xác nhận qua TikTok Studio trang Bài đăng: '30 tháng 12, 12:00 CH (GMT+7) Saigon', không trùng ngày nào khác (24-29/12 đã đủ nhịp 2 bài/ngày, 30/12 trước đó trống hoàn toàn). Nhãn AI tạo đã bật và xác nhận qua find (ref_213 on). Kiểm tra bản quyền nhạc: Không phát hiện vấn đề nào. Hoàn tất cả 2 nền tảng còn lại cho bài 30 (YouTube đã có sẵn 24/12 21:30). Tiếp theo: cập nhật dòng bài 30 trong content/calendar.md.
+- 24/12 17:12 [92a7a1b0] PM: bài 30 pipe_posted xong — kiểm thật khớp Reel FB 24/12 21:30 + TikTok 30/12 12:00 trong calendar.md, không có việc dở
