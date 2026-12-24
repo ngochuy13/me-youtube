@@ -1,6 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 22/12 17:55 [128a2554] Content: bài 28 (Lịch trình du lịch Đà Lạt, ChatGPT free, theme giay) xong YouTube (https://youtube.com/shorts/nQokCXldJGU, hẹn 23/12 07:00) + FB Reel hẹn 23/12 07:00 (IG Off do bug cũ ép tắt khi Schedule, không phải lỗi mới). Tiếp theo: kiểm TikTok Studio xem 23/12 07:00 đã đủ nhịp 2 bài/ngày chưa trước khi hẹn TikTok cho bài 28.
 - 22/12 17:56 [128a2554] Content: bài 28 hoàn tất YouTube (hẹn 23/12 07:00) + FB Reel (hẹn 23/12 07:00, IG Off do bug cũ). TikTok: kiểm Studio thấy 23-26/12 đã đủ nhịp 2 bài/ngày (hàng đợi bài 22/23/19 + các bài khác) → chưa hẹn bài 28, để lượt sau xếp hàng đợi theo đúng thứ tự. calendar.md dòng 28 đã cập nhật đủ 3 cột trạng thái. Việc dở: không còn — cả 2 việc PM giao (bù TikTok 22/23, bài mới khung 23/12 07:00) đã xong phần có thể làm.
 - 22/12 17:57 [128a2554] PM: vong content_make 17:16 xong - kiem that progress/calendar/file truoc khi ghi board. Da cap nhat board.md + journal.md.
 - 22/12 17:57 [128a2554] ■ Xong: Vòng content_make 22/12 17:16 xong, đã xác minh thật (progress.md + calendar.md + file) rồi mới ghi board: bù TikTok bài 22 (hẹn 26/12 12:00) + bài 23 (26/12 19:00), và lấp khung 23/12 07:00 bằng bài 
@@ -80,3 +79,4 @@
 - 24/12 08:43 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $11.4 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
 - 24/12 08:43 ⏭ Hẹn mkt_trend lúc 09:43
 - 24/12 08:50 Bài 54 (PM 08:50): SỬA ghi chú 08:36 — Reel FB đầu là bản CŨ (tải lên lúc 08:29), PM đã chuyển vào Drafts và hẹn lại Reel mới bản dựng cuối 25/12 07:00, đã kiểm trong Content Library. TikTok 28/12 12:00 còn dính bản giữa chừng + chú thích sai (nói đã thử qua ChatGPT): CHỜ ANH quyết xoá đăng lại, đừng tự xoá, đừng đăng thêm. Từ nay chú thích ghi đúng công cụ ở dòng tested:; fb_video.py tự DỪNG khi đang dựng lại.
+- 24/12 09:43 bài 54: TikTok — anh duyệt, PM đã xoá bài hẹn bản lỗi và hẹn lại bản dựng cuối 28/12 12:00, chú thích đúng (Qwen3 8B), nhãn AI bật, kiểm trong TikTok Studio. Không còn việc dở, đừng đăng thêm.
