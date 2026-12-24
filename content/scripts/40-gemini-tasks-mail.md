@@ -1,54 +1,48 @@
 ---
-title: Mail chưa đọc, Gemini soạn sẵn nháp trả lời chờ duyệt
-description: Tạo 1 "tác vụ" (Gemini Tasks) chạy mỗi sáng — tự đọc email chưa đọc trong Gmail, soạn sẵn email trả lời phù hợp, LƯU NHÁP để bạn duyệt trước khi gửi, không tự gửi khi chưa đồng ý. Gemini Tasks bản miễn phí, mở thêm Việt Nam từ 02/12/2026.
-
-Câu lệnh: Tạo tác vụ: Mỗi sáng 7 giờ, đọc các email CHƯA ĐỌC trong hộp thư đến Gmail của tôi. Với mỗi email cần trả lời, soạn sẵn 1 email trả lời phù hợp, ngắn gọn, đúng giọng công việc, và LƯU NHÁP (không gửi). Gửi tôi danh sách các nháp đã soạn để tôi duyệt trước khi gửi đi.
-
-Bình luận TASK để mình gửi 2 biến thể tác vụ: nhắc lịch họp ngày mai + tóm tắt email quan trọng cuối ngày.
+title: Nhờ Gemini lọc mail chưa đọc, soạn sẵn nháp trả lời
+description: Gemini ở chế độ "Nhiệm vụ" đọc mail chưa đọc trong Gmail, mail nào cần trả lời thì soạn nháp để bạn duyệt. Lần đầu dùng, Gemini sẽ hỏi quyền xem dữ liệu, bạn đọc kỹ rồi hẵng đồng ý. Luôn mở nháp ra đọc lại trước khi gửi.
+Câu lệnh: Chỉ làm 1 lần ngay bây giờ, không đặt lịch lặp lại: đọc tối đa 3 email CHƯA ĐỌC mới nhất trong hộp thư đến Gmail của tôi. Với mỗi email cần trả lời, soạn sẵn 1 email trả lời ngắn gọn, đúng giọng công việc, và LƯU NHÁP. Tuyệt đối KHÔNG gửi, không xoá, không bấm liên kết nào. Xong thì liệt kê các nháp đã lưu.
 tags: #Shorts #MeoAI #Gemini
-tool: Gemini Tasks (bản miễn phí, mở thêm Việt Nam từ 02/12/2026) — cần nối Gmail khi tạo tác vụ lần đầu
-theme: neon
-CÔNG CỤ: Gemini Tasks (gemini.google.com, mục "Tasks"/biểu tượng lịch bên trái) — cần tài khoản Gmail cá nhân, tự bật quyền truy cập Gmail khi tạo tác vụ đầu tiên
-CẦN THỬ LẠI: có, CHƯA thử thật được — ĐÃ TỰ THỬ 14/12/2026 bằng Chrome (Gemini đăng nhập sẵn, chuyển mode "Nhiệm vụ", dán đúng câu LỆNH, chụp content/clips/40-lenh-gemini-tasks.png) nhưng BỊ CHẶN ở bước bắt buộc trước khi tạo bất kỳ tác vụ nào: hộp thoại "Giao nhiệm vụ cho Gemini" xin CẤP QUYỀN RỘNG (Gemini dùng dữ liệu từ "các ứng dụng có kết nối", Trí thông minh cá nhân, các trang web đã đăng nhập, vị trí…; và có thể CHIA SẺ cho bên thứ 3 tên, thông tin liên hệ, tệp, mức ưu tiên, thông tin nhạy cảm) — áp dụng cho MỌI tác vụ Gemini Tasks, không riêng việc đọc Gmail. Đây là cấp quyền kiểu OAuth/kết nối tài khoản thật, cần anh duyệt trước khi bấm "Tiếp tục", nên đã dừng và bấm "Không, cảm ơn" — KHÔNG tạo tác vụ thật, KHÔNG xác nhận được Gemini có đọc đúng mail/soạn đúng nháp như tin tức mô tả hay không. CHƯA ĐƯỢC DỰNG VIDEO cho tới khi anh duyệt bước cấp quyền này và agent thử lại xác nhận đúng hành vi (chỉ lưu nháp, không tự gửi).
-quay: Khung Gemini Tasks: tạo tác vụ mới → dán câu lệnh LỆNH → bật chạy mỗi sáng 7h → (sau khi chạy) mở danh sách nháp email đã soạn sẵn, mở 1 nháp xem nội dung thật.
-GỬI: Bộ 2 biến thể tác vụ Gemini — (1) NHẮC LỊCH HỌP: mỗi sáng 7h nhắc các cuộc họp trong ngày kèm link/tài liệu liên quan; (2) TÓM TẮT CUỐI NGÀY: 17h tổng hợp các email quan trọng chưa trả lời trong ngày, xếp theo mức khẩn. Ai bình luận "TASK" thì gửi đủ 2 bản.
+tool: Gemini, chế độ "Nhiệm vụ" (gemini.google.com), cần nối Gmail
+theme: rung
+style: anim
+tested: Gemini chế độ Nhiệm vụ (model Heli), 24/12/2026, thử tay trên hộp mail thật — lần 1 đọc 3 mail chưa đọc, đều là mail tự động nên lưu 0 nháp; lần 2 chỉ đích danh 1 mail thì lưu đúng 1 nháp. Kiểm lại trong Gmail: có 1 nháp mới, không mail nào bị gửi. Chưa thử đặt lịch chạy mỗi sáng nên không nói trong video.
 ---
 
 ## hook
 CHỮ:
-! Mail chưa đọc, nháp đã soạn sẵn
-Gemini làm trước, bạn chỉ duyệt
-CLIP: [CẦN CHỤP khi có Chrome] 40-ket-qua-nhap-mail.png — ảnh danh sách nháp email Gemini Tasks soạn sẵn (chụp khi tự thử thật)
-ĐỌC: Mail chưa đọc đã có sẵn nháp trả lời — Gemini làm trước, bạn chỉ việc duyệt.
+> AI đọc mail, soạn nháp
+HÌNH: 📬 → 📝
+ĐỌC: AI đọc mail, soạn sẵn nháp.
 
-## tinh-huong
-CHỮ:
-Sáng mở hộp mail, việc nào cũng phải trả lời
-Ngồi gõ từng cái, mất cả giờ mới xong
-ĐỌC: Sáng mở hộp mail là thấy việc nào cũng phải trả lời, ngồi gõ từng cái thì mất cả giờ mới xong.
+## van-de
+HÌNH: 😩 📧
+ĐỌC: Mail chưa đọc cả đống, mà mở từng cái ra mới biết cái nào cần trả lời.
 
 ## lenh
-LỆNH: Tạo tác vụ: Mỗi sáng 7 giờ, đọc các email CHƯA ĐỌC trong hộp thư đến Gmail của tôi. Với mỗi email cần trả lời, soạn sẵn 1 email trả lời phù hợp, ngắn gọn, đúng giọng công việc, và LƯU NHÁP (không gửi). Gửi tôi danh sách các nháp đã soạn để tôi duyệt trước khi gửi đi.
-CLIP: 40-lenh-gemini-tasks.png
-ĐỌC: Dán câu lệnh này khi tạo tác vụ mới trong Gemini Tasks, đổi giờ chạy theo thói quen của bạn. Chụp lại nhé.
-GIỮ: 9
-
-## cach-dung
-CHỮ:
-Nối Gmail khi Gemini hỏi quyền lần đầu
-Nháp luôn chờ bạn duyệt, không tự gửi
-ĐỌC: Lần đầu tạo tác vụ, Gemini sẽ hỏi quyền nối với Gmail — đồng ý xong là tác vụ tự chạy mỗi sáng. Nháp luôn chờ bạn duyệt, Gemini không tự gửi email.
+LỆNH: Chỉ làm 1 lần ngay bây giờ, không đặt lịch lặp lại: đọc tối đa 3 email CHƯA ĐỌC mới nhất trong hộp thư đến Gmail của tôi. Với mỗi email cần trả lời, soạn sẵn 1 email trả lời ngắn gọn, đúng giọng công việc, và LƯU NHÁP. Tuyệt đối KHÔNG gửi, không xoá, không bấm liên kết nào. Xong thì liệt kê các nháp đã lưu.
+ĐỌC: Mở Gemini, chuyển sang chế độ Nhiệm vụ rồi dán câu lệnh này. Nhớ giữ nguyên đoạn chỉ lưu nháp, tuyệt đối không gửi.
+GIỮ: 10
 
 ## ket-qua
+HỎI: (3 mail mới nhất)
+ĐÁP:
+Không có email nào cần trả lời,
+nên 0 nháp đã được lưu.
+ĐỌC: Mình thử thật: ba mail mới nhất đều là mail tự động, nên nó bỏ qua hết, không soạn bừa.
+
+## nhap
+HÌNH: 📝 ✅
 CHỮ:
-> Danh sách nháp email đã soạn sẵn
-Bạn chỉ đọc, sửa 1 câu rồi gửi
-CLIP: [CẦN CHỤP khi có Chrome] 40-ket-qua-nhap-mail.png — danh sách nháp email Gemini Tasks soạn, mở 1 nháp xem nội dung thật
-ĐỌC: Mỗi sáng mở ra là có sẵn danh sách nháp trả lời — bạn chỉ cần đọc, sửa lại một câu nếu cần rồi gửi.
+1 nháp, chưa gửi gì
+ĐỌC: Mình chỉ đích danh một mail, nó lưu đúng một nháp trong Gmail, không tự gửi gì cả.
+
+## luu-y
+HÌNH: 🔐 👀
+ĐỌC: Lần đầu, Gemini sẽ hỏi quyền xem dữ liệu của bạn. Đọc kỹ rồi hẵng đồng ý, và luôn xem lại nháp trước khi gửi.
 
 ## ket
 CHỮ:
-Mẹo 40/30 · mẹo tiếp theo mai
-! Lưu lại để dùng
-Bạn muốn Gemini Tasks lo việc gì mỗi sáng?
-ĐỌC: Lưu lại để dùng khi cần. Bạn muốn Gemini Tasks lo việc gì mỗi sáng cho bạn?
+! Mấy mail chưa đọc?
+Đếm thử xem
+ĐỌC: Lưu lại để dùng. Hộp thư của bạn đang còn bao nhiêu mail chưa đọc? Mai có mẹo nữa.

@@ -1,12 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 22/12 21:18 ⏭ Bỏ qua Số liệu — script đã làm, 0 token Claude: số liệu đã gom lúc 15:47 (Claude kiểm lại sau 136 giờ) (không mở Claude, 0 token)
-- 22/12 21:18 ⏭ Hẹn mkt_comments lúc 21:18
-- 22/12 21:18 ⏭ Bỏ qua Bình luận — script đã làm, 0 token Claude: YouTube không có bình luận mới chưa trả lời (Claude kiểm lại sau 40 giờ) (không mở Claude, 0 token)
-- 22/12 21:18 ⏭ Hẹn content_make lúc 21:18
-- 22/12 21:18 [96b9f4ee] ▶ Bắt đầu (content_make, sonnet)
-- 22/12 21:31 [96b9f4ee] Content: bài 19 TikTok hẹn giờ 27/12 12:00 (GMT+7), nhãn AI đã bật & xác nhận qua find; đã kiểm chứng trên trang Bài đăng TikTok Studio.
-- 22/12 21:31 [96b9f4ee] Content: bài 28 TikTok hẹn giờ 27/12 19:00 (GMT+7), nhãn AI đã bật & xác nhận qua find; đã kiểm chứng trên trang Bài đăng TikTok Studio (ảnh bìa + mô tả đúng). VIỆC 2 xong, chuyển sang VIỆC 1 (bài 24).
 - 22/12 21:34 [96b9f4ee] Content: bài 24 (podcast tài liệu, NotebookLM/Gemini Notebook) - đã tự thử thật 22/12 qua Chrome, xác nhận hỗ trợ Tiếng Việt (mặc định) + tạo được podcast 16:20; kịch bản content/scripts/24-podcast-tai-lieu.md viết xong (theme dem), 3 ảnh content/clips/24-*.png; tiếp theo: render.
 - 22/12 21:48 [96b9f4ee] Content: bài 24 (podcast tài liệu, Gemini Notebook) dựng+QA xong (output/24-podcast-tai-lieu.mp4, qa_video sạch, ảnh output/24-podcast-tai-lieu-qa.png đã soi), đăng YouTube hẹn 23/12 19:00: https://youtube.com/shorts/D7px14DeBiE. FB Reel đã hẹn cùng giờ 23/12 19:00 (xác nhận qua Content Library > Scheduled, nhãn AI bật, IG Off do bug cũ khi hẹn giờ). TikTok: nhịp 23-27/12 đã đủ 2 bài/ngày (bài 47,49,20,29,16,51,22,23,19,28) → xếp backlog, mở lại 28/12. Việc tiếp theo: khi làm bài kế, dựng xong có thể hẹn TikTok bài 24 vào 28/12.
 - 22/12 21:50 [96b9f4ee] ■ Xong: D7px14DeBiE, FB Reel hẹn cùng giờ, TikTok dời sang 28/12 (23-27/12 đã đủ nhịp 2 bài/ngày). - Bù xong TikTok tồn đọng: bài 19 → 27/12 12:00, bài 28 → 27/12 19:00. - Đã cập nhật calendar.md, progress.md
@@ -80,3 +73,10 @@
 - 24/12 10:55 [a604d7dd] Content: bài 26 đã hẹn Reel FB 31/12/2026 12:00 (xác nhận qua Content Library > Scheduled, đứng đầu danh sách); nhãn AI label đã bật; Share to Instagram bật lúc soạn nhưng bị tắt khi chọn Schedule (bug cũ, ghi FB hẹn không FB+IG); tiếp theo: đăng TikTok cùng giờ
 - 24/12 10:55 Bài 40: 24/12 kiểm trên Chrome — Google Workspace đã kết nối, nhưng hộp quyền Gemini Tasks vẫn hiện; chưa bấm, chờ anh đồng ý. Bài 50: anh sẽ tự đăng nhập Microsoft.
 - 24/12 10:58 [a604d7dd] Content: bài 26 TikTok hẹn giờ 31/12/2026 12:00 (GMT+7), nhãn AI đã bật & xác nhận qua find; đã kiểm chứng trên trang Bài đăng TikTok Studio. Đã cập nhật cột ghi chú calendar.md (dòng bài 26) cho cả FB và TT. XONG việc được giao.
+- 24/12 10:59 [a604d7dd] ■ Xong: Xong vòng này: bài 55 sửa lỗi nghiệm thu (phụ đề trống + hook dài), dây chuyền đã hẹn YouTube 25/12 12:00; bài 26 đã hẹn Reel FB + TikTok 31/12 12:00. Đã commit + push. Việc dở cho lượt sau: chờ pipe_
+- 24/12 10:59 [87c4043c] ▶ Bắt đầu (pipe_posted, sonnet)
+- 24/12 11:02 PM: bài 40 và 50 hết bị chặn, đã thử thật 24/12 và viết lại kịch bản kiểu hoạt hình; đưa vào dây chuyền (40: 26/12 12:00, 50: 28/12 19:00). Dòng chờ anh ở tasks.md đã xoá.
+- 24/12 11:04 [87c4043c] Content: bài 55 Reel FB đã hẹn giờ 25/12/2026 12:00 THÀNH CÔNG (xác nhận qua Content Library > Scheduled, đúng vị trí giữa bài 51 19h và bài 54 07h). Nhãn AI: bật. Share to Instagram: bật lúc soạn nhưng tự tắt về Off khi chọn Schedule (bug cũ đã biết, không phải lỗi mới) -> ghi FB hẹn, không FB+IG. Tiếp theo: hẹn TikTok 28/12 19:00.
+- 24/12 11:08 [87c4043c] Content: bài 55 TikTok đã hẹn giờ 28/12/2026 19:00 (GMT+7) THÀNH CÔNG - xác nhận qua TikTok Studio trang Bài đăng: '28 tháng 12, 7:00 CH (GMT+7) Saigon', đúng dưới bài 54 (28/12 12:00), cách nhau 7 tiếng, đủ luật tối đa 2 bài/ngày. Nhãn AI tạo đã bật và xác nhận qua find (ref_213 on, kèm nhãn 'Nhà sáng tạo đã gắn nhãn do AI tạo'). Kiểm tra bản quyền nhạc: Không phát hiện vấn đề nào. Hoàn tất cả 3 nền tảng cho bài 55.
+- 24/12 11:08 ✔ Dây chuyền bài 50: đã hẹn giờ 28/12 19:00, nghiệm thu bởi AI sonnet ($0.14). Đã hẹn giờ 28/12/2026 19:00: https://youtube.com/shorts/nhbk7hrdGbI · nhãn AI: bật
+- 24/12 11:09 [87c4043c] PM: xac nhan that bai 55 da xong ca 3 nen tang (YT 25/12 12:00, FB 25/12 12:00, TT 28/12 19:00), nhan AI bat ca hai, calendar.md dong 55 khop bao cao Content. Da cap nhat board.md, luu y bai 50 (YT da hen 28/12 19:00) khi lam TT sau phai tranh trung khung 28/12 19:00.

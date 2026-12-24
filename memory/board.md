@@ -1,5 +1,12 @@
 # Bảng việc của PM
 
+Vòng 24/12 11:00-11:08 — pipe_posted (bài 55): giao Content hẹn FB 25/12 12:00 (cùng giờ YT) + TikTok
+28/12 19:00 (24–27/12 đã kín 2 bài/ngày; 28/12 12:00 có bài 54 đang chờ anh quyết, không đụng; 19:00
+cách ≥3h, đúng nhịp). ĐÃ KIỂM THẬT: calendar.md dòng 55 có đủ 3 link + nhãn AI bật cả FB/TT, progress.md
+khớp báo cáo. XONG cả 3 nền tảng. Lưu ý cho lượt sau: bài 50 YouTube đã hẹn 28/12/2026 19:00 (chưa có
+FB/TT) — khi xử lý pipe_posted của bài 50, KHÔNG xếp TikTok vào 28/12 19:00 nữa (đã bị bài 55 chiếm),
+dùng 29/12 trở đi.
+
 Vòng 24/12 10:46 — xử lý 2 sự kiện pipe_fix (bài 55) + pipe_posted (bài 26):
 - Bài 55 bị dây chuyền trả về ở nghiệm thu (phụ đề trống 18.5s cảnh lenh). Tự sửa kịch bản (thêm cụm
   "chỗ nào bạn hay dùng cũng được" vào ĐỌC cảnh lenh để lấp khoảng trống; rút ngắn ĐỌC hook vì soát kịch bản
