@@ -1,5 +1,7 @@
 # Đăng YouTube qua Chrome (khi token API hỏng)
 
+> Từ 24/12/2026: `upload.py chrome` chỉ nhận video đã nghiệm thu. Bình thường dây chuyền làm việc này rồi gửi sự kiện `pipe_fix` bảo đăng qua Chrome; bài dựng tay thì tự xem ảnh `output/NN-*-qa.png` rồi `tools\pipeline.py duyet NN`. Ghi `upload.py mark` xong là dây chuyền tự đóng sổ.
+
 Anh duyệt 18/12/2026: "browser tao luôn login hết rồi". Token API hỏng thì **không dừng đăng bài**. Đăng qua YouTube Studio trên Chrome của anh (đã đăng nhập sẵn kênh Dev · AI Dùng Ngay), rồi vẫn báo anh chạy `upload.py login`.
 
 **Chỉ dùng khi** `upload.py check` báo DỪNG/RefreshError. Token còn tốt → luôn dùng `upload.py upload` (rẻ token hơn).

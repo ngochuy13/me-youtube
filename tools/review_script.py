@@ -11,6 +11,7 @@ import datetime as dt
 import hashlib
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -28,11 +29,11 @@ RULES = """Luật kịch bản Shorts kênh "Dev · AI Dùng Ngay" (mẹo AI ng�
 3. Có 1 câu lệnh (prompt) người xem dán vào là chạy, hiện NGUYÊN VĂN trên màn hình và có trong mô tả (upload.py tự chép `LỆNH:` vào mô tả, đừng báo thiếu).
 4. Có tên công cụ + ngày tự thử lại; có nguồn. Không hứa quá sự thật ("kiếm tiền tự động", "100%", "triệu view").
 5. Câu kết: 1 câu hỏi thật GẮN VỚI CHÍNH MẸO của bài (không chung chung), có "Mẹo NN/30" hoặc hứa mẹo tiếp theo; không "nhớ like và sub".
-6. Nếu có lời rủ bình luận 1 từ thì phải có mục `GỬI:` với nội dung thật để gửi.
-7. Tiêu đề ≤ 60 ký tự, nói việc cụ thể + kết quả; không kiểu "3 mẹo ChatGPT…". Mô tả có 3 hashtag, có #Shorts.
+6. Nếu có lời rủ bình luận 1 từ thì phải có mục `GỬI:` với nội dung thật để gửi. Chỉ áp cho lời hứa gửi đồ; mời trả lời câu hỏi ("bình luận đáp án", "chọn A hay B") KHÔNG cần `GỬI:`.
+7. Tiêu đề ≤ 60 ký tự, nói việc cụ thể + kết quả; không kiểu "3 mẹo ChatGPT…". Mô tả có 3 hashtag, có #Shorts (dòng `tags:` ở đầu kịch bản tự được chép vào mô tả, có ở đó là đủ).
 8. Cảnh giữa bài có `CLIP:` đúng ý cảnh; không cảnh nào chỉ có chữ quá ~10 giây.
 9. Đúng chủ đề mẹo AI dùng ngay, có bản miễn phí; không tin tức chung chung, không hù doạ "AI thay bạn".
-10. Kịch bản có `style: anim` (kiểu hoạt hình) thì KHÔNG cần `CLIP:` ở bất kỳ cảnh nào (bỏ luật 1 và 8 về CLIP): hook cần `CHỮ:` ≤ 5 chữ + `HÌNH:` hoặc `ĐÁP:`; cảnh giữa nên có `HÌNH:`/`HỎI:`/`ĐÁP:`, ít chữ (≤ 2 dòng `CHỮ:` mỗi cảnh); `ĐÁP: @thu` = câu trả lời thật đã thử bằng tools/try_prompt.py, hợp lệ.
+10. Kịch bản có `style: anim` (kiểu hoạt hình) thì KHÔNG cần `CLIP:` ở bất kỳ cảnh nào (bỏ luật 1 và 8 về CLIP): hook cần `CHỮ:` ≤ 5 chữ + `HÌNH:` hoặc `ĐÁP:`; cảnh giữa nên có `HÌNH:`/`HỎI:`/`ĐÁP:`, ít chữ (≤ 2 dòng `CHỮ:` mỗi cảnh); `ĐÁP: @thu` = câu trả lời thật do máy điền sau khi thử câu lệnh, hợp lệ; bài có `@thu` mà chưa có dòng `tested:` là ĐÚNG (máy tự ghi công cụ + ngày thử), đừng báo thiếu ngày thử.
 11. Kịch bản có `format: long` (video dài ngang, KHÔNG phải Shorts) thì bỏ luật về "Mẹo NN/30", #Shorts và câu đọc đầu ≤ 2 giây; tiêu đề được tới 70 ký tự; các `LỆNH:` tự được chép vào mô tả, đừng báo thiếu."""
 
 ASK = """Em là người SOÁT kịch bản, chỉ báo lỗi, KHÔNG viết lại kịch bản. Đối chiếu kịch bản dưới đây với luật.
@@ -57,7 +58,10 @@ def review(script):
     """→ (danh sách lỗi | None nếu không soát được, chi phí USD). Cùng nội dung đã soát thì dùng lại kết quả."""
     p = Path(script)
     p = p if p.is_absolute() else ROOT / p
+    # bỏ dòng `tested:` (dây chuyền tự ghi sau khi thử câu lệnh): đổi mỗi dòng đó thì không soát lại
     text = p.read_text(encoding="utf-8")
+    if "@thu" in text:
+        text = re.sub(r"(?m)^tested:.*\n?", "", text)
     h = hashlib.md5(text.encode("utf-8")).hexdigest()
     st = load()
     rec = st.get(p.stem, {})
@@ -103,7 +107,7 @@ def gate(script):
     if first:
         st.setdefault(stem, {})["blocked"] = True
         STATE.write_text(json.dumps(st, ensure_ascii=False, indent=1), encoding="utf-8")
-        print("→ CHƯA DỰNG: sửa kịch bản theo các lỗi trên (lỗi nào thấy sai thì bỏ qua), rồi chạy lại render.py start.")
+        print("→ CHƯA DỰNG: sửa kịch bản theo các lỗi trên (lỗi nào thấy sai thì bỏ qua), rồi chạy lại đúng lệnh vừa rồi.")
         return False
     print("→ Đã chặn 1 lần, giờ chỉ cảnh báo: dựng tiếp.")
     return True

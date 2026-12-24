@@ -102,34 +102,11 @@ def set_row(num, status, note, date=None):
 
 
 # ---------- đăng ----------
-def prepare(script, now=""):
-    """Mọi bước kiểm tra + soạn tiêu đề/mô tả, KHÔNG gọi API (dùng chung cho đăng qua API và qua Chrome)."""
-    now = now == "now"
+def compose(script):
+    """Tiêu đề + mô tả đúng như sẽ đăng (nghiệm thu trong pipeline.py đọc cùng bản này)."""
     script = Path(script)
     meta, scenes = parse(script.read_text(encoding="utf-8"))
-    num = script.stem[:2]
     video = ROOT / "output" / f"{script.stem}.mp4"
-    if not video.exists():
-        die(f"chưa có {video.name} — chạy make_video.py trước.")
-    from render import OLD_STYLE, style_ok
-    if not style_ok(script):
-        die(OLD_STYLE, 1)
-    from qa_video import passed
-    ok, why = passed(script)
-    if not ok:
-        die(f"chưa qua kiểm tra video: {why}.")
-    if meta.get("tested", "").upper().startswith("CHƯA") or not meta.get("tested"):
-        die("kịch bản chưa ghi ngày thử mẹo (tested:) — luật chất lượng: không đăng.")
-    _, m = find_row(num)
-    status = m.group(4).strip()
-    if status in ("đã hẹn giờ", "đã đăng"):
-        die(f"bài {num} đã ở trạng thái '{status}' — không đăng lại.", 0)
-    when = dt.datetime.strptime(m.group(2), "%d/%m/%Y %H:%M").replace(tzinfo=TZ)
-    if now:
-        when = dt.datetime.now(TZ)
-    elif when <= dt.datetime.now(TZ) + dt.timedelta(minutes=15):
-        die(f"giờ đăng {m.group(2)} đã qua/quá sát — báo anh chọn giờ mới.")
-
     info_f = video.with_suffix(".json")
     info = json.loads(info_f.read_text(encoding="utf-8")) if info_f.exists() else {}
     ai_voice, long = info.get("ai_voice", True), info.get("long", False)
@@ -146,8 +123,43 @@ def prepare(script, now=""):
             ch = [[0, "Mở đầu"]] + ch
         desc += "\n\n" + "\n".join(f"{t // 60}:{t % 60:02d} {n}" for t, n in ch)
     desc += f"\n\nCông cụ: {meta.get('tool', '')} · kiểm tra {meta['tested']}\n{meta.get('tags', '#Shorts')}"
-    return dict(num=num, script=script, video=video, now=now, when=when, slot=m.group(2), ai_voice=ai_voice,
-                long=long, title=title, desc=desc, tags=[t.lstrip("#") for t in meta.get("tags", "").split()])
+    return dict(ai_voice=ai_voice, long=long, title=title, desc=desc,
+                tags=[t.lstrip("#") for t in meta.get("tags", "").split()])
+
+
+def prepare(script, now=""):
+    """Mọi bước kiểm tra + soạn tiêu đề/mô tả, KHÔNG gọi API (dùng chung cho đăng qua API và qua Chrome)."""
+    now = now == "now"
+    script = Path(script)
+    meta, _ = parse(script.read_text(encoding="utf-8"))
+    num = script.stem[:2]
+    video = ROOT / "output" / f"{script.stem}.mp4"
+    if not video.exists():
+        die(f"chưa có {video.name} — chạy make_video.py trước.")
+    from render import OLD_STYLE, style_ok
+    if not style_ok(script):
+        die(OLD_STYLE, 1)
+    from qa_video import passed
+    ok, why = passed(script)
+    if not ok:
+        die(f"chưa qua kiểm tra video: {why}.")
+    from pipeline import approved            # 24/12/2026: mọi video phải qua nghiệm thu, kể cả đăng qua Chrome
+    if not approved(script):
+        die(f"bản này chưa nghiệm thu: chạy `pipeline.py add {script}` (tự nghiệm thu rồi tự đăng), "
+            f"hoặc đã tự xem kỹ video thì `pipeline.py duyet {num}`.")
+    if meta.get("tested", "").upper().startswith("CHƯA") or not meta.get("tested"):
+        die("kịch bản chưa ghi ngày thử mẹo (tested:) — luật chất lượng: không đăng.")
+    _, m = find_row(num)
+    status = m.group(4).strip()
+    if status in ("đã hẹn giờ", "đã đăng"):
+        die(f"bài {num} đã ở trạng thái '{status}' — không đăng lại.", 0)
+    when = dt.datetime.strptime(m.group(2), "%d/%m/%Y %H:%M").replace(tzinfo=TZ)
+    if now:
+        when = dt.datetime.now(TZ)
+    elif when <= dt.datetime.now(TZ) + dt.timedelta(minutes=15):
+        die(f"giờ đăng {m.group(2)} đã qua/quá sát — báo anh chọn giờ mới.")
+
+    return dict(num=num, script=script, video=video, now=now, when=when, slot=m.group(2), **compose(script))
 
 
 def chrome(script, now=""):

@@ -22,6 +22,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 import agent  # noqa: E402
+import pipeline  # noqa: E402
 import render  # noqa: E402
 
 BOX = ROOT / "state/watchdog.json"          # {"open": {mã: {...}}, "seen_run": id, "seen_out": id, "beat": giờ}
@@ -112,11 +113,24 @@ def check_render(_c):
     s = render.load()
     if not s.get("name") or render.running() or s.get("state") == "done":
         return
+    if s["name"] in pipeline.busy():
+        return                                             # dây chuyền tự dựng lại, tự đếm số lần
     files = list((ROOT / "content/scripts").glob(s["name"] + ".md"))
     if not files or render.finished(files[0], ROOT / "output" / f"{s['name']}.mp4"):
         return
     why = "dựng lỗi" if s["state"] == "failed" else "bị ngắt giữa chừng"
     yield f"render:{s['name']}", f"Video {s['name']} {why}.", "auto", lambda: render.start(str(files[0])) == 0
+
+
+def check_pipeline(c):
+    """Có bài tới lượt mà bộ chạy nền chết quá 40 phút (đáng lẽ tick 15 phút nối lại)."""
+    k = None if agent.paused(c) or pipeline.alive() else pipeline.due()
+    if not k:
+        return
+    j = pipeline.load()[k]
+    late = (NOW() - dt.datetime.fromisoformat(j.get("next") or j["at"])).total_seconds() / 60
+    if late > 40 and uptime_min() > 20:
+        yield f"day-chuyen:{k}", f"Dây chuyền dựng bài {k} đứng im {late:.0f} phút.", "auto", lambda: pipeline.spawn() or True
 
 
 def ollama_load_error(log=None, minutes=20):
@@ -154,17 +168,17 @@ def check_queue(c):
         yield "youtube-login", ("Token YouTube hỏng. Anh chạy: .venv\\Scripts\\python tools\\upload.py login. "
                                 "Trong lúc chờ, agent đăng qua Chrome."), "anh", None
     last = c.execute("SELECT id,kinds,summary FROM runs WHERE ok=0 AND ended>? AND NOT EXISTS("
-                     "SELECT 1 FROM runs r WHERE r.id>runs.id AND r.ok=1 AND r.kinds<>'self_fix') ORDER BY id DESC LIMIT 1",
+                     "SELECT 1 FROM runs r WHERE r.id>runs.id AND r.ok=1 AND r.kinds NOT IN ('self_fix','nghiem_thu')) ORDER BY id DESC LIMIT 1",
                      ((NOW() - dt.timedelta(days=1)).isoformat(),)).fetchone()
     if last:
-        n = c.execute("SELECT COUNT(DISTINCT COALESCE(session,id)) FROM runs WHERE ok=0 AND id>COALESCE((SELECT MAX(id) FROM runs WHERE ok=1 AND kinds<>'self_fix'),0)"
+        n = c.execute("SELECT COUNT(DISTINCT COALESCE(session,id)) FROM runs WHERE ok=0 AND id>COALESCE((SELECT MAX(id) FROM runs WHERE ok=1 AND kinds NOT IN ('self_fix','nghiem_thu')),0)"
                       ).fetchone()[0]
         what = " ".join((last["summary"] or "không rõ").split())[:200]
         yield ("agent-loi" if n < 3 else "agent-loi-3"), f"Agent lỗi {n} lần liền ({last['kinds']}): {what}", \
               ("agent" if n < 3 else "claude"), None
 
 
-CHECKS = [check_agent, check_web, check_render, check_ollama, check_queue]
+CHECKS = [check_agent, check_web, check_render, check_pipeline, check_ollama, check_queue]
 
 
 # ---------- báo tin ----------

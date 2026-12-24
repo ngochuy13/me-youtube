@@ -21,6 +21,7 @@ Ghi output/NN-ten-qa.json: {status: "ok"|"loi", errors, warnings, sheet, video_m
 Thoát mã 1 khi có LỖI.
 """
 import json
+import os
 import re
 import subprocess
 import sys
@@ -63,7 +64,7 @@ def spans(err, kind):
 
 
 def frame(video, t, width):
-    out = Path(video).with_name("_qa_frame.png")
+    out = Path(video).with_name(f"_qa_frame_{os.getpid()}.png")   # mỗi tiến trình 1 tệp, chạy song song không đụng nhau
     subprocess.run([FFMPEG, "-y", "-loglevel", "error", "-ss", f"{t:.2f}", "-i", str(video),
                     "-frames:v", "1", "-vf", f"scale={width}:-2", str(out)], check=True)
     img = Image.open(out).convert("RGB")

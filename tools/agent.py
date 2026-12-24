@@ -81,10 +81,10 @@ CYCLE = [
     ("mkt_comments", "Giao team MARKETING — việc 3 (Bình luận): trả lời mọi bình luận chưa trả lời (YouTube; Facebook, "
                      "Instagram, TikTok nếu được); gom câu hỏi khán giả; chốt 'Đề xuất cho Content' trong memory/brief.md "
                      "(đọc mục 'Số liệu' + 'Xu hướng' script đã cập nhật trong brief, không gom lại)."),
-    ("content_make", "Giao team CONTENT — việc 4 (Sản xuất): theo memory/brief.md, chỉnh ý tưởng sắp tới trong lịch và làm "
-                     "+ đăng bài chưa hẹn giờ có giờ đăng gần nhất PHÍA TRƯỚC (ý tưởng quá giờ chỉ để lấp khung trống). MỌI bài mới là kiểu hoạt hình `style: anim`, thử câu lệnh bằng "
-                     "tools/try_prompt.py, không chụp ảnh Chrome (dựng xong phải qua tools/qa_video.py và tự xem ảnh output/NN-*-qa.png): YouTube, rồi hẹn Reel FB (kèm Instagram) và TikTok cùng giờ; bài "
-                     "đã công khai mà chưa lên TikTok thì đăng TikTok ngay (playbooks/dang-tiktok.md)."),
+    ("content_make", "Giao team CONTENT — việc 4 (Sản xuất): theo memory/brief.md, chỉnh ý tưởng sắp tới trong lịch và SOẠN KỊCH "
+                     "BẢN (`style: anim`) cho 1–2 bài chưa hẹn giờ có giờ đăng gần nhất PHÍA TRƯỚC (ý tưởng quá giờ chỉ để lấp khung trống), "
+                     "rồi `tools/pipeline.py add <kịch bản>` cho từng bài và KẾT THÚC. Dây chuyền tự thử câu lệnh, dựng, kiểm tra, "
+                     "nghiệm thu, hẹn giờ YouTube rồi tự báo; KHÔNG chờ, KHÔNG tự dựng/đăng. Bài `pipeline.py status` báo KẸT thì bỏ qua, làm bài khác."),
     ("content_optimize", "Giao team CONTENT — việc 5 (Tối ưu): theo 'Bài cũ nên tối ưu' trong memory/brief.md, sửa tiêu đề/mô "
                          "tả (≤ 2 video/ngày), nối link bài liên quan. Không có gì đáng sửa thì viết sẵn kịch bản bài kế."),
 ]
@@ -309,7 +309,12 @@ Cách xử lý từng loại:
   4. Kiểm kết quả thật (bản tin đã cập nhật, tệp/ID video, bình luận đã trả lời). Thiếu/sai → giao lại 1 lần, vẫn hỏng → ghi board.
   5. Cập nhật memory/board.md (≤ 30 dòng, ghi đè): vòng hiện tại, team nào vừa làm gì, việc dở, quyết định cho việc kế.
 - check_stats: giao team marketing. Follow-up đăng bài/Reel (vd. publish_due): giao team content.
-- DỰNG VIDEO: chỉ dùng `{py} tools\\render.py start <kịch bản>` rồi `render.py wait <kịch bản>` (gọi lại tới khi XONG). KHÔNG chạy
+- LÀM VIDEO MỚI: chỉ soạn kịch bản rồi `{py} tools\\pipeline.py add <kịch bản>`, xong là hết việc. Dây chuyền (code) tự thử câu lệnh →
+  dựng → kiểm tra → nghiệm thu → hẹn giờ YouTube, hỏng hay xong đều tự gửi sự kiện. KHÔNG chờ, KHÔNG chạy try_prompt/render/qa/upload tay.
+  `add` trả mã 3 = in ra chỗ phải sửa: sửa rồi add lại.
+- pipe_fix: dây chuyền trả bài về. Tự sửa đúng chỗ được nêu (không cần giao team, không viết lại cả bài) rồi `pipeline.py add` lại.
+- pipe_posted: bài đã lên YouTube. Giao team content làm ĐÚNG phần còn lại ghi trong sự kiện (Reel FB, TikTok); không mở lại video.
+- Dựng tay (chỉ khi sửa bộ dựng hoặc dây chuyền hỏng): chỉ dùng `{py} tools\\render.py start <kịch bản>` rồi `render.py wait <kịch bản>` (gọi lại tới khi XONG). KHÔNG chạy
   make_video.py trực tiếp hay chạy nền: phiên tắt là bản dựng chết (bài 32 mất 3 lần). `start` trả mã 3 + danh sách lỗi = phiên
   soát kịch bản (Haiku, chỉ báo) thấy lỗi: sửa kịch bản theo lỗi đúng, bỏ qua lỗi sai, rồi start lại (lần 2 không chặn nữa). Nghi treo → xem `render.py status`;
   KHÔNG kill tiến trình node/claude nào khác (node của gitnexus, ollama-local là công cụ máy anh, không phải bản dựng).
@@ -474,9 +479,9 @@ def sprint_left(ids):
 
 def sprint_body(left):
     return ("CHẾ ĐỘ LÀM LIÊN TỤC (anh giao 20/12/2026: làm suốt tới khi xong hết). Giao team CONTENT làm TRỌN các bài còn lại, đúng thứ "
-            f"tự ưu tiên này: {', '.join(map(str, left))}. Mỗi phiên làm 1–2 bài, từ thử mẹo tới hẹn giờ đủ các nền tảng + cập nhật cột "
-            "trạng thái trong content/calendar.md; phiên sau tự chạy tiếp ngay. Bài đang dựng (render.py status) thì trong lúc chờ làm "
-            "bài kế, KHÔNG kết thúc phiên chỉ để đợi. Làm nhanh nhưng không bỏ bước thử thật, qa_video.py, kiểm trùng. Giờ đăng đã qua → "
+            f"tự ưu tiên này: {', '.join(map(str, left))}. Mỗi phiên soạn 2–4 kịch bản, xong bài nào `tools/pipeline.py add` bài đó rồi "
+            "soạn bài kế; dây chuyền tự thử, dựng, nghiệm thu, hẹn giờ YouTube. Bài đang trong dây chuyền (`pipeline.py status`) thì bỏ qua, "
+            "hết bài để soạn thì kết thúc phiên, không ngồi đợi. Giờ đăng đã qua → "
             "khung trống gần nhất phía trước, không đăng dồn. Bài 45, 46: theo docs/affiliate-shopee.md.")
 
 
@@ -561,6 +566,10 @@ def gate(c, typ):
         if (b := budget_gate(c, typ)):
             return b
         if typ == "content_make":
+            import pipeline
+            run, sp = [int(k[:2]) for k in pipeline.busy()], sprint_get(c)
+            if run and (not sp or set(sprint_left(sp["ids"])) <= set(run)):
+                return "dây chuyền đang làm bài " + ", ".join(map(str, run))
             when, st, _ = calendar_ahead()
             if when and st != "ý tưởng" and when > NOW() + dt.timedelta(hours=MAKE_AHEAD_H):
                 if sprint_get(c):
@@ -1070,6 +1079,11 @@ def main():
         start = NOW()
         for _ in range(60 if sprint_get(c) else len(CYCLE) + 3):   # chạy liền các việc đã chín (cả vòng), tối đa 5 tiếng
             fire_timers(c)
+            try:                           # dây chuyền dựng video: nối lại bài dở (tắt máy, tới giờ thử lại)
+                import pipeline
+                pipeline.tick()
+            except Exception as e:  # noqa: BLE001
+                log(f"pipeline tick: {e}")
             res = worker(c)
             dispatch(c)
             if (res in ("không có việc", "đang có worker chạy") or NOW() - start > dt.timedelta(hours=5)

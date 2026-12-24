@@ -8,7 +8,7 @@
 **Khán giả:** người đi làm, sinh viên Việt Nam dùng AI (ChatGPT, Claude, Gemini, Copilot…) nhưng chưa khai thác hết; cần 1 mẹo làm theo được ngay trong 1 phút, miễn phí hoặc có bản free.
 **Thời gian giao việc:** từ **09/12/2026** (anh bảo đăng luôn, không hẹn xa), bài 30 ngày 04/01/2027
 **Màu kênh:** nền tối `#0F172A`, chữ nhấn xanh ngọc `#22D3EE`, phụ vàng `#FACC15` · **Giọng đọc:** **giọng nhân bản của anh** (VieNeu-TTS, mẫu 7 giây `content/voice/_ref.wav`, không khử ồn, anh chọn 19/12/2026; mẫu cũ: `_ref-cu-4s8.wav`) — `make_video.py` tự dùng; luôn bật nhãn AI. Bản thu tay `content/voice/NN-*.m4a` nếu có thì được ưu tiên.
-**Tự động từ đầu tới cuối:** em tự viết kịch bản → tự thử câu lệnh bằng AI free trên máy (`tools/try_prompt.py`, từ 22/12/2026 không chụp ảnh Chrome nữa) → dựng hoạt hình → đăng YouTube + Facebook Reels (kèm Instagram) + TikTok → đọc số liệu → tối ưu bài sau. Anh không phải thu hay quay gì.
+**Tự động từ đầu tới cuối:** em viết kịch bản → `tools/pipeline.py add` (code tự thử câu lệnh, dựng hoạt hình, kiểm tra, nghiệm thu, hẹn giờ YouTube) → đăng Facebook Reels (kèm Instagram) + TikTok → đọc số liệu → tối ưu bài sau. Anh không phải thu hay quay gì.
 
 ### Chủ đề "Mẹo AI dùng ngay" — phạm vi
 - **Trong chủ đề:** câu lệnh (prompt) mẫu cho việc thật (email, Excel, CV, học, tóm tắt, dịch); tính năng ít người biết của công cụ AI phổ biến; công cụ AI miễn phí giải quyết 1 việc cụ thể; so sánh nhanh 2 cách làm.
@@ -141,6 +141,7 @@ Không bài nào được đăng chỉ để đủ số. Trước khi đăng, t�
 - 22/12/2026: **Bỏ ảnh chụp Chrome, chuyển sang kiểu hoạt hình, bớt chữ** (anh chuyển góp ý người xem: "chữ nhiều quá, người lướt Shorts không đọc, không nhìn cái demo trình duyệt"; anh: "bỏ luôn phần chụp màn hình demo trên browser để tiết kiệm token"). Bài mới viết từ nay dùng `style: anim`: robot hoạt hình tự vẽ nhép theo lời đọc + biểu tượng lớn (`HÌNH:`) + bong bóng chat (`HỎI:`/`ĐÁP:`), hook ≤ 5 chữ, mỗi cảnh ≤ 2 dòng chữ, phần còn lại để phụ đề. **Mẹo câu lệnh:** thử bằng `tools/try_prompt.py` (Qwen trên máy / Gemini API free, 0 token Claude, không mở Chrome), `ĐÁP: @thu` hiện đúng câu trả lời thật, `tested:` ghi đúng model đã thử, nói "dùng được trên ChatGPT/Gemini/Claude" chỉ với câu lệnh chữ thông thường. **Mẹo tính năng riêng của 1 công cụ** (nút/chế độ mới): vẫn phải kiểm tra trên công cụ thật nhưng chỉ đọc chữ (`get_page_text`/`find`), không chụp ảnh; không kiểm được thì không làm. Luật "hook có CLIP", "cảnh giữa có CLIP" ở mục 3 không áp cho bài `style: anim`. Bài cũ đã dựng giữ nguyên. Bài thử đầu: `content/scripts/90-hoat-hinh-ghi-chu-hop.md`. Đo: so "ở lại xem" bài anim với bài cũ khi đủ ≥ 100 view; kém hơn rõ thì báo anh.
 - 23/12/2026: **Video dài: 1 chủ đề thay vì gom mẹo** (anh duyệt "Đổi bài 33"): bài 31, 32 mỗi bài 5 lượt xem, tỉ lệ bấm 0,7% và 1,2%, ảnh bìa toàn chữ. Từ bài 33: 1 việc làm trọn, bìa robot + kết quả, Short mồi trước 1 ngày. Không sửa bài 31, 32. **Bài 33 vẫn dưới 2% tỉ lệ bấm** (đủ ≥ 100 lượt hiện) → ngừng video dài, dồn sức cho Shorts, báo anh; chưa có số này thì chưa làm bài 34.
 - 22/12/2026: **Thử kênh tiếng Anh** (anh: user nước ngoài nhiều hơn): kênh riêng **Copy This Prompt AI · @copythisprompt** (`UCqvVfny9f-mPHoEwIU7Yl7A`), 5 bài làm lại bằng tiếng Anh từ bài thắng, 1 bài/ngày 08:00 VN, đo sau 14 ngày. Kế hoạch + luật dừng/mở rộng: `docs/en-pilot.md`. Chưa đưa vào vòng agent. Làm gì trên kênh mới bằng Chrome xong phải chuyển Studio về kênh VN.
+- 24/12/2026: **Dây chuyền làm video** (anh: "Làm luôn dây chuyền đó đi", để tiết kiệm token): agent chỉ tìm xu hướng + viết kịch bản, rồi `tools/pipeline.py add <kịch bản>`; code lo từ thử câu lệnh tới hẹn giờ YouTube, 1 phiên AI riêng nghiệm thu trước khi lên. FB/TikTok vẫn làm bằng Chrome sau đó. Không dựng/đăng tay ngoài dây chuyền. Trước đó mỗi phiên Sản xuất tốn trung bình $4.87. Xem `playbooks/always-on.md`.
 
 ## Bản đồ repo
 
@@ -154,6 +155,7 @@ Không bài nào được đăng chỉ để đủ số. Trước khi đăng, t�
 | `playbooks/thu-am-quay-man-hinh.md` | (Dự phòng) anh tự thu giọng/quay tay |
 | `tools/clone_tts.py` | Đọc lời bằng giọng nhân bản |
 | `tools/try_prompt.py` | Thử câu lệnh của kịch bản bằng Qwen trên máy/Gemini free → `content/tested/` (cho `ĐÁP: @thu`) |
+| `tools/pipeline.py` | Dây chuyền: kịch bản → video đã hẹn giờ YouTube (`add`, `status`, `duyet`, `sua`) |
 | `tools/qa_video.py` | Kiểm tra video trước khi đăng (lỗi/cảnh báo + tờ ghép khung hình) |
 | `playbooks/daily-run.md` | Các bước chuẩn bị/đăng 1 bài (khối ```steps```) |
 | `playbooks/dang-facebook.md` | Cách đăng Reel lên trang Facebook (kèm Instagram) |
