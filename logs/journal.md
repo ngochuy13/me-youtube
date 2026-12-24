@@ -208,3 +208,4 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 - 24/12 10:23 content_make: giao Content soạn bài 55 ("1 mẫu → 5 bài luyện") + 26 (cuối năm) vào dây chuyền, cả 2 ĐẠT soát kịch bản, đang chạy nền.
 
 - 24/12 19:5x (phiên với anh): gửi phản hồi TikTok về 0 view, TikTok báo "Cảm ơn bạn đã phản hồi!" (không để email). Kiểm: gần 30 bài công khai đều 0 view, 0 lượt xem hồ sơ 16–22/12, Studio không có thông báo vi phạm; khách chưa đăng nhập mở được kênh, phát được bài thiệp Noel. Không gửi lại.
+- 24/12 19:5x (phiên với anh): anh đồng ý, đã gửi lại phản hồi TikTok lần 2 có kèm email của anh, TikTok báo đã nhận. Trả lời (nếu có) sẽ vào Gmail của anh. Không gửi thêm.

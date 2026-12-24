@@ -1,6 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 24/12 11:25 [7c3d47d6] ■ Xong: Xong vòng này: bài 50 và bài 40 (bài 40 là việc dở sót từ phiên trước, phát hiện khi rà calendar) đều đã hoàn tất cả 3 nền tảng — YouTube (có sẵn), Reel FB + TikTok vừa hẹn, nhãn AI bật, đã kiểm thật 
 - 24/12 11:25 [c89e0d29] ▶ Bắt đầu (pipe_posted, sonnet)
 - 24/12 11:25 [c89e0d29] PM: sự kiện pipe_posted bài 40 là trùng lặp - calendar.md dòng 40 đã khớp đủ 3 nền tảng (YT 26/12 12:00, FB 26/12 12:00, TT 29/12 19:00) từ phiên trước. Bỏ qua, không giao team.
 - 24/12 11:26 [c89e0d29] ■ Xong: Vòng này: sự kiện pipe_posted bài 40 là trùng lặp, đối chiếu calendar.md xác nhận đã xong cả 3 nền tảng từ phiên trước → không giao việc gì. Đã ghi tiến độ, commit + push.
@@ -80,3 +79,4 @@
 - 24/12 19:16 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $31.4 (mức ngày $15), để dành cho làm bài (không mở Claude, 0 token)
 - 24/12 19:16 ⏭ Hẹn mkt_trend lúc 20:16
 - 24/12 19:41 Đã gửi phản hồi TikTok hỏi vì sao 0 view (24/12). Không gửi lại; chờ thông báo trong app.
+- 24/12 19:52 Đã gửi lại phản hồi TikTok về 0 view, có kèm email (24/12, lần 2). Không gửi thêm.
