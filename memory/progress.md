@@ -1,8 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 23/12 09:49 Bài 52 (24/12 19:00) và 27 (25/12 19:00): đã hẹn YouTube + FB, xong
-- 23/12 12:51 bài 53 (Short mồi): đã hẹn YT + FB 26/12 19:00
-- 23/12 13:31 bài 33: đã hẹn YT + FB 27/12 10:00
 - 24/12 07:52 đo 24/12 07:52: bài 90 (hoạt hình) 38 view, 1 like, ở lại xem 14,6%, TB 7s/29s; bài 24 (kiểu cũ) 241 view, 1 like, 5,1%, TB 20s/51s; EN-01 29 view 0 like. Chưa đủ mẫu để kết luận
 - 24/12 07:57 👆 Anh bấm BẬT LẠI agent
 - 24/12 07:59 [c320ab30] ▶ Bắt đầu (mkt_trend, sonnet)
@@ -80,3 +77,6 @@
 - 24/12 11:25 [7c3d47d6] ■ Xong: Xong vòng này: bài 50 và bài 40 (bài 40 là việc dở sót từ phiên trước, phát hiện khi rà calendar) đều đã hoàn tất cả 3 nền tảng — YouTube (có sẵn), Reel FB + TikTok vừa hẹn, nhãn AI bật, đã kiểm thật 
 - 24/12 11:25 [c89e0d29] ▶ Bắt đầu (pipe_posted, sonnet)
 - 24/12 11:25 [c89e0d29] PM: sự kiện pipe_posted bài 40 là trùng lặp - calendar.md dòng 40 đã khớp đủ 3 nền tảng (YT 26/12 12:00, FB 26/12 12:00, TT 29/12 19:00) từ phiên trước. Bỏ qua, không giao team.
+- 24/12 11:26 [c89e0d29] ■ Xong: Vòng này: sự kiện pipe_posted bài 40 là trùng lặp, đối chiếu calendar.md xác nhận đã xong cả 3 nền tảng từ phiên trước → không giao việc gì. Đã ghi tiến độ, commit + push.
+- 24/12 11:46 [2ae38339] ▶ Bắt đầu (content_make, sonnet)
+- 24/12 11:47 [2ae38339] PM: su kien content_make (bai 55, 26) la trung lap - calendar.md + pipeline.py status xac nhan ca 2 bai da XONG tu phien truoc (bai 55: YT 25/12 12:00, FB 25/12 12:00, TT 28/12 19:00; bai 26: YT 31/12 12:00, FB 31/12 12:00, TT 31/12 12:00). Bo qua, khong giao team. Rà lich thay bai 30 (y tuong, ngay cu 15/12 da qua) la ung vien ke tiep khi co content_make moi; bai 37-39 va 34 van giu trang thai cho theo ghi chu cu.

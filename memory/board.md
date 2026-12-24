@@ -1,5 +1,11 @@
 # Bảng việc của PM
 
+Vòng 24/12 ~11:2x (lần 2) — sự kiện content_make (bài 55, 26) lặp lại: calendar.md + pipeline.py status
+xác nhận cả 2 bài đã XONG cả 3 nền tảng từ phiên trước (bài 55: YT 25/12 12:00 / FB 25/12 12:00 / TT
+28/12 19:00; bài 26: YT 31/12 12:00 / FB 31/12 12:00 / TT 31/12 12:00) → BỎ QUA, không giao team.
+Ứng viên kế tiếp khi có content_make mới: bài 30 (ý tưởng, ngày cũ 15/12 đã qua, cần dời khung trống gần
+nhất); bài 37-39 và 34 vẫn giữ trạng thái chờ theo ghi chú cũ, không tự mở lại.
+
 Vòng 24/12 ~11:2x — sự kiện pipe_posted bài 40 lặp lại (đã xử lý xong ở vòng trước): đối chiếu
 calendar.md dòng 40 khớp đủ 3 nền tảng (YT 26/12 12:00, FB 26/12 12:00, TT 29/12 19:00) → BỎ QUA, không
 giao team, không có việc mới trong vòng này.
