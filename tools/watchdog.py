@@ -191,10 +191,16 @@ def check():
     c = agent.db()
     box = load(BOX, {"open": {}})
     box.setdefault("open", {})
-    found = {}
+    found, slow, glitch = {}, box.setdefault('slow', {}), False
     for fn in CHECKS:
         try:
             found.update({k: (t, who, fix) for k, t, who, fix in fn(c)})
+            slow.pop(fn.__name__, None)
+        except subprocess.TimeoutExpired as e:   # 24/12/2026: máy bận dựng video → lệnh hỏi chậm, không phải agent lỗi
+            glitch = True
+            slow[fn.__name__] = slow.get(fn.__name__, 0) + 1
+            if slow[fn.__name__] >= 3:           # 3 lần liền mới đáng báo
+                found[f"canh:{fn.__name__}"] = (f"Phép kiểm {fn.__name__} quá giờ 3 lần liền: {e!r}"[:300], "claude", None)
         except Exception as e:  # noqa: BLE001  1 phép kiểm hỏng không được làm chết cả phần canh
             found[f"canh:{fn.__name__}"] = (f"Phép kiểm {fn.__name__} hỏng: {e!r}"[:300], "claude", None)
     if (ROOT / "state/watchdog.fake").exists():
@@ -221,7 +227,8 @@ def check():
         elif not o["told"]:
             o["told"] = True
             report(box, "open", text + {"agent": " Agent tự thử lại sau 30 phút."}.get(who, ""), k)
-    for k in [k for k in box["open"] if k not in found]:
+    # có phép kiểm chưa trả lời được → chưa biết lỗi cũ hết chưa, đừng báo "đã ổn"
+    for k in [] if glitch else [k for k in box["open"] if k not in found]:
         o = box["open"].pop(k)
         if not (k == "agent-loi" and "agent-loi-3" in found):
             report(box, "ok", "Đã ổn lại: " + o.get("text", k), k)
