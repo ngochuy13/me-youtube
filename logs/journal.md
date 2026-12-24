@@ -14,6 +14,11 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 
 ---
 
+## 2026-12-24
+- 07:57 anh bấm BẬT LẠI agent (đã tắt từ 22/12 22:06).
+- 07:59 mkt_trend: lịch chỉ còn 2 dòng "ý tưởng" khả dụng thật (26, 30) — giao Marketing tra xu hướng gấp. Kiểm 3 ứng viên script: loại Gemini Computer Use (vẫn Mac/vài nước) và Gemini gọi điện (cần gọi thật, không demo bằng Chrome); chọn "Nhập bộ nhớ vào Gemini" (gemini.google.com/import, free, đã tự thử nút bấm thật qua Chrome). Thêm bài 54 (25/12 07:00, nguồn ChatGPT) + bài 55 (25/12 12:00, nguồn Claude) vào calendar.md — đã kiểm file thật. docs/research.md + brief.md cập nhật mục Trend 24/12.
+- Việc cần anh: không có.
+
 ## 2026-12-20
 - content_optimize (15:34): bỏ qua — brief.md không có mục tối ưu khẩn (các gợi ý đều "không cần sửa gấp" hoặc là việc sản xuất tương lai).
 - Phát hiện: tiến trình render bài 32 (video dài tuần 2, nhiều lần bị ngắt từ 19/12) chạy 38 phút nhưng CPU chỉ 3.6s — nghi TREO, không phải đang render thật. Đã ghi board.md để vòng content_make kế tiếp kiểm/kill/chạy lại (cân nhắc ENGINE=ffmpeg nếu Remotion tiếp tục treo).

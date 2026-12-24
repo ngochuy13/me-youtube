@@ -1,20 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 22/12 13:16 ⏭ Bỏ qua Bình luận — script đã làm, 0 token Claude: YouTube không có bình luận mới chưa trả lời (Claude kiểm lại sau 48 giờ) (không mở Claude, 0 token)
-- 22/12 13:16 ⏭ Hẹn content_make lúc 13:16
-- 22/12 13:16 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $15.7 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 22/12 13:16 ⏭ Hẹn content_optimize lúc 13:16
-- 22/12 13:16 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $15.7 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 22/12 13:16 ⏭ Hẹn mkt_trend lúc 14:16
-- 22/12 14:31 ⏭ Bỏ qua Xu hướng — script đã làm, 0 token Claude: xu hướng đã tra lúc 08:31 (Claude kiểm lại sau 164 giờ) (không mở Claude, 0 token)
-- 22/12 14:31 ⏭ Hẹn mkt_report lúc 14:31
-- 22/12 14:31 ⏭ Bỏ qua Số liệu — script đã làm, 0 token Claude: số liệu đã gom lúc 08:38 (Claude kiểm lại sau 143 giờ) (không mở Claude, 0 token)
-- 22/12 14:31 ⏭ Hẹn mkt_comments lúc 14:31
-- 22/12 14:31 ⏭ Bỏ qua Bình luận — script đã làm, 0 token Claude: YouTube không có bình luận mới chưa trả lời (Claude kiểm lại sau 47 giờ) (không mở Claude, 0 token)
-- 22/12 14:31 ⏭ Hẹn content_make lúc 14:31
-- 22/12 14:31 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $13.4 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 22/12 14:31 ⏭ Hẹn content_optimize lúc 14:31
-- 22/12 14:31 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $13.4 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
 - 22/12 14:31 ⏭ Hẹn mkt_trend lúc 15:31
 - 22/12 15:46 ⏭ Bỏ qua Xu hướng — script đã làm, 0 token Claude: xu hướng đã tra lúc 08:31 (Claude kiểm lại sau 162 giờ) (không mở Claude, 0 token)
 - 22/12 15:46 ⏭ Hẹn mkt_report lúc 15:46
@@ -80,3 +65,18 @@
 - 22/12 21:31 [96b9f4ee] Content: bài 28 TikTok hẹn giờ 27/12 19:00 (GMT+7), nhãn AI đã bật & xác nhận qua find; đã kiểm chứng trên trang Bài đăng TikTok Studio (ảnh bìa + mô tả đúng). VIỆC 2 xong, chuyển sang VIỆC 1 (bài 24).
 - 22/12 21:34 [96b9f4ee] Content: bài 24 (podcast tài liệu, NotebookLM/Gemini Notebook) - đã tự thử thật 22/12 qua Chrome, xác nhận hỗ trợ Tiếng Việt (mặc định) + tạo được podcast 16:20; kịch bản content/scripts/24-podcast-tai-lieu.md viết xong (theme dem), 3 ảnh content/clips/24-*.png; tiếp theo: render.
 - 22/12 21:48 [96b9f4ee] Content: bài 24 (podcast tài liệu, Gemini Notebook) dựng+QA xong (output/24-podcast-tai-lieu.mp4, qa_video sạch, ảnh output/24-podcast-tai-lieu-qa.png đã soi), đăng YouTube hẹn 23/12 19:00: https://youtube.com/shorts/D7px14DeBiE. FB Reel đã hẹn cùng giờ 23/12 19:00 (xác nhận qua Content Library > Scheduled, nhãn AI bật, IG Off do bug cũ khi hẹn giờ). TikTok: nhịp 23-27/12 đã đủ 2 bài/ngày (bài 47,49,20,29,16,51,22,23,19,28) → xếp backlog, mở lại 28/12. Việc tiếp theo: khi làm bài kế, dựng xong có thể hẹn TikTok bài 24 vào 28/12.
+- 22/12 21:50 [96b9f4ee] ■ Xong: D7px14DeBiE, FB Reel hẹn cùng giờ, TikTok dời sang 28/12 (23-27/12 đã đủ nhịp 2 bài/ngày). - Bù xong TikTok tồn đọng: bài 19 → 27/12 12:00, bài 28 → 27/12 19:00. - Đã cập nhật calendar.md, progress.md
+- 22/12 21:50 ⏭ Hẹn content_optimize lúc 21:50
+- 22/12 21:50 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $14.6 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 22/12 21:50 ⏭ Hẹn mkt_trend lúc 22:50
+- 22/12 22:06 👆 Anh bấm DỪNG agent — không tự chạy việc mới cho tới khi bật lại
+- 22/12 22:43 bài 90 (anim thử): đăng YT ngay 22/12 22:41 + Reel FB+IG; 23/12 xem ở lại xem/view so bài cũ
+- 23/12 09:00 đo bài 90 (anim) 23/12 09:00, sau ~10h: YT 38 view, ở lại xem 14,6% (bài cũ cùng lúc: 51=314v/4,2%; 48=151v/4,7%; 42=565v/5,0%; 45=115v/23,5%); FB 177 view, 18 lượt xem 3s (10%), TB 2s (51: 216/71/7s; 46: 173/41/2s). CHƯA ĐỦ MẪU, chưa kết luận
+- 23/12 09:44 Bài 52 đã hẹn YouTube 24/12 19:00; còn FB. Bài 27 dựng lại vì bong bóng tràn
+- 23/12 09:49 Bài 52 (24/12 19:00) và 27 (25/12 19:00): đã hẹn YouTube + FB, xong
+- 23/12 12:51 bài 53 (Short mồi): đã hẹn YT + FB 26/12 19:00
+- 23/12 13:31 bài 33: đã hẹn YT + FB 27/12 10:00
+- 24/12 07:52 đo 24/12 07:52: bài 90 (hoạt hình) 38 view, 1 like, ở lại xem 14,6%, TB 7s/29s; bài 24 (kiểu cũ) 241 view, 1 like, 5,1%, TB 20s/51s; EN-01 29 view 0 like. Chưa đủ mẫu để kết luận
+- 24/12 07:57 👆 Anh bấm BẬT LẠI agent
+- 24/12 07:59 [c320ab30] ▶ Bắt đầu (mkt_trend, sonnet)
+- 24/12 08:04 [c320ab30] Marketing: tra xu huong 24/12 - kiem 3 ung vien script, chon 'Nhap bo nho vao Gemini' (free+VN+tu thu that qua Chrome), da them bai 54 (tu ChatGPT, 25/12 07:00) va bai 55 (tu Claude, 25/12 12:00) vao calendar.md; loai Computer Use (lai chan, Mac/vai nuoc) va Gemini goi dien (can goi that, khong demo duoc bang Chrome); cap nhat docs/research.md va memory/brief.md

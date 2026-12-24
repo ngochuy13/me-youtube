@@ -1,18 +1,17 @@
-# Bản tin Marketing — 22/12 (cập nhật mục Xu hướng; các mục khác giữ nguyên bản 21/12 13:2x)
+# Bản tin Marketing — 24/12 (cập nhật mục Xu hướng; các mục khác giữ nguyên bản 23/12)
 
-## Xu hướng đáng làm (xếp theo ưu tiên — cập nhật 22/12: kiểm 4 ứng viên script + web search 1 lượt + tab Nghiên cứu Studio)
-- [script 22/12 21:18, qwen3:8b, chưa kiểm] Tạo truyện tranh trên NotebookLM (có free VN) · Thử miễn phí các phiên bản Pro AI (có free VN) — chi tiết `docs/scout/trend.md`
-- **Không thêm ý tưởng mới lượt này** — 4 ứng viên của script (`docs/scout/trend.md`, chưa kiểm) đều không đạt đủ 3 điều kiện (free + dùng được ở VN + tự thử/quay bằng Chrome): Gemini điều khiển Mac (loại, trùng kết luận 18/12 — chỉ vài nước, lại là máy Mac trong khi kênh demo trên Windows/Chrome); ChatGPT điều khiển máy tính (loại, không free VN); **Claude Quick Write** (đọc chính tả vào bất kỳ app nào) xác nhận đang beta trên **Claude Desktop** (app riêng, không phải tab Chrome) dù có ở gói Free, 60+ ngôn ngữ chưa rõ tiếng Việt; **Claude dịch trực tiếp** đang beta trên **điện thoại** (iPhone/Android), cũng không quay bằng Chrome được. Chi tiết: `docs/research.md` mục Trend 22/12.
-- Tab Nghiên cứu Studio (22/12): không có tín hiệu mới ngoài các trend đã ghi — khán giả cùng ngách đang chú ý Claude Skills/Duet, mẹo tiết kiệm token, Gemini Agent vừa free ở Hàn Quốc (VN CHƯA có).
+## Xu hướng đáng làm (xếp theo ưu tiên — cập nhật 24/12: kiểm 3 ứng viên script + web search 1 lượt + Chrome thử thật + tab Nghiên cứu Studio)
+- **MỚI — ĐÃ THÊM BÀI 54, 55:** "Nhập bộ nhớ vào Gemini" — chuyển ngữ cảnh/lịch sử chat từ ChatGPT hoặc Claude sang Gemini bằng 1 câu lệnh copy-paste qua lại (`gemini.google.com/import`). Đạt đủ 3 điều kiện: free (tài khoản Google cá nhân thường, không cần mua gì), dùng được ở VN (không thấy giới hạn quốc gia), và **đã tự thử nút bấm thật qua Chrome** (đăng nhập sẵn phamngochuy.1989@gmail.com, không vướng màn xin OAuth như bài 40/50 từng bị chặn) — xác nhận trang hiện đúng câu lệnh mẫu + ô dán câu trả lời + nút "Thêm dữ liệu bộ nhớ". Bài 54 (từ ChatGPT, 25/12 07:00), bài 55 (từ Claude, 25/12 12:00, đổi nguồn để không trùng ý). Chi tiết: `docs/research.md` mục Trend 24/12.
+- **Loại 2 ứng viên còn lại của script** (`docs/scout/trend.md`, chưa kiểm): Gemini "Computer Use" miễn phí — loại lại, trùng kết luận 18/12 & 22/12 (vài nước, cần máy Mac, kênh demo Windows/Chrome). Gemini Agent gọi điện thay người dùng — loại: nguồn (ZDNet) cho thấy là cuộc gọi điện thoại THẬT, không tự thử/demo lặp lại được chỉ bằng Chrome, rủi ro nếu quay giả.
+- Tab Nghiên cứu Studio (24/12): khán giả cùng ngách đang chú ý Claude Duet (mới, 68K view/5 ngày), Skydive — ChatGPT điều khiển máy (đã loại, không free VN), GPT-6.3 Astra, Gemini Helium — không đổi ưu tiên hiện tại.
 - ƯU TIÊN 1 (giữ): Gemini Tasks free 190 nước (có VN) — bài 40 vẫn chờ anh duyệt màn xin quyền rộng; gợi ý thử chỉ bật Gmail tắt Calendar/Drive trước khi quyết. Không có tin mới hơn từ 18/12.
-- Claude Sheets (bài 48 đã làm), NotebookLM Data Tables (bài 49 đã làm) — không có tin mới.
-- Claude Voice Mode nâng cấp (17/12) — ra lệnh bằng giọng để Claude tự làm việc, 50 ngôn ngữ — vẫn CHƯA xác nhận tiếng Việt, chưa gán bài; Quick Write/dịch trực tiếp (bản cập nhật 22/12) cũng cùng họ tính năng này nhưng vướng app riêng, không demo được bằng Chrome.
+- Claude Sheets (bài 48 đã làm), NotebookLM Data Tables (bài 49 đã làm), Copilot Think Deeper+Voice (bài 50 chờ anh đăng nhập), Gemini nhớ hội thoại (bài 51 đã đăng) — không có tin mới.
 - Giữ nguyên (chưa có tin mới hơn 18/12): Gemini Skills (nối bài 47) · Nano Banana 3 (nối 08/20) · Gemini Notebook flashcard (nối 23).
 - Mùa lễ Noel/tổng kết năm — đã gán bài 20, 26, 29.
-- **Cập nhật 22/12 (việc "giữ kho ý tưởng", không WebSearch/Chrome thêm — dùng lại kết luận đã có trong research.md):** 2 xu hướng còn treo đều đạt free + VN + tự thử bằng Chrome (web app, không phải app riêng) → đã gán bài: **Copilot free Think Deeper+Voice** → bài 50 (22/12 19:00); **Gemini nhớ hội thoại** → bài 51 (22/12 21:30). Cả 2 dùng qua trình duyệt (copilot.microsoft.com, gemini.google.com), không vướng OAuth/app riêng như Quick Write/Computer Use đã loại trước đó.
-- Lịch sau khi thêm bài 50, 51: 13 dòng "ý tưởng" (đủ ngưỡng ≥12).
+- Lịch sau khi thêm bài 54, 55: các dòng "ý tưởng" dùng được thật tăng từ 2 lên 4 (bài 26, 30, 54, 55); các dòng ý tưởng khác vẫn bị chặn (37/38/39 tạm dừng loạt khó nói, 40 chờ anh duyệt OAuth, 50 chờ anh đăng nhập Microsoft, 34 chờ số liệu bài 33) — Content/PM lưu ý vẫn cần bù thêm ý tưởng mới ở lượt sau nếu các chặn trên chưa gỡ.
 
 ## Bài thắng — 21/12 13:2x: VẪN CHƯA CÓ BÀI THẮNG, "đề tài hút view" mở rộng 3→6 bài
+- Script 23/12 09:35: BÀI THẮNG MỚI chờ Claude làm loạt tiếp theo: bài 16 (4 like, 0 bình luận / 673 view), bài 41 (3 like, 0 bình luận / 611 view)
 - Script 21/12 16:44: ỨNG VIÊN THẮNG chờ Claude đọc % ở lại xem Studio: bài 41 (603 view, tương tác None%), bài 42 (656 view, tương tác None%), bài 44 (544 view, tương tác None%)
 - **Đề tài hút view (đổi hook, không làm loạt mới):** bài 16(669 view),17(541),18(615) + **MỚI 41(603, 4,3% ở lại xem),42(656, 5,0%),44(544, 6,0%)** — 94–97% view từ Trang Shorts, ở lại xem 4–7%. 41/42/44 đăng liền 3 ngày 19–20/12 giống hệt mẫu 16/17/18 cùng ngày 13/12 → nghi sóng đẩy thuật toán theo đợt, không do đề tài (41,42 = ảnh; 44 = tiếng Anh, vẫn cùng % ở lại xem thấp). Hook vẫn là nút thắt chính.
 - **Đáng theo dõi, chưa kết luận:** bài 45 "chấm bài sai bước" — 169 view (mới 1h), ở lại xem 25,4% (gấp 4-6 lần nhóm trên, vẫn <40%) — Content theo dõi thêm, chưa làm loạt.
@@ -20,11 +19,11 @@
 - TB view/nhóm (TB kênh mới 203/bài): **ảnh 342 (4: 08,22,41,42)** mới nổi · học tập/tiếng Anh 386 (6: 15,16,18,21,44,45) · email khó nói 222 (5) · câu lệnh 54 (6) · Excel/bảng 24 (4). Bài view cao trong nhóm ảnh/học tập đăng sát ngày nhau → có thể do đợt đẩy, chưa chắc do đề tài.
 
 ## Số liệu
-- Script gom 22/12 15:47 (0 token), bảng đủ: `docs/scout/report.md`. TB 170 view/bài.
-- Tăng nhiều nhất từ lần trước: bài 46 +4, bài 12 +1
-- Tương tác cao nhất (≥100 view): bài 04 (205 view, tương tác 15.6%), bài 16 (673 view, tương tác 10.5%)
-- Tương tác thấp nhất (≥100 view): bài 13 (209 view, tương tác 5.7%), bài 15 (124 view, tương tác 6.5%) → hook yếu
-- TB view theo nhóm: ảnh 311 · học tập/tiếng Anh 268 · email/tin nhắn 186 · khác 103 · câu lệnh 63 · Excel/bảng 58
+- Script gom 23/12 09:35 (0 token), bảng đủ: `docs/scout/report.md`. Cả kênh: 29 phản ứng (29 like + 0 bình luận) / 6356 view = 0.46%.
+- THẮNG (theo like + bình luận): bài 16 (4 like, 0 bình luận / 673 view), bài 41 (3 like, 0 bình luận / 611 view)
+- Đáng thử lại: bài 45 (2 like, 0 bình luận / 108 view), bài 04 (2 like, 0 bình luận / 205 view), bài 21 (2 like, 0 bình luận / 265 view), bài 51 (2 like, 0 bình luận / 321 view)
+- Có view mà không ai phản ứng: bài 13 (0 like, 0 bình luận / 209 view), bài 35 (0 like, 0 bình luận / 186 view), bài 19 (0 like, 0 bình luận / 170 view), bài 48 (0 like, 0 bình luận / 151 view), bài 15 (0 like, 0 bình luận / 124 view)
+- Phản ứng theo nhóm: câu lệnh 0.95% (3 phản ứng / 315 view, 6 bài) · khác 0.78% (9 phản ứng / 1148 view, 8 bài) · ảnh 0.45% (8 phản ứng / 1766 view, 7 bài) · học tập/tiếng Anh 0.34% (6 phản ứng / 1783 view, 7 bài) · email/tin nhắn 0.27% (3 phản ứng / 1117 view, 6 bài) · Excel/bảng 0.00% (0 phản ứng / 227 view, 5 bài)
 
 ## Khán giả hỏi gì (từ bình luận)
 - Kiểm lại 21/12 13:28 (cách lần trước ~3 ngày, sau khi bài 41/42/44 lên trăm view và bài 45 mới đăng): **vẫn không đổi** — 0 bình luận khán giả thật cần trả lời trên cả 4 nền tảng, dù view đã tăng mạnh.
