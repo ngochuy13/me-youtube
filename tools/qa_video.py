@@ -145,6 +145,9 @@ def lint_anim(scenes, warn):
     for sc in scenes:
         if len(sc["text"]) > 2:
             warn.append(f"Cảnh '{sc['name']}' {len(sc['text'])} dòng chữ (kiểu hoạt hình nên ≤ 2)")
+    for sc in scenes:
+        if len(sc["prompt"] or "") > 800:
+            warn.append(f"Cảnh '{sc['name']}' câu lệnh {len(sc['prompt'])} ký tự (nên ≤ 800, dài hơn sẽ tràn khung)")
     for sc in scenes[1:-1]:
         if not (sc["prompt"] or sc["icons"] or sc["ask"] or sc["reply"]):
             warn.append(f"Cảnh '{sc['name']}' chỉ có chữ — thêm HÌNH:/HỎI:/ĐÁP:")

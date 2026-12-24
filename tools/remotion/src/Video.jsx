@@ -171,7 +171,7 @@ const LiveWindow = ({ t, sc, anim, maxW, maxH }) => {
 };
 
 // ---------- câu lệnh mẫu: gõ chữ từng ký tự ----------
-const Prompt = ({ t, text, anim, dur, label }) => {
+const Prompt = ({ t, text, anim, dur, label, size = 50 }) => {
   const f = useCurrentFrame();
   const head = useEnter(2, anim);
   const box = useEnter(8, "scale");
@@ -183,7 +183,7 @@ const Prompt = ({ t, text, anim, dur, label }) => {
       <div style={{ ...head, fontFamily: t.font, fontWeight: 700, fontSize: 52, color: t.a2, marginBottom: 40,
         textAlign: t.align }}>{label || "CÂU LỆNH MẪU · chụp lại"}</div>
       <div style={{ ...box, background: t.box, color: t.boxfg, border: `4px solid ${t.a1}`, borderRadius: 28,
-        padding: 50, fontFamily: t.font, fontSize: 50, lineHeight: 1.36, whiteSpace: "pre-wrap",
+        padding: 50, fontFamily: t.font, fontSize: size, lineHeight: 1.36, whiteSpace: "pre-wrap",
         boxShadow: `14px 14px 0 ${t.bg2}` }}>
         {text.slice(0, n)}
         <span style={{ opacity: caret ? 1 : 0, color: t.a1 }}>▍</span>
@@ -357,6 +357,9 @@ const AnimScene = ({ sc, t, anim, first, last, long, flip }) => {
   const M = 80;
   const talking = !!sc.voice && f / FPS > 0.1 && f / FPS < sc.speech;
   const chat = !!(sc.ask || sc.reply?.length);
+  // câu lệnh dài (bài 54: 600 ký tự): chữ nhỏ lại, bỏ robot + biểu tượng, không thì che mất chữ người xem cần chụp
+  const n = long ? 0 : (sc.prompt || "").length;
+  const wide = n > 330;
   const box = long ? { [flip ? "right" : "left"]: 540, [flip ? "left" : "right"]: 90, top: 190, bottom: 190 }
     : { left: M, right: M, top: 290, bottom: 820 };
   const bot = long ? { [flip ? "right" : "left"]: 90, bottom: 190 } : { ...(chat ? { right: 50 } : { left: 50 }), bottom: 430 };
@@ -366,19 +369,19 @@ const AnimScene = ({ sc, t, anim, first, last, long, flip }) => {
       <div style={{ position: "absolute", ...box, display: "flex", flexDirection: "column",
         gap: long ? 30 : 40, justifyContent: !long && (chat || sc.prompt) ? "flex-start" : "center" }}>
         {sc.prompt ? (
-          <Prompt t={t} text={sc.prompt} anim={anim} dur={sc.dur} label={sc.promptLabel} />
+          <Prompt t={t} text={sc.prompt} anim={anim} dur={sc.dur} label={sc.promptLabel} size={n > 620 ? 34 : wide ? 40 : 50} />
         ) : sc.text.length ? (
           <div>{sc.text.map((ln, i) => <Line key={i} ln={ln} i={i} t={t} anim={anim} first={first} last={last} />)}</div>
         ) : null}
-        {sc.icons ? <Icons t={t} icons={sc.icons} first={first} big={!chat && !sc.text.length} /> : null}
+        {sc.icons && !wide ? <Icons t={t} icons={sc.icons} first={first} big={!chat && !sc.text.length} /> : null}
         {sc.ask ? <Bubble t={t} me delay={6} first={first}>{sc.ask}</Bubble> : null}
         {sc.reply?.length ? <Reply t={t} lines={sc.reply} dur={sc.dur} speech={sc.speech} first={first}
           delay={sc.ask ? 22 : 6} /> : null}
       </div>
-      <div style={{ position: "absolute", ...bot,
+      {wide ? null : <div style={{ position: "absolute", ...bot,
         filter: `drop-shadow(0 20px 26px rgba(0,0,0,${t.dark ? 0.5 : 0.25}))` }}>
         <Robot t={t} talking={talking} wave={last || (first && f < 40)} size={long ? 400 : 300} />
-      </div>
+      </div>}
       {sc.voice ? <Captions t={t} voice={sc.voice} speech={sc.speech} long={long} /> : null}
     </AbsoluteFill>
   );
