@@ -1,13 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 24/12 10:23 ▶ Bật làm liên tục: bài 55, 26
-- 24/12 10:23 [30459146] ▶ Bắt đầu (content_make, sonnet)
-- 24/12 10:30 [30459146] Content: bai 55 (1 bai mau -> 5 bai luyen thi, kem dap an) - kich ban content/scripts/55-ra-bai-tap-tuong-tu.md viet xong (style anim, theme neon, khac theme 'sang' cua bai 54 lien truoc). Da try_prompt.py (Qwen3 8B) lay DAP that; tu giai lai ca 5 dap an - phat hien bai 5 AI tinh sai (tra loi x=4, dung la x=3), da sua loi doc neu ro loi nay thay vi sua MAU. pipeline.py add thanh cong (SOAT KICH BAN: DAT /usr/bin/bash.047), dang chay nen huong 25/12 12:00. Calendar cap nhat 'kich ban xong'. Tiep theo: viet bai 26.
-- 24/12 10:32 [30459146] Content: bai 26 (cuoi nam: tong ket 2026 + 3 muc tieu 2027 do duoc) - kich ban content/scripts/26-tong-ket-nam-muc-tieu.md viet xong (style anim, theme dem, du lieu mau ten gia Lan). Da try_prompt.py (Qwen3 8B) lay DAP that - 3 muc tieu AI ra deu co so + han (tap 5 ngay/tuan het Q1, de danh 5 trieu cuoi 2027, IELTS 7.0 truoc thang 6), khong can kiem toan vi khong phai bai toan. pipeline.py add thanh cong (SOAT KICH BAN: DAT $0.023), dang chay nen huong 31/12 12:00. Ca 2 bai (55, 26) da nhan vao day chuyen theo dung thu tu PM giao. Calendar cap nhat 'kich ban xong' ca 2.
-- 24/12 10:33 [30459146] PM 10:23-vòng này: giao Content soạn+add bài 55, 26 vào dây chuyền, cả 2 đã ĐẠT soát kịch bản, đang chạy nền (status: 55 dựng video, 26 chờ chạy thử câu lệnh). Đã kiểm file thật khớp báo cáo, cập nhật board.md. Lượt sau: theo dõi pipeline status, không tự dựng tay.
-- 24/12 10:33 [30459146] ■ Xong: bài mẫu → 5 bài luyện khó dần", theme neon) và bài 26 ("Cuối năm: tổng kết 2026 + 3 mục tiêu 2027", theme dem) — cả 2 đã `pipeline.py add` thành công, soát kịch bản ĐẠT, đang chạy nền (55 đang dựng vi
-- 24/12 10:33 ⏭ Làm liên tục: còn bài 55, 26
-- 24/12 10:33 ⏭ Bỏ qua Sản xuất — dây chuyền đang làm bài 55, 26 (không mở Claude, 0 token)
 - 24/12 10:33 ⏭ Làm liên tục: còn bài 55, 26 (thử lại sau 60 phút)
 - 24/12 10:34 ✖ Dây chuyền bài 55, nghiệm thu: Nghiệm thu chưa đạt: 18.5s: khung thuộc cảnh lenh có hộp CÂU LỆNH MẪU hiện đầy đủ nhưng phụ đề dưới robot bị trống hoàn toàn — không có cụm chữ nào, trong khi phần lời đọc 'Gemini hay Claude' của ĐỌC chưa kịp hiện rồi biến mất luôn, không xuất hiện lại ở khung sau nào → sửa: thêm lại cụm phụ đề còn 
 - 24/12 10:39 ✔ Dây chuyền bài 26: đã hẹn giờ 31/12 12:00, nghiệm thu bởi AI sonnet ($0.18). Đã hẹn giờ 31/12/2026 12:00: https://youtube.com/shorts/_oSB48YqpvE · nhãn AI: bật
@@ -80,3 +72,11 @@
 - 24/12 16:46 ⏭ Hẹn content_make lúc 16:46
 - 24/12 16:46 [addd627e] ▶ Bắt đầu (content_make, sonnet)
 - 24/12 16:54 [addd627e] Bài 30: viết kịch bản xong (trợ lý cá nhân gộp mẹo 30 ngày), dời khung 24/12 21:30, pipeline.py add lần 1 mã 3 (thiếu promise mẹo tiếp theo trong ## ket, đã sửa thêm Mẹo 30/30 + mai có mẹo mới), lần 2 mã 0 (ĐÃ NHẬN, cảnh lenh thiếu HÌNH/HỎI/ĐÁP chỉ còn cảnh báo không chặn) — dây chuyền tự thử câu lệnh/dựng/kiểm tra/hẹn giờ YouTube, chưa cần làm gì tiếp
+- 24/12 16:55 [addd627e] ■ Xong: Đã xong vòng này: viết kịch bản bài 30 (gộp mẹo 30 ngày thành 1 câu lệnh "trợ lý cá nhân"), dời khung từ 15/12 (quá hạn) sang 24/12 21:30 — khung Shorts trống gần nhất, Content đã soát + `pipeline.py 
+- 24/12 16:55 ⏭ Hẹn content_optimize lúc 16:55
+- 24/12 16:55 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $27.9 (mức ngày $15), để dành cho làm bài (không mở Claude, 0 token)
+- 24/12 16:55 ⏭ Hẹn mkt_trend lúc 17:55
+- 24/12 16:59 ✔ Dây chuyền bài 30: đã hẹn giờ 24/12 21:30, nghiệm thu bởi AI sonnet ($0.13). Đã hẹn giờ 24/12/2026 21:30: https://youtube.com/shorts/g9-TL4Arad8 · nhãn AI: bật
+- 24/12 17:01 [92a7a1b0] ▶ Bắt đầu (pipe_posted, sonnet)
+- 24/12 17:05 [92a7a1b0] Content: bài 30 - Reel FB đã hẹn giờ THÀNH CÔNG 24/12/2026 21:30 (xác nhận qua Content Library > Scheduled, đúng vị trí giữa bài 51 25/12 07:00 và bài 27 24/12 19:00). Nhãn AI: bật. Share to Instagram: bật lúc soạn nhưng bị khoá Off (không bấm được) khi chọn Schedule - bug cũ đã biết, không phải lỗi mới. Tiếp theo: hẹn TikTok 30/12/2026.
+- 24/12 17:08 [92a7a1b0] Content: bài 30 - TikTok đã hẹn giờ 30/12/2026 12:00 (GMT+7) THÀNH CÔNG - xác nhận qua TikTok Studio trang Bài đăng: '30 tháng 12, 12:00 CH (GMT+7) Saigon', không trùng ngày nào khác (24-29/12 đã đủ nhịp 2 bài/ngày, 30/12 trước đó trống hoàn toàn). Nhãn AI tạo đã bật và xác nhận qua find (ref_213 on). Kiểm tra bản quyền nhạc: Không phát hiện vấn đề nào. Hoàn tất cả 2 nền tảng còn lại cho bài 30 (YouTube đã có sẵn 24/12 21:30). Tiếp theo: cập nhật dòng bài 30 trong content/calendar.md.

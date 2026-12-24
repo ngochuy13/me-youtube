@@ -6,7 +6,7 @@ tags: #Shorts #MeoAI #ChatGPT
 tool: Câu lệnh dùng được trên mọi AI chat (ChatGPT, Gemini, Claude…)
 theme: neon
 style: anim
-tested: CHƯA
+tested: Qwen3 8B chạy trên máy (tools/try_prompt.py), 24/12/2026 — câu trả lời thật ở content/tested/30-tro-ly-ca-nhan.md
 ---
 
 ## hook
