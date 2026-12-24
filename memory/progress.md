@@ -1,8 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 22/12 21:50 ⏭ Hẹn content_optimize lúc 21:50
-- 22/12 21:50 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $14.6 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 22/12 21:50 ⏭ Hẹn mkt_trend lúc 22:50
 - 22/12 22:06 👆 Anh bấm DỪNG agent — không tự chạy việc mới cho tới khi bật lại
 - 22/12 22:43 bài 90 (anim thử): đăng YT ngay 22/12 22:41 + Reel FB+IG; 23/12 xem ở lại xem/view so bài cũ
 - 23/12 09:00 đo bài 90 (anim) 23/12 09:00, sau ~10h: YT 38 view, ở lại xem 14,6% (bài cũ cùng lúc: 51=314v/4,2%; 48=151v/4,7%; 42=565v/5,0%; 45=115v/23,5%); FB 177 view, 18 lượt xem 3s (10%), TB 2s (51: 216/71/7s; 46: 173/41/2s). CHƯA ĐỦ MẪU, chưa kết luận
@@ -80,3 +77,6 @@
 - 24/12 11:10 [87c4043c] ■ Xong: Xong vòng này — bài 55 đã hoàn tất cả 3 nền tảng (YouTube 25/12 12:00, FB 25/12 12:00, TikTok 28/12 19:00, nhãn AI bật cả hai), đã kiểm thật khớp báo cáo của Content, commit + push thành công. Không c
 - 24/12 11:10 [7c3d47d6] ▶ Bắt đầu (pipe_posted, sonnet)
 - 24/12 11:12 ✔ Dây chuyền bài 40: đã hẹn giờ 26/12 12:00, nghiệm thu bởi AI sonnet ($0.12). Đã hẹn giờ 26/12/2026 12:00: https://youtube.com/shorts/rIAv7qbI_Gk · nhãn AI: bật
+- 24/12 11:16 [7c3d47d6] Content: bài 50 - đã hẹn Reel FB 28/12 19:00 (xác nhận Content Library Scheduled, nhãn AI bật, IG Off do bug cũ) và TikTok 29/12 12:00 (28/12 đã đủ nhịp 2 bài - bài 54+55, nhãn AI tạo bật và xác nhận qua find, bản quyền nhạc sạch). calendar.md dòng 50 đã cập nhật đủ 2 cột. Không còn việc dở cho bài 50.
+- 24/12 11:21 [7c3d47d6] Content: bài 40 - Reel FB đã hẹn giờ THÀNH CÔNG 26/12/2026 12:00 (xác nhận qua Content Library > Scheduled: 'Nhờ Gemini lọc mail chưa đọc, soạn sẵn nháp trả lời' đúng vị trí giữa bài 27 19h và bài 55 12h). Nhãn AI: bật. Share to Instagram: bật lúc soạn nhưng tự tắt về Off khi chọn Schedule (bug cũ đã biết). Tiếp theo: hẹn TikTok 29/12 19:00 (tránh trùng 26/12 đã đủ 2 bài và 29/12 12:00 đã có bài 50).
+- 24/12 11:24 [7c3d47d6] Content: bài 40 - HOÀN TẤT cả 3 nền tảng. YouTube hẹn 26/12 12:00 (đã có từ trước). FB Reel hẹn 26/12 12:00 (xác nhận Content Library > Scheduled, nhãn AI bật, IG Off do bug cũ khi chọn Schedule). TikTok hẹn 29/12 19:00 (xác nhận TikTok Studio Bài đăng: '29 tháng 12, 7:00 CH (GMT+7) Saigon', cách bài 50 lúc 29/12 12:00 đúng 7 tiếng, không trùng 26/12 đã đủ 2 bài). Nhãn AI tạo bật + xác nhận qua find (ref_213 on). Bản quyền nhạc: không phát hiện vấn đề. calendar.md dòng 40 đã cập nhật đủ 3 cột. Không còn việc dở cho bài 40.
