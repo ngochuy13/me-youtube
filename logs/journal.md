@@ -203,3 +203,4 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 - 18:3x-19:0x content_make: bài 49 (NotebookLM Data Tables, tự thử thật, hook đổi hướng tránh khuôn 16/17/18/41/42/44) xong cả 3 nền tảng — YouTube https://youtube.com/shorts/RFp5DHMLMww hẹn 22/12 07:00, FB hẹn 22/12 07:00 (IG bị tắt — bug cũ), TikTok hẹn 23/12 19:00 (Content tự phát hiện bài 46 đã chiếm sẵn khung 22/12 12:00, dời để không vượt 2 bài/ngày — đúng luật). Bù xong TikTok bài 48: hẹn 22/12 07:00. 22/12 TikTok = bài 48+46 (2 bài, đủ nhịp); 23/12 = bài 47+49 (2 bài, đủ nhịp).
 - 19:0x content_optimize: brief không có bài cũ nào đủ điều kiện sửa tiêu đề/mô tả → không sửa video nào. Viết sẵn kịch bản bài 29 (luyện phỏng vấn, tự thử thật trên Gemini, theme giay) — `content/scripts/29-luyen-phong-van.md`, calendar.md → "kịch bản xong". Còn dở: chưa dựng.
 
+- 24/12 10:23 content_make: giao Content soạn bài 55 ("1 mẫu → 5 bài luyện") + 26 (cuối năm) vào dây chuyền, cả 2 ĐẠT soát kịch bản, đang chạy nền.

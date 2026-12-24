@@ -1,21 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 22/12 17:56 [128a2554] Content: bài 28 hoàn tất YouTube (hẹn 23/12 07:00) + FB Reel (hẹn 23/12 07:00, IG Off do bug cũ). TikTok: kiểm Studio thấy 23-26/12 đã đủ nhịp 2 bài/ngày (hàng đợi bài 22/23/19 + các bài khác) → chưa hẹn bài 28, để lượt sau xếp hàng đợi theo đúng thứ tự. calendar.md dòng 28 đã cập nhật đủ 3 cột trạng thái. Việc dở: không còn — cả 2 việc PM giao (bù TikTok 22/23, bài mới khung 23/12 07:00) đã xong phần có thể làm.
-- 22/12 17:57 [128a2554] PM: vong content_make 17:16 xong - kiem that progress/calendar/file truoc khi ghi board. Da cap nhat board.md + journal.md.
-- 22/12 17:57 [128a2554] ■ Xong: Vòng content_make 22/12 17:16 xong, đã xác minh thật (progress.md + calendar.md + file) rồi mới ghi board: bù TikTok bài 22 (hẹn 26/12 12:00) + bài 23 (26/12 19:00), và lấp khung 23/12 07:00 bằng bài 
-- 22/12 17:57 ⏭ Hẹn content_optimize lúc 17:57
-- 22/12 17:57 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $12.3 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 22/12 17:57 ⏭ Hẹn mkt_trend lúc 18:57
-- 22/12 19:01 ⏭ Bỏ qua Xu hướng — 5 giờ qua đã tiêu $12.3 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 22/12 19:01 ⏭ Hẹn mkt_report lúc 19:01
-- 22/12 19:01 ⏭ Bỏ qua Số liệu — script đã làm, 0 token Claude: số liệu đã gom lúc 15:47 (Claude kiểm lại sau 138 giờ) (không mở Claude, 0 token)
-- 22/12 19:01 ⏭ Hẹn mkt_comments lúc 19:01
-- 22/12 19:01 ⏭ Bỏ qua Bình luận — script đã làm, 0 token Claude: YouTube không có bình luận mới chưa trả lời (Claude kiểm lại sau 42 giờ) (không mở Claude, 0 token)
-- 22/12 19:01 ⏭ Hẹn content_make lúc 19:01
-- 22/12 19:01 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $12.3 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 22/12 19:01 ⏭ Hẹn content_optimize lúc 19:01
-- 22/12 19:01 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $12.3 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 22/12 19:01 ⏭ Hẹn mkt_trend lúc 20:01
 - 22/12 20:16 ⏭ Bỏ qua Xu hướng — 5 giờ qua đã tiêu $12.3 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
 - 22/12 20:16 ⏭ Hẹn mkt_report lúc 20:16
 - 22/12 20:16 ⏭ Bỏ qua Số liệu — script đã làm, 0 token Claude: số liệu đã gom lúc 15:47 (Claude kiểm lại sau 137 giờ) (không mở Claude, 0 token)
@@ -80,3 +64,19 @@
 - 24/12 08:43 ⏭ Hẹn mkt_trend lúc 09:43
 - 24/12 08:50 Bài 54 (PM 08:50): SỬA ghi chú 08:36 — Reel FB đầu là bản CŨ (tải lên lúc 08:29), PM đã chuyển vào Drafts và hẹn lại Reel mới bản dựng cuối 25/12 07:00, đã kiểm trong Content Library. TikTok 28/12 12:00 còn dính bản giữa chừng + chú thích sai (nói đã thử qua ChatGPT): CHỜ ANH quyết xoá đăng lại, đừng tự xoá, đừng đăng thêm. Từ nay chú thích ghi đúng công cụ ở dòng tested:; fb_video.py tự DỪNG khi đang dựng lại.
 - 24/12 09:43 bài 54: TikTok — anh duyệt, PM đã xoá bài hẹn bản lỗi và hẹn lại bản dựng cuối 28/12 12:00, chú thích đúng (Qwen3 8B), nhãn AI bật, kiểm trong TikTok Studio. Không còn việc dở, đừng đăng thêm.
+- 24/12 09:46 ⏭ Bỏ qua Xu hướng — 5 giờ qua đã tiêu $11.4 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 24/12 09:46 ⏭ Hẹn mkt_report lúc 09:46
+- 24/12 09:46 ⏭ Bỏ qua Số liệu — script đã làm, 0 token Claude: số liệu đã gom lúc 08:08 (Claude kiểm lại sau 100 giờ) (không mở Claude, 0 token)
+- 24/12 09:46 ⏭ Hẹn mkt_comments lúc 09:46
+- 24/12 09:46 ⏭ Bỏ qua Bình luận — script đã làm, 0 token Claude: YouTube không có bình luận mới chưa trả lời (Claude kiểm lại sau 4 giờ) (không mở Claude, 0 token)
+- 24/12 09:46 ⏭ Hẹn content_make lúc 09:46
+- 24/12 09:46 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $11.4 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 24/12 09:46 ⏭ Hẹn content_optimize lúc 09:46
+- 24/12 09:46 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $11.4 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 24/12 09:46 ⏭ Hẹn mkt_trend lúc 10:46
+- 24/12 10:23 PM: đổi ý bài 55 (ý cũ trùng bài 54) sang 'dán 1 bài tập mẫu → 5 bài tương tự khó dần'. Anh bảo làm video mới ngay, bật làm liên tục bài 55, 26.
+- 24/12 10:23 ▶ Bật làm liên tục: bài 55, 26
+- 24/12 10:23 [30459146] ▶ Bắt đầu (content_make, sonnet)
+- 24/12 10:30 [30459146] Content: bai 55 (1 bai mau -> 5 bai luyen thi, kem dap an) - kich ban content/scripts/55-ra-bai-tap-tuong-tu.md viet xong (style anim, theme neon, khac theme 'sang' cua bai 54 lien truoc). Da try_prompt.py (Qwen3 8B) lay DAP that; tu giai lai ca 5 dap an - phat hien bai 5 AI tinh sai (tra loi x=4, dung la x=3), da sua loi doc neu ro loi nay thay vi sua MAU. pipeline.py add thanh cong (SOAT KICH BAN: DAT /usr/bin/bash.047), dang chay nen huong 25/12 12:00. Calendar cap nhat 'kich ban xong'. Tiep theo: viet bai 26.
+- 24/12 10:32 [30459146] Content: bai 26 (cuoi nam: tong ket 2026 + 3 muc tieu 2027 do duoc) - kich ban content/scripts/26-tong-ket-nam-muc-tieu.md viet xong (style anim, theme dem, du lieu mau ten gia Lan). Da try_prompt.py (Qwen3 8B) lay DAP that - 3 muc tieu AI ra deu co so + han (tap 5 ngay/tuan het Q1, de danh 5 trieu cuoi 2027, IELTS 7.0 truoc thang 6), khong can kiem toan vi khong phai bai toan. pipeline.py add thanh cong (SOAT KICH BAN: DAT $0.023), dang chay nen huong 31/12 12:00. Ca 2 bai (55, 26) da nhan vao day chuyen theo dung thu tu PM giao. Calendar cap nhat 'kich ban xong' ca 2.
+- 24/12 10:33 [30459146] PM 10:23-vòng này: giao Content soạn+add bài 55, 26 vào dây chuyền, cả 2 đã ĐẠT soát kịch bản, đang chạy nền (status: 55 dựng video, 26 chờ chạy thử câu lệnh). Đã kiểm file thật khớp báo cáo, cập nhật board.md. Lượt sau: theo dõi pipeline status, không tự dựng tay.

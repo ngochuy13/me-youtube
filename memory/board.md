@@ -1,38 +1,28 @@
 # Bảng việc của PM
 
-Vòng 24/12 08:08 — content_make bài 54, XONG (đã kiểm calendar.md dòng 65 + progress.md 08:08-08:40,
-khớp nhau). Giao Content làm bài 54 "Chuyển trí nhớ ChatGPT sang Gemini" (style anim, theme sang).
-Kết quả thật: kịch bản content/scripts/54-chuyen-tri-nho-sang-gemini.md, câu lệnh đã tự thử (Qwen3 8B,
-content/tested/). YouTube hẹn 25/12 07:00 https://youtube.com/shorts/0rX3EYmZJnU (bản nháp đầu
-mklT3rRe8Lw bị lỗi lời đọc/chữ che — đã sửa, để riêng tư, KHÔNG xoá). FB Reel hẹn 25/12 07:00 (IG Off,
-bug cũ khi Schedule). TikTok hẹn 28/12 12:00 (25-27/12 đã đủ nhịp 2 bài/ngày). Đã commit (89780e4,
-e16c2eb) + push.
-
-SỰ CỐ MỚI PHÁT HIỆN lượt này (ghi nhớ thêm vào feedback_agent_dispatch): Agent đầu tiên gọi với
-run_in_background:false vẫn trả về báo cáo rỗng ("sẽ báo lại") sau ~64s/3 tool — nhưng KHÔNG dừng hẳn,
-nó tự sinh 2 tiến trình nền (agentId a7ccc9661205eb105, a63acf19f8859a274) tiếp tục chạy mà PM không
-biết. Việc thật cuối cùng do lần gọi Agent THỨ HAI (buộc "làm thật, không trả lời thì tương lai") thực
-hiện (159 tool, ~29 phút, khớp log). Tiến trình nền a7ccc9661205eb105 sau đó tự báo "xong" bằng cách
-đọc lại đúng kết quả của lần gọi thứ hai và nhận là của nó — không gây đăng trùng (đã kiểm calendar.md
-chỉ có 1 bản ghi) nhưng là dấu hiệu cần theo dõi. Tiến trình a63acf19f8859a274 CHƯA có thông báo —
-lượt sau nếu thấy thông báo của nó, kiểm lại calendar.md/progress.md trước khi tin, đề phòng nó cố
-đăng trùng bài 54.
+Vòng 24/12 10:23 — content_make CHẾ ĐỘ LÀM LIÊN TỤC bài 55, 26: Content đã soạn xong cả 2 kịch bản và
+`pipeline.py add` thành công (soát kịch bản ĐẠT), đang chạy NỀN, không cần chờ:
+- Bài 55 "1 bài tập mẫu → 5 bài luyện khó dần + đáp án" (25/12 12:00): content/scripts/55-ra-bai-tap-tuong-tu.md,
+  theme neon (khác "sang" của 54). Content tự giải lại 5 đáp án AI, phát hiện AI tính sai câu 5 (x=4, đúng x=3)
+  — đã sửa lời đọc nêu rõ thay vì sửa đề mẫu. pipeline status: "dựng video".
+- Bài 26 "Cuối năm: tổng kết 2026 + 3 mục tiêu 2027" (31/12 12:00, mùa lễ): content/scripts/26-tong-ket-nam-muc-tieu.md,
+  theme dem. pipeline status: "chờ chạy · thử câu lệnh".
+Đã kiểm file thật + calendar.md (dòng 55, 26 → "kịch bản xong") khớp báo cáo. Chưa hẹn FB/TikTok (chờ dây
+chuyền báo pipe_posted khi lên YouTube).
 
 Việc dở — ƯU TIÊN lượt sau:
-1. Bài 55 (25/12 12:00, "Nhập trí nhớ Claude sang Gemini") vẫn "ý tưởng", chưa làm — để lượt content_make
-   sau (board cũ ghi giới hạn 2 bài/lần chạy).
-2. Lịch vẫn có thể thiếu ý tưởng sau 54/55: 37/38/39 loạt khó nói tạm dừng, 40/50 chờ anh duyệt
-   OAuth/đăng nhập, 34 chờ số liệu bài 33 — mkt_trend lượt sau cần tiếp tục bù nếu số dòng dùng được
-   thật vẫn dưới ngưỡng ~12.
-3. Khung 25/12 19:00 còn trống (bài 53 Short mồi đã chiếm 26/12 19:00).
+1. Theo dõi `pipeline.py status 55` / `status 26` tới khi XONG (hẹn giờ YouTube) hoặc lỗi (pipe_fix) —
+   KHÔNG tự dựng/đăng tay, để dây chuyền tự chạy.
+2. Khi dây chuyền báo pipe_posted cho 55/26 → giao Content hẹn Reel FB + TikTok cùng giờ (nhịp TikTok tối đa
+   2 bài/ngày, cách ≥3 tiếng — kiểm nhịp trước khi hẹn).
+3. Lịch vẫn có thể thiếu ý tưởng sau 55/26: 37/38/39 loạt khó nói tạm dừng, 40/50 chờ anh duyệt
+   OAuth/đăng nhập, 34 chờ số liệu bài 33, khung 25/12 19:00 còn trống.
+4. TikTok bài 54 (28/12 12:00) còn CHỜ ANH quyết xoá/đăng lại bản lỗi — đừng tự xử lý (xem logs/journal + progress 24/12 08:50).
 
 --- lịch sử ---
-Vòng 24/12 07:59 — mkt_trend: chọn "Nhập bộ nhớ vào Gemini", thêm bài 54+55 vào calendar.md.
-Vòng 22/12 21:18 — content_make: bù TikTok bài 19/28, bài 24 (podcast, theme dem) hẹn YT+FB 23/12 19:00.
-Vòng 22/12 17:16 — content_make: bù TikTok bài 22/23, khung 23/12 07:00 lấp bài 28 (Đà Lạt, theme giay).
-Vòng 22/12 15:47 — content_make: khung 21:30 lấp bài 19 (Gemini, theme chanh), TikTok bài 16 xếp 25/12.
-Việc đã xong từ các vòng cũ (không còn dở): bài 50/40 vẫn chờ anh duyệt OAuth/đăng nhập (không gấp);
-TikTok bài 05 trùng chờ anh trả lời (hỏi 11/12); bài 07 + TikTok toàn kênh vẫn 0 view — đã báo nhiều lượt.
+Vòng 24/12 08:08 — content_make bài 54 XONG (YouTube 25/12 07:00, FB 25/12 07:00, TikTok 28/12 12:00).
+Vòng 24/12 07:59 — mkt_trend: chọn "Nhập bộ nhớ vào Gemini", thêm bài 54+55 vào calendar.md (55 sau đổi ý).
+Vòng 22/12 trở về trước: xem lịch sử git (memory/board.md các commit cũ) nếu cần.
 SỰ CỐ QUY TRÌNH (ghi nhớ): SendMessage resume agent cũ mặc định chạy NỀN — nếu PM kết thúc lượt ngay thì
 nhận báo cáo giả. Luôn dùng Agent mới + run_in_background:false, và LUÔN kiểm progress.md/calendar.md/file
 thật trước khi tin báo cáo của team.
