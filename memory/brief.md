@@ -19,11 +19,11 @@
 - TB view/nhóm (TB kênh mới 203/bài): **ảnh 342 (4: 08,22,41,42)** mới nổi · học tập/tiếng Anh 386 (6: 15,16,18,21,44,45) · email khó nói 222 (5) · câu lệnh 54 (6) · Excel/bảng 24 (4). Bài view cao trong nhóm ảnh/học tập đăng sát ngày nhau → có thể do đợt đẩy, chưa chắc do đề tài.
 
 ## Số liệu
-- Script gom 23/12 09:35 (0 token), bảng đủ: `docs/scout/report.md`. Cả kênh: 29 phản ứng (29 like + 0 bình luận) / 6356 view = 0.46%.
-- THẮNG (theo like + bình luận): bài 16 (4 like, 0 bình luận / 673 view), bài 41 (3 like, 0 bình luận / 611 view)
-- Đáng thử lại: bài 45 (2 like, 0 bình luận / 108 view), bài 04 (2 like, 0 bình luận / 205 view), bài 21 (2 like, 0 bình luận / 265 view), bài 51 (2 like, 0 bình luận / 321 view)
-- Có view mà không ai phản ứng: bài 13 (0 like, 0 bình luận / 209 view), bài 35 (0 like, 0 bình luận / 186 view), bài 19 (0 like, 0 bình luận / 170 view), bài 48 (0 like, 0 bình luận / 151 view), bài 15 (0 like, 0 bình luận / 124 view)
-- Phản ứng theo nhóm: câu lệnh 0.95% (3 phản ứng / 315 view, 6 bài) · khác 0.78% (9 phản ứng / 1148 view, 8 bài) · ảnh 0.45% (8 phản ứng / 1766 view, 7 bài) · học tập/tiếng Anh 0.34% (6 phản ứng / 1783 view, 7 bài) · email/tin nhắn 0.27% (3 phản ứng / 1117 view, 6 bài) · Excel/bảng 0.00% (0 phản ứng / 227 view, 5 bài)
+- Script gom 24/12 08:08 (0 token), bảng đủ: `docs/scout/report.md`. Cả kênh: 30 phản ứng (30 like + 0 bình luận) / 6571 view = 0.46%.
+- THẮNG (theo like + bình luận): bài 16 (4 like, 0 bình luận / 673 view), bài 41 (3 like, 0 bình luận / 604 view)
+- Đáng thử lại: bài 45 (2 like, 0 bình luận / 115 view), bài 04 (2 like, 0 bình luận / 205 view), bài 21 (2 like, 0 bình luận / 265 view), bài 51 (2 like, 0 bình luận / 313 view)
+- Có view mà không ai phản ứng: bài 13 (0 like, 0 bình luận / 209 view), bài 35 (0 like, 0 bình luận / 186 view), bài 48 (0 like, 0 bình luận / 154 view), bài 19 (0 like, 0 bình luận / 153 view), bài 15 (0 like, 0 bình luận / 124 view)
+- Phản ứng theo nhóm: khác 0.78% (9 phản ứng / 1151 view, 9 bài) · câu lệnh 0.72% (4 phản ứng / 556 view, 6 bài) · ảnh 0.45% (8 phản ứng / 1766 view, 7 bài) · học tập/tiếng Anh 0.34% (6 phản ứng / 1749 view, 8 bài) · email/tin nhắn 0.27% (3 phản ứng / 1117 view, 7 bài) · Excel/bảng 0.00% (0 phản ứng / 232 view, 5 bài)
 
 ## Khán giả hỏi gì (từ bình luận)
 - Kiểm lại 21/12 13:28 (cách lần trước ~3 ngày, sau khi bài 41/42/44 lên trăm view và bài 45 mới đăng): **vẫn không đổi** — 0 bình luận khán giả thật cần trả lời trên cả 4 nền tảng, dù view đã tăng mạnh.
