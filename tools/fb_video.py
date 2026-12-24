@@ -10,9 +10,18 @@ from pathlib import Path
 
 import imageio_ffmpeg
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from render import finished, running  # noqa: E402
+
 LIMIT = 9_500_000
 
 src = Path(sys.argv[1]).resolve()
+# 24/12/2026: bài 54 lên FB + TikTok bằng bản cũ vì nén lúc đang dựng lại
+script = Path(__file__).resolve().parent.parent / "content/scripts" / f"{src.stem}.md"
+if running().get("name") == src.stem:
+    sys.exit(f"DỪNG: {src.stem} đang dựng lại. Chờ `render.py wait` báo XONG rồi chạy lại lệnh này.")
+if script.exists() and not finished(script, src):
+    sys.exit(f"DỪNG: video cũ hơn kịch bản {script.name}. Dựng lại + qa_video.py trước khi đăng.")
 if src.stat().st_size < LIMIT:
     print(src)
     sys.exit()

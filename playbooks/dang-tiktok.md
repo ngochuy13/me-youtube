@@ -6,13 +6,13 @@ Mỗi bài đã lên YouTube cũng đăng lên TikTok (anh tạo tài khoản v�
 
 Dùng Chrome của anh (Claude in Chrome), 1 tab, đóng tab khi xong.
 
-1. Tệp: `.venv\Scripts\python tools\fb_video.py output\NN-*.mp4` → in ra đường dẫn để tải (dùng chung với FB vì công cụ tải tệp chỉ nhận dưới 10 MB).
+1. Tệp: `.venv\Scripts\python tools\fb_video.py output\NN-*.mp4` → in ra đường dẫn để tải (dùng chung với FB vì công cụ tải tệp chỉ nhận dưới 10 MB). Chạy lại **ngay trước khi tải lên**; báo DỪNG thì chờ/dựng lại. Bài đã lên lịch trên TikTok không sửa được nữa, sai là phải xoá đăng lại.
 2. Mở https://www.tiktok.com/tiktokstudio/upload?lang=vi-VN. Thấy trang đăng nhập thì dừng lại và báo anh. `find` "file-input (hidden)" → `file_upload` tệp ở bước 1 → đợi ~8 giây. Trang hỏi "Video bạn đang chỉnh sửa chưa được lưu. Tiếp tục chỉnh sửa?" → bấm **Hủy bỏ** trước (bản nháp cũ dở dang), rồi mới tải tệp.
 3. Hiện hộp "Bật kiểm tra nội dung tự động?" thì bấm **Hủy**, vì đó là cài đặt tài khoản.
 4. Ô **Mô tả**: bấm vào, `ctrl+a`, rồi gõ chú thích:
    - tiêu đề (bỏ `#Shorts`);
    - "Câu lệnh mẫu:" kèm nguyên văn dòng `LỆNH:`;
-   - 1 câu nói đã thử trên công cụ nào (bản miễn phí) + 1 câu rủ lưu hoặc gửi cho người cần, viết mới theo nội dung bài (đừng lặp nguyên câu của bài trước);
+   - 1 câu nói đã thử trên công cụ nào: ghi **đúng tên trong dòng `tested:`** của kịch bản (vd. thử bằng Qwen3 8B trên máy thì ghi vậy), không viết đã thử trên ChatGPT/Gemini khi chưa mở nó + 1 câu rủ lưu hoặc gửi cho người cần, viết mới theo nội dung bài (đừng lặp nguyên câu của bài trước);
    - `#MeoAI #ChatGPT #AI #hoccungtiktok ` (có dấu cách cuối), rồi bấm Escape để đóng gợi ý.
 5. Bấm **Hiển thị thêm** → bật công tắc **"Nội dung do AI tạo"** (bắt buộc, vì video dùng giọng AI và ảnh do AI tạo/sửa). Để nguyên "Mọi người" và "Bình luận".
    - **Kiểm lại trước khi đăng:** `find` "Nội dung do AI tạo" → công tắc phải ở trạng thái bật (checked / aria-checked=true). Chưa bật → bấm lại rồi kiểm lần nữa. Vẫn không bật được → KHÔNG đăng, dừng lại và báo anh.

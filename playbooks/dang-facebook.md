@@ -5,14 +5,14 @@ Bài đăng ngay (`upload ... now`) thì chọn "Publish now" thay vì hẹn gi�
 
 Dùng Chrome của anh (Claude in Chrome), 1 tab, đóng tab khi xong.
 
-1. Tệp: `.venv\Scripts\python tools\fb_video.py output\NN-*.mp4` → in ra đường dẫn để tải (tệp ≥ 9,5 MB thì tự nén bản riêng vào `output/fb/`, vì công cụ tải tệp giới hạn 10 MB; video dài > 90 giây tự hạ xuống 720p, khoảng 1 phút).
+1. Tệp: `.venv\Scripts\python tools\fb_video.py output\NN-*.mp4` → in ra đường dẫn để tải (tệp ≥ 9,5 MB thì tự nén bản riêng vào `output/fb/`, vì công cụ tải tệp giới hạn 10 MB; video dài > 90 giây tự hạ xuống 720p, khoảng 1 phút). Chạy lệnh này **ngay trước khi tải lên**, không dùng lại bản nén cũ; lệnh báo DỪNG (đang dựng lại, hoặc video cũ hơn kịch bản) thì chờ/dựng lại, không tải tệp khác thay.
 2. Mở https://www.facebook.com/reels/create (đang ở hồ sơ cá nhân thì chuyển sang trang trước). `find` ô chọn tệp bị ẩn → `file_upload` tệp ở bước 1.
 3. Bấm vào ô mô tả, gõ chú thích:
    - tiêu đề (bỏ `#Shorts`);
    - kịch bản có `GỬI:` → thêm dòng "💬 Bình luận <TỪ> để mình gửi <thứ gửi>";
    - 2–4 dòng ✅ ngắn nêu người xem làm được gì sau bài này, mỗi dòng 1 kết quả cụ thể có số hoặc việc thật lấy từ chính bài (không chép dòng ✅ của bài khác) — dạng danh sách dễ lưu/chia sẻ;
    - "Câu lệnh mẫu:" kèm nguyên văn dòng `LỆNH:`;
-   - 1 câu nói đã thử trên công cụ nào (bản miễn phí) + 1 câu rủ lưu hoặc gửi cho người cần, viết mới theo nội dung bài (đừng lặp nguyên câu của bài trước);
+   - 1 câu nói đã thử trên công cụ nào: ghi **đúng tên trong dòng `tested:`** của kịch bản (vd. thử bằng Qwen3 8B trên máy thì ghi vậy), không viết đã thử trên ChatGPT/Gemini khi chưa mở nó + 1 câu rủ lưu hoặc gửi cho người cần, viết mới theo nội dung bài (đừng lặp nguyên câu của bài trước);
    - **đợt thử affiliate (chỉ 2 bài):** bài có trong bảng trạng thái của `docs/affiliate-shopee.md` và cột "Gắn được chưa" ghi ĐƯỢC → thêm phần quảng cáo theo mục "Cách gắn" ở đó, để Share to Instagram tắt; các bài khác thì không;
    - `#MeoAI #ChatGPT #AI ` (có dấu cách cuối), rồi bấm Escape để đóng gợi ý hashtag.
 4. Đợi dòng dưới cùng báo "Your reel is safe to publish" (kiểm tra bản quyền, ~20 giây, video dài ~1 phút) rồi mới Next; kẹt "Checking…" quá 3 phút → mở lại trang, tải lại từ đầu.
