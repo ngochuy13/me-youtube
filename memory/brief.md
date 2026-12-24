@@ -1,6 +1,7 @@
 # Bản tin Marketing — 24/12 (cập nhật mục Xu hướng; các mục khác giữ nguyên bản 23/12)
 
 ## Xu hướng đáng làm (xếp theo ưu tiên — cập nhật 24/12: kiểm 3 ứng viên script + web search 1 lượt + Chrome thử thật + tab Nghiên cứu Studio)
+- [script 24/12 20:18, qwen3:8b, chưa kiểm] Biến PDF thành sơ đồ tư duy (có free VN) · Gemini chạy nhanh trên Mac (có free VN) · Tải và cài đặt Gemini trên Mac (có free VN) — chi tiết `docs/scout/trend.md`
 - **MỚI — ĐÃ THÊM BÀI 54, 55:** "Nhập bộ nhớ vào Gemini" — chuyển ngữ cảnh/lịch sử chat từ ChatGPT hoặc Claude sang Gemini bằng 1 câu lệnh copy-paste qua lại (`gemini.google.com/import`). Đạt đủ 3 điều kiện: free (tài khoản Google cá nhân thường, không cần mua gì), dùng được ở VN (không thấy giới hạn quốc gia), và **đã tự thử nút bấm thật qua Chrome** (đăng nhập sẵn phamngochuy.1989@gmail.com, không vướng màn xin OAuth như bài 40/50 từng bị chặn) — xác nhận trang hiện đúng câu lệnh mẫu + ô dán câu trả lời + nút "Thêm dữ liệu bộ nhớ". Bài 54 (từ ChatGPT, 25/12 07:00), bài 55 (từ Claude, 25/12 12:00, đổi nguồn để không trùng ý). Chi tiết: `docs/research.md` mục Trend 24/12.
 - **Loại 2 ứng viên còn lại của script** (`docs/scout/trend.md`, chưa kiểm): Gemini "Computer Use" miễn phí — loại lại, trùng kết luận 18/12 & 22/12 (vài nước, cần máy Mac, kênh demo Windows/Chrome). Gemini Agent gọi điện thay người dùng — loại: nguồn (ZDNet) cho thấy là cuộc gọi điện thoại THẬT, không tự thử/demo lặp lại được chỉ bằng Chrome, rủi ro nếu quay giả.
 - Tab Nghiên cứu Studio (24/12): khán giả cùng ngách đang chú ý Claude Duet (mới, 68K view/5 ngày), Skydive — ChatGPT điều khiển máy (đã loại, không free VN), GPT-6.3 Astra, Gemini Helium — không đổi ưu tiên hiện tại.
@@ -19,11 +20,11 @@
 - TB view/nhóm (TB kênh mới 203/bài): **ảnh 342 (4: 08,22,41,42)** mới nổi · học tập/tiếng Anh 386 (6: 15,16,18,21,44,45) · email khó nói 222 (5) · câu lệnh 54 (6) · Excel/bảng 24 (4). Bài view cao trong nhóm ảnh/học tập đăng sát ngày nhau → có thể do đợt đẩy, chưa chắc do đề tài.
 
 ## Số liệu
-- Script gom 24/12 14:17 (0 token), bảng đủ: `docs/scout/report.md`. Cả kênh: 30 phản ứng (30 like + 0 bình luận) / 6573 view = 0.46%.
+- Script gom 24/12 20:18 (0 token), bảng đủ: `docs/scout/report.md`. Cả kênh: 31 phản ứng (31 like + 0 bình luận) / 6578 view = 0.47%.
 - THẮNG (theo like + bình luận): bài 16 (4 like, 0 bình luận / 673 view), bài 41 (3 like, 0 bình luận / 604 view)
 - Đáng thử lại: bài 45 (2 like, 0 bình luận / 115 view), bài 04 (2 like, 0 bình luận / 205 view), bài 21 (2 like, 0 bình luận / 265 view), bài 51 (2 like, 0 bình luận / 313 view)
 - Có view mà không ai phản ứng: bài 13 (0 like, 0 bình luận / 209 view), bài 35 (0 like, 0 bình luận / 186 view), bài 19 (0 like, 0 bình luận / 154 view), bài 48 (0 like, 0 bình luận / 154 view), bài 15 (0 like, 0 bình luận / 124 view)
-- Phản ứng theo nhóm: khác 0.78% (9 phản ứng / 1151 view, 11 bài) · câu lệnh 0.72% (4 phản ứng / 556 view, 8 bài) · ảnh 0.45% (8 phản ứng / 1767 view, 7 bài) · học tập/tiếng Anh 0.34% (6 phản ứng / 1750 view, 9 bài) · email/tin nhắn 0.27% (3 phản ứng / 1117 view, 7 bài) · Excel/bảng 0.00% (0 phản ứng / 232 view, 5 bài)
+- Phản ứng theo nhóm: khác 0.78% (9 phản ứng / 1151 view, 11 bài) · câu lệnh 0.72% (4 phản ứng / 556 view, 9 bài) · ảnh 0.51% (9 phản ứng / 1769 view, 7 bài) · học tập/tiếng Anh 0.34% (6 phản ứng / 1751 view, 9 bài) · email/tin nhắn 0.27% (3 phản ứng / 1117 view, 7 bài) · Excel/bảng 0.00% (0 phản ứng / 234 view, 5 bài)
 
 ## Khán giả hỏi gì (từ bình luận)
 - Kiểm lại 21/12 13:28 (cách lần trước ~3 ngày, sau khi bài 41/42/44 lên trăm view và bài 45 mới đăng): **vẫn không đổi** — 0 bình luận khán giả thật cần trả lời trên cả 4 nền tảng, dù view đã tăng mạnh.
@@ -37,6 +38,7 @@
 - Chưa làm lượt này (ngoài phạm vi việc được giao).
 
 ## Đề xuất cho Content
+0. **MỚI — ĐÃ THÊM BÀI 56-59 vào calendar (24/12 tối, PM giao riêng), sẵn sàng viết kịch bản luôn:** 56 (27/12 07:00) NotebookLM Bản đồ tư duy từ PDF bài giảng — đã xác nhận nút "flowchart Bản đồ tư duy" có thật qua Chrome 24/12; 57 (28/12 07:00) NotebookLM Truyện tranh (Comic) từ ghi chú — tính năng mới "Mới!", đã xác nhận cùng lúc với #56; 58 (29/12 07:00) chụp ảnh menu nước ngoài → Gemini dịch món ăn (góc ảnh mới, khác chi tiêu 41/42); 59 (30/12 07:00) câu lệnh tạo từ vựng tiếng Anh theo nghề — đã thử bằng Qwen local, ra kết quả tốt. Chi tiết + nguồn trend trong cột ghi chú `content/calendar.md`.
 1. Bài 41,42,44 đã có đủ view (544-656) nhưng ở lại xem chỉ 4,3-6,0% → xác nhận "đề tài hút view", đổi hook khi làm bài 46/47 (đã hẹn giờ, không sửa kịch bản nữa) và các bài sau; không thêm bài khuôn 22/23.
 2. **Xem lại loạt khó nói 37-39** trước khi dựng tiếp — bài 35, 36 xác nhận % ở lại xem vẫn thấp (6,1-12,7%), cùng vấn đề bài 13-15; cân nhắc đổi hook hoặc tạm dừng loạt.
 3. Bài 16/17/18/21/25 — % ở lại xem thấp (4,8-7,1%) dù một số view cao nhờ Trang Shorts; không cần sửa gấp nhưng tránh lặp khuôn hook tương tự khi làm bài mới.

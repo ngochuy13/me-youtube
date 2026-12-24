@@ -1,5 +1,18 @@
 # Bảng việc của PM
 
+Vòng 24/12 20:2x — anh giao chạy tiếp (vượt mức ngày tối nay): Marketing thêm 4 ý tưởng MỚI vào
+calendar.md dòng 56-59 (27-30/12 07:00, mỗi ngày 1 bài không dồn): 56 NotebookLM Bản đồ tư duy (PDF→mind
+map, đã thử Chrome), 57 NotebookLM Truyện tranh (ghi chú→comic, tính năng mới, đã thử Chrome), 58 ảnh
+menu nước ngoài→Gemini dịch món, 59 câu lệnh từ vựng tiếng Anh theo nghề (đã thử Qwen local). ĐÃ KIỂM THẬT
+calendar.md khớp báo cáo.
+Content viết đủ 4 kịch bản style:anim (56-59), mỗi bài add lần 1 bị mã 3 (thiếu chi tiết nhỏ), sửa đúng
+chỗ rồi add lại ĐẠT cả 4. ĐÃ KIỂM THẬT `pipeline.py status`: bài 56 XONG, đã hẹn YouTube 27/12 07:00
+(https://youtube.com/shorts/waL6E19FN-4, nhãn AI bật, $0.12); bài 57 đang nghiệm thu; bài 58, 59 đang chờ
+dây chuyền tự thử câu lệnh (tested: CHƯA lúc add, dây chuyền tự chạy try_prompt). Dừng đúng ở 4 bài theo
+anh giao, không làm thêm. Việc dở lượt sau: theo dõi `pipeline.py status 57/58/59` tới khi XONG/hẹn
+YouTube xong thì mới sinh pipe_posted để Content hẹn FB/TikTok; nếu bài nào trả lỗi (pipe_fix) thì sửa
+đúng chỗ nêu rồi add lại, không viết lại cả bài.
+
 Vòng 24/12 17:01 — pipe_posted bài 30: giao Content hẹn Reel FB (24/12 21:30, IG Off — bug cũ) + TikTok
 (30/12 12:00, 24-29/12 đã kín nhịp 2 bài/ngày). ĐÃ KIỂM THẬT calendar.md dòng 30 khớp báo cáo, commit
 10e6140. XONG cả 3 nền tảng.

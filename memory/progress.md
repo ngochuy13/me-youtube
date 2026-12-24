@@ -1,34 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 24/12 11:25 [c89e0d29] ▶ Bắt đầu (pipe_posted, sonnet)
-- 24/12 11:25 [c89e0d29] PM: sự kiện pipe_posted bài 40 là trùng lặp - calendar.md dòng 40 đã khớp đủ 3 nền tảng (YT 26/12 12:00, FB 26/12 12:00, TT 29/12 19:00) từ phiên trước. Bỏ qua, không giao team.
-- 24/12 11:26 [c89e0d29] ■ Xong: Vòng này: sự kiện pipe_posted bài 40 là trùng lặp, đối chiếu calendar.md xác nhận đã xong cả 3 nền tảng từ phiên trước → không giao việc gì. Đã ghi tiến độ, commit + push.
-- 24/12 11:46 [2ae38339] ▶ Bắt đầu (content_make, sonnet)
-- 24/12 11:47 [2ae38339] PM: su kien content_make (bai 55, 26) la trung lap - calendar.md + pipeline.py status xac nhan ca 2 bai da XONG tu phien truoc (bai 55: YT 25/12 12:00, FB 25/12 12:00, TT 28/12 19:00; bai 26: YT 31/12 12:00, FB 31/12 12:00, TT 31/12 12:00). Bo qua, khong giao team. Rà lich thay bai 30 (y tuong, ngay cu 15/12 da qua) la ung vien ke tiep khi co content_make moi; bai 37-39 va 34 van giu trang thai cho theo ghi chu cu.
-- 24/12 11:47 [2ae38339] ■ Xong: Vòng này: sự kiện content_make (bài 55, 26) là trùng lặp — cả hai đã hoàn tất cả 3 nền tảng từ phiên trước (đối chiếu calendar.md + pipeline.py status), nên không giao team. Đã ghi board/progress, com
-- 24/12 11:47 🏁 Làm liên tục: xong hết các bài 55, 26
-- 24/12 11:47 ⏭ Hẹn content_optimize lúc 11:47
-- 24/12 11:47 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $26.4 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 24/12 11:47 ⏭ Hẹn mkt_trend lúc 12:47
-- 24/12 13:01 ⏭ Bỏ qua Xu hướng — 5 giờ qua đã tiêu $24.7 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 24/12 13:01 ⏭ Hẹn mkt_report lúc 13:01
-- 24/12 13:01 ⏭ Bỏ qua Số liệu — script đã làm, 0 token Claude: số liệu đã gom lúc 08:08 (Claude kiểm lại sau 96 giờ) (không mở Claude, 0 token)
-- 24/12 13:01 ⏭ Hẹn mkt_comments lúc 13:01
-- 24/12 13:01 ⏭ Bỏ qua Bình luận — script đã làm, 0 token Claude: YouTube không có bình luận mới chưa trả lời (Claude kiểm lại sau 0 giờ) (không mở Claude, 0 token)
-- 24/12 13:01 ⏭ Hẹn content_make lúc 13:01
-- 24/12 13:01 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $24.7 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 24/12 13:01 ⏭ Hẹn content_optimize lúc 13:01
-- 24/12 13:01 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $24.7 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 24/12 13:01 ⏭ Hẹn mkt_trend lúc 14:01
-- 24/12 14:16 ⏭ Bỏ qua Xu hướng — 5 giờ qua đã tiêu $15.0 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 24/12 14:16 ⏭ Hẹn mkt_report lúc 14:16
-- 24/12 14:17 ⏭ Bỏ qua Số liệu — script đã làm, 0 token Claude: đã cập nhật số liệu 47 bài, không có bài thắng mới (Claude kiểm lại sau 95 giờ) (không mở Claude, 0 token)
-- 24/12 14:17 ⏭ Hẹn mkt_comments lúc 14:17
-- 24/12 14:17 ⏭ Bỏ qua Bình luận — 5 giờ qua đã tiêu $15.0 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 24/12 14:17 ⏭ Hẹn content_make lúc 14:17
-- 24/12 14:17 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $15.0 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 24/12 14:17 ⏭ Hẹn content_optimize lúc 14:17
-- 24/12 14:17 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $15.0 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
 - 24/12 14:17 ⏭ Hẹn mkt_trend lúc 15:17
 - 24/12 15:31 ⏭ Bỏ qua Xu hướng — 5 giờ qua đã tiêu $13.6 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
 - 24/12 15:31 ⏭ Hẹn mkt_report lúc 15:31
@@ -80,3 +51,32 @@
 - 24/12 19:16 ⏭ Hẹn mkt_trend lúc 20:16
 - 24/12 19:41 Đã gửi phản hồi TikTok hỏi vì sao 0 view (24/12). Không gửi lại; chờ thông báo trong app.
 - 24/12 19:52 Đã gửi lại phản hồi TikTok về 0 view, có kèm email (24/12, lần 2). Không gửi thêm.
+- 24/12 20:18 ⏭ Bỏ qua Xu hướng — hôm nay đã tiêu $31.4 (mức ngày $15), để dành cho làm bài (không mở Claude, 0 token)
+- 24/12 20:18 ⏭ Hẹn mkt_report lúc 20:18
+- 24/12 20:18 ⏭ Bỏ qua Số liệu — script đã làm, 0 token Claude: đã cập nhật số liệu 48 bài, không có bài thắng mới (Claude kiểm lại sau 89 giờ) (không mở Claude, 0 token)
+- 24/12 20:18 ⏭ Hẹn mkt_comments lúc 20:18
+- 24/12 20:18 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $31.4 (mức ngày $15), để dành cho làm bài (không mở Claude, 0 token)
+- 24/12 20:18 ⏭ Hẹn content_make lúc 20:18
+- 24/12 20:18 ⏭ Bỏ qua Sản xuất — hôm nay đã tiêu $31.4, gấp đôi mức ngày — làm tiếp ngày mai (không mở Claude, 0 token)
+- 24/12 20:18 ⏭ Hẹn content_optimize lúc 20:18
+- 24/12 20:18 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $31.4 (mức ngày $15), để dành cho làm bài (không mở Claude, 0 token)
+- 24/12 20:18 ⏭ Hẹn mkt_trend lúc 21:18
+- 24/12 20:21 👆 Anh bấm chạy ngay: mkt_trend
+- 24/12 20:22 ⏭ Bỏ qua Xu hướng — hôm nay đã tiêu $31.4 (mức ngày $15), để dành cho làm bài (không mở Claude, 0 token)
+- 24/12 20:22 ⏭ Hẹn mkt_report lúc 20:22
+- 24/12 20:22 ⏭ Bỏ qua Số liệu — script đã làm, 0 token Claude: số liệu đã gom lúc 20:18 (Claude kiểm lại sau 89 giờ) (không mở Claude, 0 token)
+- 24/12 20:22 ⏭ Hẹn mkt_comments lúc 20:22
+- 24/12 20:22 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $31.4 (mức ngày $15), để dành cho làm bài (không mở Claude, 0 token)
+- 24/12 20:22 ⏭ Hẹn content_make lúc 20:22
+- 24/12 20:22 ⏭ Bỏ qua Sản xuất — hôm nay đã tiêu $31.4, gấp đôi mức ngày — làm tiếp ngày mai (không mở Claude, 0 token)
+- 24/12 20:22 ⏭ Hẹn content_optimize lúc 20:22
+- 24/12 20:22 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $31.4 (mức ngày $15), để dành cho làm bài (không mở Claude, 0 token)
+- 24/12 20:22 ⏭ Hẹn mkt_trend lúc 21:22
+- 24/12 20:23 [774acf40] ▶ Bắt đầu (user, sonnet)
+- 24/12 20:30 [774acf40] Marketing: thêm 4 ý tưởng mới vào lịch (56-59, 27-30/12 07:00): NotebookLM Bản đồ tư duy (PDF→mind map), NotebookLM Truyện tranh (ghi chú→comic, tính năng mới), ảnh menu nước ngoài→Gemini dịch món ăn, câu lệnh từ vựng tiếng Anh theo nghề. Đã xác nhận NotebookLM qua Chrome, vocab qua Qwen local.
+- 24/12 20:39 [774acf40] Content: bài 56: kịch bản xong (content/scripts/56-notebooklm-ban-do-tu-duy.md), pipeline.py add ĐẠT (lần 2, lần 1 mã 3 thiếu LỆNH cụ thể ở cảnh bam, đã sửa), đang chờ dây chuyền
+- 24/12 20:42 [774acf40] Content: bài 57: kịch bản xong (content/scripts/57-notebooklm-truyen-tranh.md), pipeline.py add ĐẠT (lần 2, lần 1 mã 3 thiếu HÌNH/HỎI/ĐÁP ở cảnh bam, đã thêm HÌNH), đang chờ dây chuyền
+- 24/12 20:44 ✔ Dây chuyền bài 56: đã hẹn giờ 27/12 07:00, nghiệm thu bởi AI sonnet ($0.12). Đã hẹn giờ 27/12/2026 07:00: https://youtube.com/shorts/waL6E19FN-4 · nhãn AI: bật
+- 24/12 20:45 [774acf40] Content: bài 58: kịch bản xong (content/scripts/58-menu-nuoc-ngoai-dich-mon-an.md), pipeline.py add ĐẠT (lần 2, lần 1 mã 3 thiếu 'Mẹo NN' + hứa mẹo tiếp theo ở cảnh ket, đã sửa), đang chờ dây chuyền (tested: CHƯA, dây chuyền tự thử câu lệnh)
+- 24/12 20:47 [774acf40] Content: bài 59: kịch bản xong (content/scripts/59-tu-vung-theo-nghe.md), pipeline.py add ĐẠT (lần 2, lần 1 mã 3 hook ĐỌC dài hơn 2 giây, đã rút ngắn), đang chờ dây chuyền (tested: CHƯA, dây chuyền tự thử câu lệnh). XONG CẢ 4 BÀI 56-59 theo PM giao, DỪNG tại đây.
+- 24/12 20:48 ✖ Dây chuyền bài 57, nghiệm thu: Nghiệm thu chưa đạt: giây 24.9s-28.4s (scene ket-qua): ĐÁP viết 'Đúng nội dung ghi chú, không bịa thêm' như thể là kết quả thật đã kiểm chứng của tính năng Truyện tranh, nhưng dòng tested nói rõ ê-kíp KHÔNG bấm Tạo thật (chỉ xác nhận nút tồn tại qua get_page_text) → chưa có bằng chứng AI thực sự cho
