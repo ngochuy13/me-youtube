@@ -497,7 +497,11 @@ def sprint_next(c, worked):
         queue_msg(c, "msg", "Agent làm liên tục xong: các bài " + ", ".join(map(str, sp["ids"])) + " đã hẹn giờ/đăng hết.")
         return False
     if worked:
-        sp["stuck"] = sp.get("stuck", 0) + 1 if left == sp.get("left") else 0
+        import pipeline                # bài đã vào dây chuyền (vd. chờ lượt tải YouTube) = có tiến triển, không tính kẹt
+        busy = {int(k[:2]) for k in pipeline.busy()}
+        todo = [i for i in left if i not in busy]
+        sp["stuck"] = sp.get("stuck", 0) + 1 if todo and todo == sp.get("todo") else 0
+        sp["todo"] = todo
     sp["left"] = left
     if sp.get("stuck", 0) >= SPRINT_STUCK:
         sprint_set(c, None)
