@@ -1,10 +1,15 @@
 # Bảng việc của PM
 
-Vòng 24/12 ~11:2x (lần 2) — sự kiện content_make (bài 55, 26) lặp lại: calendar.md + pipeline.py status
-xác nhận cả 2 bài đã XONG cả 3 nền tảng từ phiên trước (bài 55: YT 25/12 12:00 / FB 25/12 12:00 / TT
-28/12 19:00; bài 26: YT 31/12 12:00 / FB 31/12 12:00 / TT 31/12 12:00) → BỎ QUA, không giao team.
-Ứng viên kế tiếp khi có content_make mới: bài 30 (ý tưởng, ngày cũ 15/12 đã qua, cần dời khung trống gần
-nhất); bài 37-39 và 34 vẫn giữ trạng thái chờ theo ghi chú cũ, không tự mở lại.
+Vòng 24/12 ~16:4x — content_make bài 30 (ý tưởng dùng được cuối cùng sau khi 26/55 đã xong; 37-39/34 vẫn
+chờ, không tự mở lại): PM viết kịch bản content/scripts/30-tro-ly-ca-nhan.md (gộp mẹo 30 ngày thành 1
+câu lệnh "trợ lý cá nhân", style anim, theme neon — không trùng theme bài 52/20/27 lân cận), dời
+calendar.md dòng 30 từ 15/12 (quá hạn) sang 24/12 21:30 (khung Shorts trống gần nhất). Content kiểm +
+sửa 3 chỗ (GIỮ thời lượng câu lệnh dài, bớt khẳng định ĐỌC vì tested: CHƯA, thêm "Mẹo 30/30" + hứa mẹo
+tiếp) rồi `pipeline.py add` ĐẠT lần 2 (lần 1 bị trả vì thiếu "Mẹo X/30" ở cảnh ket) — dây chuyền đang tự
+thử câu lệnh/dựng/kiểm tra/nghiệm thu/hẹn giờ YouTube. Theo dõi: `pipeline.py status 30` ở lượt sau, nếu
+KẸT thì bỏ qua làm bài khác (không giao team lại ngay).
+Ứng viên kế tiếp khi có content_make mới: HẾT ý tưởng dùng được (30 vừa dùng) — lượt sau cần Marketing
+tra xu hướng thêm hoặc mở lại 37-39/34 nếu có bằng chứng mới; chưa có thì để trống khung thay vì ép bài.
 
 Vòng 24/12 ~11:2x — sự kiện pipe_posted bài 40 lặp lại (đã xử lý xong ở vòng trước): đối chiếu
 calendar.md dòng 40 khớp đủ 3 nền tảng (YT 26/12 12:00, FB 26/12 12:00, TT 29/12 19:00) → BỎ QUA, không

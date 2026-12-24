@@ -20,6 +20,7 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 - 08:08 content_make bài 54: kịch bản hoạt hình "Chuyển trí nhớ ChatGPT sang Gemini" (theme sang), câu lệnh tự thử thật (Qwen3 8B). YouTube hẹn 25/12 07:00 (0rX3EYmZJnU, bản nháp lỗi mklT3rRe8Lw để riêng tư), FB Reel hẹn 25/12 07:00 (IG Off — bug cũ), TikTok hẹn 28/12 12:00 (25-27/12 đã đủ nhịp 2 bài/ngày). Đã kiểm calendar.md khớp thật, commit + push.
 - Sự cố quy trình: lần giao việc đầu cho Content trả lời rỗng nhưng âm thầm sinh 2 tiến trình nền ngoài ý muốn; phải giao lại lần 2 ép "chỉ báo việc đã làm thật" mới ra kết quả. Không gây đăng trùng (đã kiểm), đã ghi chi tiết vào bộ nhớ dài hạn để lượt sau cảnh giác với các task-notification tới sau.
 - 10:46 PM: sửa kịch bản bài 55 theo lỗi nghiệm thu (phụ đề trống 18.5s + hook quá dài) rồi add lại dây chuyền — hẹn giờ 25/12 12:00 (bj0Lr_NzJ-I). Bài 26 (đã lên YouTube 31/12 12:00) giao Content hẹn Reel FB + TikTok cùng giờ, calendar.md dòng 26 đã cập nhật.
+- 16:4x content_make bài 30 (ý tưởng dùng được cuối cùng, 37-39/34 vẫn chờ): viết kịch bản "trợ lý cá nhân gộp mẹo 30 ngày" (style anim, theme neon), dời khung 15/12 quá hạn → 24/12 21:30 (trống gần nhất). Content sửa 3 chỗ (GIỮ, bớt khẳng định ĐỌC, thêm "Mẹo 30/30") rồi `pipeline.py add` ĐẠT lần 2 — dây chuyền đang tự thử/dựng/hẹn giờ, theo dõi bằng `pipeline.py status 30`.
 - Việc cần anh: không có.
 
 ## 2026-12-20
