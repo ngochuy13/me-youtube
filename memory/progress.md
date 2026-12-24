@@ -1,12 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 24/12 14:17 ⏭ Hẹn mkt_trend lúc 15:17
-- 24/12 15:31 ⏭ Bỏ qua Xu hướng — 5 giờ qua đã tiêu $13.6 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 24/12 15:31 ⏭ Hẹn mkt_report lúc 15:31
-- 24/12 15:31 ⏭ Bỏ qua Số liệu — script đã làm, 0 token Claude: số liệu đã gom lúc 14:17 (Claude kiểm lại sau 94 giờ) (không mở Claude, 0 token)
-- 24/12 15:31 ⏭ Hẹn mkt_comments lúc 15:31
-- 24/12 15:31 ⏭ Bỏ qua Bình luận — 5 giờ qua đã tiêu $13.6 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 24/12 15:31 ⏭ Hẹn content_make lúc 15:31
 - 24/12 15:31 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $13.6 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
 - 24/12 15:31 ⏭ Hẹn content_optimize lúc 15:31
 - 24/12 15:31 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $13.6 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
@@ -80,3 +73,10 @@
 - 24/12 20:45 [774acf40] Content: bài 58: kịch bản xong (content/scripts/58-menu-nuoc-ngoai-dich-mon-an.md), pipeline.py add ĐẠT (lần 2, lần 1 mã 3 thiếu 'Mẹo NN' + hứa mẹo tiếp theo ở cảnh ket, đã sửa), đang chờ dây chuyền (tested: CHƯA, dây chuyền tự thử câu lệnh)
 - 24/12 20:47 [774acf40] Content: bài 59: kịch bản xong (content/scripts/59-tu-vung-theo-nghe.md), pipeline.py add ĐẠT (lần 2, lần 1 mã 3 hook ĐỌC dài hơn 2 giây, đã rút ngắn), đang chờ dây chuyền (tested: CHƯA, dây chuyền tự thử câu lệnh). XONG CẢ 4 BÀI 56-59 theo PM giao, DỪNG tại đây.
 - 24/12 20:48 ✖ Dây chuyền bài 57, nghiệm thu: Nghiệm thu chưa đạt: giây 24.9s-28.4s (scene ket-qua): ĐÁP viết 'Đúng nội dung ghi chú, không bịa thêm' như thể là kết quả thật đã kiểm chứng của tính năng Truyện tranh, nhưng dòng tested nói rõ ê-kíp KHÔNG bấm Tạo thật (chỉ xác nhận nút tồn tại qua get_page_text) → chưa có bằng chứng AI thực sự cho
+- 24/12 20:49 [774acf40] ■ Xong: Xong vòng: Marketing thêm 4 ý tưởng mới (56-59: NotebookLM mind map, NotebookLM comic, menu nước ngoài dịch món, từ vựng theo nghề) vào calendar 27-30/12 07:00; Content viết kịch bản `style: anim` và 
+- 24/12 20:49 [dd99d6c1] ▶ Bắt đầu (pipe_fix, pipe_posted, sonnet)
+- 24/12 20:55 [dd99d6c1] Content: bài 56 - Reel FB đã hẹn giờ THÀNH CÔNG 27/12/2026 07:00 (xác nhận qua Content Library > Scheduled, đúng vị trí giữa bài 33 27/12 10:00 và bài 53 26/12 19:00). Nhãn AI: bật. Share to Instagram: bật lúc soạn nhưng bị khoá Off khi chọn Schedule - bug cũ đã biết, không phải lỗi mới. Tiếp theo: hẹn TikTok.
+- 24/12 20:57 ✔ Dây chuyền bài 59: đã hẹn giờ 30/12 07:00, nghiệm thu bởi AI sonnet ($0.26). Đã hẹn giờ 30/12/2026 07:00: https://youtube.com/shorts/zieLNJMBjFI · nhãn AI: bật
+- 24/12 21:00 ✔ Dây chuyền bài 57: đã hẹn giờ 28/12 07:00, nghiệm thu bởi AI sonnet ($0.36). Đã hẹn giờ 28/12/2026 07:00: https://youtube.com/shorts/8naBvwGKlYg · nhãn AI: bật
+- 24/12 21:01 [dd99d6c1] Content: bài 56 - TikTok đã hẹn giờ THÀNH CÔNG 30/12/2026 19:00 (xác nhận qua TikTok Studio > Bài đăng, hiện đúng mục 'PDF bài giảng dài → Bản đồ tư duy...' với lịch 30 tháng 12, 7:00 CH GMT+7). Nhãn 'Nội dung do AI tạo' đã bật và kiểm qua find trước khi đăng. Kiểm tra bản quyền nhạc: không có vấn đề. Đã cập nhật content/calendar.md dòng 56 (cả FB và TikTok). Bài 56 XONG cả 3 nền tảng.
+- 24/12 21:01 [dd99d6c1] PM: xử lý 2 sự kiện hàng đợi — bài 56 (pipe_posted) đã hẹn Reel FB 27/12 07:00 (IG Off, bug cũ) + TikTok 30/12 19:00, đã kiểm thật calendar.md dòng 56 khớp; bài 57 (pipe_fix) sửa ĐÁP ở cảnh ket-qua (bỏ khẳng định 'không bịa thêm' như kết quả đã kiểm chứng, đổi thành 'Dự kiến/Theo Google') rồi add lại ĐẠT, đã hẹn YouTube 28/12 07:00 https://youtube.com/shorts/8naBvwGKlYg — còn thiếu FB/TikTok bài 57, để lại cho pipe_posted lượt sau

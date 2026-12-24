@@ -7,7 +7,7 @@ tags: #Shorts #MeoAI #DuLich
 tool: Gemini (bản miễn phí, đọc ảnh) — dùng được cả ChatGPT, Copilot
 theme: giay
 style: anim
-tested: CHƯA — dây chuyền tự thử bằng tools/try_prompt.py (LỆNH + MẪU ở cảnh lenh)
+tested: Qwen3 8B chạy trên máy (tools/try_prompt.py), 24/12/2026 — câu trả lời thật ở content/tested/58-menu-nuoc-ngoai-dich-mon-an.md
 ---
 
 ## hook

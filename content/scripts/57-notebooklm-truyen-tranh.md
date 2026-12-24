@@ -35,9 +35,9 @@ GIỮ: 6
 ## ket-qua
 HỎI: Ghi chú lộn xộn → Truyện tranh
 ĐÁP:
-Chia thành từng khung truyện dễ nhớ
-Đúng nội dung ghi chú, không bịa thêm
-ĐỌC: Nó dựng lại thành từng khung truyện theo đúng nội dung ghi chú — đọc vài khung là nhớ, không cần học thuộc lòng.
+Dự kiến: chia thành từng khung truyện
+Theo Google: bám đúng nội dung ghi chú
+ĐỌC: Theo Google, nó dựng lại thành từng khung truyện bám đúng nội dung ghi chú — đọc vài khung là nhớ, không cần học thuộc lòng.
 
 ## ket
 CHỮ:

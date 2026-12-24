@@ -7,7 +7,7 @@ tags: #Shorts #MeoAI #HocTiengAnh
 tool: Câu lệnh dùng được trên mọi AI chat (ChatGPT, Gemini, Claude…)
 theme: chanh
 style: anim
-tested: CHƯA — dây chuyền tự thử bằng tools/try_prompt.py (LỆNH + MẪU ở cảnh lenh)
+tested: Qwen3 8B chạy trên máy (tools/try_prompt.py), 24/12/2026 — câu trả lời thật ở content/tested/59-tu-vung-theo-nghe.md
 ---
 
 ## hook
