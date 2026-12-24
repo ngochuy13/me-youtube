@@ -1,9 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 22/12 22:06 👆 Anh bấm DỪNG agent — không tự chạy việc mới cho tới khi bật lại
-- 22/12 22:43 bài 90 (anim thử): đăng YT ngay 22/12 22:41 + Reel FB+IG; 23/12 xem ở lại xem/view so bài cũ
-- 23/12 09:00 đo bài 90 (anim) 23/12 09:00, sau ~10h: YT 38 view, ở lại xem 14,6% (bài cũ cùng lúc: 51=314v/4,2%; 48=151v/4,7%; 42=565v/5,0%; 45=115v/23,5%); FB 177 view, 18 lượt xem 3s (10%), TB 2s (51: 216/71/7s; 46: 173/41/2s). CHƯA ĐỦ MẪU, chưa kết luận
-- 23/12 09:44 Bài 52 đã hẹn YouTube 24/12 19:00; còn FB. Bài 27 dựng lại vì bong bóng tràn
 - 23/12 09:49 Bài 52 (24/12 19:00) và 27 (25/12 19:00): đã hẹn YouTube + FB, xong
 - 23/12 12:51 bài 53 (Short mồi): đã hẹn YT + FB 26/12 19:00
 - 23/12 13:31 bài 33: đã hẹn YT + FB 27/12 10:00
@@ -80,3 +76,7 @@
 - 24/12 11:16 [7c3d47d6] Content: bài 50 - đã hẹn Reel FB 28/12 19:00 (xác nhận Content Library Scheduled, nhãn AI bật, IG Off do bug cũ) và TikTok 29/12 12:00 (28/12 đã đủ nhịp 2 bài - bài 54+55, nhãn AI tạo bật và xác nhận qua find, bản quyền nhạc sạch). calendar.md dòng 50 đã cập nhật đủ 2 cột. Không còn việc dở cho bài 50.
 - 24/12 11:21 [7c3d47d6] Content: bài 40 - Reel FB đã hẹn giờ THÀNH CÔNG 26/12/2026 12:00 (xác nhận qua Content Library > Scheduled: 'Nhờ Gemini lọc mail chưa đọc, soạn sẵn nháp trả lời' đúng vị trí giữa bài 27 19h và bài 55 12h). Nhãn AI: bật. Share to Instagram: bật lúc soạn nhưng tự tắt về Off khi chọn Schedule (bug cũ đã biết). Tiếp theo: hẹn TikTok 29/12 19:00 (tránh trùng 26/12 đã đủ 2 bài và 29/12 12:00 đã có bài 50).
 - 24/12 11:24 [7c3d47d6] Content: bài 40 - HOÀN TẤT cả 3 nền tảng. YouTube hẹn 26/12 12:00 (đã có từ trước). FB Reel hẹn 26/12 12:00 (xác nhận Content Library > Scheduled, nhãn AI bật, IG Off do bug cũ khi chọn Schedule). TikTok hẹn 29/12 19:00 (xác nhận TikTok Studio Bài đăng: '29 tháng 12, 7:00 CH (GMT+7) Saigon', cách bài 50 lúc 29/12 12:00 đúng 7 tiếng, không trùng 26/12 đã đủ 2 bài). Nhãn AI tạo bật + xác nhận qua find (ref_213 on). Bản quyền nhạc: không phát hiện vấn đề. calendar.md dòng 40 đã cập nhật đủ 3 cột. Không còn việc dở cho bài 40.
+- 24/12 11:25 [7c3d47d6] PM: xac nhan that bai 50 (YT 28/12 19:00, FB 28/12 19:00, TT 29/12 12:00) va bai 40 (YT 26/12 12:00, FB 26/12 12:00, TT 29/12 19:00) da xong ca 3 nen tang, calendar.md khop bao cao Content. Bai 40 la viec dot tu phien truoc (khong co su kien pipe_posted rieng, phat hien qua ra calendar). Da cap nhat board.md.
+- 24/12 11:25 [7c3d47d6] ■ Xong: Xong vòng này: bài 50 và bài 40 (bài 40 là việc dở sót từ phiên trước, phát hiện khi rà calendar) đều đã hoàn tất cả 3 nền tảng — YouTube (có sẵn), Reel FB + TikTok vừa hẹn, nhãn AI bật, đã kiểm thật 
+- 24/12 11:25 [c89e0d29] ▶ Bắt đầu (pipe_posted, sonnet)
+- 24/12 11:25 [c89e0d29] PM: sự kiện pipe_posted bài 40 là trùng lặp - calendar.md dòng 40 đã khớp đủ 3 nền tảng (YT 26/12 12:00, FB 26/12 12:00, TT 29/12 19:00) từ phiên trước. Bỏ qua, không giao team.

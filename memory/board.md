@@ -1,5 +1,9 @@
 # Bảng việc của PM
 
+Vòng 24/12 ~11:2x — sự kiện pipe_posted bài 40 lặp lại (đã xử lý xong ở vòng trước): đối chiếu
+calendar.md dòng 40 khớp đủ 3 nền tảng (YT 26/12 12:00, FB 26/12 12:00, TT 29/12 19:00) → BỎ QUA, không
+giao team, không có việc mới trong vòng này.
+
 Vòng 24/12 11:1x — xử lý sự kiện pipe_posted (bài 50) + phát hiện việc dở sót lại (bài 40, cũng đã lên
 YouTube 26/12 12:00 nhưng chưa có FB/TT từ phiên trước):
 - Bài 50 (YouTube hẹn 28/12 19:00, https://youtube.com/shorts/nhbk7hrdGbI) → giao Content: Reel FB hẹn
