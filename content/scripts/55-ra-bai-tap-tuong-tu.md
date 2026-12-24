@@ -13,7 +13,7 @@ tested: Qwen3 8B chạy trên máy (tools/try_prompt.py), 24/12/2026 — câu tr
 CHỮ:
 > 1 bài, ra 5 bài
 HÌNH: 📝 → 📚
-ĐỌC: Một bài tập mẫu, AI ra liền năm bài để luyện thêm.
+ĐỌC: Một bài, AI ra năm bài luyện.
 
 ## van-de
 HÌNH: 😟 📖
@@ -23,7 +23,7 @@ HÌNH: 😟 📖
 LỆNH: Đây là 1 bài tập mẫu. Dựa đúng dạng bài này, ra cho mình 5 bài tập tương tự, độ khó tăng dần từ bài 1 (dễ hơn bài mẫu một chút) đến bài 5 (khó nhất). Sau mỗi bài ghi dòng "Đáp án:" kèm kết quả cuối, không cần giải chi tiết.
 MẪU:
 Bài tập mẫu (Toán lớp 8, giả lập để thử): Giải phương trình 2x + 5 = 17.
-ĐỌC: Dán bài tập của bạn kèm câu lệnh này vào ChatGPT, Gemini hay Claude.
+ĐỌC: Dán bài tập của bạn kèm câu lệnh này vào ChatGPT, Gemini hay Claude, chỗ nào bạn hay dùng cũng được.
 GIỮ: 10
 
 ## ket-qua

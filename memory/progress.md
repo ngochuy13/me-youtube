@@ -1,17 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 22/12 20:16 ⏭ Bỏ qua Xu hướng — 5 giờ qua đã tiêu $12.3 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 22/12 20:16 ⏭ Hẹn mkt_report lúc 20:16
-- 22/12 20:16 ⏭ Bỏ qua Số liệu — script đã làm, 0 token Claude: số liệu đã gom lúc 15:47 (Claude kiểm lại sau 137 giờ) (không mở Claude, 0 token)
-- 22/12 20:16 ⏭ Hẹn mkt_comments lúc 20:16
-- 22/12 20:16 ⏭ Bỏ qua Bình luận — script đã làm, 0 token Claude: YouTube không có bình luận mới chưa trả lời (Claude kiểm lại sau 41 giờ) (không mở Claude, 0 token)
-- 22/12 20:16 ⏭ Hẹn content_make lúc 20:16
-- 22/12 20:16 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $12.3 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 22/12 20:16 ⏭ Hẹn content_optimize lúc 20:16
-- 22/12 20:16 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $12.3 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 22/12 20:16 ⏭ Hẹn mkt_trend lúc 21:16
-- 22/12 21:18 ⏭ Bỏ qua Xu hướng — hôm nay đã tiêu $28.0 (mức ngày $18), để dành cho làm bài (không mở Claude, 0 token)
-- 22/12 21:18 ⏭ Hẹn mkt_report lúc 21:18
 - 22/12 21:18 ⏭ Bỏ qua Số liệu — script đã làm, 0 token Claude: số liệu đã gom lúc 15:47 (Claude kiểm lại sau 136 giờ) (không mở Claude, 0 token)
 - 22/12 21:18 ⏭ Hẹn mkt_comments lúc 21:18
 - 22/12 21:18 ⏭ Bỏ qua Bình luận — script đã làm, 0 token Claude: YouTube không có bình luận mới chưa trả lời (Claude kiểm lại sau 40 giờ) (không mở Claude, 0 token)
@@ -80,3 +68,15 @@
 - 24/12 10:30 [30459146] Content: bai 55 (1 bai mau -> 5 bai luyen thi, kem dap an) - kich ban content/scripts/55-ra-bai-tap-tuong-tu.md viet xong (style anim, theme neon, khac theme 'sang' cua bai 54 lien truoc). Da try_prompt.py (Qwen3 8B) lay DAP that; tu giai lai ca 5 dap an - phat hien bai 5 AI tinh sai (tra loi x=4, dung la x=3), da sua loi doc neu ro loi nay thay vi sua MAU. pipeline.py add thanh cong (SOAT KICH BAN: DAT /usr/bin/bash.047), dang chay nen huong 25/12 12:00. Calendar cap nhat 'kich ban xong'. Tiep theo: viet bai 26.
 - 24/12 10:32 [30459146] Content: bai 26 (cuoi nam: tong ket 2026 + 3 muc tieu 2027 do duoc) - kich ban content/scripts/26-tong-ket-nam-muc-tieu.md viet xong (style anim, theme dem, du lieu mau ten gia Lan). Da try_prompt.py (Qwen3 8B) lay DAP that - 3 muc tieu AI ra deu co so + han (tap 5 ngay/tuan het Q1, de danh 5 trieu cuoi 2027, IELTS 7.0 truoc thang 6), khong can kiem toan vi khong phai bai toan. pipeline.py add thanh cong (SOAT KICH BAN: DAT $0.023), dang chay nen huong 31/12 12:00. Ca 2 bai (55, 26) da nhan vao day chuyen theo dung thu tu PM giao. Calendar cap nhat 'kich ban xong' ca 2.
 - 24/12 10:33 [30459146] PM 10:23-vòng này: giao Content soạn+add bài 55, 26 vào dây chuyền, cả 2 đã ĐẠT soát kịch bản, đang chạy nền (status: 55 dựng video, 26 chờ chạy thử câu lệnh). Đã kiểm file thật khớp báo cáo, cập nhật board.md. Lượt sau: theo dõi pipeline status, không tự dựng tay.
+- 24/12 10:33 [30459146] ■ Xong: bài mẫu → 5 bài luyện khó dần", theme neon) và bài 26 ("Cuối năm: tổng kết 2026 + 3 mục tiêu 2027", theme dem) — cả 2 đã `pipeline.py add` thành công, soát kịch bản ĐẠT, đang chạy nền (55 đang dựng vi
+- 24/12 10:33 ⏭ Làm liên tục: còn bài 55, 26
+- 24/12 10:33 ⏭ Bỏ qua Sản xuất — dây chuyền đang làm bài 55, 26 (không mở Claude, 0 token)
+- 24/12 10:33 ⏭ Làm liên tục: còn bài 55, 26 (thử lại sau 60 phút)
+- 24/12 10:34 ✖ Dây chuyền bài 55, nghiệm thu: Nghiệm thu chưa đạt: 18.5s: khung thuộc cảnh lenh có hộp CÂU LỆNH MẪU hiện đầy đủ nhưng phụ đề dưới robot bị trống hoàn toàn — không có cụm chữ nào, trong khi phần lời đọc 'Gemini hay Claude' của ĐỌC chưa kịp hiện rồi biến mất luôn, không xuất hiện lại ở khung sau nào → sửa: thêm lại cụm phụ đề còn 
+- 24/12 10:39 ✔ Dây chuyền bài 26: đã hẹn giờ 31/12 12:00, nghiệm thu bởi AI sonnet ($0.18). Đã hẹn giờ 31/12/2026 12:00: https://youtube.com/shorts/_oSB48YqpvE · nhãn AI: bật
+- 24/12 10:46 [a604d7dd] ▶ Bắt đầu (pipe_fix, pipe_posted, sonnet)
+- 24/12 10:51 [a604d7dd] Bài 55: sửa 2 lỗi nghiệm thu trả về — (1) thêm cụm 'chỗ nào bạn hay dùng cũng được' vào ĐỌC cảnh lenh để lấp khoảng phụ đề trống 18.5s; (2) rút ngắn ĐỌC hook còn 'Một bài, AI ra năm bài luyện' (soát kịch bản lần 1 chặn vì hook >2s). pipeline.py add lại: SOÁT ĐẠT ($0.054), đang chạy nền (thử câu lệnh → dựng → kiểm tra → nghiệm thu → hẹn giờ). Tiếp theo: theo dõi pipeline.py status 55.
+- 24/12 10:55 ✔ Dây chuyền bài 55: đã hẹn giờ 25/12 12:00, nghiệm thu bởi AI sonnet ($0.45). Đã hẹn giờ 25/12/2026 12:00: https://youtube.com/shorts/bj0Lr_NzJ-I · nhãn AI: bật
+- 24/12 10:55 [a604d7dd] Content: bài 26 đã hẹn Reel FB 31/12/2026 12:00 (xác nhận qua Content Library > Scheduled, đứng đầu danh sách); nhãn AI label đã bật; Share to Instagram bật lúc soạn nhưng bị tắt khi chọn Schedule (bug cũ, ghi FB hẹn không FB+IG); tiếp theo: đăng TikTok cùng giờ
+- 24/12 10:55 Bài 40: 24/12 kiểm trên Chrome — Google Workspace đã kết nối, nhưng hộp quyền Gemini Tasks vẫn hiện; chưa bấm, chờ anh đồng ý. Bài 50: anh sẽ tự đăng nhập Microsoft.
+- 24/12 10:58 [a604d7dd] Content: bài 26 TikTok hẹn giờ 31/12/2026 12:00 (GMT+7), nhãn AI đã bật & xác nhận qua find; đã kiểm chứng trên trang Bài đăng TikTok Studio. Đã cập nhật cột ghi chú calendar.md (dòng bài 26) cho cả FB và TT. XONG việc được giao.
