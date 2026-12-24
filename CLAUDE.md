@@ -59,21 +59,21 @@ Không bài nào được đăng chỉ để đủ số. Trước khi đăng, t�
 
 > Cập nhật 09/12/2026 theo `docs/research.md`.
 
-- **Kiểu dựng mặc định từ 22/12/2026: hoạt hình, ít chữ, không ảnh chụp Chrome** (`style: anim`, cú pháp đầu `tools/make_video.py`, lý do ở mục 6). Các luật về `CLIP:` bên dưới chỉ áp cho bài kiểu cũ.
+- **Kiểu dựng mặc định từ 22/12/2026: hoạt hình, ít chữ, không ảnh chụp Chrome** (`style: anim`, cú pháp đầu `tools/make_video.py`, lý do ở mục 6). 24/12/2026 anh chốt: agent làm mọi bài mới theo kiểu này; `render.py start` và `upload.py` từ chối kịch bản thiếu `style: anim`.
 - **Hook 2 giây đầu (quan trọng nhất — số liệu 10/12: 76–92% người xem lướt qua ngay):**
-  - **Khung 0 không được trống**: cảnh `## hook` bắt buộc có `CHỮ:` + `CLIP:` (ảnh KẾT QUẢ hoặc trước/sau). Bộ dựng hiện cảnh đầu đủ ngay từ khung 0, chữ to ×1,3; thiếu CLIP thì `make_video.py` dừng.
-  - Câu hook nêu **kết quả người xem sẽ có**, không nêu vấn đề hay mẹo "thiếu gì". Đừng chép câu hook của bài cũ; mỗi bài chọn 1 hướng, không lặp hướng của bài liền trước: (a) việc + thời gian ngắn lại; (b) trước/sau: thứ lộn xộn → thứ dùng được; (c) việc ngại làm → AI làm hộ; (d) con số cụ thể người xem nhận được (số trang, số ý, số tiền); (e) cái ít ai biết công cụ làm được. Tối đa 2 dòng chữ, ≤ 8 chữ/dòng (`qa_video.py` báo nếu vượt).
+  - **Khung 0 không được trống**: cảnh `## hook` bắt buộc có `CHỮ:` (≤ 5 chữ, nêu kết quả) + `HÌNH:` hoặc `ĐÁP:`; thiếu thì `make_video.py` dừng.
+  - Câu hook nêu **kết quả người xem sẽ có**, không nêu vấn đề hay mẹo "thiếu gì". Đừng chép câu hook của bài cũ; mỗi bài chọn 1 hướng, không lặp hướng của bài liền trước: (a) việc + thời gian ngắn lại; (b) trước/sau: thứ lộn xộn → thứ dùng được; (c) việc ngại làm → AI làm hộ; (d) con số cụ thể người xem nhận được (số trang, số ý, số tiền); (e) cái ít ai biết công cụ làm được.
   - Câu đọc đầu tiên ≤ 2 giây, vào thẳng kết quả. Không mở bằng "Xin chào", không giới thiệu kênh.
 - **Giữ người xem tới cuối:** nhắm 25–40 giây (dài hơn chỉ khi nội dung thật sự cần); câu kết nối lại được với câu mở để video tự lặp; gắn "Mẹo NN/30" trong câu kết và hứa mẹo tiếp theo (lý do để đăng ký).
 - **1 việc thật + 1 câu lệnh dán vào là chạy** mỗi video. Câu lệnh hiện **nguyên văn ≥ 3 giây** để người xem chụp lại; dán nguyên văn vào mô tả.
-- **Cảnh:** ưu tiên quay màn hình thao tác thật (ô chat, Excel, Docs), không chỉ chữ trên nền. Shorts: hình phải đổi mỗi ~3,5–5 giây; mỗi cảnh giữa bài có `CLIP:` đúng ý cảnh, cảnh dài > 10 giây thì tách hoặc thêm `PHÓNG:` trỏ chỗ đang nói (cú pháp ở đầu `tools/make_video.py`).
+- **Cảnh:** robot + biểu tượng lớn + bong bóng chat với câu trả lời thật (`HÌNH:`, `HỎI:`, `ĐÁP: @thu`), ≤ 2 dòng chữ mỗi cảnh. Hình phải đổi mỗi ~3,5–5 giây; cảnh dài > 10 giây thì tách.
 - **Dài khoảng 30–45 giây, nhưng vượt cũng được** (anh duyệt 09/12/2026): không cắt lời/cảnh chỉ để ép vào 45s; nội dung cần thì cứ để dài (Shorts tối đa 3 phút).
 - **Kết bằng 1 câu hỏi thật** + nhắc "lưu lại để dùng". Không "nhớ like và sub".
 - **Xen kẽ lời rủ bình luận 1 từ** (khoảng 1/3 số bài, từ 11/12/2026): mời người xem bình luận **1 từ gắn với đúng thứ sẽ gửi** (từ khác nhau giữa các bài, chọn theo nội dung: tên việc, tên công cụ, tên bộ câu lệnh) để nhận bản đầy đủ — nói ở câu kết + ghi ở dòng đầu mô tả/chú thích FB. Phải có thứ thật để gửi (bản câu lệnh dài hơn, 2–3 biến thể) ghi sẵn trong kịch bản mục `GỬI:`; ai bình luận đúng từ → trả lời bằng nội dung đó (`upload.py reply`, FB trả lời bình luận). Không hứa thứ không có.
 - **Hook gắn với thứ người xem muốn có**: thời gian tiết kiệm, tiền, điểm số, việc làm, đỡ ngại — nói cái người xem được, không nói tên tính năng hay tên công cụ trước. Vẫn phải đúng sự thật, không hứa "kiếm tiền tự động", "triệu view".
 - **Tiêu đề** ≤ 60 ký tự, mẫu `[Việc cụ thể] trong [thời gian/kết quả] — [công cụ] miễn phí`. **Tránh** mẫu chung chung "3 mẹo ChatGPT…" (bão hoà, < 1K view). **Mô tả** 2–3 dòng + câu lệnh + 3 hashtag (có `#Shorts`).
 - **Không làm:** troll/meme AI, tin giật gân, "qua mặt AI detector".
-- **Không rập khuôn** (YouTube đang lọc nội dung AI sản xuất hàng loạt): giọng nhân bản của anh + clip quay màn hình thao tác thật; đổi cách mở/bố cục giữa các bài, không để 2 bài liền nhau cùng khuôn. Không giấu việc dùng AI — giọng AI thì bật nhãn.
+- **Không rập khuôn** (YouTube đang lọc nội dung AI sản xuất hàng loạt): giọng nhân bản của anh + câu trả lời AI thử thật; đổi cách mở/bố cục giữa các bài, không để 2 bài liền nhau cùng khuôn. Không giấu việc dùng AI — giọng AI thì bật nhãn.
 - **Nhãn nội dung bị thay đổi/tổng hợp (altered or synthetic content):** bật khi video có giọng AI hoặc hình do AI tạo.
 - **Kỹ thuật:** 1080×1920, 9:16, chữ to theo màu kênh, giọng đọc TV chạy trên máy (miễn phí), nhạc nền nhỏ (≈ -20 dB so với giọng).
 

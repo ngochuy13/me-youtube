@@ -111,6 +111,9 @@ def prepare(script, now=""):
     video = ROOT / "output" / f"{script.stem}.mp4"
     if not video.exists():
         die(f"chưa có {video.name} — chạy make_video.py trước.")
+    from render import OLD_STYLE, style_ok
+    if not style_ok(script):
+        die(OLD_STYLE, 1)
     from qa_video import passed
     ok, why = passed(script)
     if not ok:

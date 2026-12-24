@@ -2,6 +2,7 @@
 
   render.py start <kịch bản> [--force]   bắt đầu dựng (chỉ 1 bản mỗi lúc); đã có mp4 mới hơn kịch bản → báo XONG luôn
                                          trước khi dựng: tools/review_script.py soát kịch bản; lần đầu có lỗi → mã 3, sửa rồi start lại
+                                         kịch bản thiếu `style: anim` → từ chối (24/12/2026: mọi bài mới là kiểu hoạt hình; anh bảo làm kiểu cũ → `style: cu`)
   render.py wait  <kịch bản> [giây]      chờ tối đa N giây (mặc định 540): XONG (mã 0) · ĐANG DỰNG (mã 2) · LỖI (mã 1)
   render.py status                       bản nào đang dựng
 """
@@ -47,6 +48,15 @@ def paths(script):
     return p, ROOT / "output" / f"{p.stem}.mp4", ROOT / "output" / f"{p.stem}.render.log"
 
 
+OLD_STYLE = ("LỖI: kịch bản không phải kiểu hoạt hình. Thêm `style: anim` và viết theo mẫu content/scripts/52-*.md "
+             "(HÌNH:/HỎI:/ĐÁP:, không CLIP). Chỉ dùng `style: cu` khi anh bảo làm kiểu cũ.")
+
+
+def style_ok(script):
+    from make_video import parse
+    return parse(script.read_text(encoding="utf-8"))[0].get("style") in ("anim", "cu")
+
+
 def finished(script, mp4):
     # .json được make_video ghi SAU CÙNG → có nó mới là dựng trọn
     info = mp4.with_suffix(".json")
@@ -62,6 +72,9 @@ def start(script, force=False):
     if finished(p, mp4) and not force:
         print(f"XONG sẵn: {mp4}")
         return 0
+    if not style_ok(p):
+        print(OLD_STYLE)
+        return 1
     if not force:                         # 21/12/2026: phiên mới (Haiku) soát kịch bản trước khi tốn công dựng
         from review_script import gate
         if not gate(p):

@@ -82,7 +82,8 @@ CYCLE = [
                      "Instagram, TikTok nếu được); gom câu hỏi khán giả; chốt 'Đề xuất cho Content' trong memory/brief.md "
                      "(đọc mục 'Số liệu' + 'Xu hướng' script đã cập nhật trong brief, không gom lại)."),
     ("content_make", "Giao team CONTENT — việc 4 (Sản xuất): theo memory/brief.md, chỉnh ý tưởng sắp tới trong lịch và làm "
-                     "+ đăng bài chưa hẹn giờ có giờ đăng gần nhất PHÍA TRƯỚC (ý tưởng quá giờ chỉ để lấp khung trống; dựng xong phải qua tools/qa_video.py và tự xem ảnh output/NN-*-qa.png): YouTube, rồi hẹn Reel FB (kèm Instagram) và TikTok cùng giờ; bài "
+                     "+ đăng bài chưa hẹn giờ có giờ đăng gần nhất PHÍA TRƯỚC (ý tưởng quá giờ chỉ để lấp khung trống). MỌI bài mới là kiểu hoạt hình `style: anim`, thử câu lệnh bằng "
+                     "tools/try_prompt.py, không chụp ảnh Chrome (dựng xong phải qua tools/qa_video.py và tự xem ảnh output/NN-*-qa.png): YouTube, rồi hẹn Reel FB (kèm Instagram) và TikTok cùng giờ; bài "
                      "đã công khai mà chưa lên TikTok thì đăng TikTok ngay (playbooks/dang-tiktok.md)."),
     ("content_optimize", "Giao team CONTENT — việc 5 (Tối ưu): theo 'Bài cũ nên tối ưu' trong memory/brief.md, sửa tiêu đề/mô "
                          "tả (≤ 2 video/ngày), nối link bài liên quan. Không có gì đáng sửa thì viết sẵn kịch bản bài kế."),
@@ -323,7 +324,7 @@ Công cụ của agent (chạy bằng {py} tools\\agent.py ...):
 
 GHI TIẾN ĐỘ (bắt buộc — anh có thể tắt máy bất cứ lúc nào):
 - Ghi chú viết **tiếng Việt CÓ DẤU** (anh đọc trên trang theo dõi http://127.0.0.1:8765), 1 dòng, nêu kết quả cụ thể (tệp, link, số).
-- Xong MỖI bước có kết quả (thử mẹo, chụp cảnh, viết kịch bản, dựng video, đăng YouTube kèm id, đăng Facebook/Instagram, đăng TikTok, trả lời bình luận…)
+- Xong MỖI bước có kết quả (viết kịch bản, thử câu lệnh, dựng video, đăng YouTube kèm id, đăng Facebook/Instagram, đăng TikTok, trả lời bình luận…)
   → chạy ngay `{py} tools\\agent.py note "<bài NN: bước gì xong, tệp/ID ở đâu, bước tiếp>"`.
 - Trước khi làm 1 bước, xem sổ tiến độ: bước đã ghi xong thì KHÔNG làm lại. Trước khi đăng: kiểm tra kênh/lịch xem bài đã lên chưa
   (`upload.py stats` hoặc cột ghi chú lịch) để không bao giờ đăng trùng.
