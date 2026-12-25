@@ -20,6 +20,7 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 - 08:50-08:51 pipe_posted bài 58/60/61/62: xong cả FB Reel (hẹn cùng giờ YouTube 29/12) + TikTok (dời sang 1-3/1/2027 vì 25/12-1/1 đã kín nhịp 2 bài/ngày, tự kiểm Studio thật trước khi xếp).
 - 08:56-09:00 Content tiếp bài 66 "flashcard ôn lặp cách quãng" (shorts/l59Ezxe0XVI, 31/12 07:00). Bài 67 "ảnh tủ lạnh" không có ảnh thật để thử → đổi sang "gõ nguyên liệu còn lại" (text thuần), đang dựng.
 - Việc cần anh: (không có). Còn lại: bài 67 chờ dây chuyền xong; bài 63-67 cần FB/TikTok (pipe_posted lượt sau); bài 68-71 còn "ý tưởng" chưa viết kịch bản.
+- 13:2x-13:5x PM: kiểm lại sự kiện tồn (pipe_posted 67/68/69, pipe_fix 68/69) — xác nhận cả 3 bài đã XONG hoàn toàn (pipeline.py status + calendar.md khớp), không làm lại. Giao Content bài 70 ("phòng khách → Gemini bày Tết", ảnh mẫu CC0) + 71 ("vé xe → bảng lịch trình", ảnh vé giả tự tạo) — cả 2 thử thật trên Gemini web, `pipeline.py add` ĐẠT, đã KIỂM THẬT qua `pipeline.py status` (70 đang dựng, 71 chờ chạy). calendar.md → "kịch bản xong". Lịch hết "ý tưởng" phía trước — lượt sau cần thêm ý mới (≥72).
 
 ## 2026-12-24
 - 07:57 anh bấm BẬT LẠI agent (đã tắt từ 22/12 22:06).
