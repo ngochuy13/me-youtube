@@ -1,14 +1,22 @@
 # Bảng việc của PM
 
-Vòng 25/12 (phiên mới sau nghỉ gói) — kiểm lại toàn bộ sự kiện tồn (pipe_posted 67/68/69, pipe_fix 68/69):
-TOÀN BỘ đã được xử lý xong ở phiên trước (xác nhận qua `pipeline.py status` = "XONG · đăng YouTube" cho cả
-67/68/69, và calendar.md dòng 79-81 đã có đủ FB+TikTok) — không làm lại, không giao team cho việc này.
-Việc thật duy nhất còn lại: content_make bài 70, 71 (2 dòng "ý tưởng" cuối, cần ảnh thật). Giao Content:
-viết kịch bản + thử ảnh mẫu CC0 (phòng khách) / ảnh vé giả tự tạo (PIL) trên Gemini web, lưu content/tested/,
-`pipeline.py add` cả 2 — ĐẠT cả 2 sau 1 lần sửa mô tả khớp LỆNH:. Đã KIỂM THẬT qua `pipeline.py status`:
-70 "đang chạy · dựng video", 71 "chờ chạy · thử câu lệnh" — không phải báo cáo giả.
-Việc dở — lượt sau: 1) theo dõi pipe_fix/pipe_posted bài 70, 71 khi dây chuyền báo. 2) Sau 70-71, lịch chỉ
-còn 0 dòng "ý tưởng" phía trước (<12 dòng) → báo Marketing/tự thêm ý mới (≥ 72) vào khung giờ trống kế tiếp.
+Vòng 25/12 13:2x-14:xx — anh giao "chạy hết tốc lực": (1) Marketing thêm 12 ý 72-83 vào calendar cho
+02-04/01/2027 — ĐÃ XONG, kiểm thật trong calendar.md (không trùng ý, không y tế/giảm cân/tài chính, ưu
+tiên câu lệnh chữ thử ngay). (2) Content viết kịch bản + `pipeline.py add` theo PHẦN A trước, FB/TikTok
+PHẦN B sau — ĐÃ XÁC NHẬN QUA `pipeline.py status` THẬT (không phải báo cáo giả):
+  - Bài 70, 71: XONG đăng YouTube + FB hẹn cùng giờ + TikTok hẹn (70: 07/01 07:00, 71: 07/01 12:00, nhãn
+    AI đã kiểm ON). Cả 2 đủ 3 nền tảng.
+  - Bài 72, 73, 74: kịch bản mới + XONG đăng YouTube (pipeline tự dựng/nghiệm thu/hẹn giờ) — CÒN THIẾU
+    FB Reel + TikTok (TikTok phải xếp từ 08/01/2027 07:00 trở đi vì 07/01 đã kín 2 bài do 70/71).
+  - Bài 75 (NotebookLM gộp email dự án): còn "ý tưởng", cần kiểm bằng Chrome thật (không test được bằng
+    try_prompt.py) — chưa viết kịch bản.
+
+Việc dở — ƯU TIÊN lượt sau:
+1. pipe_posted bài 72, 73, 74 → giao Content làm FB Reel (hẹn cùng giờ YouTube) + TikTok (bắt đầu từ
+   08/01/2027 07:00, giữ nhịp ≤2 bài/ngày cách ≥3 tiếng, kiểm hàng đợi thật qua TikTok Studio trước khi xếp).
+2. content_make tiếp: bài 75 (cần Chrome thật) rồi 76-83 theo đúng thứ tự, viết kịch bản + pipeline.py add,
+   gối đầu nhiều bài trong khi dây chuyền chạy nền; FB/TikTok của các bài này dồn làm sau như lượt này.
+3. Theo dõi pipe_fix nếu dây chuyền trả bài 75-83 về — tự sửa đúng chỗ nêu, add lại.
 
 --- lịch sử ---
 Vòng 25/12 09:0x-09:3x [dd60ee80] — dọn pipe_posted 63-66 + tiếp "làm liên tục" 68-69, xử lý pipe_fix mới.

@@ -21,6 +21,7 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 - 08:56-09:00 Content tiếp bài 66 "flashcard ôn lặp cách quãng" (shorts/l59Ezxe0XVI, 31/12 07:00). Bài 67 "ảnh tủ lạnh" không có ảnh thật để thử → đổi sang "gõ nguyên liệu còn lại" (text thuần), đang dựng.
 - Việc cần anh: (không có). Còn lại: bài 67 chờ dây chuyền xong; bài 63-67 cần FB/TikTok (pipe_posted lượt sau); bài 68-71 còn "ý tưởng" chưa viết kịch bản.
 - 13:2x-13:5x PM: kiểm lại sự kiện tồn (pipe_posted 67/68/69, pipe_fix 68/69) — xác nhận cả 3 bài đã XONG hoàn toàn (pipeline.py status + calendar.md khớp), không làm lại. Giao Content bài 70 ("phòng khách → Gemini bày Tết", ảnh mẫu CC0) + 71 ("vé xe → bảng lịch trình", ảnh vé giả tự tạo) — cả 2 thử thật trên Gemini web, `pipeline.py add` ĐẠT, đã KIỂM THẬT qua `pipeline.py status` (70 đang dựng, 71 chờ chạy). calendar.md → "kịch bản xong". Lịch hết "ý tưởng" phía trước — lượt sau cần thêm ý mới (≥72).
+- 14:0x-14:4x PM (anh giao "chạy hết tốc lực"): Marketing thêm 12 ý 72-83 vào calendar (02-04/01/2027, không trùng, không y tế/tài chính). Content: bài 70+71 XONG cả 3 nền tảng (FB+TikTok hẹn 07/01 07:00 & 12:00). Viết mới + XONG đăng YouTube bài 72, 73, 74 (còn thiếu FB/TikTok, xếp TikTok từ 08/01). Đã kiểm thật qua `pipeline.py status`, không phải báo cáo giả.
 
 ## 2026-12-24
 - 07:57 anh bấm BẬT LẠI agent (đã tắt từ 22/12 22:06).
