@@ -1,26 +1,25 @@
 # Bảng việc của PM
 
-Vòng 25/12 15:5x-16:0x — dọn sự kiện pipe_posted 83 (stale, đã xong từ trước), pipe_posted 77 (FB+TikTok),
-pipe_fix 82 (theo dõi tới khi XONG) + content_make (lịch hết ý tưởng → giao Marketing). ĐÃ XÁC NHẬN QUA
-calendar.md/`pipeline.py status` THẬT:
-- Bài 83: calendar.md đã có đủ FB+TT từ vòng trước — sự kiện trong hộp thư là bản cũ, không làm lại.
-- Bài 77: Content đăng xong FB Reel (hẹn 03/01 12:00, IG Off bug cũ) + TikTok (hẹn 13/01 07:00, nhãn AI
-  kiểm bật thật). calendar.md dòng 77 đã cập nhật.
-- Bài 82: `pipeline.py status 82` → XONG · đăng YouTube (link .../M4BTD0LNMpM) — lỗi dấu "*" lượt trước đã
-  sửa ĐÚNG, không tái phát. Content đăng tiếp FB Reel (hẹn 04/01 19:00, IG Off bug cũ) + TikTok (hẹn 13/01
-  12:00, nhãn AI kiểm bật thật). calendar.md dòng 82 đã cập nhật đủ 3 nền tảng.
-- Hàng đợi TikTok hiện kín tới 13/01/2027 12:00 (bài 82, bài cuối cùng trong hàng chờ).
-- Marketing thêm 8 ý tưởng mới bài 84–89, 91, 92 (bỏ số 90 vì đã dùng cho bài thử hoạt hình), xếp
-  07:00/12:00/19:00/21:30 từ 05/01/2027 07:00 đến 06/01/2027 21:30, nhân rộng khuôn thắng bài 41 (ảnh→bảng)
-  và bài 16/52 (tài liệu→câu hỏi tự kiểm) + vài góc mới (lỗi code, nấu ăn, mâm ngũ quả, dàn slide, CSKH,
-  brainstorm viết tay). Ghi vào `memory/brief.md` mục 00 + calendar.md.
+Vòng 25/12 16:1x — dọn pipe_posted 82 (stale, đã xong cả 3 nền tảng từ vòng trước — xác nhận qua
+calendar.md dòng 82: YouTube+FB 04/01 19:00+TikTok 13/01 12:00) + content_optimize (brief.md mục 1-3 chỉ
+nói đổi hook cho bài SAU, không có bài cũ nào cần sửa tiêu đề/mô tả → theo đúng nhánh "không có gì đáng
+sửa thì viết kịch bản bài kế"). Giao Content viết trọn 8 bài 84–92 theo ý Marketing. ĐÃ XÁC NHẬN THẬT qua
+calendar.md: cả 8 bài (84,85,86,87,88,89,91,92) đều "đã hẹn giờ" YouTube, có link video, giờ đăng
+05/01 07:00 → 06/01 21:30. Link: 84 xpqerfmGRWk, 85 IYX8keiv3Zs, 86 c0Yv8vbFFUA, 87 tZttb0c_iYM,
+88 P6hy_e4RS7I, 89 ia6h1XuxxJk, 91 i6bv7XOgalU, 92 Zr2E1VDrn4M.
+Content tự sửa 3 chỗ lỗi phát hiện khi làm: bài 84 (câu lệnh thử thiếu 1 khoản → tổng sai, đã sửa gọn lại
+đúng; mô tả lỡ ghi "Gemini" trong khi thử bằng Qwen local → sửa lại đúng model), bài 86 (câu trả lời AI
+dính markdown code che bong bóng @thu → thêm "không dùng khối code" vào câu lệnh), bài 88 (Qwen 8B trả lời
+sai khi hỏi rộng phong tục vùng miền — nhầm mãng cầu/đu đủ → thu hẹp câu hỏi, chỉ giữ 1 kết luận chắc chắn
+đã kiểm, lời đọc nhắc tự kiểm thêm).
 
 Việc dở — ƯU TIÊN lượt sau:
-1. Content tiếp tục viết kịch bản bài 84 trở đi (chế độ làm liên tục), dùng ý tưởng Marketing vừa thêm.
+1. 8 bài 84-92 còn thiếu FB Reel + TikTok — dây chuyền sẽ tự gửi `pipe_posted` từng bài, Content hẹn tiếp
+   theo đúng nhịp (TikTok ≤2 bài/ngày cách ≥3h, không đăng dồn).
 2. Theo dõi lỗi Instagram auto-share (toggle "On"/bật lúc soạn nhưng tự tắt khi Schedule) — vẫn chưa rõ
    nguyên nhân, gần như mọi bài đều dính, cần Marketing/PM kiểm cách nối tài khoản trong Meta Business
    Suite khi rảnh (không gấp, không chặn đăng bài).
-3. Lịch ý tưởng chỉ đủ tới bài 92 (~2 ngày) — lượt sau nếu Content tiêu hết, tra thêm ý mới.
+3. Lịch ý tưởng vừa tiêu hết tới bài 92 — lượt sau Marketing cần tra thêm ý mới nếu Content lại hết hàng.
 
 --- lịch sử ---
 Vòng 25/12 15:0x-15:1x — dọn pipe_posted 75,76,78,79,80,81,83 (FB+TikTok) xong cả 7 bài; pipe_fix 82 tìm
