@@ -1,41 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 24/12 16:46 [addd627e] ▶ Bắt đầu (content_make, sonnet)
-- 24/12 16:54 [addd627e] Bài 30: viết kịch bản xong (trợ lý cá nhân gộp mẹo 30 ngày), dời khung 24/12 21:30, pipeline.py add lần 1 mã 3 (thiếu promise mẹo tiếp theo trong ## ket, đã sửa thêm Mẹo 30/30 + mai có mẹo mới), lần 2 mã 0 (ĐÃ NHẬN, cảnh lenh thiếu HÌNH/HỎI/ĐÁP chỉ còn cảnh báo không chặn) — dây chuyền tự thử câu lệnh/dựng/kiểm tra/hẹn giờ YouTube, chưa cần làm gì tiếp
-- 24/12 16:55 [addd627e] ■ Xong: Đã xong vòng này: viết kịch bản bài 30 (gộp mẹo 30 ngày thành 1 câu lệnh "trợ lý cá nhân"), dời khung từ 15/12 (quá hạn) sang 24/12 21:30 — khung Shorts trống gần nhất, Content đã soát + `pipeline.py 
-- 24/12 16:55 ⏭ Hẹn content_optimize lúc 16:55
-- 24/12 16:55 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $27.9 (mức ngày $15), để dành cho làm bài (không mở Claude, 0 token)
-- 24/12 16:55 ⏭ Hẹn mkt_trend lúc 17:55
-- 24/12 16:59 ✔ Dây chuyền bài 30: đã hẹn giờ 24/12 21:30, nghiệm thu bởi AI sonnet ($0.13). Đã hẹn giờ 24/12/2026 21:30: https://youtube.com/shorts/g9-TL4Arad8 · nhãn AI: bật
-- 24/12 17:01 [92a7a1b0] ▶ Bắt đầu (pipe_posted, sonnet)
-- 24/12 17:05 [92a7a1b0] Content: bài 30 - Reel FB đã hẹn giờ THÀNH CÔNG 24/12/2026 21:30 (xác nhận qua Content Library > Scheduled, đúng vị trí giữa bài 51 25/12 07:00 và bài 27 24/12 19:00). Nhãn AI: bật. Share to Instagram: bật lúc soạn nhưng bị khoá Off (không bấm được) khi chọn Schedule - bug cũ đã biết, không phải lỗi mới. Tiếp theo: hẹn TikTok 30/12/2026.
-- 24/12 17:08 [92a7a1b0] Content: bài 30 - TikTok đã hẹn giờ 30/12/2026 12:00 (GMT+7) THÀNH CÔNG - xác nhận qua TikTok Studio trang Bài đăng: '30 tháng 12, 12:00 CH (GMT+7) Saigon', không trùng ngày nào khác (24-29/12 đã đủ nhịp 2 bài/ngày, 30/12 trước đó trống hoàn toàn). Nhãn AI tạo đã bật và xác nhận qua find (ref_213 on). Kiểm tra bản quyền nhạc: Không phát hiện vấn đề nào. Hoàn tất cả 2 nền tảng còn lại cho bài 30 (YouTube đã có sẵn 24/12 21:30). Tiếp theo: cập nhật dòng bài 30 trong content/calendar.md.
-- 24/12 17:12 [92a7a1b0] PM: bài 30 pipe_posted xong — kiểm thật khớp Reel FB 24/12 21:30 + TikTok 30/12 12:00 trong calendar.md, không có việc dở
-- 24/12 17:12 [92a7a1b0] ■ Xong: Xong vòng này: bài 30 đã hoàn tất cả 3 nền tảng — YouTube (24/12 21:30, đã lên trước đó), Reel FB (24/12 21:30), TikTok (30/12 12:00, xếp sau vì 24–29/12 đã kín nhịp 2 bài/ngày). Đã kiểm thật khớp cal
-- 24/12 18:01 ⏭ Bỏ qua Xu hướng — hôm nay đã tiêu $31.4 (mức ngày $15), để dành cho làm bài (không mở Claude, 0 token)
-- 24/12 18:01 ⏭ Hẹn mkt_report lúc 18:01
-- 24/12 18:01 ⏭ Bỏ qua Số liệu — script đã làm, 0 token Claude: số liệu đã gom lúc 14:17 (Claude kiểm lại sau 91 giờ) (không mở Claude, 0 token)
-- 24/12 18:01 ⏭ Hẹn mkt_comments lúc 18:01
-- 24/12 18:01 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $31.4 (mức ngày $15), để dành cho làm bài (không mở Claude, 0 token)
-- 24/12 18:01 ⏭ Hẹn content_make lúc 18:01
-- 24/12 18:01 ⏭ Bỏ qua Sản xuất — hôm nay đã tiêu $31.4, gấp đôi mức ngày — làm tiếp ngày mai (không mở Claude, 0 token)
-- 24/12 18:01 ⏭ Hẹn content_optimize lúc 18:01
-- 24/12 18:01 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $31.4 (mức ngày $15), để dành cho làm bài (không mở Claude, 0 token)
-- 24/12 18:01 ⏭ Hẹn mkt_trend lúc 19:01
-- 24/12 19:16 ⏭ Bỏ qua Xu hướng — hôm nay đã tiêu $31.4 (mức ngày $15), để dành cho làm bài (không mở Claude, 0 token)
-- 24/12 19:16 ⏭ Hẹn mkt_report lúc 19:16
-- 24/12 19:16 ⏭ Bỏ qua Số liệu — script đã làm, 0 token Claude: số liệu đã gom lúc 14:17 (Claude kiểm lại sau 90 giờ) (không mở Claude, 0 token)
-- 24/12 19:16 ⏭ Hẹn mkt_comments lúc 19:16
-- 24/12 19:16 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $31.4 (mức ngày $15), để dành cho làm bài (không mở Claude, 0 token)
-- 24/12 19:16 ⏭ Hẹn content_make lúc 19:16
-- 24/12 19:16 ⏭ Bỏ qua Sản xuất — hôm nay đã tiêu $31.4, gấp đôi mức ngày — làm tiếp ngày mai (không mở Claude, 0 token)
-- 24/12 19:16 ⏭ Hẹn content_optimize lúc 19:16
-- 24/12 19:16 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $31.4 (mức ngày $15), để dành cho làm bài (không mở Claude, 0 token)
-- 24/12 19:16 ⏭ Hẹn mkt_trend lúc 20:16
-- 24/12 19:41 Đã gửi phản hồi TikTok hỏi vì sao 0 view (24/12). Không gửi lại; chờ thông báo trong app.
-- 24/12 19:52 Đã gửi lại phản hồi TikTok về 0 view, có kèm email (24/12, lần 2). Không gửi thêm.
-- 24/12 20:18 ⏭ Bỏ qua Xu hướng — hôm nay đã tiêu $31.4 (mức ngày $15), để dành cho làm bài (không mở Claude, 0 token)
-- 24/12 20:18 ⏭ Hẹn mkt_report lúc 20:18
 - 24/12 20:18 ⏭ Bỏ qua Số liệu — script đã làm, 0 token Claude: đã cập nhật số liệu 48 bài, không có bài thắng mới (Claude kiểm lại sau 89 giờ) (không mở Claude, 0 token)
 - 24/12 20:18 ⏭ Hẹn mkt_comments lúc 20:18
 - 24/12 20:18 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $31.4 (mức ngày $15), để dành cho làm bài (không mở Claude, 0 token)
@@ -80,3 +44,39 @@
 - 24/12 21:18 [f7867c36] Content: bai 57: da hen gio TikTok 31/12/2026 07:00 (doi tu goi y ban dau vi 31/12 12:00 da bi bai Tong ket 2026 chiem cho san). Nhan 'Noi dung do AI tao' bat va kiem qua find truoc khi dang, kiem tra ban quyen nhac khong co van de. Xac nhan qua TikTok Studio > Bai dang: dung vi tri '31 thang 12, 7:00 SA'. Buoc tiep: dang TikTok bai 59 sang 01/01/2027 (vi 31/12 da du 2 bai/ngay: bai Tong ket 12:00 + bai 57 07:00).
 - 24/12 21:21 [f7867c36] Content: bai 59: da hen gio TikTok 01/01/2027 07:00 (31/12 da du 2 bai sau khi xep bai 57, nen chuyen sang ngay ke tiep, van dam bao >=3 tieng cach bai truoc do va khong vuot 2 bai/ngay). Nhan 'Noi dung do AI tao' bat va kiem qua find, kiem tra ban quyen nhac + kiem tra noi dung nhanh deu 'Khong phat hien van de nao'. Xac nhan qua TikTok Studio > Bai dang: dung vi tri '1 thang 1 2027, 7:00 SA'. Ca 2 bai 57+59 da xong FB + TikTok. Cap nhat calendar.md dong 69+71.
 - 24/12 21:25 [f7867c36] PM: xu ly 2 su kien pipe_posted bai 57 + bai 59 - giao Content hen Reel FB cung gio YouTube (28/12 07:00, 30/12 07:00) + TikTok (bai57->31/12 07:00, bai59->01/01/2027 07:00, dung luat >=3h/toi da 2 bai/ngay). Kiem that calendar.md dong 69, 71 khop bao cao. Ghi nhan viec do: bai 58 nghiem thu chua dat (phu de de chu canh ket-qua), day chuyen dang tu chay lien tuc bai 58,60-71 - de luot sau.
+- 24/12 21:25 [f7867c36] ■ Xong: Xong vòng: bài 57 và bài 59 đã hẹn đủ cả 3 nền tảng (YouTube có sẵn, FB Reel cùng giờ YouTube, TikTok dời sang 31/12 07:00 và 01/01/2027 07:00 theo đúng luật nhịp). Đã kiểm thật calendar.md khớp báo c
+- 24/12 21:25 [cfef2cd5] ▶ Bắt đầu (content_make, pipe_fix, user, sonnet)
+- 24/12 21:28 [cfef2cd5] Sửa pipe_fix bài 58: lỗi đè chữ cảnh ket-qua do bong bóng trả lời chỉ thu nhỏ chữ khi >6 dòng, không tính độ dài; bài 58 chỉ 3 dòng nhưng mỗi dòng dài (giải thích 3 món) nên tràn xuống vùng robot/phụ đề. Sửa tools/remotion/src/Video.jsx (Reply: small = lines>6 HOẶC tổng ký tự >220) rồi add lại — dây chuyền đang tự dựng/nghiệm thu lại.
+- 24/12 21:30 ✖ Dây chuyền bài 58, nghiệm thu: Nghiệm thu chưa đạt: 26.4s: Robot và phụ đề 'hợp khẩu vị nào' đè chồng lên bong bóng trả lời AI đã hiện xong, che mất phần cuối câu trả lời thật (mục 3 Crème brûlée bị cắt còn 'không r', đúng ra phải đọc trọn '...không cay, không mặn.'), đồng thời robot che một phần chữ giữa mục 2 và 3 → sửa: thu nh
+- 24/12 21:32 [cfef2cd5] Marketing: da them 12 y tuong moi (bai 60-71) vao content/calendar.md, xep vao 12 khung trong 29/12-01/01, da chuyen Tet/anh/hoc tap/cau lenh doi thuong, khong trung y 01-59, khong dung loat kho noi/bai 34
+- 24/12 21:37 ✖ Dây chuyền bài 58, nghiệm thu: Nghiệm thu chưa đạt: Giây 26.4s (cảnh ket-qua, khung cuối cùng của cảnh): icon robot chồng lên góc dưới-phải hộp ĐÁP, che mất phần cuối dòng cuối '...không mặn.' của món số 3 (Crème brûlée) dù hộp đã hiện xong, không phải hiệu ứng đang bay vào đầu cảnh → sửa: dịch vị trí robot ra ngoài vùng hộp chat
+- 24/12 21:41 [cfef2cd5] Content: bài 60: kịch bản xong (content/scripts/60-loi-chuc-tet-rieng-tung-nguoi.md), đã thử câu lệnh thật qua try_prompt.py (Qwen3 8B, 3 lời chúc Tết khác giọng), pipeline.py add ĐẠT (/usr/bin/bash.052), đang chờ dây chuyền
+- 24/12 21:44 ✖ Dây chuyền bài 60, nghiệm thu: Nghiệm thu chưa đạt: Cảnh ket-qua (~17.9-20.4s): lời đọc nói 'mỗi lời chúc một giọng riêng, không cái nào giống cái nào' nhưng câu trả lời thật hiện trên màn hình cho thấy cả 3 lời chúc đều cùng một giọng trang trọng chung chung; riêng câu cho bạn thân ('xinh đẹp, vui vẻ, gặp may mắn...') hoàn toàn 
+- 24/12 21:46 [cfef2cd5] Content: bài 61: kịch bản xong (content/scripts/61-lich-on-thi-nguoc.md), đã thử câu lệnh thật qua try_prompt.py (Qwen3 8B, lịch ôn 3 môn thi ngược theo ngày), pipeline.py add ĐẠT, đang chờ dây chuyền
+- 24/12 21:46 [cfef2cd5] Content: bài 62: đổi ý khỏi Nano Banana phục chế ảnh (cần thử bằng ảnh thật trên Chrome, PM cho phép đổi ý an toàn hơn) sang concept chụp ảnh Tết theo số người/chỗ chụp (câu lệnh text, tự thử được). Kịch bản content/scripts/62-concept-anh-tet-theo-so-nguoi.md, đã thử qua try_prompt.py (Qwen3 8B, rút gọn 1 dòng/concept để bong bóng không tràn chữ), pipeline.py add ĐẠT, đang chờ dây chuyền
+- 24/12 21:49 ✔ Dây chuyền bài 61: đã hẹn giờ 29/12 19:00, nghiệm thu bởi AI sonnet ($0.18). Đã hẹn giờ 29/12/2026 19:00: https://youtube.com/shorts/-JUuc0ZNS3A · nhãn AI: bật
+- 24/12 21:49 [cfef2cd5] Content: bài 63: kịch bản xong (content/scripts/63-thuc-don-giam-can-calo.md), đã thử câu lệnh thật qua try_prompt.py (Qwen3 8B, thực đơn giảm cân theo calo — AI chỉ ra 6/7 ngày, đã ghi rõ lỗi này vào mô tả+lời đọc), pipeline.py add ĐẠT, đang chờ dây chuyền. XONG CẢ 4 BÀI 60-63 theo PM giao.
+- 24/12 21:52 ✔ Dây chuyền bài 62: đã hẹn giờ 29/12 21:30, nghiệm thu bởi AI sonnet ($0.19). Đã hẹn giờ 29/12/2026 21:30: https://youtube.com/shorts/DTaNu9awnig · nhãn AI: bật
+- 24/12 21:54 [cfef2cd5] PM: sửa 2 pipe_fix - bài 58 (đè chữ robot/phụ đề) do render.finished() không phát hiện renderer code đổi (chỉ so mtime script vs mp4, không biết tools/remotion/src/Video.jsx vừa sửa) nên lần add trước dùng lại video cũ lỗi; sửa triệt để: khi câu trả lời thật dài (>220 ký tự) ẩn hẳn robot+phụ đề, mở rộng khung chữ (Video.jsx AnimScene) + đổi lời đọc ket-qua từ 'Gemini dịch' thành 'AI dịch' (khớp tested: Qwen3 8B) — việc sửa content này tự làm mtime script mới hơn mp4 nên add lại ép dựng thật. Bài 60: lời đọc 'mỗi lời chúc 1 giọng riêng, không cái nào giống cái nào' không đúng thực tế (câu trả lời thật bạn-thân không hài hước như lệnh yêu cầu) → đổi lời đọc thành câu trung thực, không khẳng định giọng khác biệt. Cả 2 đã add lại, đang chạy dây chuyền.
+- 24/12 21:56 ✔ Dây chuyền bài 58: đã hẹn giờ 29/12 07:00, nghiệm thu bởi AI sonnet ($0.81). Đã hẹn giờ 29/12/2026 07:00: https://youtube.com/shorts/2khj3p1W5MQ · nhãn AI: bật
+- 24/12 21:58 ✔ Dây chuyền bài 60: đã hẹn giờ 29/12 12:00, nghiệm thu bởi AI sonnet ($0.30). Đã hẹn giờ 29/12/2026 12:00: https://youtube.com/shorts/TxUNvPtViMg · nhãn AI: bật
+- 24/12 21:59 [cfef2cd5] ⏸ Gói Claude hết lượt, 23:52 24/12 tự làm tiếp.
+- 24/12 21:59 [4dda985b] ▶ Bắt đầu (pipe_fix, pipe_posted, sonnet)
+- 24/12 21:59 [4dda985b] ⏸ Gói Claude hết lượt, 23:52 24/12 tự làm tiếp.
+- 24/12 22:16 [9eb8003e] ▶ Bắt đầu (user, sonnet)
+- 24/12 22:16 [9eb8003e] ⏸ Gói Claude hết lượt, 23:52 24/12 tự làm tiếp.
+- 25/12 08:25 [dd60ee80] ▶ Bắt đầu (content_make, pipe_fix, pipe_posted, user, sonnet)
+- 25/12 08:30 [dd60ee80] Content: bài 63 CŨ (thực đơn giảm cân calo) bị PM chặn - BỎ HẲN, không sửa/add lại. Đổi ý mới: agenda họp chia theo phút. Đã sửa calendar.md dòng 63 (ý tưởng) + viết kịch bản content/scripts/63-agenda-hop-chia-phut.md. Tiếp theo: try_prompt.py rồi pipeline.py add.
+- 25/12 08:35 [dd60ee80] Content: bài 63 MỚI (agenda họp chia phút) - kịch bản content/scripts/63-agenda-hop-chia-phut.md, try_prompt.py thử qwen3:8b (content/tested/63-agenda-hop-chia-phut.md, AI chia tổng 25 phút dù xin 30 - ghi thật vào lời đọc+mô tả), pipeline.py add ĐẠT lần 2 (lần 1 bị soát kịch bản chặn vì hook ĐỌC dài >2s, đã rút gọn). calendar.md dòng 63 đã sửa đúng ý mới, đang chờ dây chuyền tự dựng/đăng. Bài cũ 63-thuc-don-giam-can-calo.md BỎ HẲN theo lệnh PM.
+- 25/12 08:40 [dd60ee80] Content: bài 64 (dọn nhà Tết theo phòng): kịch bản content/scripts/64-don-nha-tet-theo-phong.md, try_prompt.py thử qwen3:8b (content/tested/64-don-nha-tet-theo-phong.md, AI chia đủ 7 ngày nhưng vài ngày giữa lặp 'dọn thêm' - ghi thật vào lời đọc+mô tả), pipeline.py add ĐẠT lần 3 (lần 1 hook nêu vấn đề trước kết quả, lần 2 cảnh báo CHỮ hook gộp 2 ý nhưng vẫn cho dựng), đang chờ dây chuyền. Tiếp theo: bài 65 (caption bán hàng 3 giọng).
+- 25/12 08:41 ✔ Dây chuyền bài 63: đã hẹn giờ 30/12 12:00, nghiệm thu bởi AI sonnet ($0.14). Đã hẹn giờ 30/12/2026 12:00: https://youtube.com/shorts/pC81BGv4PLo · nhãn AI: bật
+- 25/12 08:43 [dd60ee80] Content: bài 65 (caption bán hàng 3 giọng): kịch bản content/scripts/65-caption-ban-hang-3-giong.md, try_prompt.py thử qwen3:8b (content/tested/65-caption-ban-hang-3-giong.md, AI ra 3 bản nhưng giọng còn khá giống nhau - ghi thật, dùng ĐÁP thủ công trích 3 câu mở đầu thật của từng bản thay vì @thu vì macro chỉ lấy n dòng liên tiếp = cả 1 bản chứ không phải 1 dòng/giọng), pipeline.py add ĐẠT lần 1. XONG cả 3 bài (63 mới, 64, 65) theo PM giao, đang chờ dây chuyền tự dựng/kiểm tra/hẹn giờ YouTube. DỪNG tại đây.
+- 25/12 08:45 ✔ Dây chuyền bài 64: đã hẹn giờ 30/12 19:00, nghiệm thu bởi AI sonnet ($0.16). Đã hẹn giờ 30/12/2026 19:00: https://youtube.com/shorts/5X0p-Ql-UC0 · nhãn AI: bật
+- 25/12 08:50 ✔ Dây chuyền bài 65: đã hẹn giờ 30/12 21:30, nghiệm thu bởi AI sonnet ($0.20). Đã hẹn giờ 30/12/2026 21:30: https://youtube.com/shorts/HhztXDelg4w · nhãn AI: bật
+- 25/12 08:50 [dd60ee80] Content: bài 58 xong FB (hẹn 29/12 07:00, nhãn AI bật, IG Off do bug Schedule) + TikTok (hẹn 01/01/2027 12:00, nhãn AI xác nhận qua find, kiểm tra bản quyền/nội dung đạt). Đã cập nhật content/calendar.md. Bài 58 hoàn tất cả 3 nền tảng.
+- 25/12 08:51 [dd60ee80] Content: bài 60 xong FB (hẹn 29/12 12:00, nhãn AI bật, IG Off do bug Schedule) + TikTok (hẹn 02/01/2027 07:00, nhãn AI xác nhận qua find, kiểm tra bản quyền/nội dung đạt). Đã cập nhật content/calendar.md. Bài 60 hoàn tất cả 3 nền tảng.
+- 25/12 08:51 [dd60ee80] Content: bài 61 xong FB (hẹn 29/12 19:00, nhãn AI bật, IG Off do bug Schedule) + TikTok (hẹn 02/01/2027 12:00, nhãn AI xác nhận qua find, kiểm tra bản quyền/nội dung đạt). Đã cập nhật content/calendar.md. Bài 61 hoàn tất cả 3 nền tảng.
+- 25/12 08:51 [dd60ee80] Content: bài 62 xong FB (hẹn 29/12 21:30, nhãn AI bật, IG Off do bug Schedule) + TikTok (hẹn 03/01/2027 07:00, nhãn AI xác nhận qua find, kiểm tra bản quyền/nội dung đạt). Đã cập nhật content/calendar.md. Bài 62 hoàn tất cả 3 nền tảng — xong trọn 4 bài (58, 60, 61, 62) được giao.
+- 25/12 08:56 [dd60ee80] Content: bài 66: kịch bản có sẵn (content/scripts/66-flashcard-on-lap-cach-quang.md), đã thử câu lệnh qua try_prompt.py (Qwen3 8B, chương hệ tuần hoàn máu → 8 thẻ flashcard + lịch ôn ngày 2/7/14, khớp lời đọc), cập nhật tested: trong frontmatter, pipeline.py add ĐẠT (soát kịch bản $0.049), đang chờ dây chuyền. Tiếp theo: bài 67 (ảnh tủ lạnh) — không có ảnh thật để thử, xem xét đổi ý theo chỉ đạo PM.
+- 25/12 09:00 ✔ Dây chuyền bài 66: đã hẹn giờ 31/12 07:00, nghiệm thu bởi AI sonnet ($0.16). Đã hẹn giờ 31/12/2026 07:00: https://youtube.com/shorts/l59Ezxe0XVI · nhãn AI: bật
+- 25/12 09:00 [dd60ee80] Content: bài 67: đổi ý từ 'chụp ảnh tủ lạnh' (không có ảnh thật để thử Gemini/ChatGPT, PM cho phép đổi như tiền lệ bài 62) sang 'gõ tên nguyên liệu còn lại' (text thuần, tự thử được). Đã cập nhật content/calendar.md dòng 67 + viết kịch bản content/scripts/67-nguyen-lieu-con-lai-mon-an.md, thử câu lệnh qua try_prompt.py (Qwen3 8B, nguyên liệu mẫu thịt/rau/trứng/cà rốt/hành lá → 3 món, mỗi món chỉ dùng MỘT PHẦN nguyên liệu chứ không phải tất cả — đã sửa lời đọc+mô tả cho đúng thực tế), pipeline.py add ĐẠT (soát kịch bản $0.049), đang chờ dây chuyền (hàng sau bài 66). XONG cả 2 bài 66, 67 theo PM giao trong phiên này. Bài 66 dây chuyền đang chạy (đang dựng/đăng YouTube, $0.16). DỪNG tại đây theo chỉ đạo, không làm tiếp 68-71.

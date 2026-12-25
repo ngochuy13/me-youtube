@@ -1,35 +1,34 @@
 # Bảng việc của PM
 
-Vòng 24/12 21:2x — 2 sự kiện hàng đợi: pipe_posted bài 59 + pipe_fix... (thực ra là pipe_posted bài 57 + 59).
-- Bài 57: giao Content hẹn Reel FB 28/12 07:00 (cùng giờ YouTube, IG Off — bug cũ) + TikTok 31/12 07:00
-  (28/12 và 30/12 đã kín nhịp TikTok). ĐÃ KIỂM THẬT calendar.md dòng 69 khớp báo cáo. XONG cả 3 nền tảng.
-- Bài 59: giao Content hẹn Reel FB 30/12 07:00 (cùng giờ YouTube, IG Off — bug cũ) + TikTok 01/01/2027
-  07:00 (31/12 đã đủ 2 bài sau khi xếp bài 57 + 1 bài có sẵn "Tổng kết 2026" 12:00, dời sang ngày kế, vẫn
-  giữ ≥3 tiếng, tối đa 2 bài/ngày). ĐÃ KIỂM THẬT calendar.md dòng 71 khớp báo cáo. XONG cả 3 nền tảng.
-
-Nhịp TikTok hiện tại (để lượt sau tránh trùng): 24/12 kín (20+29), 25/12 kín (16+51), 26/12 kín (22+23),
-27/12 kín (19+28), 28/12 kín (54+55), 29/12 kín (50@12:00+40@19:00), 30/12 kín (bài30@12:00+bài56@19:00),
-31/12 kín (bài57@07:00 + "Tổng kết 2026"@12:00), 01/01/2027: bài59@07:00 (mới thêm lượt này), còn trống
-các khung khác; 02/01/2027 trở đi trống hoàn toàn.
+Vòng 25/12 08:2x-09:0x [dd60ee80] — dọn hàng đợi tồn từ đêm 24/12 + tiếp "làm liên tục" 63-71.
+- pipe_fix bài 58/60 (lần 1-3/3) trong hàng đợi đã STALE — phiên trước (cfef2cd5) tự sửa và dây chuyền đã
+  đăng xong trước khi phiên này bắt đầu (xác nhận qua pipeline.py status + progress.md). Không làm lại.
+- PM tự sửa calendar.md dòng 62: mô tả cũ "phục chế ảnh cũ" sai, đổi đúng thành "3 concept chụp ảnh Tết"
+  khớp video thật đã đăng (youtube.com/shorts/DTaNu9awnig).
+- [user] Bài 63 "giảm cân/calo" bị chặn (tư vấn sức khoẻ, trái CLAUDE.md mục 2) → giao Content bỏ hẳn,
+  thay ý mới. Từ nay cấm hẳn đề tài giảm cân/calo/sức khoẻ/đầu tư, không chỉ riêng bài 63.
+- Giao Content (2 vòng song song, không đụng Chrome cùng lúc):
+  1) pipe_posted bài 58/60/61/62: FB Reel hẹn cùng giờ YouTube (29/12) + TikTok (tự kiểm Studio thật,
+     xếp 1-3/1/2027 vì 25/12-1/1 đã kín 2 bài/ngày) — XONG cả 4 bài, đã kiểm thật calendar.md khớp.
+  2) content_make: bài 63 (ý mới "agenda họp chia phút", pC81BGv4PLo) + 64 "dọn nhà Tết" (5X0p-Ql-UC0) +
+     65 "caption bán hàng 3 giọng" (HhztXDelg4w) — cả 3 đã hẹn YouTube 30/12. Sau đó thêm vòng 66
+     "flashcard ôn cách quãng" (l59Ezxe0XVI, đã hẹn 31/12 07:00) + 67 "nguyên liệu còn lại → món ăn"
+     (đổi từ "ảnh tủ lạnh" vì không có ảnh thật để thử, theo tiền lệ bài 62; đang dựng, chưa có link).
+- Đã kiểm THẬT mọi báo cáo team qua pipeline.py status + progress.md trước khi tin (không có sai lệch).
 
 Việc dở — ƯU TIÊN lượt sau:
-1. Bài 58 (29/12 07:00): dây chuyền báo nghiệm thu CHƯA ĐẠT lúc 21:05 (robot + phụ đề đè chữ "ặn" trong
-   "không mặn" ở cảnh ket-qua, scene 6 món Crème brûlée bị che). Trạng thái calendar hiện "video xong" —
-   cần kiểm `pipeline.py status` / progress.md xem đã tự sửa & add lại chưa, chưa thì PM tự sửa theo đúng
-   luật pipe_fix (không giao team) rồi add lại.
-2. Dây chuyền đang "Bật làm liên tục" từ 21:08: bài 58, 60-71 — nhiều bài sẽ tự sinh sự kiện pipe_fix/
-   pipe_posted các lượt sau; đọc progress.md trước khi giao lại team để tránh trùng việc.
-3. Lịch vẫn có thể thiếu ý tưởng ở các khung xa (kiểm ≥12 dòng "ý tưởng" phía trước khi cần).
-2b. TikTok bài 54 (28/12 12:00) còn CHỜ ANH quyết xoá/đăng lại bản lỗi cũ — đừng tự xử lý.
+1. Bài 67: chờ dây chuyền xong (status lúc kết thúc vòng: "đang chạy · dựng video"). Xong thì tự sinh
+   pipe_posted — giao Content làm FB+TikTok như các bài trước.
+2. pipe_posted sẽ đến cho bài 63, 64, 65, 66 (và 67) khi dây chuyền đăng YouTube xong — nhớ giao Content
+   làm FB+TikTok, TikTok tiếp tục xếp từ 3-4/1/2027 trở đi (nhịp 2 bài/ngày, ≥3 tiếng, không dồn).
+3. Bài 68, 69, 70, 71 vẫn "ý tưởng", chưa viết kịch bản — Content làm tiếp theo chế độ làm liên tục,
+   mỗi vòng 2-3 bài, kiểm pipeline.py status trước để tránh trùng việc.
+4. Lịch vẫn đủ ≥12 dòng ý tưởng phía trước (68-71 + sau đó); chưa cần Marketing thêm ý mới ngay.
 
 --- lịch sử ---
-Vòng 24/12 20:5x — pipe_posted bài 56 xong 3 nền tảng; bài 57 (pipe_fix) PM tự sửa ĐÁP cảnh ket-qua rồi
-add lại ĐẠT, hẹn YouTube 28/12 07:00.
-Vòng 24/12 20:2x — Marketing thêm 4 ý tưởng MỚI (56-59, 27-30/12 07:00); Content viết đủ 4 kịch bản
-style:anim, add lần 1 bị mã 3 (thiếu chi tiết nhỏ), sửa rồi add lại ĐẠT cả 4; bài 56 hẹn YouTube xong lượt
-đó, 57/58/59 lúc đó còn đang chạy dây chuyền.
-Vòng 24/12 17:01 — pipe_posted bài 30: Reel FB + TikTok xong cả 3 nền tảng.
-Vòng 22/12 trở về trước: xem lịch sử git (memory/board.md các commit cũ) nếu cần.
+Vòng 24/12 21:2x — pipe_posted bài 57 + 59 xong cả 3 nền tảng; dây chuyền tự chạy liên tục 58, 60-71 bắt
+đầu từ 21:08, nhiều pipe_fix (bài 58, 60) + pipe_posted (bài 56-62) được PM/Content xử lý trước khi hết
+lượt Claude 21:59-22:16 (tự nối lại 23:52).
 SỰ CỐ QUY TRÌNH (ghi nhớ): SendMessage resume agent cũ mặc định chạy NỀN — nếu PM kết thúc lượt ngay thì
 nhận báo cáo giả. Luôn dùng Agent mới + run_in_background:false, và LUÔN kiểm progress.md/calendar.md/file
 thật trước khi tin báo cáo của team.

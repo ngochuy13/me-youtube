@@ -14,6 +14,13 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 
 ---
 
+## 2026-12-25
+- 08:25 Xử lý hàng đợi đêm 24/12: pipe_fix bài 58/60 đã tự sửa+đăng từ phiên trước (xác nhận XONG qua pipeline status, không làm lại). Sửa calendar.md dòng 62 (mô tả cũ "phục chế ảnh" sai, đổi đúng thành "3 concept chụp ảnh Tết" khớp video thật).
+- 08:30-08:51 Content: bài 63 "giảm cân/calo" PM chặn (trái luật y tế) → bỏ hẳn, thay ý mới "agenda họp chia phút" (youtube.com/shorts/pC81BGv4PLo, 30/12 12:00). Bài 64 "dọn nhà Tết" (shorts/5X0p-Ql-UC0, 30/12 19:00), bài 65 "caption bán hàng 3 giọng" (shorts/HhztXDelg4w, 30/12 21:30) — cả 3 đã hẹn YouTube.
+- 08:50-08:51 pipe_posted bài 58/60/61/62: xong cả FB Reel (hẹn cùng giờ YouTube 29/12) + TikTok (dời sang 1-3/1/2027 vì 25/12-1/1 đã kín nhịp 2 bài/ngày, tự kiểm Studio thật trước khi xếp).
+- 08:56-09:00 Content tiếp bài 66 "flashcard ôn lặp cách quãng" (shorts/l59Ezxe0XVI, 31/12 07:00). Bài 67 "ảnh tủ lạnh" không có ảnh thật để thử → đổi sang "gõ nguyên liệu còn lại" (text thuần), đang dựng.
+- Việc cần anh: (không có). Còn lại: bài 67 chờ dây chuyền xong; bài 63-67 cần FB/TikTok (pipe_posted lượt sau); bài 68-71 còn "ý tưởng" chưa viết kịch bản.
+
 ## 2026-12-24
 - 07:57 anh bấm BẬT LẠI agent (đã tắt từ 22/12 22:06).
 - 07:59 mkt_trend: lịch chỉ còn 2 dòng "ý tưởng" khả dụng thật (26, 30) — giao Marketing tra xu hướng gấp. Kiểm 3 ứng viên script: loại Gemini Computer Use (vẫn Mac/vài nước) và Gemini gọi điện (cần gọi thật, không demo bằng Chrome); chọn "Nhập bộ nhớ vào Gemini" (gemini.google.com/import, free, đã tự thử nút bấm thật qua Chrome). Thêm bài 54 (25/12 07:00, nguồn ChatGPT) + bài 55 (25/12 12:00, nguồn Claude) vào calendar.md — đã kiểm file thật. docs/research.md + brief.md cập nhật mục Trend 24/12.

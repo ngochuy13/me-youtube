@@ -32,7 +32,7 @@ GIỮ: 8
 ## ket-qua
 HỎI: (dán ảnh thực đơn, 3 món mẫu tiếng Pháp)
 ĐÁP: @thu 6
-ĐỌC: Đây là mình thử với ba món mẫu — Gemini dịch tên từng món và nói rõ nó làm từ gì, hợp khẩu vị nào.
+ĐỌC: Đây là mình thử với ba món mẫu — AI dịch tên từng món và nói rõ nó làm từ gì, hợp khẩu vị nào.
 
 ## ket
 CHỮ:

@@ -332,10 +332,12 @@ const Reply = ({ t, lines, dur, speech, first, delay }) => {
   const f = useCurrentFrame();
   const a = delay + 14, b = Math.max(a + lines.length * 8, Math.min(speech || dur, dur) * FPS * 0.8);
   const at = (i) => a + ((b - a) * i) / lines.length;   // dòng i hiện dần theo lời đọc
-  // > 6 dòng (vd. thực đơn 7 ngày) thì chữ nhỏ lại, không thì bong bóng đè robot và phụ đề
+  // > 6 dòng (vd. thực đơn 7 ngày) HOẶC vài dòng nhưng dài (vd. 3 món ăn giải thích kỹ, bài 58) thì chữ
+  // nhỏ lại, không thì bong bóng đè robot và phụ đề
   const dots = !first && f >= delay && f < a;
+  const small = lines.length > 6 || lines.join(" ").length > 220;
   return (
-    <Bubble t={t} delay={delay} first={first} small={lines.length > 6}>
+    <Bubble t={t} delay={delay} first={first} small={small}>
       {dots ? (
         <span style={{ display: "inline-flex", gap: 16, padding: "10px 6px" }}>
           {[0, 1, 2].map((k) => (
@@ -360,8 +362,12 @@ const AnimScene = ({ sc, t, anim, first, last, long, flip }) => {
   // câu lệnh dài (bài 54: 600 ký tự): chữ nhỏ lại, bỏ robot + biểu tượng, không thì che mất chữ người xem cần chụp
   const n = long ? 0 : (sc.prompt || "").length;
   const wide = n > 330;
+  // trả lời thật dài dù ít dòng (bài 58: 3 món ăn giải thích kỹ) tràn xuống đè robot/phụ đề → nhường
+  // hẳn chỗ cho câu trả lời: bỏ robot, lùi phụ đề, mở rộng khung chữ
+  const replyLen = (sc.ask || "").length + (sc.reply || []).join(" ").length;
+  const heavy = !long && replyLen > 220;
   const box = long ? { [flip ? "right" : "left"]: 540, [flip ? "left" : "right"]: 90, top: 190, bottom: 190 }
-    : { left: M, right: M, top: 290, bottom: 820 };
+    : { left: M, right: M, top: 290, bottom: heavy ? 280 : 820 };
   const bot = long ? { [flip ? "right" : "left"]: 90, bottom: 190 } : { ...(chat ? { right: 50 } : { left: 50 }), bottom: 430 };
   return (
     <AbsoluteFill>
@@ -373,16 +379,16 @@ const AnimScene = ({ sc, t, anim, first, last, long, flip }) => {
         ) : sc.text.length ? (
           <div>{sc.text.map((ln, i) => <Line key={i} ln={ln} i={i} t={t} anim={anim} first={first} last={last} />)}</div>
         ) : null}
-        {sc.icons && !wide ? <Icons t={t} icons={sc.icons} first={first} big={!chat && !sc.text.length} /> : null}
+        {sc.icons && !wide && !heavy ? <Icons t={t} icons={sc.icons} first={first} big={!chat && !sc.text.length} /> : null}
         {sc.ask ? <Bubble t={t} me delay={6} first={first}>{sc.ask}</Bubble> : null}
         {sc.reply?.length ? <Reply t={t} lines={sc.reply} dur={sc.dur} speech={sc.speech} first={first}
           delay={sc.ask ? 22 : 6} /> : null}
       </div>
-      {wide ? null : <div style={{ position: "absolute", ...bot,
+      {wide || heavy ? null : <div style={{ position: "absolute", ...bot,
         filter: `drop-shadow(0 20px 26px rgba(0,0,0,${t.dark ? 0.5 : 0.25}))` }}>
         <Robot t={t} talking={talking} wave={last || (first && f < 40)} size={long ? 400 : 300} />
       </div>}
-      {sc.voice ? <Captions t={t} voice={sc.voice} speech={sc.speech} long={long} /> : null}
+      {sc.voice && !heavy ? <Captions t={t} voice={sc.voice} speech={sc.speech} long={long} /> : null}
     </AbsoluteFill>
   );
 };

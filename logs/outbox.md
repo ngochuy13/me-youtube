@@ -28,3 +28,6 @@
 - 20/12 15:34 [msg] Agent đang tiết kiệm token: 5 giờ qua đã tiêu $8.3. Việc ít quan trọng tạm dừng; bài đã hẹn giờ vẫn lên bình thường.
 - 21/12 13:17 [msg] Agent làm liên tục xong: các bài 45, 32, 43, 46, 47, 20 đã hẹn giờ/đăng hết.
 - 24/12 11:47 [msg] Agent làm liên tục xong: các bài 55, 26 đã hẹn giờ/đăng hết.
+- 24/12 21:59 [alert] Gói Claude hết lượt, 23:52 24/12 tự làm tiếp. Bài đã hẹn giờ vẫn lên bình thường.
+- 24/12 21:59 [alert] Gói Claude hết lượt, 23:52 24/12 tự làm tiếp. Bài đã hẹn giờ vẫn lên bình thường.
+- 24/12 22:16 [alert] Gói Claude hết lượt, 23:52 24/12 tự làm tiếp. Bài đã hẹn giờ vẫn lên bình thường.
