@@ -22,6 +22,7 @@ Lệnh:
   note "<tiến độ>"             agent ghi 1 bước vừa xong vào memory/progress.md (tắt máy vẫn còn)
   status                       xem hộp thư, hẹn giờ, tiến độ, lần chạy gần nhất
   run-now                      chạy worker ngay (bỏ qua thời gian chờ gom)
+  plan-reset [ISO | off]       anh vừa đặt lại hạn mức gói giữa tuần → đếm tiền tuần lại từ lúc đó (trống = bây giờ)
   web [cổng]                   trang theo dõi trên máy: http://127.0.0.1:8765 (từng vòng, từng việc, kết quả)
 """
 import datetime as dt
@@ -523,10 +524,24 @@ WINDOW_USD = float(os.environ.get("AGENT_5H_USD", "8"))       # tối đa trong 
 RESET_WD, RESET_H = 3, 4                                       # thứ Năm 04:00
 
 
-def week_start():
+PLAN_RESET = ROOT / "state/plan_reset"                         # lúc anh bấm "Đặt lại miễn phí" (agent.py plan-reset)
+
+
+def plan_week():
+    """Mốc 04:00 thứ Năm gần nhất: tuần hạn mức theo lịch của gói."""
     n = NOW()
     d = n.replace(hour=RESET_H, minute=0, second=0, microsecond=0) - dt.timedelta(days=(n.weekday() - RESET_WD) % 7)
     return d if d <= n else d - dt.timedelta(days=7)
+
+
+def week_start():
+    """Tính tiền tuần từ lúc nào: đầu tuần, hoặc lúc anh đặt lại hạn mức nếu bấm trong tuần này."""
+    d = plan_week()
+    try:
+        r = dt.datetime.fromisoformat(PLAN_RESET.read_text(encoding="utf-8").strip())
+    except (OSError, ValueError):
+        return d
+    return r if d < r <= NOW() else d
 
 
 def spent(c, since):
@@ -539,11 +554,12 @@ def budget_gate(c, typ):
     ws, n = week_start(), NOW()
     today0 = max(ws, n.replace(hour=0, minute=0, second=0, microsecond=0))
     week, today, win = spent(c, ws), spent(c, today0), spent(c, n - dt.timedelta(hours=5))
-    days_left = max(1.0, (ws + dt.timedelta(days=7) - today0).total_seconds() / 86400)
+    end = plan_week() + dt.timedelta(days=7)       # đặt lại giữa tuần không dời ngày hết tuần
+    days_left = max(1.0, (end - today0).total_seconds() / 86400)
     day = max(0.0, WEEK_USD - (week - today)) / days_left
     why = None
     if week >= WEEK_USD:
-        why = f"hết ngân sách tuần (${week:.0f}/${WEEK_USD:.0f}, đặt lại {ws + dt.timedelta(days=7):%d/%m %H:%M})"
+        why = f"hết ngân sách tuần (${week:.0f}/${WEEK_USD:.0f}, đặt lại {end:%d/%m %H:%M})"
     elif typ == "content_make" and sprint_get(c):
         return None                    # làm liên tục: chỉ còn mức tuần chặn
     elif win >= WINDOW_USD:
@@ -1099,6 +1115,15 @@ def main():
         fire_timers(c)
         print(worker(c, force=True))
         dispatch(c)
+    elif cmd == "plan-reset":
+        if a and a[0] == "off":
+            PLAN_RESET.unlink(missing_ok=True)
+        else:
+            when = dt.datetime.fromisoformat(a[0]) if a else NOW()
+            if when > NOW():
+                sys.exit("Giờ đặt lại không được ở tương lai.")
+            PLAN_RESET.write_text(when.isoformat(), encoding="utf-8")
+        print(f"Đếm tiền tuần từ {week_start():%d/%m %H:%M}: ${spent(c, week_start()):.1f}/${WEEK_USD:.0f}")
     elif cmd == "note":
         note(" ".join(a), os.environ.get("AGENT_SESSION", ""))
         print("Đã ghi tiến độ.")
