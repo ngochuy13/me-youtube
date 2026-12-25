@@ -1,27 +1,31 @@
 # Bảng việc của PM
 
-Vòng 25/12 14:2x-15:xx — tiếp "chạy hết tốc lực": xử lý pipe_posted 72-74 (FB+TikTok) + content_make
-75-83 (kịch bản mới). ĐÃ XÁC NHẬN QUA calendar.md/`pipeline.py status` THẬT:
-- Bài 72, 73, 74: XONG cả 3 nền tảng — YouTube (đã hẹn 02/01 07:00/12:00/19:00), FB hẹn cùng giờ, TikTok
-  hẹn 08/01 07:00 · 08/01 12:00 · 09/01 07:00 (đúng nhịp ≤2 bài/ngày cách ≥3h, nối sau bài 71 07/01 12:00).
-- Bài 75, 76, 78, 79, 80: XONG đăng YouTube (dây chuyền tự dựng/nghiệm thu/hẹn giờ) — CÒN THIẾU FB+TikTok.
-- Bài 81: đang dựng/nghiệm thu. Bài 82, 83: đã `pipeline.py add` ĐẠT, chờ dây chuyền chạy.
-- Bài 77: nghiệm thu bắt lỗi DỰNG THẬT (không phải đọc sai) — chữ "ỉ" trong "không chỉ" mất dấu hỏi khi
-  hiện trong bong bóng ĐÁP cỡ nhỏ (small=true, theme chanh/Verdana, fontSize 38/weight 600). PM đã xác
-  nhận bằng mắt qua ảnh QA, đổi `theme: chanh` → `giay` (Cambria) rồi `pipeline.py add` lại — đang chờ
-  kết quả. CHƯA RÕ lỗi do riêng font Verdana hay do Chromium/Remotion cắt dấu hook-above ở cỡ chữ nhỏ nói
-  chung — nếu bài 77 (giay) vẫn mất dấu thì là lỗi rộng hơn, cần báo anh sửa `Video.jsx` (Bubble/Reply).
+Vòng 25/12 15:0x-15:1x — dọn sự kiện pipe_posted 75,76,78,79,80,81,83 (FB+TikTok) + pipe_fix 77, 82 +
+content_make (đã hết việc để viết). ĐÃ XÁC NHẬN QUA calendar.md/`pipeline.py status` THẬT:
+- Bài 75, 76, 78, 79, 80, 81, 83: XONG cả 3 nền tảng — FB Reel hẹn cùng giờ YouTube (IG vẫn lỗi cũ "On"
+  nhưng không nhận bài), TikTok hẹn tiếp nhịp 2 bài/ngày cách ≥3h sau bài 74 (09/01 12:00 · 10/01 07:00 ·
+  10/01 12:00 · 11/01 07:00 · 11/01 12:00 · 12/01 07:00 · 12/01 12:00), đã kiểm nhãn AI qua `find`.
+- Bài 77: XONG qua dây chuyền (đổi `theme: chanh` → `giay` sửa lỗi mất dấu "ỉ" trong bong bóng ĐÁP nhỏ).
+- Bài 82: SỬA 2 LỖI THẬT trong code dựng (không phải lỗi kịch bản):
+  1. `tools/make_video.py:515` `load_replies()` dùng regex `[*#\`]+` xoá MỌI dấu `*` trong câu trả lời
+     thật — ăn luôn dấu nhân trong công thức `(7 * 2 - 8) / 1 = 6`. Đổi thành `\*\*+|#+|\`+` (chỉ xoá
+     markdown `**`/`#`/backtick, giữ dấu `*` đơn).
+  2. `tools/render.py` `step_dung()` dùng `finished()` so mtime kịch bản vs mp4 cũ để quyết định dựng
+     lại — sửa CODE dựng không đổi mtime kịch bản nên bị coi "đã dựng xong", dùng lại video cache cũ
+     (vẫn còn lỗi) dù đã sửa code. Phải `touch` lại kịch bản trước khi `pipeline.py add` mỗi khi lỗi
+     được sửa ở PHÍA CODE (make_video.py/render.py/Video.jsx), không chỉ sửa nội dung kịch bản.
+  Đã touch + add lại lần 2, đang chạy dựng video thật với code đã sửa — CHƯA XÁC NHẬN ĐẠT.
 
 Việc dở — ƯU TIÊN lượt sau:
-1. pipe_posted sẽ đến cho bài 75, 76, 78, 79, 80 (và 81-83 khi xong) → giao Content làm FB Reel (hẹn cùng
-   giờ YouTube) + TikTok (tiếp nhịp sau bài 74 09/01 07:00, kiểm hàng đợi thật qua TikTok Studio).
-2. Theo dõi bài 77: `pipeline.py status 77` — nếu lại "CHỜ SỬA KỊCH BẢN" vì mất dấu "ỉ" dù đã đổi theme
-   thì đây là lỗi renderer rộng (không phải lỗi script/font riêng) → báo anh, không tự đoán sửa thêm.
-3. Lịch 72-83 đã dùng hết (không còn "ý tưởng" sau bài 83) → lượt sau cần giao Marketing thêm ý mới.
-4. Bài 81-83 còn đang chạy nền trong dây chuyền lúc kết thúc lượt này — không phải lỗi, chỉ cần
-   `pipeline.py status` lượt sau để xem kết quả, không add lại.
+1. `pipeline.py status 82` — nếu vẫn mất dấu "*" dù đã sửa 2 lỗi trên thì KHÔNG tự đoán sửa thêm,
+   báo anh (có thể lỗi ở `qa_video.py`/bước nghiệm thu AI đọc nhầm, không phải renderer).
+2. Lịch content/calendar.md hết "ý tưởng" sau bài 83 → giao Marketing thêm ý mới trước khi Content hết
+   việc để viết.
+3. Theo dõi lỗi Instagram auto-share (toggle "On" nhưng @ngochuy13 không nhận bài) — vẫn chưa rõ nguyên
+   nhân, nhiều bài đã dính, cần Marketing/PM kiểm cách nối tài khoản trong Meta Business Suite khi rảnh.
 
 --- lịch sử ---
+Vòng 25/12 14:2x-15:0x — Content làm trọn 75-83 (9 kịch bản mới), phát hiện lỗi dựng bài 77 (dấu "ỉ").
 Vòng 25/12 13:2x-14:2x — Marketing thêm 12 ý 72-83; Content làm trọn 70/71 (3 nền tảng) + viết mới 72-74.
 Vòng 25/12 09:0x-09:3x — dọn pipe_posted 63-66 + content_make 68-69 + 2 pipe_fix (AI cộng sai, hook sai số).
 Vòng 25/12 08:2x-09:0x — dọn hàng đợi tồn 24/12 + bài 63 giảm cân bị chặn → thay ý + content_make 63-67.
@@ -29,3 +33,6 @@ Vòng 24/12 21:2x — pipe_posted 57+59 xong 3 nền tảng; dây chuyền tự 
 SỰ CỐ QUY TRÌNH (ghi nhớ): SendMessage resume agent cũ mặc định chạy NỀN — nếu PM kết thúc lượt ngay thì
 nhận báo cáo giả. Luôn dùng Agent mới + run_in_background:false, và LUÔN kiểm progress.md/calendar.md/file
 thật trước khi tin báo cáo của team.
+SỰ CỐ QUY TRÌNH 2 (ghi nhớ, 25/12): sửa lỗi RENDERER (không phải kịch bản) mà chỉ `pipeline.py add` suông
+sẽ KHÔNG re-render — `render.py` coi mp4 cũ "đã dựng xong" vì mtime kịch bản không đổi. Luôn `touch` lại
+kịch bản (hoặc xoá mp4/.json cũ trong output/) trước khi add lại khi vừa sửa code dựng.

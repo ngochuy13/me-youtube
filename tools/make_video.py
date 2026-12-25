@@ -512,7 +512,7 @@ def load_replies(name, scenes):
                 sys.exit(f"DỪNG: chưa thử câu lệnh — chạy tools/try_prompt.py cho {name} trước (ĐÁP: @thu)")
             n = int((sc["reply"][0][4:].strip() or "6"))
             ans = f.read_text(encoding="utf-8").split("## Đáp", 1)[-1]
-            lines = [re.sub(r"[*#`]+", "", x).strip() for x in ans.splitlines()]
+            lines = [re.sub(r"\*\*+|#+|`+", "", x).strip() for x in ans.splitlines()]
             sc["reply"] = [x for x in lines if x][:n]
 
 
