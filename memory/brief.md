@@ -1,6 +1,7 @@
 # Bản tin Marketing — 26/12 (cập nhật mục Số liệu + Bài thắng lần 2: kiểm chéo FB/IG/TikTok; mục Xu hướng giữ bản 26/12 trước, còn lại giữ bản 24/12)
 
 ## Xu hướng đáng làm (xếp theo ưu tiên — cập nhật 26/12: kiểm 2 ứng viên script + web search 1 lượt + Chrome thử thật Gemini Notebook + tab Nghiên cứu Studio)
+- [script 26/12 10:35, qwen3:8b, chưa kiểm] Tạo video tóm tắt từ tài liệu (không free VN) · Tìm nguồn web chính xác (không free VN) — chi tiết `docs/scout/trend.md`
 - **MỚI — ĐÃ THÊM BÀI 93, 94 (lịch đang hết ý sau 92, bắt buộc ra bài theo luật xu hướng):**
   - Bài 93 (07/01 07:00): NotebookLM "Tổng quan bằng video" (Video Overview) — script 25/12 ghi "chưa rõ free VN", web search 26/12 xác nhận **free cho mọi gói** (giới hạn số lần/ngày ở bản free, Cinematic/Veo mới cần Ultra). Tự thử qua Chrome: NotebookLM đã đổi tên **Gemini Notebook** (`notebook.google.com`), nút "Tổng quan bằng video" hiện rõ trên tài khoản VN, mô tả "Tạo video giải thích do AI trình bày". Đủ 3 điều kiện, nối chủ đề NotebookLM đã làm (49, 56, 57, 85).
   - Bài 94 (07/01 12:00): trào lưu "tìm con vật giống mình"/ảnh linh vật đang hot trên mạng VN (Dân Trí 20/12, VTC News 24/12) — dùng lại năng lực tạo ảnh miễn phí đã xác nhận trước đó (Nano Banana, bài 08/20), không cần kiểm thêm.
@@ -28,12 +29,11 @@
 - TB view/nhóm (TB kênh mới 203/bài): **ảnh 342 (4: 08,22,41,42)** mới nổi · học tập/tiếng Anh 386 (6: 15,16,18,21,44,45) · email khó nói 222 (5) · câu lệnh 54 (6) · Excel/bảng 24 (4). Bài view cao trong nhóm ảnh/học tập đăng sát ngày nhau → có thể do đợt đẩy, chưa chắc do đề tài.
 
 ## Số liệu
-- Script gom 25/12 18:04 (0 token), bảng đủ: `docs/scout/report.md`. Cả kênh (YouTube): 32 phản ứng (32 like + 0 bình luận) / 6788 view = 0.47%.
-- THẮNG (theo like + bình luận, YouTube): bài 16 (4 like, 0 bình luận / 673 view — +FB 1 like/0 bình luận/238 view), bài 41 (3 like, 0 bình luận / 604 view — +FB 1 like/0 bình luận/205 view). Xếp loại không đổi sau khi kiểm chéo FB/IG/TikTok (chi tiết mục Bài thắng). Đã chạy `tools/scout.py checked 16 41` (2 lần, 2 phiên khác nhau cùng trùng lượt — xem ghi chú dưới).
-- Đáng thử lại: bài 45 (2 like, 0 bình luận / 109 view — +FB 1 like/0 bình luận/36 view, có Shopee), bài 04 (2 like, 0 bình luận / 205 view — chưa tìm thấy trên FB, đăng trước 10/12), bài 21 (2 like, 0 bình luận / 265 view — +FB 1 like/0 bình luận/37 view), bài 51 (2 like, 0 bình luận / 315 view — +FB 1 like/0 bình luận/327 view + 5 share)
-- Có view mà không ai phản ứng: bài 30 (0 like, 0 bình luận / 233 view), bài 13 (0 like, 0 bình luận / 209 view), bài 35 (0 like, 0 bình luận / 186 view), bài 19 (0 like, 0 bình luận / 154 view), bài 48 (0 like, 0 bình luận / 154 view)
-- Phản ứng theo nhóm: khác 0.78% (9 phản ứng / 1147 view, 23 bài) · câu lệnh 0.66% (5 phản ứng / 756 view, 10 bài) · ảnh 0.51% (9 phản ứng / 1772 view, 15 bài) · học tập/tiếng Anh 0.34% (6 phản ứng / 1763 view, 16 bài) · email/tin nhắn 0.27% (3 phản ứng / 1117 view, 13 bài) · Excel/bảng 0.00% (0 phản ứng / 233 view, 7 bài)
-- Kiểm chéo FB (Meta Business Suite Content, đọc hết danh sách 90 ngày 1 lần): toàn bộ ~40 bài quét được đều 0 bình luận khán giả thật (chỉ có like lẻ tẻ 0-6/bài) — không đổi kết luận "chưa có bình luận cần trả lời". Instagram/TikTok: vẫn 0 bài hiển thị / toàn hàng chờ tương lai, chưa có số mới.
+- Script gom 26/12 10:35 (0 token), bảng đủ: `docs/scout/report.md`. Cả kênh: 32 phản ứng (32 like + 0 bình luận) / 6928 view = 0.46%.
+- THẮNG (theo like + bình luận): bài 16 (4 like, 0 bình luận / 673 view), bài 41 (3 like, 0 bình luận / 605 view)
+- Đáng thử lại: bài 45 (2 like, 0 bình luận / 109 view), bài 04 (2 like, 0 bình luận / 205 view), bài 21 (2 like, 0 bình luận / 265 view), bài 51 (2 like, 0 bình luận / 315 view)
+- Có view mà không ai phản ứng: bài 13 (0 like, 0 bình luận / 209 view), bài 27 (0 like, 0 bình luận / 199 view), bài 35 (0 like, 0 bình luận / 186 view), bài 30 (0 like, 0 bình luận / 165 view), bài 48 (0 like, 0 bình luận / 156 view)
+- Phản ứng theo nhóm: câu lệnh 0.72% (5 phản ứng / 692 view, 10 bài) · khác 0.67% (9 phản ứng / 1347 view, 23 bài) · ảnh 0.51% (9 phản ứng / 1775 view, 15 bài) · học tập/tiếng Anh 0.34% (6 phản ứng / 1762 view, 16 bài) · email/tin nhắn 0.27% (3 phản ứng / 1117 view, 13 bài) · Excel/bảng 0.00% (0 phản ứng / 235 view, 7 bài)
 
 ## Khán giả hỏi gì (từ bình luận)
 - Kiểm lại 21/12 13:28 (cách lần trước ~3 ngày, sau khi bài 41/42/44 lên trăm view và bài 45 mới đăng): **vẫn không đổi** — 0 bình luận khán giả thật cần trả lời trên cả 4 nền tảng, dù view đã tăng mạnh.

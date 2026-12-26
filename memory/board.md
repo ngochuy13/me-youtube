@@ -24,3 +24,10 @@ kịch bản (hoặc xoá mp4/.json cũ trong output/) trước khi add lại kh
 SỰ CỐ QUY TRÌNH 3 (ghi nhớ, 26/12): always-on tick có thể bắt cùng 1 sự kiện (vd. mkt_report) trước khi PM
 kịp giao tay trong lượt — không phải lỗi, 2 lượt Agent chỉ là chạy nối tiếp trong cùng phiên. Trước khi
 giao lại việc lần 2 vì tưởng agent "chạy nền bỏ lượt", luôn kiểm progress.md xem phiên nào đã thực sự làm.
+
+Vòng 26/12 14:16 — sự kiện mkt_trend (phiên 092298ac). PM BỎ QUA, không giao Marketing: việc Xu hướng
+tuần này đã làm XONG sáng nay (08:59, thêm bài 93/94) rồi nối thêm 95/96 lúc 09:19 — đủ theo luật "tuần 1
+lần". Làm lại nghiên cứu (WebSearch + Chrome Studio) ngay bây giờ là trùng việc vừa xong trong ngày, trong
+khi 5 giờ qua ngân sách đã vượt mức ($11.3/$8, nhiều việc khác đã tự bỏ qua). Lịch còn 8 dòng "ý tưởng"
+(dưới mức 12 nhưng 93-96 còn mới, 37-39 và 34 đang bị chặn có chủ đích) — chưa tới mức khẩn "sắp hết ý"
+cần chạy thêm. Đã hẹn `timer add 7d mkt_trend` (đúng nhịp tuần). Không đụng calendar/brief lần này.
