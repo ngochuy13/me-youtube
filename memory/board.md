@@ -1,27 +1,22 @@
 # Bảng việc của PM
 
-Vòng 26/12 18:4x — 2 sự kiện: pipe_fix bài 95 (lần 1/3), pipe_posted bài 96.
+Vòng 26/12 19:0x — 1 sự kiện: pipe_posted bài 97.
 
-- **pipe_fix bài 95**: SỰ KIỆN CŨ/stale — nội dung giống hệt lỗi đã PM tự sửa và add lại ở vòng
-  trước (18:46, xem sự cố #6). `pipeline.py status 95` xác nhận thật: "đang chạy · dựng video"
-  (KHÔNG còn kẹt ở nghiệm thu) → bỏ qua, không sửa lại, không add lại. Lượt sau tự kiểm status 95
-  xem đã XONG/đăng YouTube chưa.
-- **pipe_posted bài 96**: giao Content làm phần còn lại (Reel FB + TikTok), đã CHỜ xong (không
-  nền). Kết quả xác nhận thật qua calendar.md dòng 96 + lời Content: FB Reel hẹn 07/01/2027 21:30
-  (Content Library > Scheduled xác nhận), IG tự Off khi Schedule (bug cũ, không phải lỗi mới).
-  TikTok hẹn 17/01/2027 07:00 (hàng đợi đã kín tới 16/01 12:00 — bài 94, nối đúng nhịp 2 bài/ngày
-  cách ≥3h), nhãn AI tạo bật + xác nhận qua find + tiktokstudio/content. Xong hoàn toàn.
-- Trong lúc xử lý, pipeline tự chạy xong bài 97 (0 token): đã hẹn giờ YouTube 08/01/2027 07:00,
-  nghiệm thu đạt ($0.08). Không cần làm gì thêm cho 97.
+- **pipe_posted bài 97** (Xoá sáng tạo Paint): giao Content làm phần còn lại (Reel FB + TikTok),
+  đã CHỜ xong (không nền). Kết quả xác nhận THẬT qua calendar.md dòng 97 (cả FB + TT đã ghi) và
+  progress.md (Content tự ghi 2 bước). FB hẹn 08/01/2027 07:00 (cùng giờ YouTube), IG tự Off khi
+  Schedule (bug cũ, không phải lỗi mới). TikTok hẹn 17/01/2027 12:00 (nối sau bài 96 17/01 07:00,
+  đúng nhịp 2 bài/ngày cách ≥3h), nhãn AI tạo bật + xác nhận qua find. Bài 97 xong đủ 3 nền tảng.
 
 Việc dở — ƯU TIÊN lượt sau:
-1. Bài 95 đang dựng lại (bản đã sửa ĐÁP ngắn) — lượt sau kiểm `pipeline.py status 95`: XONG/đăng
-   thì thôi; còn kẹt nghiệm thu thì đọc đúng lỗi MỚI (đừng tưởng là lỗi cũ) rồi mới sửa.
-2. Lịch "ý tưởng" còn 98-100 (08/01) — đủ việc cho content_make kế tiếp.
-3. Instagram 0 bài (bug Off khi Schedule, lặp lại mọi bài gần đây), TikTok một số bài 0 view —
-   không gấp, đã báo anh nhiều lượt, không tự xử lý thêm.
-4. Hàng đợi TikTok hiện kín tới 17/01/2027 07:00 (bài 96) — bài kế tiếp cần TikTok thì xếp sau mốc
-   này, cách ≥3h, ≤2 bài/ngày.
+1. Bài 95 — kiểm lại `pipeline.py status 95`: lượt trước đang "dựng lại" bản đã sửa ĐÁP ngắn;
+   nếu đã XONG/đăng thì cập nhật calendar + giao Content làm FB/TikTok như các bài khác.
+2. Lịch "ý tưởng" còn 98-100 (08/01) — đủ việc cho content_make kế tiếp; bài 99, 100 còn thiếu
+   cả kịch bản.
+3. Hàng đợi TikTok hiện kín tới 17/01/2027 12:00 (bài 97) — bài kế tiếp cần TikTok thì xếp sau
+   mốc này, cách ≥3h, ≤2 bài/ngày.
+4. Instagram 0 bài (bug Off khi Schedule, lặp lại mọi bài gần đây) — không gấp, đã báo anh nhiều
+   lượt, không tự xử lý thêm.
 
 SỰ CỐ QUY TRÌNH (ghi nhớ, gộp):
 1. SendMessage resume agent cũ mặc định chạy NỀN → báo cáo giả. Luôn dùng Agent mới + run_in_background:false,
@@ -29,8 +24,7 @@ SỰ CỐ QUY TRÌNH (ghi nhớ, gộp):
 2. Sửa lỗi RENDERER (không phải kịch bản) mà chỉ `pipeline.py add` suông sẽ KHÔNG re-render (mtime kịch bản
    không đổi) — phải `touch` lại kịch bản hoặc xoá mp4/.json cũ trong output/ trước khi add lại.
 3. always-on tick có thể bắt cùng 1 sự kiện (hoặc gửi lại sự kiện CŨ đã xử lý) trước khi PM kịp giao tay
-   — LUÔN kiểm `pipeline.py status` / progress.md thật trước khi hành động lại, đừng sửa trùng (vd. 26/12
-   18:4x: event pipe_fix bài 95 hoá ra đã được PM xử lý xong ở vòng ngay trước).
+   — LUÔN kiểm `pipeline.py status` / progress.md thật trước khi hành động lại, đừng sửa trùng.
 4. Budget 26/12 (anh duyệt): 8→20$/5h, 105→200$/tuần — đọc tools/agent.py WINDOW_USD/WEEK_USD, đừng tin số cũ.
 5. Gate "lịch sắp hết ý" (calendar < 12 dòng "ý tưởng" chưa bị chặn) ghi đè mức tối thiểu 168h/tuần của
    mkt_trend — ĐÚNG THIẾT KẾ, không phải lỗi lặp.

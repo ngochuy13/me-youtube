@@ -1,10 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 26/12 13:01 ⏭ Bỏ qua Số liệu — script đã làm, 0 token Claude: số liệu đã gom lúc 10:35 (Claude kiểm lại sau 164 giờ) (không mở Claude, 0 token)
-- 26/12 13:01 ⏭ Hẹn mkt_comments lúc 13:01
-- 26/12 13:01 ⏭ Bỏ qua Bình luận — 5 giờ qua đã tiêu $11.3 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 26/12 13:01 ⏭ Hẹn content_make lúc 13:01
-- 26/12 13:01 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $11.3 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
 - 26/12 13:01 ⏭ Hẹn content_optimize lúc 13:01
 - 26/12 13:01 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $11.3 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
 - 26/12 13:01 ⏭ Hẹn mkt_trend lúc 14:01
@@ -80,3 +75,8 @@
 - 26/12 18:55 ✔ Dây chuyền bài 97: đã hẹn giờ 08/01 07:00, nghiệm thu bởi AI sonnet ($0.08). Đã hẹn giờ 08/01/2027 07:00: https://youtube.com/shorts/9CsbPvxwKCU · nhãn AI: bật
 - 26/12 18:56 [35a3ce13] Content: bai 96 (chia tien hoa don nhom) da len du 3 nen tang - YouTube hen 07/01 21:30 (https://youtube.com/shorts/J22YJnKzlXs), FB Reel hen 07/01 21:30 (xac nhan qua Content Library Scheduled, nhan AI bat, Share to Instagram tu tat Off khi Schedule - bug cu da biet), TikTok hen 17/01 07:00 (noi sau bai 94 16/01 12:00, dung nhip 2 bai/ngay cach >=3h; nhan AI tao bat + xac nhan that qua tiktokstudio/content). Da cap nhat content/calendar.md dong bai 96. Xong viec PM giao.
 - 26/12 18:57 [35a3ce13] PM: su kien pipe_fix bai 95 la CU/stale - da PM tu sua va add lai tu vong truoc (18:46), pipeline.py status xac nhan 95 dang "dang chay . dung video" (khong con ket o nghiem thu) - bo qua, khong sua lai. Su kien pipe_posted bai 96: giao Content dang FB Reel (hen 07/01 21:30, xac nhan that qua Content Library) + TikTok (hen 17/01 07:00, noi dung hang doi da kin toi 16/01, dung nhip 2 bai/ngay cach >=3h), da xac nhan that qua calendar.md dong 96 va pipeline status. Ca 2 su kien XONG.
+- 26/12 18:58 [35a3ce13] ■ Xong: Đã xử lý xong 2 sự kiện: bài 95 pipe_fix hoá ra là sự kiện cũ (đã PM tự sửa ở vòng trước, `pipeline.py status` xác nhận đang dựng lại bình thường, không kẹt) nên bỏ qua. Bài 96 pipe_posted: giao team 
+- 26/12 18:58 [4437c5d7] ▶ Bắt đầu (pipe_posted, sonnet)
+- 26/12 19:05 [4437c5d7] Content: bai 97: FB Reel da hen gio THANH CONG 08/01/2027 07:00 (xac nhan qua Content Library > Scheduled, dong dau dung noi dung). Nhan AI bat, Share to Instagram tu tat ve Off khi chon Schedule (bug cu da biet, ghi lai, khong sua). Tiep theo: TikTok.
+- 26/12 19:05 [4437c5d7] Content: bai 97: TikTok da hen gio THANH CONG 17/01/2027 12:00 (GMT+7), noi tiep sau bai 96 (17/01 07:00), dung nhip 2 bai/ngay cach >=3h. Nhan 'Noi dung do AI tao' bat va xac nhan qua find + preview 'Nha sang tao da gan nhan do AI tao', kiem tra ban quyen/noi dung deu 'Khong phat hien van de nao'. Xac nhan THAT qua tiktokstudio/content: bai dung dau danh sach, dung gio 17/01/2027 12:00 CH. Da cap nhat content/calendar.md dong 97 (FB + TT). Bai 97 xong het 3 nen tang: YouTube, FB, TikTok. Xong viec PM giao.
+- 26/12 19:05 [4437c5d7] PM: su kien pipe_posted bai 97 (Xoa sang tao Paint) - giao Content dang FB Reel (hen 08/01 07:00) + TikTok (hen 17/01 12:00, noi sau bai 96, dung nhip 2 bai/ngay cach >=3h). Da xac nhan THAT qua calendar.md dong 97 (ca FB+TT da co) va progress.md Content tu ghi. Bai 97 xong du 3 nen tang.
