@@ -519,8 +519,9 @@ def sprint_next(c, worked):
 # Ngân sách token (anh, 10/12/2026): hạn mức TUẦN của gói đặt lại 04:00 thứ Năm (giờ VN); hạn mức PHIÊN tính theo
 # khung 5 giờ, dùng chung với anh. Đo bằng cost ước tính của các phiên agent (đô API, chỉ để so tương đối).
 # 13/12/2026 anh: tuần này agent được dùng phần còn lại của gói tới thứ Ba (anh đi du lịch tới thứ Sáu) → 105.
-WEEK_USD = float(os.environ.get("AGENT_WEEK_USD", "105"))      # phần của agent trong 1 tuần hạn mức
-WINDOW_USD = float(os.environ.get("AGENT_5H_USD", "8"))       # tối đa trong 5 giờ gần nhất, chừa khung cho anh
+# 26/12/2026 anh duyệt nâng: 8 → 20 mỗi 5 giờ, 105 → 200 mỗi tuần (gói mới dùng 17% tuần mà agent phải đứng chờ).
+WEEK_USD = float(os.environ.get("AGENT_WEEK_USD", "200"))      # phần của agent trong 1 tuần hạn mức
+WINDOW_USD = float(os.environ.get("AGENT_5H_USD", "20"))       # tối đa trong 5 giờ gần nhất, chừa khung cho anh
 RESET_WD, RESET_H = 3, 4                                       # thứ Năm 04:00
 
 
