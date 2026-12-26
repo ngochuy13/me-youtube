@@ -7,7 +7,7 @@ tags: #Shorts #MeoAI #ChiaTien
 tool: ChatGPT hoặc Gemini (bản miễn phí, đọc ảnh) — dán ảnh hoá đơn + 1 câu lệnh
 theme: sang
 style: anim
-tested: Qwen3 8B chạy trên máy (tools/try_prompt.py), 26/12/2026 — câu trả lời thật ở content/tested/96-chia-tien-hoa-don-nhom.md (đã kiểm tổng 2 người cộng lại đúng bằng tổng hoá đơn mẫu 180.000đ)
+tested: Qwen3 8B chạy trên máy (tools/try_prompt.py), 26/12/2026 — câu trả lời thật ở content/tested/96-chia-tien-hoa-don-nhom.md
 ---
 
 ## hook

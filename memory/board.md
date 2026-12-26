@@ -1,25 +1,24 @@
 # Bảng việc của PM
 
-Vòng 26/12 18:1x — sự kiện content_make. Lịch chỉ còn bài 95, 96 (07/01, khuôn thắng 16/41) là
-"ý tưởng" gần giờ đăng nhất chưa viết kịch bản (mọi dòng từ nay tới 07/01 12:00 đã "đã hẹn giờ").
-Giao team Content viết kịch bản 95 (ôn thi bằng lái, khuôn bài 16) + 96 (chia tiền hoá đơn nhóm,
-khuôn bài 41) rồi `pipeline.py add` từng bài, KHÔNG tự dựng/đăng tay. Kết quả ĐÃ XÁC NHẬN THẬT
-(không chỉ tin báo cáo — coi board sự cố #1):
-- File thật: content/scripts/95-on-thi-bang-lai.md, content/scripts/96-chia-tien-hoa-don-nhom.md.
-- `pipeline.py status` (không phải lời báo cáo của Content) xác nhận cả 2 ĐÃ VÀO dây chuyền:
-  95 "đang chạy · dựng video", 96 "chờ chạy · thử câu lệnh". progress.md khớp log add $0.061/$0.027.
-- Content ghi chú: try_prompt.py (Qwen3 8B local) tính sai phép chia tiền phức tạp cho bài 96 lúc đầu
-  (cộng nhầm phí dịch vụ) → đã đơn giản hoá đề bài tới khi tổng khớp mới điền ĐÁP — đúng luật
-  "câu trả lời thật, không bịa".
+Vòng 26/12 18:3x — sự kiện content_optimize. Brief không chỉ đích danh bài cũ nào cần sửa tiêu
+đề/mô tả/nối link (mục 1-3 chỉ là bài học áp dụng cho bài MỚI, không sửa bài đã hẹn giờ) → theo
+đúng chỉ dẫn "không có gì đáng sửa thì viết kịch bản bài kế": giao Content viết bài 97 (Paint Xoá
+sáng tạo) + add pipeline.
+
+PM tự kiểm `pipeline.py status` (không tin báo cáo Content — sự cố #1): 96 "đang chạy · dựng
+video" OK, 97 "chờ chạy · thử câu lệnh" OK, nhưng **95 "CHỜ SỬA KỊCH BẢN · nghiệm thu"** — Content
+báo "không kẹt" là SAI. Lỗi: cảnh `ket-qua` dùng `ĐÁP: @thu 3` (3 dòng MCQ đầy đủ, mỗi dòng
+~180-220 ký tự) → tổng > 220 ký tự → renderer coi "heavy" (Video.jsx dòng 367-368) → tự ẨN hẳn phụ
+đề cảnh đó. PM tự sửa (việc nhỏ, không giao lại Content): bỏ `@thu 3`, viết tay 2 dòng ĐÁP ngắn
+(rút gọn thật từ `content/tested/95-*.md`, không bịa) → dưới ngưỡng 220 → phụ đề hiện lại.
+`pipeline.py add` lại: SOÁT KỊCH BẢN ĐẠT ($0.025), đã vào lại dây chuyền.
 
 Việc dở — ƯU TIÊN lượt sau:
-1. Bài 95, 96 đang chạy ngầm trong dây chuyền (code, không tốn token) — lượt sau kiểm
-   `pipeline.py status 95` / `status 96`, nếu XONG thì không cần làm gì (code tự hẹn YouTube);
-   nếu KẸT thì giao Content sửa đúng chỗ báo lỗi.
-2. Lịch "ý tưởng" sẵn sàng sau khi dùng 95/96: còn 97-100 (08/01) — đủ việc cho content_make kế tiếp,
-   KHÔNG cần Marketing tìm thêm ý ngay (đã có ≥4 dòng dự phòng).
-3. Instagram vẫn 0 bài, TikTok 0 view toàn bộ — không gấp, đã báo anh nhiều lượt, không tự xử lý thêm.
-4. Event #354 cũ (13/12) — ĐÃ SUPERSEDED, bỏ qua không xử lý lại.
+1. Bài 95/96/97 đang chạy ngầm (0 token) — lượt sau TỰ kiểm `pipeline.py status` cả 3 (không tin
+   báo cáo); KẸT thì sửa đúng chỗ báo lỗi (xem sự cố #6 nếu lại là "heavy"/mất phụ đề).
+2. Lịch "ý tưởng" còn 98-100 (08/01) — đủ việc cho content_make kế tiếp, chưa cần Marketing tìm ý.
+3. Instagram 0 bài, TikTok 0 view toàn bộ — không gấp, đã báo anh nhiều lượt, không tự xử lý thêm.
+4. Event #354 cũ (13/12) — ĐÃ SUPERSEDED, bỏ qua.
 
 SỰ CỐ QUY TRÌNH (ghi nhớ, gộp):
 1. SendMessage resume agent cũ mặc định chạy NỀN → báo cáo giả. Luôn dùng Agent mới + run_in_background:false,
@@ -31,3 +30,7 @@ SỰ CỐ QUY TRÌNH (ghi nhớ, gộp):
 4. Budget 26/12 (anh duyệt): 8→20$/5h, 105→200$/tuần — đọc tools/agent.py WINDOW_USD/WEEK_USD, đừng tin số cũ.
 5. Gate "lịch sắp hết ý" (calendar < 12 dòng "ý tưởng" chưa bị chặn) ghi đè mức tối thiểu 168h/tuần của
    mkt_trend — ĐÚNG THIẾT KẾ, không phải lỗi lặp.
+6. `ĐÁP: @thu N` với nội dung tự nhiên dài (vd. MCQ đủ 4 đáp án) dễ vượt ngưỡng 220 ký tự → renderer tự
+   ẩn phụ đề cả cảnh (bài 95, 26/12). Kịch bản quiz/trắc nghiệm `style: anim`: viết tay 1-2 dòng ĐÁP
+   ngắn (rút gọn thật từ tested/*.md) thay vì `@thu` kéo nguyên dòng dài; dùng `@thu` thì chỉ n=1 và
+   kiểm độ dài trước khi add.

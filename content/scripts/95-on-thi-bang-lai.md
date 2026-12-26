@@ -39,7 +39,8 @@ GIỮ: 8
 
 ## ket-qua
 HỎI: (dán chương luật đang ôn)
-ĐÁP: @thu 3
+ĐÁP: Câu 1: Gặp biển Cấm vượt, ai được vượt? — Đáp án: B (xe 2 bánh)
+ĐÁP: Câu 2: Gặp vạch người đi bộ, xe phải làm gì? — Đáp án: B (giảm tốc, nhường đường)
 ĐỌC: AI ra ngay 10 câu trắc nghiệm bốn đáp án, bám sát đúng nội dung chương luật mình vừa dán, kèm đáp án đúng để tự chấm.
 
 ## ket
