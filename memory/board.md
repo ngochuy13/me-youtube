@@ -1,23 +1,24 @@
 # Bảng việc của PM
 
-Vòng 27/12 00:16-00:23 — pipe_posted: bài 100 đã lên YouTube (hẹn 08/01/2027 21:30,
-https://youtube.com/shorts/VsyiMd5WGV4), Content làm nốt FB+TikTok:
-- **Bài 100**: FB Reel hẹn 08/01/2027 21:30 (IG Off — bug cũ) · TikTok hẹn 19/01/2027 10:00 (xác
-  nhận thật qua Studio, nối sau bài 99 @19/01 07:00, cách 3h đúng nhịp ≤2 bài/ngày). XONG trọn 3
-  nền tảng, đã cập nhật content/calendar.md dòng 100.
-- **Bài 98**: YouTube hẹn 08/01/2027 12:00 (G4OzOPn6lxA) · FB hẹn 08/01 12:00 (IG Off) · TikTok hẹn
-  18/01/2027 12:00.
-- **Bài 99**: YouTube hẹn 08/01/2027 19:00 (MuIXhDxy7oo) · FB hẹn 08/01 19:00 (IG Off) · TikTok hẹn
-  19/01/2027 07:00.
+Vòng 27/12 09:xx — mkt_trend: lịch "ý tưởng" sẵn sàng = 0 (bài 90-100 đều đã "đã hẹn giờ"/"đã đăng";
+chỉ còn 34, 37-39 ghi "ý tưởng" nhưng đều bị chặn). Giao Marketing tra xu hướng, ĐÃ XÁC NHẬN THẬT:
+- Thêm **bài 101** (09/01/2027 07:00, Gemini Skills góc email cá nhân, khác góc bài 100) và
+  **bài 102** (09/01/2027 12:00, NotebookLM/Gemini Notebook trên điện thoại, hỏi đáp lúc di chuyển)
+  vào `content/calendar.md` dòng 112-113, trạng thái "ý tưởng". Nguồn: `docs/scout/trend.md` 26/12 +
+  1 WebSearch kiểm NotebookLM mobile free+VN (đạt). `docs/research.md` mục Trend 27/12 + `memory/brief.md`
+  đã cập nhật khớp.
+- Lưu ý Content: bài 102 chưa tự thử thao tác mobile thật — phải tự thử qua notebooklm.google.com/app
+  (hoặc app) trước khi viết kịch bản/dựng.
 
 Việc dở — ƯU TIÊN lượt sau:
-1. Lịch "ý tưởng" sẵn sàng = 0 (chỉ còn 37-39 khó nói + 34, cả 4 đều đang bị chặn) — DƯỚI mức tối
-   thiểu 12 dòng. Lượt Marketing/PM kế BẮT BUỘC thêm ý tưởng mới (≥101) vào khung giờ trống kế tiếp,
-   trừ khi gỡ được 1 trong các chặn cũ (37-39 khó nói tạm dừng đổi hook, 40 OAuth anh duyệt, 50
-   Microsoft anh đăng nhập, 34 chờ số liệu bài 33 ≥2% bấm).
+1. Lịch "ý tưởng" sẵn sàng giờ = 2 (bài 101, 102) — vẫn dưới mức tối thiểu 12 dòng. Lượt Marketing/PM
+   kế tiếp vẫn cần thêm ý tưởng mới (≥103), trừ khi gỡ được chặn cũ (37-39 khó nói tạm dừng đổi hook,
+   40 OAuth anh duyệt, 50 Microsoft anh đăng nhập, 34 chờ số liệu bài 33 ≥2% bấm).
 2. Hàng đợi TikTok kín tới 19/01/2027 10:00 (bài 100) — bài kế cần TikTok xếp sau mốc này, cách ≥3h,
    ≤2 bài/ngày; luôn kiểm lại thật qua TikTok Studio trước khi hẹn.
 3. Instagram 0 bài (bug Off khi Schedule) — không gấp, đã báo anh nhiều lượt, không tự xử lý thêm.
+4. `memory/brief.md` đang 60 dòng, vượt mức ≤40 — Marketing lượt sau nên dọn bớt mục cũ đã xử lý xong
+   (vd. "Khán giả hỏi gì" các lượt kiểm cũ) khi tiện, không bắt buộc riêng lượt này.
 
 SỰ CỐ QUY TRÌNH (ghi nhớ, gộp):
 1. SendMessage resume agent cũ mặc định chạy NỀN → báo cáo giả. Luôn dùng Agent mới + run_in_background:false,

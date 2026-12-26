@@ -109,6 +109,15 @@ Nguồn: tìm trên YouTube (đã đăng nhập) với 3 truy vấn `mẹo chatg
 - **Tín hiệu VN (Google Year in Search 2026):** Claude xếp hạng 4, ChatGPT hạng 8 trong top từ khoá tìm kiếm tại Việt Nam năm 2026 — Claude được quan tâm nhiều hơn ChatGPT ở VN, nên xen thêm cảnh demo trên Claude. Nguồn: doanhnghiephoinhap.vn (tra 14/12/2026).
 - Đối chiếu ưu tiên 13/12: **Gemini Tasks** (đọc hộp mail, soạn trả lời hộ) vẫn là tin mạnh nhất, giữ ưu tiên 1 — kiểm `content/calendar.md` chưa thấy dòng ý tưởng riêng cho bài này, Content nên thêm. Nano Banana 3 (tách nền) không có tin mới hơn, giữ nguyên ưu tiên sau Gemini Skills/memory.
 
+### Cập nhật 27/12/2026 (đọc `docs/scout/trend.md` 26/12 23:49, qwen3:8b + 1 WebSearch kiểm + tab Nghiên cứu Studio)
+
+- **`docs/scout/trend.md` chỉ còn 2 ứng viên chưa dùng:** "Gemini mở miễn phí cho tất cả" (có free VN, trùng tin "Google Opens Gemini AI Skills to All Users for Free" — The Tech Buzz 26/12) và "NotebookLM trên điện thoại" (script ghi "chưa rõ free VN").
+- **Kiểm bằng WebSearch (1 lần):** NotebookLM/Gemini Notebook app di động — Android phát hành toàn cầu 150+ nước (gồm VN), iOS hỗ trợ 65 ngôn ngữ có tiếng Việt, **miễn phí** (có mua thêm trong app nhưng tính năng hỏi đáp cơ bản free), đổi tên Gemini Notebook từ 07/2026, cập nhật gần nhất 14/12/2026. Đạt đủ 3 điều kiện (free, dùng được VN).
+- **Tab Nghiên cứu Studio (27/12):** không có tín hiệu mới so với 24–26/12 — vẫn Claude Duet, GPT-6.3 Astra, Gemini Helium, Skydive (mảng "video tải lên gần đây cùng chủ đề" toàn kênh dev/AI agent lớn, không phải từ khoá khán giả Shorts của kênh mình). Riêng "Phân tích video Shorts có view bất thường" không có video nào hợp chủ đề Mẹo AI dùng ngay (đa số giải trí/tin tức không liên quan).
+- **2 ý đã thêm vào lịch (bài 101, 102 — lịch đã đăng hết tới bài 100, 0 dòng ý tưởng sẵn sàng trước khi thêm):**
+  - Bài 101 (09/01 07:00): Gemini Skills — góc cá nhân (giọng văn email), khác bài 100 (mẫu biên bản công ty) để không trùng ý, dùng lại được tính năng đã tự thử qua Chrome cho bài 100.
+  - Bài 102 (09/01 12:00): NotebookLM/Gemini Notebook trên điện thoại — hỏi đáp tài liệu ngay trên app lúc di chuyển, không cần máy tính; Content tự thử thao tác hỏi-đáp qua notebooklm.google.com hoặc app trước khi dựng (chưa tự thử thao tác mobile thật, chỉ xác nhận free+VN qua WebSearch).
+
 ## Bài học từ số liệu
 
 | Ngày | Bài | Xem | Xem có chủ đích | Xem TB / dài | Ở lại / lướt qua | Thích·Chia sẻ·Sub | Nhận xét → làm gì |
