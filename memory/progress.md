@@ -1,14 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 25/12 17:17 [6c8e9dbe] Content: bai 86: FB Reel hen 05/01 19:00 (IG off, bug cu) xong, xac nhan qua Content Calendar tuan (Tue5: 7am,12pm,7pm du 3 bai 84/85/86). Tiep theo: TikTok bai 86 hen 14/01 12:00 (hang doi that da kin, noi FIFO sau bai 84->14/01 07:00).
-- 25/12 17:20 [6c8e9dbe] Content: bai 86: TikTok hen 14/01 12:00 xong, xac nhan trong tools/tiktokstudio/content (toggle Noi dung do AI tao da bat, xac minh 2 lan qua find). Bai 86 xong ca FB+TikTok. Tiep theo: bai 87 (chi FB, hen 05/01 21:30).
-- 25/12 17:22 [6c8e9dbe] Content: bai 87: FB Reel hen 05/01 21:30 (IG off, bug cu) xong, xac nhan ngay qua Planner (Tue5 9:30PM hien dung). Khong co TikTok cho bai nay (theo bang PM). Tiep theo: bai 88 (FB + TikTok hen 15/01 07:00).
-- 25/12 17:24 [6c8e9dbe] Content: bai 88: FB Reel hen 06/01 07:00 (IG off, bug cu) xong, xac nhan ngay qua Planner (Wed6 7AM hien dung). Tiep theo: TikTok bai 88 hen 15/01 07:00.
-- 25/12 17:27 [6c8e9dbe] ⏸ Gói Claude hết lượt, 19:52 25/12 tự làm tiếp.
-- 25/12 17:29 PM: phiên trước bị cắt lúc đang hẹn TikTok bài 88. Trước khi hẹn, mở hàng đợi TikTok Studio xem bài 88 (15/01 07:00) đã có chưa, có rồi thì chỉ ghi calendar.md, đừng hẹn lần 2. Còn thiếu: FB 89, 91, 92 và TikTok theo bảng PM.
-- 25/12 18:03 ⏭ Bỏ qua Xu hướng — 5 giờ qua đã tiêu $61.0 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 25/12 18:03 ⏭ Hẹn mkt_report lúc 18:03
-- 25/12 18:04 ⏭ Bỏ qua Số liệu — script đã làm, 0 token Claude: đã cập nhật số liệu 84 bài, không có bài thắng mới (Claude kiểm lại sau 67 giờ) (không mở Claude, 0 token)
 - 25/12 18:04 ⏭ Hẹn mkt_comments lúc 18:04
 - 25/12 18:04 ⏭ Bỏ qua Bình luận — 5 giờ qua đã tiêu $61.0 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
 - 25/12 18:04 ⏭ Hẹn content_make lúc 18:04
@@ -80,3 +71,12 @@
 - 26/12 14:20 ⏭ Hẹn content_make lúc 14:20
 - 26/12 14:20 [df38acd9] ▶ Bắt đầu (content_make, sonnet)
 - 26/12 14:25 [df38acd9] Content: viet kich ban bai 93 (NotebookLM Tong quan bang video, style anim, theme dem) va bai 94 (anh chan dung -> ve linh vat giong minh, trao luu VN, theme rung) roi pipeline.py add ca 2 - DA NHAN (93 dat ngay, 94 dat sau khi them 'Meo 94/30' vao cau ket, 1 canh bao HINH: o canh lenh khong chan). Day chuyen dang tu thu cau lenh/dung/kiem/nghiem thu/hen gio YouTube. Khong cho, xem pipeline.py status 93/94 lan sau.
+- 26/12 14:26 [df38acd9] ■ Xong: Đã xong lượt content_make: viết kịch bản bài 93 (NotebookLM "Tổng quan bằng video") và bài 94 (ảnh chân dung → vẽ linh vật giống mình), cả 2 đã `pipeline.py add` thành công, dây chuyền đang tự thử/dựn
+- 26/12 14:26 ⏭ Hẹn content_optimize lúc 14:26
+- 26/12 14:26 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $13.3 (mức ngày $13), để dành cho làm bài (không mở Claude, 0 token)
+- 26/12 14:26 ⏭ Hẹn mkt_trend lúc 15:26
+- 26/12 14:28 ✔ Dây chuyền bài 93: đã hẹn giờ 07/01 07:00, nghiệm thu bởi AI sonnet ($0.15). Đã hẹn giờ 07/01/2027 07:00: https://youtube.com/shorts/ATCYkTu_yco · nhãn AI: bật
+- 26/12 14:31 [fc4fa613] ▶ Bắt đầu (pipe_posted, sonnet)
+- 26/12 14:32 ✔ Dây chuyền bài 94: đã hẹn giờ 07/01 12:00, nghiệm thu bởi AI sonnet ($0.14). Đã hẹn giờ 07/01/2027 12:00: https://youtube.com/shorts/UvGYsX6JuIc · nhãn AI: bật
+- 26/12 14:35 [fc4fa613] Content: bai 93: FB Reel da hen gio THANH CONG 07/01/2027 07:00 (xac nhan qua toast 'Your post is scheduled' + Planner dung o Thu7 7:00 AM). Nhan AI bat, Share to Instagram tu tat ve Off khi chon Schedule (bug cu da biet). Tiep theo: xep gio TikTok (hang doi da kin toi 15/01 12:00, bai 93 se noi tiep sau).
+- 26/12 14:50 [fc4fa613] Content: bai 93: xac nhan THAT qua TikTok Studio - draft truoc do (phien fc4fa613) chi moi dien xong, chua bam Len lich that (cong tac AI tao da bat, kiem ban quyen OK, nhung Kiem tra noi dung nhanh con dang chay). Da bam Len lich -> hop thoai 'Tiep tuc dang truoc khi kiem tra hoan tat?' -> chon Dang ngay (lich dat 16/01/2027 xa, du thoi gian TikTok kiem xong truoc khi cong khai that). Kiem lai qua tiktokstudio/content: bai 'PDF/tai lieu dai...' da nam trong danh sach dung '16 thang 1 2027, 7:00 SA (GMT+7) Saigon'. content/calendar.md dong bai 93 da dung, khong can sua. Xong viec PM giao.
