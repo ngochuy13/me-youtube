@@ -1,11 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 26/12 11:46 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $11.3 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 26/12 11:46 ⏭ Hẹn content_optimize lúc 11:46
-- 26/12 11:46 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $11.3 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 26/12 11:46 ⏭ Hẹn mkt_trend lúc 12:46
-- 26/12 13:01 ⏭ Bỏ qua Xu hướng — 5 giờ qua đã tiêu $11.3 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 26/12 13:01 ⏭ Hẹn mkt_report lúc 13:01
 - 26/12 13:01 ⏭ Bỏ qua Số liệu — script đã làm, 0 token Claude: số liệu đã gom lúc 10:35 (Claude kiểm lại sau 164 giờ) (không mở Claude, 0 token)
 - 26/12 13:01 ⏭ Hẹn mkt_comments lúc 13:01
 - 26/12 13:01 ⏭ Bỏ qua Bình luận — 5 giờ qua đã tiêu $11.3 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
@@ -80,3 +74,9 @@
 - 26/12 18:43 ✖ Dây chuyền bài 95, nghiệm thu: Nghiệm thu chưa đạt: giây ~31.7s–36.0s (cảnh ket-qua, lúc ĐỌC đang nói 'AI ra ngay 10 câu trắc nghiệm...'): hộp phụ đề hoàn toàn biến mất khỏi khung trong khi mọi khung khác của video đều có phụ đề chạy từng cụm chữ — hộp ĐÁP (bong bóng chứa Câu 1-3) đã to/cao đến mức che mất hoặc đẩy khuất hộp phụ 
 - 26/12 18:46 [0ae4a441] PM: bai 95 nghiem thu bi tra ve (hop DAP qua dai che mat phu de luc 31.7-36s). Da sua: bo @thu 3 (ca 3 dong MCQ day du qua 220 ky tu -> an phu de theo thiet ke), thay bang 2 dong DAP ngan thu cong (that, rut tu content/tested/95-*.md, duoi nguong heavy). pipeline.py add lai: SOAT KICH BAN DAT ($0.025), da vao lai day chuyen.
 - 26/12 18:47 ✔ Dây chuyền bài 96: đã hẹn giờ 07/01 21:30, nghiệm thu bởi AI sonnet ($0.09). Đã hẹn giờ 07/01/2027 21:30: https://youtube.com/shorts/J22YJnKzlXs · nhãn AI: bật
+- 26/12 18:48 [0ae4a441] ■ Xong: quá dài (>220 ký tự) khiến renderer tự ẩn phụ đề cả cảnh. Tự sửa (viết tay 2 dòng ĐÁP ngắn, vẫn đúng nội dung thật), add lại — đạt, đã chạy lại. - **Bài 96** vừa xong dây chuyền trong lúc xử lý — đã h
+- 26/12 18:48 ⏭ Hẹn mkt_trend lúc 19:48
+- 26/12 18:48 [35a3ce13] ▶ Bắt đầu (pipe_fix, pipe_posted, sonnet)
+- 26/12 18:55 ✔ Dây chuyền bài 97: đã hẹn giờ 08/01 07:00, nghiệm thu bởi AI sonnet ($0.08). Đã hẹn giờ 08/01/2027 07:00: https://youtube.com/shorts/9CsbPvxwKCU · nhãn AI: bật
+- 26/12 18:56 [35a3ce13] Content: bai 96 (chia tien hoa don nhom) da len du 3 nen tang - YouTube hen 07/01 21:30 (https://youtube.com/shorts/J22YJnKzlXs), FB Reel hen 07/01 21:30 (xac nhan qua Content Library Scheduled, nhan AI bat, Share to Instagram tu tat Off khi Schedule - bug cu da biet), TikTok hen 17/01 07:00 (noi sau bai 94 16/01 12:00, dung nhip 2 bai/ngay cach >=3h; nhan AI tao bat + xac nhan that qua tiktokstudio/content). Da cap nhat content/calendar.md dong bai 96. Xong viec PM giao.
+- 26/12 18:57 [35a3ce13] PM: su kien pipe_fix bai 95 la CU/stale - da PM tu sua va add lai tu vong truoc (18:46), pipeline.py status xac nhan 95 dang "dang chay . dung video" (khong con ket o nghiem thu) - bo qua, khong sua lai. Su kien pipe_posted bai 96: giao Content dang FB Reel (hen 07/01 21:30, xac nhan that qua Content Library) + TikTok (hen 17/01 07:00, noi dung hang doi da kin toi 16/01, dung nhip 2 bai/ngay cach >=3h), da xac nhan that qua calendar.md dong 96 va pipeline status. Ca 2 su kien XONG.
