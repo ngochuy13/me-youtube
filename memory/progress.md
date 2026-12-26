@@ -1,15 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 26/12 09:22 ⏭ Hẹn mkt_trend lúc 10:22
-- 26/12 10:35 ⏭ Bỏ qua Xu hướng — 5 giờ qua đã tiêu $11.3 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 26/12 10:35 ⏭ Hẹn mkt_report lúc 10:35
-- 26/12 10:35 ⏭ Bỏ qua Số liệu — script đã làm, 0 token Claude: đã cập nhật số liệu 84 bài, không có bài thắng mới (Claude kiểm lại sau 167 giờ) (không mở Claude, 0 token)
-- 26/12 10:35 ⏭ Hẹn mkt_comments lúc 10:35
-- 26/12 10:35 ⏭ Bỏ qua Bình luận — 5 giờ qua đã tiêu $11.3 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 26/12 10:35 ⏭ Hẹn content_make lúc 10:35
-- 26/12 10:35 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $11.3 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 26/12 10:35 ⏭ Hẹn content_optimize lúc 10:35
-- 26/12 10:35 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $11.3 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
 - 26/12 10:35 ⏭ Hẹn mkt_trend lúc 11:35
 - 26/12 11:46 ⏭ Bỏ qua Xu hướng — 5 giờ qua đã tiêu $11.3 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
 - 26/12 11:46 ⏭ Hẹn mkt_report lúc 11:46
@@ -80,3 +70,13 @@
 - 26/12 16:46 ⏭ Hẹn mkt_trend lúc 17:46
 - 26/12 17:49 [7242148d] ▶ Bắt đầu (mkt_trend, sonnet)
 - 26/12 18:08 [7242148d] Marketing: ra brief + trend.md tim 4 y chua dung, them bai 97-100 vao calendar (08/01 4 khung gio): 97 Windows Paint Xoa sang tao (tu thu that bang app Paint tren may, khong qua Chrome - xoa vat trong ~5-8s, khong doi tai khoan Microsoft, van free dung Yahoo Tech 25/12), 98 Gemini Notebook Flashcards (noi bai 23), 99 Nano Banana tach nen anh san pham (noi 08/20), 100 Gemini Skills mau bien ban hop (noi 47). Da cap nhat brief.md (danh dau 3 y da dung) va research.md muc Trend 26/12 luot 2.
+- 26/12 18:09 [7242148d] ■ Xong: Pushed. Summary for anh: Marketing đã thêm bài 97-100 vào lịch (Windows Paint "Xoá sáng tạo" — tự thử trực tiếp trên máy, miễn phí, không cần tài khoản; cộng 3 ý trend cũ chưa dùng: Flashcards Noteboo
+- 26/12 18:09 ⏭ Hẹn mkt_report lúc 18:09
+- 26/12 18:11 ⏭ Bỏ qua Số liệu — script đã làm, 0 token Claude: đã cập nhật số liệu 86 bài, không có bài thắng mới (Claude kiểm lại sau 159 giờ) (không mở Claude, 0 token)
+- 26/12 18:11 ⏭ Hẹn mkt_comments lúc 18:11
+- 26/12 18:11 ⏭ Bỏ qua Bình luận — script đã làm, 0 token Claude: YouTube không có bình luận mới chưa trả lời (Claude kiểm lại sau 68 giờ) (không mở Claude, 0 token)
+- 26/12 18:11 ⏭ Hẹn content_make lúc 18:11
+- 26/12 18:11 [d882aea4] ▶ Bắt đầu (content_make, sonnet)
+- 26/12 18:35 [d882aea4] Content: viet kich ban bai 95 (on thi bang lai - 10 cau trac nghiem, khuon thang bai 16) va bai 96 (chia tien hoa don an nhom, khuon thang bai 41). Da try_prompt.py thu that bang Qwen3 8B, sua lai MAU/LENH vai lan vi may local tinh sai/lap lai khi de bai qua phuc tap (vd 96 ban dau cong sai phi dich vu, da don gian hoa con 2 nguoi + 1 mon chung, ket qua dung tong). File: content/scripts/95-on-thi-bang-lai.md, content/scripts/96-chia-tien-hoa-don-nhom.md. Tiep theo: pipeline.py add ca 2.
+- 26/12 18:37 [d882aea4] Content: pipeline.py add bai 95 (SOAT KICH BAN: DAT, $0.061) va bai 96 (SOAT KICH BAN: DAT, $0.027) - ca 2 DA NHAN vao day chuyen, dang tu thu/dung/kiem/nghiem thu/hen gio YouTube. Khong cho, xem pipeline.py status 95 / status 96 lan sau. Xong viec PM giao (chi viet kich ban + add, khong tu dung/dang tay).
+- 26/12 18:38 [d882aea4] PM: giao Content viet kich ban bai 95 (on thi bang lai, khuon 16) + 96 (chia tien hoa don nhom, khuon 41), pipeline.py add ca 2. Da xac nhan THAT bang pipeline.py status (khong chi tin bao cao): 95 dang chay/dung video, 96 cho chay/thu cau lenh. Lich 97-100 con du viec cho vong content_make ke tiep.
