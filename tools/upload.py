@@ -79,7 +79,7 @@ def check():
 
 
 # ---------- lịch ----------
-ROW = re.compile(r"^\| (\d\d) \| (\d\d/\d\d/\d{4} \d\d:\d\d) \|(.*)\|([^|]*)\|([^|]*)\|$")
+ROW = re.compile(r"^\| (\d+) \| (\d\d/\d\d/\d{4} \d\d:\d\d) \|(.*)\|([^|]*)\|([^|]*)\|$")
 
 
 def calendar_rows():
@@ -137,7 +137,7 @@ def prepare(script, now=""):
     now = now == "now"
     script = Path(script)
     meta, _ = parse(script.read_text(encoding="utf-8"))
-    num = script.stem[:2]
+    num = script.stem.split("-", 1)[0]
     video = ROOT / "output" / f"{script.stem}.mp4"
     if not video.exists():
         die(f"chưa có {video.name} — chạy make_video.py trước.")

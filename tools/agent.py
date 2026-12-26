@@ -499,7 +499,7 @@ def sprint_next(c, worked):
         return False
     if worked:
         import pipeline                # bài đã vào dây chuyền (vd. chờ lượt tải YouTube) = có tiến triển, không tính kẹt
-        busy = {int(k[:2]) for k in pipeline.busy()}
+        busy = {int(k.split("-", 1)[0]) for k in pipeline.busy()}
         todo = [i for i in left if i not in busy]
         sp["stuck"] = sp.get("stuck", 0) + 1 if todo and todo == sp.get("todo") else 0
         sp["todo"] = todo
@@ -588,7 +588,7 @@ def gate(c, typ):
             return b
         if typ == "content_make":
             import pipeline
-            run, sp = [int(k[:2]) for k in pipeline.busy()], sprint_get(c)
+            run, sp = [int(k.split("-", 1)[0]) for k in pipeline.busy()], sprint_get(c)
             if run and (not sp or set(sprint_left(sp["ids"])) <= set(run)):
                 return "dây chuyền đang làm bài " + ", ".join(map(str, run))
             when, st, _ = calendar_ahead()

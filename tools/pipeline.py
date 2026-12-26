@@ -106,7 +106,7 @@ def busy():
 
 
 def stem_of(num):
-    hit = [k for k in load() if k == num or k[:2] == str(num).zfill(2)]
+    hit = [k for k in load() if k == num or k.split('-', 1)[0] == str(num).zfill(2) or k.split('-', 1)[0] == str(num)]
     return hit[-1] if hit else sys.exit(f"DỪNG: bài {num} chưa vào dây chuyền — pipeline.py add <kịch bản>")
 
 
@@ -170,7 +170,7 @@ def slot(num):
 
 def problems(p):
     """Kiểm đầu vào bằng code: danh sách chỗ phải sửa trước khi nhận."""
-    if not re.match(r"\d\d-", p.name):
+    if not re.match(r"\d+-", p.name):
         return ["Tên tệp phải là NN-ten-ngan.md, NN trùng số bài trong content/calendar.md"]
     (parsed, _, stop) = call(parse, p.read_text(encoding="utf-8"))
     if stop:
@@ -186,11 +186,11 @@ def problems(p):
     if untested(meta) and not first(scenes, "prompt"):
         bad.append("Không có LỆNH: để máy tự thử, nên phải tự kiểm mẹo trên công cụ thật rồi ghi `tested:`")
     try:
-        when, st, _ = slot(p.stem[:2])
+        when, st, _ = slot(p.stem.split('-', 1)[0])
     except SystemExit:
-        return bad + [f"Chưa có dòng bài {p.stem[:2]} trong content/calendar.md"]
+        return bad + [f"Chưa có dòng bài {p.stem.split('-', 1)[0]} trong content/calendar.md"]
     if st in ("đã hẹn giờ", "đã đăng"):
-        bad.append(f"Bài {p.stem[:2]} đã ở trạng thái '{st}', không đăng lại")
+        bad.append(f"Bài {p.stem.split('-', 1)[0]} đã ở trạng thái '{st}', không đăng lại")
     elif when < NOW() - dt.timedelta(hours=LATE_H):
         bad.append(f"Giờ {when:%d/%m %H:%M} trong lịch đã qua lâu, đổi sang khung trống phía trước")
     return bad
@@ -201,7 +201,7 @@ def add(script, *flags):
     j = load().get(p.stem, {})
     if j.get("state") in OPEN:
         spawn()
-        print(f"Bài {p.stem} đang trong dây chuyền ({LABEL[j['step']]}). Xem: pipeline.py status {p.stem[:2]}")
+        print(f"Bài {p.stem} đang trong dây chuyền ({LABEL[j['step']]}). Xem: pipeline.py status {p.stem.split('-', 1)[0]}")
         return 0
     if j.get("uploading"):
         print("DỪNG: lần đăng trước chưa rõ kết quả, dây chuyền phải tìm trên kênh xong đã.")
@@ -209,7 +209,7 @@ def add(script, *flags):
         spawn()
         return 1
     if j.get("fixes", 0) > MAX_FIX:
-        print(f"DỪNG: bài {p.stem[:2]} đã hỏng {MAX_FIX} lần, đã báo anh. Làm bài khác (đổi ý tưởng khác vào khung giờ này).")
+        print(f"DỪNG: bài {p.stem.split('-', 1)[0]} đã hỏng {MAX_FIX} lần, đã báo anh. Làm bài khác (đổi ý tưởng khác vào khung giờ này).")
         return 1
     bad = problems(p)
     if bad:
@@ -222,7 +222,7 @@ def add(script, *flags):
         redo="--thu-lai" in flags, fixes=j.get("fixes", 0), cost=j.get("cost", 0), started=NOW().isoformat())
     spawn()
     print(f"ĐÃ NHẬN {p.stem}: máy tự thử câu lệnh → dựng → kiểm tra → nghiệm thu → hẹn giờ YouTube. Không cần chờ, "
-          f"xong hay hỏng dây chuyền tự báo agent. Xem: pipeline.py status {p.stem[:2]}")
+          f"xong hay hỏng dây chuyền tự báo agent. Xem: pipeline.py status {p.stem.split('-', 1)[0]}")
     return 0
 
 
@@ -294,10 +294,10 @@ def step_kiem(p, _j):
         raise Retry(f"kiểm tra dừng: {stop}")
     if not ok:
         raise Fix("Kiểm tra máy báo lỗi: " + "; ".join(re.findall(r"LỖI: (.+)", text)))
-    _, st, old = slot(p.stem[:2])
+    _, st, old = slot(p.stem.split('-', 1)[0])
     if st in ("ý tưởng", "kịch bản xong"):
         import upload
-        upload.set_row(p.stem[:2], "video xong", old)
+        upload.set_row(p.stem.split('-', 1)[0], "video xong", old)
     return "không lỗi"
 
 
@@ -443,7 +443,7 @@ def on_channel(title, since):
 
 def step_dang(p, j):
     import upload
-    num = p.stem[:2]
+    num = p.stem.split('-', 1)[0]
     if (up := j.get("uploading")):           # lần trước đã bắt đầu gửi mà không thấy kết quả
         if slot(num)[1] in ("đã hẹn giờ", "đã đăng"):
             put(p.stem, uploading=None)
@@ -510,7 +510,7 @@ def beat():
 
 def fail(stem, j, why):
     """Lỗi nội dung → giao người viết sửa; quá MAX_FIX lần → báo anh, không quay vòng đốt token."""
-    n, num = j.get("fixes", 0) + 1, stem[:2]
+    n, num = j.get("fixes", 0) + 1, stem.split('-', 1)[0]
     put(stem, state="sua", why=why, fixes=n)
     agent.note(f"✖ Dây chuyền bài {num}, {LABEL[j['step']]}: {why[:300]}")
     if n > MAX_FIX:
@@ -544,7 +544,7 @@ def run_one(stem):
         try:
             if not p.exists():
                 raise Fix(f"không thấy tệp {j['script']}")
-            if step != "dang" and slot(stem[:2])[1] in ("đã hẹn giờ", "đã đăng"):   # ai đó đã đăng tay
+            if step != "dang" and slot(stem.split('-', 1)[0])[1] in ("đã hẹn giờ", "đã đăng"):   # ai đó đã đăng tay
                 return put(stem, state="xong", why="đã đăng ngoài dây chuyền")
             msg = RUN[step](p, j)
         except Fix as e:
@@ -559,11 +559,11 @@ def run_one(stem):
                 fx = j.get("fixes", 0) + 1
                 put(stem, state="ket", why=why, tries=0, fixes=fx)
                 if fx > MAX_FIX:             # agent đã sửa nhiều lần vẫn kẹt → chỉ báo anh, thôi mở Claude
-                    return tell_user(stem, f"Bài {stem[:2]} kẹt mãi ở bước {LABEL[step]}, em dừng bài này: {why[:250]}")
-                agent.note(f"✖ Dây chuyền bài {stem[:2]} kẹt ở {LABEL[step]}: {why[:300]}")
-                return tell(stem, "pipe_fix", f"Bài {stem[:2]} kẹt ở bước {LABEL[step]} sau {MAX_TRY} lần, lỗi MÁY chứ không phải "
+                    return tell_user(stem, f"Bài {stem.split('-', 1)[0]} kẹt mãi ở bước {LABEL[step]}, em dừng bài này: {why[:250]}")
+                agent.note(f"✖ Dây chuyền bài {stem.split('-', 1)[0]} kẹt ở {LABEL[step]}: {why[:300]}")
+                return tell(stem, "pipe_fix", f"Bài {stem.split('-', 1)[0]} kẹt ở bước {LABEL[step]} sau {MAX_TRY} lần, lỗi MÁY chứ không phải "
                             f"kịch bản: {why[:500]}\nXem state/pipeline.log, sửa nguyên nhân rồi `tools\\pipeline.py add {j['script']}`.",
-                            alert=f"Bài {stem[:2]} kẹt ở bước {LABEL[step]}: {why[:200]}. Em đang cho agent xem.")
+                            alert=f"Bài {stem.split('-', 1)[0]} kẹt ở bước {LABEL[step]}: {why[:200]}. Em đang cho agent xem.")
             return put(stem, state="cho", tries=n if not at else j.get("tries", 0), why=why,
                        next=(at or NOW() + dt.timedelta(minutes=RETRY_MIN)).isoformat())
         print("  xong:", msg, flush=True)
@@ -573,12 +573,12 @@ def run_one(stem):
 
 
 def finish(stem, msg):
-    when, st, link = slot(stem[:2])
+    when, st, link = slot(stem.split('-', 1)[0])
     j = put(stem, state="xong", why="", fixes=0, chrome=False, url=link)
     long = "watch?v=" in link
-    agent.note(f"✔ Dây chuyền bài {stem[:2]}: {st} {when:%d/%m %H:%M}, nghiệm thu bởi {j.get('ok_by', '?')} "
+    agent.note(f"✔ Dây chuyền bài {stem.split('-', 1)[0]}: {st} {when:%d/%m %H:%M}, nghiệm thu bởi {j.get('ok_by', '?')} "
                f"(${j.get('cost', 0):.2f}). {msg[:150]}")
-    tell(stem, "pipe_posted", f"Bài {stem[:2]} ({j['script']}) đã lên YouTube ({st} {when:%d/%m/%Y %H:%M}, {link.split(' ')[0]}). Video đã kiểm "
+    tell(stem, "pipe_posted", f"Bài {stem.split('-', 1)[0]} ({j['script']}) đã lên YouTube ({st} {when:%d/%m/%Y %H:%M}, {link.split(' ')[0]}). Video đã kiểm "
          f"và nghiệm thu đạt: KHÔNG dựng lại, không xem lại. Còn lại: Reel FB cùng giờ (playbooks/dang-facebook.md)"
          + ("" if long else " + TikTok (playbooks/dang-tiktok.md, giữ luật 2 bài/ngày cách ≥ 3 tiếng)")
          + ", ghi vào cột ghi chú của lịch. Đã có FB/TT trong ghi chú thì bỏ qua.")
@@ -590,7 +590,7 @@ def due():
     ok = [k for k, j in d.items() if j["state"] in OPEN and (j.get("next") or "") <= n]
     def when(k):
         try:
-            return slot(k[:2])[0]
+            return slot(k.split('-', 1)[0])[0]
         except (SystemExit, ValueError):
             return dt.datetime.max
     return min(ok, key=when) if ok else None
@@ -646,7 +646,7 @@ def tick():
     for k, j in load().items():
         if j["state"] in ("sua", "ket"):
             with contextlib.suppress(SystemExit):
-                if slot(k[:2])[1] in ("đã hẹn giờ", "đã đăng"):
+                if slot(k.split('-', 1)[0])[1] in ("đã hẹn giờ", "đã đăng"):
                     finish(k, "đăng qua Chrome") if j.get("chrome") else put(k, state="xong", why="đã đăng ngoài dây chuyền")
     if due():
         spawn()

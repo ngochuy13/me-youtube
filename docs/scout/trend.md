@@ -1,22 +1,17 @@
-# Tin AI mới — script tra 26/12 10:35 (Google News 7 ngày, tóm bằng qwen3:8b, 0 token Claude)
+# Tin AI mới — script tra 26/12 23:49 (Google News 7 ngày, tóm bằng qwen3:8b, 0 token Claude)
 
 Model rẻ chọn từ TIÊU ĐỀ tin, CHƯA kiểm: trước khi làm bài phải tự thử tính năng bằng Chrome.
 
-- **Tạo video tóm tắt từ tài liệu** (không free VN) — Tính năng mới giúp người dùng tạo video ngắn từ tài liệu, phù hợp với YouTube Shorts. Ý video: Chụp ảnh tài liệu, dán vào NotebookLM, AI tự tạo video tóm tắt để đăng Shorts. — https://news.google.com/rss/articles/CBMijgFBVV95cUxOZHVuRGw1cHc5dkRiWktyMjdBYjYxamt2WjF2TUNSMENEa3VIZE5MUWlaTE9RcDNRaFc2Z25qT0JmcVVsc2FlWWNjNVNBSEdxM2thbDNjYkU0ek1xeXdlRzlCQW51TG5ZS00wWGhzVzFMc3RUbU0zN1ZfdUt6N0M2U0pQYzBkYTZlLXI5ejFn?oc=5
-- **Tìm nguồn web chính xác** (không free VN) — Giúp người dùng nhanh chóng tìm được nguồn tin chính xác, hỗ trợ làm nội dung chất lượng. Ý video: Dán câu hỏi vào NotebookLM, AI sẽ tìm và trả về nguồn web đáng tin cậy. — https://news.google.com/rss/articles/CBMijgFBVV95cUxPTERyalp0d1JlWDNILW5LOVROaEU2eV96YUYxMV93OXUzbHUyZng0ZXJnSUE4MERDUkRyZkJEZjVVaUlfamU1NE43UGdXaEFkUTdGMmphY3lwRnpUcmhLNllQRk1odmpZa3lUd1RDd3FMSlh3VlJhamo5T05yOHZSa0kyS0F3UEFlMVdlUHhR?oc=5
+- **Gemini mở miễn phí cho tất cả** (có free VN) — Tính năng mới cho phép người dùng dùng Gemini hoàn toàn miễn phí, phù hợp với người Việt muốn thử ngay không cần đăng ký. Ý video: Mở app Gemini, thử chat và dùng các tính năng cơ bản như soạn văn bản, dịch tiếng Việt. — https://news.google.com/rss/articles/CBMijAFBVV95cUxPLXgwVmstZDhUZnhtX3dlcXh5QXNTamFkdTZzUzY3bW9DZldBZVlqR0dDT2tyS0RXQ0t1RTl4NEU4dm9XZU1pU2RxbFI0T2l2TmV4bHZ2QWhKdElncnM1T3BLZWIxVUZPbWVQMGZabHF3bDhhNW12T0ZhTE5PN3pVLWkzczljLTJjNjBDUg?oc=5
+- **NotebookLM trên điện thoại** (chưa rõ free VN) — Tính năng mới giúp người dùng hỏi đáp trực tiếp trên tài liệu của mình, rất tiện cho học tập và làm việc. Ý video: Mở NotebookLM, chọn tài liệu cần hỏi, rồi đặt câu hỏi để AI trả lời ngay trên đó. — https://news.google.com/rss/articles/CBMioAFBVV95cUxPdGNIVnk1X1NWandpcHBsTEJZa3R4eU43UEFoamdSbkc2aU0wbzhRUFVEVjhtTm9TLWRGYms2WU44a3IzbnBWSW8xeVlsNXNtdklvUWlLRDFHbG81X3M4OGNnV01vSWJnUEx6X0h1eHR2VlU0dFFpQ1o0V0w3ekZGYnRWNzRmSjFjNVBoa1RiRGRHOHRGQTdoMTd1eWpKaGFh?oc=5
 
-## Toàn bộ 13 tiêu đề mới
+## Toàn bộ 8 tiêu đề mới
 
-- Gemini Helium của Google: mô hình AI rẻ hơn đối thủ 25%, cắt 20–30% chi phí cho tác vụ lập trình - Báo Lâm Đồng (21 Dec 2026)
-- Ling-3.3-flash so với Gemini 3.8 Flash: Trọng số mở so với một Flash đã bị ngừng hỗ trợ - OrcaRouter (25 Dec 2026)
-- Dùng ChatGPT để tự bào chữa, một người đàn ông gặp rắc rối pháp lý - Báo Thanh Niên (20 Dec 2026)
-- ChatGPT ngừng hỗ trợ trên Mac Intel từ 15/1/2027, Codex CLI và Codex IDE cũng bị ảnh hưởng - Báo Hà Tĩnh (24 Dec 2026)
-- Không cần tạo ra một ChatGPT, Việt Nam có thể kiếm tiền từ cuộc đua AI toàn cầu như thế nào? - CafeF (19 Dec 2026)
-- “Đại chiến AI” và câu chuyện phía sau ChatGPT - VOV.VN (21 Dec 2026)
-- ControlM gia nhập Nvidia Inception - 디지털투데이 (23 Dec 2026)
-- Anthropic releases new Sonnet and Opus models with enhanced 3D skills - TechCrunch (21 Dec 2026)
-- Google's NotebookLM now generates cinematic AI video overviews - TechPana (19 Dec 2026)
-- Now Google NotebookLM will find the best web sources for the information you want. - TechPana (20 Dec 2026)
-- Microsoft Copilot Pricing: Every Plan From Free to $99.99 - Fello AI (23 Dec 2026)
-- Microsoft paywalls Notepad's seven AI tools and Paint's Image Creator — plans start at $9.99 per month while Generative Erase stays free - Yahoo Tech (25 Dec 2026)
-- Paint and Notepad have been account-free since Windows 1.0, but Windows 11 now wants a Microsoft account before you can use their AI tools - Windows L (22 Dec 2026)
+- Bà mẹ Mỹ kiện Google, cáo buộc Gemini nhiều lần xúi con gái bỏ nhà đi - CafeF (21 Dec 2026)
+- ChatGPT, Gemini và Claude dẫn đầu tăng trưởng truy cập AI - Phong Vũ (26 Dec 2026)
+- Chủ ChatGPT cảnh báo: AI thông minh hơn con người trong một số lĩnh vực - Nguoi Viet Online (25 Dec 2026)
+- Google Opens Gemini AI Skills to All Users for Free - The Tech Buzz (26 Dec 2026)
+- How to Use Gemini Live: Camera, Screen Sharing and Cost - Digital Boom (20 Dec 2026)
+- Finally, Google's 'NotebookLM' arrives on Android and iOS apps; what are the features? - TechPana (20 Dec 2026)
+- Google's 'NotebookLM' to aid research and investigation: How to use it? - TechPana (20 Dec 2026)
+- From Google Gemini To Claude: 5 Best Free ChatGPT Alternatives In 2027 - Mashable India (22 Dec 2026)

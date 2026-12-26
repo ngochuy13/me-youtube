@@ -1,10 +1,11 @@
 # Bảng việc của PM
 
-Vòng 26/12 20:1x-20:3x — 2 sự kiện pipe_posted (bài 98, bài 99 — 99 tự chạy xong dây chuyền
-trong lúc xử lý 98, gộp luôn 1 lượt). Cả 2 nay XONG đủ 3 nền tảng, xác nhận thật qua calendar.md
-dòng 109-110 (không chỉ tin báo cáo Content).
-Vòng 26/12 20:4x — nhận lại sự kiện pipe_posted bài 99 (CŨ, gửi lại) → kiểm calendar.md dòng 110
-đã đủ 3 nền tảng từ lượt trước → bỏ qua, không giao lại Content (đúng sự cố #3 bên dưới).
+Vòng 26/12 23:49-27/12 00:00 — content_make: bài 100 (Gemini Skills, mẫu biên bản công ty) là ý
+tưởng DUY NHẤT còn chưa hẹn giờ phía trước (93-99 đã đủ "đã hẹn giờ"). Content viết kịch bản
+`content/scripts/100-mau-bien-ban-cong-ty.md`, `pipeline.py add` nhận (SOÁT ĐẠT $0.044), đang dựng
+(`pipeline.py status` xác nhận thật). Content tiện sửa luôn bug số bài 2 chữ số (`p.stem[:2]`) ở
+pipeline.py/upload.py/agent.py vì bài 100 là số 3 chữ số đầu tiên — đã rà diff, đổi nhất quán sang
+tách theo `-`, không ảnh hưởng bài cũ.
 
 - **Bài 98** (NotebookLM flashcard): YouTube hẹn 08/01/2027 12:00 (G4OzOPn6lxA) · FB hẹn 08/01 12:00
   (IG Off — bug cũ) · TikTok hẹn 18/01/2027 12:00 (nối sau bài 95, đúng nhịp ≥3h/2 bài-ngày).
@@ -12,11 +13,11 @@ Vòng 26/12 20:4x — nhận lại sự kiện pipe_posted bài 99 (CŨ, gửi l
   08/01 19:00 (IG Off) · TikTok hẹn 19/01/2027 07:00 (18/01 đã đủ 2 bài 95+98).
 
 Việc dở — ƯU TIÊN lượt sau:
-1. **Bài 100** (Gemini Skills mẫu biên bản họp, 08/01 21:30) — còn "ý tưởng", chưa viết kịch bản.
-   Đề tài đã chốt sẵn trong calendar.md dòng 100 + brief, Content viết khi lượt content_make kế tới.
-2. Lịch "ý tưởng" sẵn sàng chỉ còn bài 100 — dưới mức tối thiểu 12 dòng, lượt Marketing/PM kế cần
-   bù thêm ý tưởng mới (≥101) nếu các chặn cũ (37-39 khó nói, 40 OAuth, 50 Microsoft, 34 chờ số liệu
-   bài 33) chưa gỡ.
+1. XONG 27/12 00:00: bài 100 đã có kịch bản + vào dây chuyền (đang dựng, status xác nhận thật).
+2. Lịch "ý tưởng" sẵn sàng = 0 (chỉ còn 37-39 khó nói + 34, cả 4 đều đang bị chặn) — DƯỚI mức tối
+   thiểu 12 dòng. Lượt Marketing/PM kế BẮT BUỘC thêm ý tưởng mới (≥101) vào khung giờ trống kế tiếp,
+   trừ khi gỡ được 1 trong các chặn cũ (37-39 khó nói tạm dừng đổi hook, 40 OAuth anh duyệt, 50
+   Microsoft anh đăng nhập, 34 chờ số liệu bài 33 ≥2% bấm).
 3. Hàng đợi TikTok kín tới 19/01/2027 07:00 (bài 99) — bài kế cần TikTok xếp sau mốc này, cách ≥3h,
    ≤2 bài/ngày; luôn kiểm lại thật qua TikTok Studio trước khi hẹn (lượt này Content tự kiểm Studio,
    không tin số PM đưa trước — đúng quy trình).
