@@ -14,7 +14,11 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 
 ---
 
-## 2026-12-26
+## 2026-12-27
+- 01:31-01:47 content_make: bài 101 (Gemini Skills — giọng email cá nhân) và 102 (NotebookLM điện thoại) viết kịch bản `style: anim`, cả 2 `pipeline.py add` ĐẠT ngay lần đầu; dây chuyền tự dựng/kiểm/nghiệm thu/hẹn giờ YouTube.
+- 01:48-01:53 Dây chuyền xong: bài 101 hẹn YouTube 09/01 07:00, bài 102 hẹn 09/01 12:00 (nghiệm thu AI đạt cả 2).
+- 02:01-02:16 pipe_posted: Content đăng FB+IG (hẹn cùng giờ YouTube, nhãn AI bật, IG tự tắt — bug cũ) + TikTok cho cả 2 bài. Phát hiện 19/01 đã kín 2 bài TikTok (99, 100) chứ không phải 1 như ghi trước → nối bài 101, 102 sang 20/01 07:00 và 10:00.
+- Việc cần anh: (không có). Lịch "ý tưởng" sẵn sàng còn 0 dòng (101, 102 đã dùng hết) — vòng mkt_trend kế cần thêm ý mới ≥103.
 - 08:5x-09:1x Content: dọn nốt FB+TikTok bảng 84-92 (bài 88,89,91,92) — cả 8 bài 84-92 đã xong cả 3 nền tảng.
 - 08:5x-09:1x Marketing: thêm bài 93 (NotebookLM Tổng quan bằng video), 94 (trào lưu ảnh linh vật) theo xu hướng tuần.
 - 09:1x-09:2x Marketing: việc Số liệu — bài 16, 41 vẫn THẮNG (kiểm chéo YT+FB+IG+TikTok); nối loạt bằng bài 95, 96.

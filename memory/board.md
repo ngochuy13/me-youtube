@@ -1,5 +1,13 @@
 # Bảng việc của PM
 
+Vòng 27/12 02:01 — pipe_posted bài 101, 102: giao team Content đăng FB+IG+TikTok (YouTube đã hẹn giờ
+sẵn, không mở lại video). ĐÃ XÁC NHẬN THẬT (`calendar.md` dòng 112-113, `progress.md`):
+- Bài 101: FB hẹn 09/01/2027 07:00 (nhãn AI bật, IG tự tắt — bug cũ). TikTok hẹn 20/01/2027 07:00.
+- Bài 102: FB hẹn 09/01/2027 12:00 (nhãn AI bật, IG tự tắt — bug cũ). TikTok hẹn 20/01/2027 10:00.
+- Phát hiện: hàng đợi TikTok 19/01 thực ra đã KÍN bởi 2 bài (99 lúc 07:00, 100 lúc 10:00), không
+  phải chỉ bài 100 như board ghi lượt trước — team tự kiểm lại thật qua tiktokstudio/content trước
+  khi hẹn, đúng luật "không tin số cũ". Hàng đợi TikTok giờ kín tới 20/01/2027 10:00 (bài 102).
+
 Vòng 27/12 01:31 — content_make: giao team Content soạn kịch bản + đưa vào dây chuyền bài 101, 102
 (2 bài "ý tưởng" sớm nhất, dòng 112-113). ĐÃ XÁC NHẬN THẬT (`pipeline.py status`, `calendar.md`):
 - Bài 101 (Gemini Skills — giọng email cá nhân): tự thử câu lệnh qua `try_prompt.py`, sửa hook quá dài
@@ -17,8 +25,9 @@ Việc dở — ƯU TIÊN lượt sau:
 1. Lịch "ý tưởng" sẵn sàng giờ = 0 (101, 102 đã sang "kịch bản xong"). Lượt Marketing/PM kế tiếp vẫn
    cần thêm ý tưởng mới (≥103), trừ khi gỡ được chặn cũ (37-39 khó nói tạm dừng đổi hook,
    40 OAuth anh duyệt, 50 Microsoft anh đăng nhập, 34 chờ số liệu bài 33 ≥2% bấm).
-2. Hàng đợi TikTok kín tới 19/01/2027 10:00 (bài 100) — bài kế cần TikTok xếp sau mốc này, cách ≥3h,
-   ≤2 bài/ngày; luôn kiểm lại thật qua TikTok Studio trước khi hẹn.
+2. Hàng đợi TikTok kín tới 20/01/2027 10:00 (bài 102) — bài kế cần TikTok xếp sau mốc này, cách ≥3h,
+   ≤2 bài/ngày; luôn kiểm lại thật qua TikTok Studio trước khi hẹn (lượt 27/12 02:01 phát hiện board cũ
+   ghi thiếu 1 bài trong ngày 19/01, đừng tin số cũ).
 3. Instagram 0 bài (bug Off khi Schedule) — không gấp, đã báo anh nhiều lượt, không tự xử lý thêm.
 4. `memory/brief.md` đang 60 dòng, vượt mức ≤40 — Marketing lượt sau nên dọn bớt mục cũ đã xử lý xong
    (vd. "Khán giả hỏi gì" các lượt kiểm cũ) khi tiện, không bắt buộc riêng lượt này.
