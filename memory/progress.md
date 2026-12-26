@@ -1,15 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 26/12 14:18 ⏭ Bỏ qua Số liệu — script đã làm, 0 token Claude: số liệu đã gom lúc 10:35 (Claude kiểm lại sau 163 giờ) (không mở Claude, 0 token)
-- 26/12 14:18 ⏭ Hẹn mkt_comments lúc 14:18
-- 26/12 14:18 [dac1edba] ▶ Bắt đầu (mkt_comments, haiku)
-- 26/12 14:20 [dac1edba] ■ Xong: Lượt này chỉ có 1 sự kiện **mkt_comments** (14:18–14:19): - Team Marketing kiểm bình luận YouTube/FB/IG/TikTok từ 10:35 tới 14:18 - **Kết quả: 0 bình luận khách thật** trên cả 4 nền tảng - Không có câ
-- 26/12 14:20 ⏭ Hẹn content_make lúc 14:20
-- 26/12 14:20 [df38acd9] ▶ Bắt đầu (content_make, sonnet)
-- 26/12 14:25 [df38acd9] Content: viet kich ban bai 93 (NotebookLM Tong quan bang video, style anim, theme dem) va bai 94 (anh chan dung -> ve linh vat giong minh, trao luu VN, theme rung) roi pipeline.py add ca 2 - DA NHAN (93 dat ngay, 94 dat sau khi them 'Meo 94/30' vao cau ket, 1 canh bao HINH: o canh lenh khong chan). Day chuyen dang tu thu cau lenh/dung/kiem/nghiem thu/hen gio YouTube. Khong cho, xem pipeline.py status 93/94 lan sau.
-- 26/12 14:26 [df38acd9] ■ Xong: Đã xong lượt content_make: viết kịch bản bài 93 (NotebookLM "Tổng quan bằng video") và bài 94 (ảnh chân dung → vẽ linh vật giống mình), cả 2 đã `pipeline.py add` thành công, dây chuyền đang tự thử/dựn
-- 26/12 14:26 ⏭ Hẹn content_optimize lúc 14:26
-- 26/12 14:26 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $13.3 (mức ngày $13), để dành cho làm bài (không mở Claude, 0 token)
 - 26/12 14:26 ⏭ Hẹn mkt_trend lúc 15:26
 - 26/12 14:28 ✔ Dây chuyền bài 93: đã hẹn giờ 07/01 07:00, nghiệm thu bởi AI sonnet ($0.15). Đã hẹn giờ 07/01/2027 07:00: https://youtube.com/shorts/ATCYkTu_yco · nhãn AI: bật
 - 26/12 14:31 [fc4fa613] ▶ Bắt đầu (pipe_posted, sonnet)
@@ -80,3 +70,13 @@
 - 26/12 19:19 [9086c825] Content: bai 95: FB Reel da hen gio THANH CONG 07/01/2027 19:00 (xac nhan qua Content Library > Scheduled, dung dong 'On ly thuyet thi bang lai... Jan 7, 2027, 7:00 PM'). Nhan AI bat, Share to Instagram tu tat ve Off khi chon Schedule (bug cu da biet, khong sua). Tiep theo: TikTok (hang doi da kin toi 17/01/2027 12:00 - bai 97, kiem lai that qua TikTok Studio truoc khi hen).
 - 26/12 19:22 [9086c825] Content: bai 95: TikTok da hen gio THANH CONG 18/01/2027 07:00 (GMT+7) - hang doi 17/01 da du 2 bai (96 07:00 + 97 12:00) nen doi sang ngay ke, dung luat toi da 2 bai/ngay. Nhan 'Noi dung do AI tao' bat, xac nhan qua find (switch on) + preview 'Nha sang tao da gan nhan do AI tao'; kiem ban quyen nhac 'Khong phat hien van de nao'. Xac nhan THAT qua tiktokstudio/content: bai nam dau danh sach, dung '18 thang 1 2027, 7:00 SA'. Da cap nhat content/calendar.md dong bai 95 (FB + TT). Bai 95 xong het 3 nen tang: YouTube, FB, TikTok. Xong viec PM giao.
 - 26/12 19:23 [9086c825] Vong 19:1x xong: su kien pipe_fix bai 95 (cu, bo qua) + pipe_posted bai 95 (Content hen FB 07/01 19:00 + TikTok 18/01 07:00, xac nhan that qua calendar.md dong 106). Cap nhat board.md + journal.md. Khong co gi bao anh.
+- 26/12 19:23 [9086c825] ■ Xong: Xong vòng này: pipe_fix bài 95 là sự kiện cũ (đã tự sửa lúc 19:14, bỏ qua); pipe_posted bài 95 — Content đã hẹn FB Reel 07/01/2027 19:00 + TikTok 18/01/2027 07:00, xác nhận thật qua calendar.md và Con
+- 26/12 20:01 ⏭ Bỏ qua Xu hướng — hôm nay đã tiêu $37.0 (mức ngày $31), để dành cho làm bài (không mở Claude, 0 token)
+- 26/12 20:01 ⏭ Hẹn mkt_report lúc 20:01
+- 26/12 20:01 ⏭ Bỏ qua Số liệu — script đã làm, 0 token Claude: số liệu đã gom lúc 18:11 (Claude kiểm lại sau 157 giờ) (không mở Claude, 0 token)
+- 26/12 20:01 ⏭ Hẹn mkt_comments lúc 20:01
+- 26/12 20:01 ⏭ Bỏ qua Bình luận — script đã làm, 0 token Claude: YouTube không có bình luận mới chưa trả lời (Claude kiểm lại sau 66 giờ) (không mở Claude, 0 token)
+- 26/12 20:01 ⏭ Hẹn content_make lúc 20:01
+- 26/12 20:01 [79bcadca] ▶ Bắt đầu (content_make, sonnet)
+- 26/12 20:12 [79bcadca] Content: da viet kich ban bai 98 (NotebookLM Flashcards, noi bai 23/56/57) va bai 99 (Nano Banana tach nen anh san pham, noi bai 08/20), ca hai style: anim. pipeline.py add: bai 98 SOAT KICH BAN dat sau 1 lan sua (ĐẠT voi canh bao, /usr/bin/bash.075), bai 99 SOAT KICH BAN DAT ngay (/usr/bin/bash.043). Ca 2 da NHAN vao day chuyen (dang tu thu cau lenh/dung/kiem/nghiem thu/hen gio YouTube). Da cap nhat content/calendar.md dong 98, 99 tu 'y tuong' sang 'kich ban xong'. Bai 100 chua lam, de lot sau. Tiep theo: pipeline.py status 98 / status 99 khi can kiem.
+- 26/12 20:13 [79bcadca] PM vong 20:0x: giao Content viet kich ban bai 98,99 (ca 2 da pipeline.py add, soat dat, xac nhan that qua calendar.md + pipeline status: 98 dang dung video, 99 cho chay thu cau lenh). Bai 100 de lai lam sau. Khong co gi bao anh.

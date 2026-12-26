@@ -1,24 +1,25 @@
 # Bảng việc của PM
 
-Vòng 26/12 19:1x — 2 sự kiện: pipe_fix bài 95 (cũ, bỏ qua) + pipe_posted bài 95.
+Vòng 26/12 20:0x — sự kiện content_make: lịch rà thấy ý tưởng còn 98,99,100 (brief 26/12 lượt 2,
+đã có đề tài+nguồn trend sẵn) → giao Content viết kịch bản bài 98, 99 (gần giờ nhất), bỏ 100 lượt sau.
 
-- **pipe_fix bài 95**: sự kiện CŨ — đã tự sửa lúc 19:14 (upload.py đổi dấu `< >` thành `[ ]` trong
-  mô tả, chạy lại đăng, thành công). Bỏ qua, không dựng lại.
-- **pipe_posted bài 95** (Ôn lý thuyết thi bằng lái xe): giao Content làm FB Reel + TikTok, đã CHỜ
-  xong (không nền). FB hẹn 07/01/2027 19:00 (cùng giờ YouTube, xác nhận qua Content Library >
-  Scheduled). TikTok hẹn 18/01/2027 07:00 (hàng đợi 17/01 đã đủ 2 bài — 96 07:00 + 97 12:00 — nên
-  dời sang ngày kế, đúng luật ≤2 bài/ngày cách ≥3h; xác nhận thật qua TikTok Studio). Nhãn AI bật
-  cả 2 nền tảng, xác nhận qua find/preview. calendar.md dòng 95 đã cập nhật. Bài 95 xong đủ 3 nền
-  tảng (YouTube, FB, TikTok).
+- **Bài 98** (NotebookLM flashcard, 08/01 12:00): kịch bản `content/scripts/98-notebooklm-flashcard.md`,
+  calendar dòng 98 = "kịch bản xong", đã `pipeline.py add` (soát kịch bản đạt, 1 cảnh báo nhỏ không chặn).
+  Xác nhận thật qua `pipeline.py status 98`: đang chạy · dựng video.
+- **Bài 99** (Nano Banana tách nền ảnh sản phẩm, 08/01 19:00): kịch bản
+  `content/scripts/99-tach-nen-anh-san-pham.md`, calendar dòng 99 = "kịch bản xong", đã add (soát đạt).
+  Xác nhận thật qua `pipeline.py status 99`: chờ chạy · thử câu lệnh.
+- Không chờ dây chuyền chạy xong — pipeline tự báo qua sự kiện (pipe_posted/pipe_fix) khi xong/lỗi.
 
 Việc dở — ƯU TIÊN lượt sau:
-1. Lịch "ý tưởng" còn 98-100 (08/01) — đủ việc cho content_make kế tiếp; bài 99, 100 còn thiếu
-   cả kịch bản.
-2. Hàng đợi TikTok hiện kín tới 18/01/2027 07:00 (bài 95) — bài kế tiếp cần TikTok thì xếp sau
-   mốc này, cách ≥3h, ≤2 bài/ngày. Luôn kiểm lại thật qua TikTok Studio trước khi hẹn (hàng đợi
-   hay lệch so với ghi chú do nhiều bài hẹn cùng lúc).
-3. Instagram 0 bài (bug Off khi Schedule, lặp lại mọi bài gần đây) — không gấp, đã báo anh nhiều
-   lượt, không tự xử lý thêm.
+1. **Bài 100** (Gemini Skills mẫu biên bản họp, 08/01 21:30) — còn "ý tưởng", chưa viết kịch bản.
+   Đề tài đã chốt sẵn trong calendar.md dòng 100 + brief, Content viết khi lượt content_make kế tới.
+2. Sau khi bài 98, 99 add xong, lịch "ý tưởng" sẵn sàng chỉ còn bài 100 — gần mức tối thiểu 12 dòng,
+   lượt Marketing/PM kế cần bù thêm ý tưởng mới nếu các chặn cũ (37-39 khó nói, 40 OAuth, 50 Microsoft,
+   34 chờ số liệu bài 33) chưa gỡ.
+3. Hàng đợi TikTok kín tới 18/01/2027 07:00 (bài 95) — bài kế cần TikTok xếp sau mốc này, cách ≥3h,
+   ≤2 bài/ngày; luôn kiểm lại thật qua TikTok Studio trước khi hẹn.
+4. Instagram 0 bài (bug Off khi Schedule) — không gấp, đã báo anh nhiều lượt, không tự xử lý thêm.
 
 SỰ CỐ QUY TRÌNH (ghi nhớ, gộp):
 1. SendMessage resume agent cũ mặc định chạy NỀN → báo cáo giả. Luôn dùng Agent mới + run_in_background:false,
