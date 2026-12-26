@@ -1,6 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 26/12 11:46 ⏭ Hẹn content_make lúc 11:46
 - 26/12 11:46 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $11.3 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
 - 26/12 11:46 ⏭ Hẹn content_optimize lúc 11:46
 - 26/12 11:46 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $11.3 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
@@ -80,3 +79,4 @@
 - 26/12 18:42 [0ae4a441] Content: Tối ưu - brief không chỉ bài cũ nào cần sửa tiêu đề/mô tả ngay (chỉ ghi bài học áp dụng cho bài mới). Kiểm bài 95 (on-thi-bang-lai): dang chay dung video, binh thuong. Bai 96 (chia-tien-hoa-don-nhom): cho chay thu cau lenh, binh thuong - khong can lam gi them. Viet kich ban bai 97 (Xoa sang tao Paint Windows 11, style anim, theme neon, cau hoi 'anh ban hay dinh gi nhat' khac huong 95/96) -> pipeline.py add DA NHAN (soat dat /usr/bin/bash.022), status xac nhan 'cho chay · thu cau lenh'. Tiep theo: doi day chuyen tu dung/kiem/hen gio.
 - 26/12 18:43 ✖ Dây chuyền bài 95, nghiệm thu: Nghiệm thu chưa đạt: giây ~31.7s–36.0s (cảnh ket-qua, lúc ĐỌC đang nói 'AI ra ngay 10 câu trắc nghiệm...'): hộp phụ đề hoàn toàn biến mất khỏi khung trong khi mọi khung khác của video đều có phụ đề chạy từng cụm chữ — hộp ĐÁP (bong bóng chứa Câu 1-3) đã to/cao đến mức che mất hoặc đẩy khuất hộp phụ 
 - 26/12 18:46 [0ae4a441] PM: bai 95 nghiem thu bi tra ve (hop DAP qua dai che mat phu de luc 31.7-36s). Da sua: bo @thu 3 (ca 3 dong MCQ day du qua 220 ky tu -> an phu de theo thiet ke), thay bang 2 dong DAP ngan thu cong (that, rut tu content/tested/95-*.md, duoi nguong heavy). pipeline.py add lai: SOAT KICH BAN DAT ($0.025), da vao lai day chuyen.
+- 26/12 18:47 ✔ Dây chuyền bài 96: đã hẹn giờ 07/01 21:30, nghiệm thu bởi AI sonnet ($0.09). Đã hẹn giờ 07/01/2027 21:30: https://youtube.com/shorts/J22YJnKzlXs · nhãn AI: bật
