@@ -1,5 +1,24 @@
 # Bảng việc của PM
 
+Vòng 26/12 08:5x-09:1x — dọn nốt bảng FB+TikTok còn thiếu của 84-92 (2 pipe_fix 84/86 trong hộp thư là bản
+cũ, đã xác nhận stale từ vòng 25/12 17:0x, bỏ qua không add lại). ĐÃ XÁC NHẬN THẬT qua calendar.md: bài 88
+(FB đã có từ trước, thêm TT hẹn 15/01 07:00), 89 (FB hẹn 06/01 12:00, không cần TT theo bảng giờ), 91 (FB
+hẹn 06/01 19:00 + TT hẹn 15/01 12:00), 92 (FB hẹn 06/01 21:30, không cần TT). Vậy là bảng 84-92 ĐÃ XONG
+HẾT cả 3 nền tảng theo đúng luật khung giờ TikTok. Song song giao Marketing việc Xu hướng tuần: thêm bài 93
+(NotebookLM "Tổng quan bằng video", đã xác nhận nút có thật qua Chrome) + bài 94 (trào lưu ảnh linh vật/
+"con vật giống mình" đang hot ở VN) vào calendar.md mục ý tưởng — khớp CLAUDE.md luật "luôn giữ ≥12 ý
+tưởng phía trước".
+Ghi nhận ngoài luồng (không phải việc PM giao lượt này, KHÔNG động vào): progress.md 09:06 có dòng về bài
+85 — 1 bản Reel FB gắn link affiliate (vở Hồng Hà) đã hẹn, còn 1 bản cũ không gắn link cùng giờ, một phiên
+khác đang hỏi anh có xoá bản cũ không. Để nguyên, chờ anh trả lời.
+
+Việc dở — ƯU TIÊN lượt sau:
+1. Lịch ý tưởng giờ có 2 dòng mới (93, 94) nhưng chưa viết kịch bản — Content viết + add vào pipeline khi
+   rảnh, theo đúng nhịp dây chuyền.
+2. Theo dõi lỗi Instagram auto-share (vẫn tự tắt khi Schedule, mọi bài đều dính) — chưa gấp, chưa chặn đăng.
+3. Chờ anh trả lời việc xoá bản Reel cũ của bài 85 (affiliate) — không tự xử lý.
+
+--- lịch sử ---
 Vòng 25/12 16:1x — dọn pipe_posted 82 (stale, đã xong cả 3 nền tảng từ vòng trước — xác nhận qua
 calendar.md dòng 82: YouTube+FB 04/01 19:00+TikTok 13/01 12:00) + content_optimize (brief.md mục 1-3 chỉ
 nói đổi hook cho bài SAU, không có bài cũ nào cần sửa tiêu đề/mô tả → theo đúng nhánh "không có gì đáng
@@ -13,9 +32,19 @@ dính markdown code che bong bóng @thu → thêm "không dùng khối code" và
 sai khi hỏi rộng phong tục vùng miền — nhầm mãng cầu/đu đủ → thu hẹp câu hỏi, chỉ giữ 1 kết luận chắc chắn
 đã kiểm, lời đọc nhắc tự kiểm thêm).
 
+Vòng 25/12 17:0x — 2 sự kiện pipe_fix (84, 86) đã KIỂM LẠI LÀ STALE: xem trực tiếp kịch bản + content/tested,
+cả 2 lỗi nêu đã được sửa đúng trong vòng trước (84: mô tả/title đã trung tính "AI"/"ChatGPT/Gemini/Claude",
+không còn gán riêng Gemini; 86: câu trả lời Qwen giờ chỉ 3 dòng sạch, @thu 3 đã hiện đủ dòng "Chỗ cần sửa") —
+khớp với calendar.md đã "đã hẹn giờ" cả hai. Bỏ qua, không add lại.
+8 pipe_posted (84,85,86,87,88,89,91,92) đều còn thiếu FB+TikTok → quyết định nhịp TikTok (giới hạn 2
+bài/ngày cách ≥3h, cùng giờ YouTube khi có thể): chỉ hẹn TikTok cho khung 07:00 và 19:00 mỗi ngày
+(84,86 ngày 05/01; 88,91 ngày 06/01); BỎ QUA TikTok cho khung 12:00 và 21:30 (85,87,89,92) — không xếp
+hàng bù. FB Reel hẹn đủ cả 8 bài, cùng giờ YouTube (FB không bị giới hạn này). Giao Content làm, chờ trong
+lượt.
+
 Việc dở — ƯU TIÊN lượt sau:
-1. 8 bài 84-92 còn thiếu FB Reel + TikTok — dây chuyền sẽ tự gửi `pipe_posted` từng bài, Content hẹn tiếp
-   theo đúng nhịp (TikTok ≤2 bài/ngày cách ≥3h, không đăng dồn).
+1. Nếu Content làm kịp cả 12 thao tác (8 FB + 4 TikTok) trong lượt này thì hết việc này; nếu dở dang thì
+   lượt sau tiếp phần còn lại theo đúng bảng giờ trên, KHÔNG lặp lại phần đã xong (kiểm cột ghi chú lịch).
 2. Theo dõi lỗi Instagram auto-share (toggle "On"/bật lúc soạn nhưng tự tắt khi Schedule) — vẫn chưa rõ
    nguyên nhân, gần như mọi bài đều dính, cần Marketing/PM kiểm cách nối tài khoản trong Meta Business
    Suite khi rảnh (không gấp, không chặn đăng bài).

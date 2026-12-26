@@ -1,8 +1,13 @@
-# Bản tin Marketing — 24/12 (cập nhật mục Xu hướng; các mục khác giữ nguyên bản 23/12)
+# Bản tin Marketing — 26/12 (cập nhật mục Xu hướng; các mục khác giữ nguyên bản 24/12)
 
-## Xu hướng đáng làm (xếp theo ưu tiên — cập nhật 24/12: kiểm 3 ứng viên script + web search 1 lượt + Chrome thử thật + tab Nghiên cứu Studio)
-- [script 24/12 20:18, qwen3:8b, chưa kiểm] Biến PDF thành sơ đồ tư duy (có free VN) · Gemini chạy nhanh trên Mac (có free VN) · Tải và cài đặt Gemini trên Mac (có free VN) — chi tiết `docs/scout/trend.md`
-- **MỚI — ĐÃ THÊM BÀI 54, 55:** "Nhập bộ nhớ vào Gemini" — chuyển ngữ cảnh/lịch sử chat từ ChatGPT hoặc Claude sang Gemini bằng 1 câu lệnh copy-paste qua lại (`gemini.google.com/import`). Đạt đủ 3 điều kiện: free (tài khoản Google cá nhân thường, không cần mua gì), dùng được ở VN (không thấy giới hạn quốc gia), và **đã tự thử nút bấm thật qua Chrome** (đăng nhập sẵn phamngochuy.1989@gmail.com, không vướng màn xin OAuth như bài 40/50 từng bị chặn) — xác nhận trang hiện đúng câu lệnh mẫu + ô dán câu trả lời + nút "Thêm dữ liệu bộ nhớ". Bài 54 (từ ChatGPT, 25/12 07:00), bài 55 (từ Claude, 25/12 12:00, đổi nguồn để không trùng ý). Chi tiết: `docs/research.md` mục Trend 24/12.
+## Xu hướng đáng làm (xếp theo ưu tiên — cập nhật 26/12: kiểm 2 ứng viên script + web search 1 lượt + Chrome thử thật Gemini Notebook + tab Nghiên cứu Studio)
+- **MỚI — ĐÃ THÊM BÀI 93, 94 (lịch đang hết ý sau 92, bắt buộc ra bài theo luật xu hướng):**
+  - Bài 93 (07/01 07:00): NotebookLM "Tổng quan bằng video" (Video Overview) — script 25/12 ghi "chưa rõ free VN", web search 26/12 xác nhận **free cho mọi gói** (giới hạn số lần/ngày ở bản free, Cinematic/Veo mới cần Ultra). Tự thử qua Chrome: NotebookLM đã đổi tên **Gemini Notebook** (`notebook.google.com`), nút "Tổng quan bằng video" hiện rõ trên tài khoản VN, mô tả "Tạo video giải thích do AI trình bày". Đủ 3 điều kiện, nối chủ đề NotebookLM đã làm (49, 56, 57, 85).
+  - Bài 94 (07/01 12:00): trào lưu "tìm con vật giống mình"/ảnh linh vật đang hot trên mạng VN (Dân Trí 20/12, VTC News 24/12) — dùng lại năng lực tạo ảnh miễn phí đã xác nhận trước đó (Nano Banana, bài 08/20), không cần kiểm thêm.
+  - Loại: widget Claude Android (không free VN, script đã ghi đúng); Gemini Helium (mô hình rẻ cho lập trình — không phải mẹo dùng ngay, ngoài đối tượng); tin Mac Intel ngừng hỗ trợ + tin pháp lý ChatGPT tự bào chữa (ngoài chủ đề/rủi ro tư vấn pháp lý).
+  - Tab Nghiên cứu Studio (26/12): vẫn Claude Duet, GPT-6.3 Astra, Gemini Helium, Skydive (đã loại) — không có tín hiệu mới so với 24/12; đây là nội dung "cùng ngách" gợi ý, không phải truy vấn thật của khán giả kênh (kênh còn nhỏ, Studio chưa đủ dữ liệu từ khoá riêng).
+  - Chi tiết: `docs/research.md` mục Trend 26/12.
+- **ĐÃ THÊM BÀI 54, 55 (24/12):** "Nhập bộ nhớ vào Gemini" — chuyển ngữ cảnh/lịch sử chat từ ChatGPT hoặc Claude sang Gemini bằng 1 câu lệnh copy-paste qua lại (`gemini.google.com/import`). Đạt đủ 3 điều kiện: free (tài khoản Google cá nhân thường, không cần mua gì), dùng được ở VN (không thấy giới hạn quốc gia), và **đã tự thử nút bấm thật qua Chrome** (đăng nhập sẵn phamngochuy.1989@gmail.com, không vướng màn xin OAuth như bài 40/50 từng bị chặn) — xác nhận trang hiện đúng câu lệnh mẫu + ô dán câu trả lời + nút "Thêm dữ liệu bộ nhớ". Bài 54 (từ ChatGPT, 25/12 07:00), bài 55 (từ Claude, 25/12 12:00, đổi nguồn để không trùng ý). Chi tiết: `docs/research.md` mục Trend 24/12.
 - **Loại 2 ứng viên còn lại của script** (`docs/scout/trend.md`, chưa kiểm): Gemini "Computer Use" miễn phí — loại lại, trùng kết luận 18/12 & 22/12 (vài nước, cần máy Mac, kênh demo Windows/Chrome). Gemini Agent gọi điện thay người dùng — loại: nguồn (ZDNet) cho thấy là cuộc gọi điện thoại THẬT, không tự thử/demo lặp lại được chỉ bằng Chrome, rủi ro nếu quay giả.
 - Tab Nghiên cứu Studio (24/12): khán giả cùng ngách đang chú ý Claude Duet (mới, 68K view/5 ngày), Skydive — ChatGPT điều khiển máy (đã loại, không free VN), GPT-6.3 Astra, Gemini Helium — không đổi ưu tiên hiện tại.
 - ƯU TIÊN 1 (giữ): Gemini Tasks free 190 nước (có VN) — bài 40 vẫn chờ anh duyệt màn xin quyền rộng; gợi ý thử chỉ bật Gmail tắt Calendar/Drive trước khi quyết. Không có tin mới hơn từ 18/12.
@@ -20,11 +25,11 @@
 - TB view/nhóm (TB kênh mới 203/bài): **ảnh 342 (4: 08,22,41,42)** mới nổi · học tập/tiếng Anh 386 (6: 15,16,18,21,44,45) · email khó nói 222 (5) · câu lệnh 54 (6) · Excel/bảng 24 (4). Bài view cao trong nhóm ảnh/học tập đăng sát ngày nhau → có thể do đợt đẩy, chưa chắc do đề tài.
 
 ## Số liệu
-- Script gom 24/12 20:18 (0 token), bảng đủ: `docs/scout/report.md`. Cả kênh: 31 phản ứng (31 like + 0 bình luận) / 6578 view = 0.47%.
+- Script gom 25/12 18:04 (0 token), bảng đủ: `docs/scout/report.md`. Cả kênh: 32 phản ứng (32 like + 0 bình luận) / 6788 view = 0.47%.
 - THẮNG (theo like + bình luận): bài 16 (4 like, 0 bình luận / 673 view), bài 41 (3 like, 0 bình luận / 604 view)
-- Đáng thử lại: bài 45 (2 like, 0 bình luận / 115 view), bài 04 (2 like, 0 bình luận / 205 view), bài 21 (2 like, 0 bình luận / 265 view), bài 51 (2 like, 0 bình luận / 313 view)
-- Có view mà không ai phản ứng: bài 13 (0 like, 0 bình luận / 209 view), bài 35 (0 like, 0 bình luận / 186 view), bài 19 (0 like, 0 bình luận / 154 view), bài 48 (0 like, 0 bình luận / 154 view), bài 15 (0 like, 0 bình luận / 124 view)
-- Phản ứng theo nhóm: khác 0.78% (9 phản ứng / 1151 view, 11 bài) · câu lệnh 0.72% (4 phản ứng / 556 view, 9 bài) · ảnh 0.51% (9 phản ứng / 1769 view, 7 bài) · học tập/tiếng Anh 0.34% (6 phản ứng / 1751 view, 9 bài) · email/tin nhắn 0.27% (3 phản ứng / 1117 view, 7 bài) · Excel/bảng 0.00% (0 phản ứng / 234 view, 5 bài)
+- Đáng thử lại: bài 45 (2 like, 0 bình luận / 109 view), bài 04 (2 like, 0 bình luận / 205 view), bài 21 (2 like, 0 bình luận / 265 view), bài 51 (2 like, 0 bình luận / 315 view)
+- Có view mà không ai phản ứng: bài 30 (0 like, 0 bình luận / 233 view), bài 13 (0 like, 0 bình luận / 209 view), bài 35 (0 like, 0 bình luận / 186 view), bài 19 (0 like, 0 bình luận / 154 view), bài 48 (0 like, 0 bình luận / 154 view)
+- Phản ứng theo nhóm: khác 0.78% (9 phản ứng / 1147 view, 23 bài) · câu lệnh 0.66% (5 phản ứng / 756 view, 10 bài) · ảnh 0.51% (9 phản ứng / 1772 view, 15 bài) · học tập/tiếng Anh 0.34% (6 phản ứng / 1763 view, 16 bài) · email/tin nhắn 0.27% (3 phản ứng / 1117 view, 13 bài) · Excel/bảng 0.00% (0 phản ứng / 233 view, 7 bài)
 
 ## Khán giả hỏi gì (từ bình luận)
 - Kiểm lại 21/12 13:28 (cách lần trước ~3 ngày, sau khi bài 41/42/44 lên trăm view và bài 45 mới đăng): **vẫn không đổi** — 0 bình luận khán giả thật cần trả lời trên cả 4 nền tảng, dù view đã tăng mạnh.
