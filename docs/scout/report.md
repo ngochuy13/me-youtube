@@ -1,27 +1,28 @@
-# Số liệu YouTube — script gom 26/12 18:11 (0 token Claude)
+# Số liệu YouTube — script gom 27/12 01:23 (0 token Claude)
 
-Cả kênh: 32 phản ứng (32 like + 0 bình luận) / 6943 view = 0.46% · 86 bài. **Chấm bài theo phản ứng = like + bình luận của người xem** (đã bỏ bình luận của chính kênh), không theo view. THẮNG = ≥ 3 phản ứng và tỉ lệ ≥ mức chung; ĐÁNG THỬ LẠI = 2 phản ứng, tỉ lệ ≥ mức chung; dưới 100 view chưa xếp loại. `giữ chân%` = engagedViews/views của API, chỉ để đoán hook (không bằng 'Ở lại xem' Studio).
+Cả kênh: 36 phản ứng (36 like + 0 bình luận) / 7383 view = 0.49% · 92 bài. **Chấm bài theo phản ứng = like + bình luận của người xem** (đã bỏ bình luận của chính kênh), không theo view. THẮNG = ≥ 3 phản ứng và tỉ lệ ≥ mức chung; ĐÁNG THỬ LẠI = 2 phản ứng, tỉ lệ ≥ mức chung; dưới 100 view chưa xếp loại. `giữ chân%` = engagedViews/views của API, chỉ để đoán hook (không bằng 'Ở lại xem' Studio).
 
 | # | like | bình luận | phản ứng% | xếp loại | view | +so lần trước | giữ chân% | chia sẻ | sub+ | nhóm | tiêu đề |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 53 | 4 | 0 | 0.9 | THẮNG | 440 | +440 | - | 0 | 0 | email/tin nhắn | Nghỉ việc báo trước mấy ngày: hỏi Bộ luật Lao động bằng Gemi |
 | 16 | 4 | 0 | 0.6 | THẮNG | 673 | +0 | 10.7 | 1 | 0 | khác | Biến tài liệu thành 10 câu trắc nghiệm tự kiểm tra |
 | 41 | 3 | 0 | 0.5 | THẮNG | 605 | +0 | 6.8 | 0 | 0 | ảnh | Chụp ảnh hoá đơn/menu quán ăn → ChatGPT gộp ngay thành bảng  |
 | 45 | 2 | 0 | 1.8 | ĐÁNG THỬ LẠI | 109 | +0 | 36.7 | 0 | 0 | khác | Chụp bài làm sai → AI chỉ đúng bước sai và gợi ý, không giải |
 | 04 | 2 | 0 | 1.0 | ĐÁNG THỬ LẠI | 205 | +0 | 15.6 | 0 | 0 | câu lệnh | Đưa 1 ví dụ mẫu để AI viết đúng giọng của bạn |
 | 21 | 2 | 0 | 0.8 | ĐÁNG THỬ LẠI | 265 | +0 | 6.8 | 0 | 0 | học tập/tiếng Anh | Học từ video dài: dán transcript → tóm tắt + flashcard |
 | 51 | 2 | 0 | 0.6 | ĐÁNG THỬ LẠI | 315 | +0 | 8.6 | 0 | 0 | khác | Xem Gemini đang nhớ gì về bạn (Cài đặt → Trí thông minh cá n |
-| 43 | 2 | 0 | 0.4 | thường | 447 | +1 | 9.4 | 0 | 1 | ảnh | Chụp ảnh thời khoá biểu/lịch viết tay → Claude gõ lại thành  |
+| 43 | 2 | 0 | 0.4 | thường | 447 | +0 | 9.4 | 0 | 1 | ảnh | Chụp ảnh thời khoá biểu/lịch viết tay → Claude gõ lại thành  |
 | 17 | 2 | 0 | 0.4 | thường | 541 | +0 | 8.5 | 0 | 1 | email/tin nhắn | Dán email khách/sếp gửi vào Gemini, xin viết trả lời hộ tron |
-| 44 | 2 | 0 | 0.4 | thường | 543 | +0 | 10.1 | 0 | 0 | học tập/tiếng Anh | Dán 1 đoạn tiếng Anh → AI lọc từ đáng học, kèm câu ví dụ + b |
+| 44 | 2 | 0 | 0.4 | thường | 544 | +1 | 10.1 | 0 | 0 | học tập/tiếng Anh | Dán 1 đoạn tiếng Anh → AI lọc từ đáng học, kèm câu ví dụ + b |
 | 18 | 2 | 0 | 0.3 | thường | 615 | +0 | 9.6 | 0 | 0 | học tập/tiếng Anh | Sửa lỗi ngữ pháp tiếng Anh kèm giải thích ngắn |
 | 20 | 1 | 0 | 20.0 | chưa đủ mẫu | 5 | +0 | 50.0 | 0 | 0 | ảnh | GIÁNG SINH: tạo thiệp Noel có chữ tiếng Việt từ ảnh gia đình |
 | 23 | 1 | 0 | 12.5 | chưa đủ mẫu | 8 | +0 | 50.0 | 0 | 0 | khác | NotebookLM: hỏi đáp trên chính tài liệu của bạn |
-| 54 | 1 | 0 | 3.6 | chưa đủ mẫu | 28 | +4 | - | 0 | 0 | câu lệnh | Chuyển "trí nhớ" ChatGPT sang Gemini: Gemini tự đưa 1 câu lệ |
 | 22 | 1 | 0 | 3.4 | chưa đủ mẫu | 29 | +0 | 39.3 | 0 | 0 | ảnh | Chụp ảnh hoá đơn/bảng → AI ra bảng số liệu |
+| 54 | 1 | 0 | 3.4 | chưa đủ mẫu | 29 | +1 | - | 0 | 0 | câu lệnh | Chuyển "trí nhớ" ChatGPT sang Gemini: Gemini tự đưa 1 câu lệ |
 | 90 | 1 | 0 | 2.6 | chưa đủ mẫu | 38 | +0 | 21.1 | 0 | 0 | ảnh | THỬ KIỂU HOẠT HÌNH (style: anim, robot linh vật, không ảnh c |
 | 14 | 1 | 0 | 1.2 | chưa đủ mẫu | 83 | +0 | 8.4 | 0 | 0 | email/tin nhắn | Viết lại tin nhắn cho sếp/khách cho chuyên nghiệp |
 | 01 | 1 | 0 | 1.1 | chưa đủ mẫu | 89 | +0 | 34.8 | 0 | 0 | câu lệnh | Công thức prompt 4 phần: vai trò – việc – bối cảnh – định dạ |
-| 24 | 1 | 0 | 0.5 | thường | 188 | +0 | 9.8 | 0 | 0 | câu lệnh | Tạo podcast tóm tắt tài liệu để nghe khi đi xe |
+| 24 | 1 | 0 | 0.5 | thường | 190 | +2 | 9.8 | 0 | 0 | câu lệnh | Tạo podcast tóm tắt tài liệu để nghe khi đi xe |
 | 42 | 1 | 0 | 0.2 | thường | 566 | +0 | 8.1 | 0 | 1 | ảnh | Chụp ảnh sổ tay chi tiêu viết tay → Gemini gộp theo danh mục |
 | 02 | 0 | 0 | 0.0 | chưa đủ mẫu | 3 | +0 | 33.3 | 0 | 0 | câu lệnh | Bắt AI hỏi lại bạn trước khi trả lời |
 | 03 | 0 | 0 | 0.0 | chưa đủ mẫu | 18 | +0 | 22.2 | 0 | 0 | câu lệnh | Bắt AI ghi nguồn và nói 'không biết' để bớt bịa |
@@ -31,6 +32,7 @@ Cả kênh: 32 phản ứng (32 like + 0 bình luận) / 6943 view = 0.46% · 86
 | 08 | 0 | 0 | 0.0 | chưa đủ mẫu | 86 | +0 | 12.8 | 0 | 0 | ảnh | TREND: sửa ảnh bằng câu tiếng Việt với Nano Banana 3 trong G |
 | 09 | 0 | 0 | 0.0 | chưa đủ mẫu | 58 | +0 | 27.6 | 0 | 0 | Excel/bảng | Viết công thức Excel bằng tiếng Việt: mô tả → ra hàm |
 | 10 | 0 | 0 | 0.0 | chưa đủ mẫu | 13 | +0 | 23.1 | 0 | 0 | Excel/bảng | Sửa công thức Excel bị lỗi: dán công thức + lỗi + mẫu dữ liệ |
+| 100 | 0 | 0 | 0.0 | chưa đủ mẫu | 0 | +0 | - | 0 | 0 | khác | Gemini Skills: tạo 1 lần bộ chuyển ghi chú họp thô → đúng mẫ |
 | 11 | 0 | 0 | 0.0 | chưa đủ mẫu | 5 | +0 | 0.0 | 0 | 0 | email/tin nhắn | Biên bản họp từ ghi chú lộn xộn → việc, người, hạn |
 | 12 | 0 | 0 | 0.0 | chưa đủ mẫu | 22 | +0 | 27.3 | 0 | 0 | khác | Tóm tắt file PDF dài thành 5 ý + câu hỏi cần làm rõ |
 | 13 | 0 | 0 | 0.0 | KHÔNG PHẢN ỨNG | 209 | +0 | 5.7 | 0 | 0 | email/tin nhắn | Viết email từ chối / nhắc việc lịch sự trong 10 giây |
@@ -38,20 +40,19 @@ Cả kênh: 32 phản ứng (32 like + 0 bình luận) / 6943 view = 0.46% · 86
 | 19 | 0 | 0 | 0.0 | KHÔNG PHẢN ỨNG | 155 | +0 | 7.1 | 0 | 0 | học tập/tiếng Anh | Lập lộ trình học 30 ngày cho 1 kỹ năng (ví dụ: tiếng Anh gia |
 | 25 | 0 | 0 | 0.0 | chưa đủ mẫu | 50 | +0 | 6.0 | 0 | 0 | học tập/tiếng Anh | Viết CV theo đúng mô tả công việc |
 | 26 | 0 | 0 | 0.0 | chưa đủ mẫu | 0 | +0 | - | 0 | 0 | khác | CUỐI NĂM: AI giúp tổng kết 2026 + đặt 3 mục tiêu 2027 đo đượ |
-| 27 | 0 | 0 | 0.0 | KHÔNG PHẢN ỨNG | 199 | +0 | - | 0 | 0 | khác | Thực đơn 7 bữa tối cho 2 người trong 500 nghìn |
+| 27 | 0 | 0 | 0.0 | KHÔNG PHẢN ỨNG | 159 | -40 | - | 0 | 0 | khác | Thực đơn 7 bữa tối cho 2 người trong 500 nghìn |
 | 28 | 0 | 0 | 0.0 | chưa đủ mẫu | 3 | +0 | 0.0 | 0 | 0 | Excel/bảng | Lên lịch trình du lịch theo ngân sách & sở thích |
 | 29 | 0 | 0 | 0.0 | chưa đủ mẫu | 6 | +0 | 20.0 | 0 | 0 | khác | Luyện phỏng vấn: AI đóng vai nhà tuyển dụng (mùa nhảy việc s |
 | 30 | 0 | 0 | 0.0 | KHÔNG PHẢN ỨNG | 165 | +0 | - | 0 | 0 | câu lệnh | Tổng kết: 1 câu lệnh 'trợ lý cá nhân' gom các mẹo 30 ngày |
 | 35 | 0 | 0 | 0.0 | KHÔNG PHẢN ỨNG | 186 | +0 | 8.1 | 0 | 0 | email/tin nhắn | Từ chối sếp giao thêm việc mà không mất lòng — AI viết tin n |
 | 36 | 0 | 0 | 0.0 | chưa đủ mẫu | 93 | +0 | 16.1 | 0 | 0 | email/tin nhắn | Nhắc khách trả tiền quá hạn, lịch sự nhưng chắc chắn |
-| 40 | 0 | 0 | 0.0 | chưa đủ mẫu | 10 | +10 | - | 0 | 0 | khác | Gemini chế độ Nhiệm vụ đọc mail chưa đọc, soạn nháp trả lời  |
+| 40 | 0 | 0 | 0.0 | chưa đủ mẫu | 39 | +29 | - | 0 | 0 | khác | Gemini chế độ Nhiệm vụ đọc mail chưa đọc, soạn nháp trả lời  |
 | 46 | 0 | 0 | 0.0 | chưa đủ mẫu | 9 | +0 | 33.3 | 0 | 0 | khác | Ghi chú bài giảng lộn xộn → đề cương ôn thi 1 trang + danh s |
 | 47 | 0 | 0 | 0.0 | chưa đủ mẫu | 0 | +0 | - | 0 | 0 | học tập/tiếng Anh | Gemini Skills: tạo 1 lần bộ chấm bài viết tiếng Anh, lần sau |
 | 48 | 0 | 0 | 0.0 | KHÔNG PHẢN ỨNG | 156 | +0 | 7.1 | 0 | 0 | Excel/bảng | Claude Sheets: gõ mô tả bằng lời, Claude tự tạo bảng tính ng |
 | 50 | 0 | 0 | 0.0 | chưa đủ mẫu | 0 | +0 | - | 0 | 0 | câu lệnh | Xếp lịch trực cho nhóm bằng 1 câu lệnh, AI tự kiểm lại từng  |
 | 52 | 0 | 0 | 0.0 | chưa đủ mẫu | 0 | +0 | - | 0 | 0 | học tập/tiếng Anh | Học xong bảo AI hỏi bài từng câu, sai đâu giảng đó |
-| 53 | 0 | 0 | 0.0 | chưa đủ mẫu | 0 | +0 | - | 0 | 0 | email/tin nhắn | Nghỉ việc báo trước mấy ngày: hỏi Bộ luật Lao động bằng Gemi |
-| 55 | 0 | 0 | 0.0 | chưa đủ mẫu | 10 | +0 | - | 0 | 0 | học tập/tiếng Anh | Dán 1 bài tập mẫu → AI ra 5 bài tương tự khó dần, kèm đáp án |
+| 55 | 0 | 0 | 0.0 | chưa đủ mẫu | 17 | +7 | - | 0 | 0 | học tập/tiếng Anh | Dán 1 bài tập mẫu → AI ra 5 bài tương tự khó dần, kèm đáp án |
 | 56 | 0 | 0 | 0.0 | chưa đủ mẫu | 0 | +0 | - | 0 | 0 | học tập/tiếng Anh | NotebookLM: PDF bài giảng dài → Bản đồ tư duy (Mind Map) tự  |
 | 57 | 0 | 0 | 0.0 | chưa đủ mẫu | 0 | +0 | - | 0 | 0 | học tập/tiếng Anh | NotebookLM: ghi chú/bài học lộn xộn → Truyện tranh (Comic) n |
 | 58 | 0 | 0 | 0.0 | chưa đủ mẫu | 0 | +0 | - | 0 | 0 | ảnh | Chụp ảnh menu/thực đơn tiếng nước ngoài lúc du lịch → Gemini |
@@ -90,5 +91,10 @@ Cả kênh: 32 phản ứng (32 like + 0 bình luận) / 6943 view = 0.46% · 86
 | 92 | 0 | 0 | 0.0 | chưa đủ mẫu | 0 | +0 | - | 0 | 0 | ảnh | Chụp ảnh bảng/flipchart họp brainstorm viết tay lộn xộn → AI |
 | 93 | 0 | 0 | 0.0 | chưa đủ mẫu | 0 | +0 | - | 0 | 0 | câu lệnh | NotebookLM (nay là Gemini Notebook): dán tài liệu/PDF dài và |
 | 94 | 0 | 0 | 0.0 | chưa đủ mẫu | 0 | +0 | - | 0 | 0 | ảnh | Trào lưu "tìm con vật giống mình": 1 câu lệnh + 1 ảnh chân d |
+| 95 | 0 | 0 | 0.0 | chưa đủ mẫu | 0 | +0 | - | 0 | 0 | học tập/tiếng Anh | Ôn lý thuyết thi bằng lái xe: dán số chương luật giao thông  |
+| 96 | 0 | 0 | 0.0 | chưa đủ mẫu | 0 | +0 | - | 0 | 0 | ảnh | Chụp ảnh hoá đơn ăn uống nhóm bạn → AI chia đều tiền hoặc ch |
+| 97 | 0 | 0 | 0.0 | chưa đủ mẫu | 0 | +0 | - | 0 | 0 | ảnh | Xoá người/vật thừa khỏi ảnh ngay trên máy tính bằng "Xoá sán |
+| 98 | 0 | 0 | 0.0 | chưa đủ mẫu | 0 | +0 | - | 0 | 0 | học tập/tiếng Anh | NotebookLM/Gemini Notebook: tải bài giảng/tài liệu ôn thi lê |
+| 99 | 0 | 0 | 0.0 | chưa đủ mẫu | 0 | +0 | - | 0 | 0 | ảnh | Chụp ảnh sản phẩm định bán (quần áo, đồ ăn, đồ handmade) → G |
 
-Phản ứng theo nhóm: câu lệnh 0.72% (5 phản ứng / 696 view, 11 bài) · khác 0.66% (9 phản ứng / 1357 view, 23 bài) · ảnh 0.51% (9 phản ứng / 1776 view, 16 bài) · học tập/tiếng Anh 0.34% (6 phản ứng / 1762 view, 16 bài) · email/tin nhắn 0.27% (3 phản ứng / 1117 view, 13 bài) · Excel/bảng 0.00% (0 phản ứng / 235 view, 7 bài)
+Phản ứng theo nhóm: câu lệnh 0.72% (5 phản ứng / 699 view, 11 bài) · khác 0.67% (9 phản ứng / 1346 view, 24 bài) · ảnh 0.51% (9 phản ứng / 1776 view, 19 bài) · email/tin nhắn 0.45% (7 phản ứng / 1557 view, 13 bài) · học tập/tiếng Anh 0.34% (6 phản ứng / 1770 view, 18 bài) · Excel/bảng 0.00% (0 phản ứng / 235 view, 7 bài)

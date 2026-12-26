@@ -243,3 +243,4 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 
 ## 2026-12-27
 - 09:4x PM: mkt_trend — lich y tuong = 0, giao Marketing tra xu huong (trend.md + 1 WebSearch kiem + tab Nghien cuu Studio). Xac nhan that qua calendar.md: them bai 101 (09/01 07:00, Gemini Skills email ca nhan) + bai 102 (09/01 12:00, NotebookLM dien thoai, Content can tu thu thao tac mobile truoc khi dung). research.md + brief.md da cap nhat. Con do: lich y tuong con 2 dong, van duoi muc 12.
+- 01:3x PM: content_make bai 101, 102 — giao Content soan kich ban style anim, ca 2 pipeline.py add DAT (xac nhan that qua pipeline.py status + calendar.md): 101 dang dung video, 102 cho chay thu cau lenh. Lich y tuong lai ve 0, luot sau can Marketing them y moi >=103.

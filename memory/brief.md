@@ -20,6 +20,7 @@
 - Lịch sau khi thêm bài 97-100: dòng "ý tưởng" sẵn sàng tăng từ 2 lên 6 (bài 95, 96, 97, 98, 99, 100); các dòng ý tưởng khác vẫn bị chặn (37/38/39 tạm dừng loạt khó nói, 40 chờ anh duyệt OAuth, 50 chờ anh đăng nhập Microsoft, 34 chờ số liệu bài 33) — Content/PM lưu ý vẫn cần bù thêm ý tưởng mới ở lượt sau nếu các chặn trên chưa gỡ.
 
 ## Bài thắng — cập nhật 26/12 (kiểm chéo FB/IG/TikTok cho bài 16, 41 + 4 bài đáng thử lại)
+- Script 27/12 01:23: BÀI THẮNG MỚI chờ Claude làm loạt tiếp theo: bài 53 (4 like, 0 bình luận / 440 view)
 - **Bài 16, 41 đã CÓ loạt tiếp theo** (kiểm `content/calendar.md`): bài 52 (24/12 19:00, "thắng: bài 16") và bài 27 (25/12 19:00, "thắng: bài 41") — nhưng mỗi bài mới chỉ 1 dòng, chưa đủ 3-4 ý theo luật. Đã thêm bổ sung: **bài 95** (07/01 19:00, khuôn bài 16 — tài liệu → 10 câu trắc nghiệm, đổi đề tài sang ôn thi bằng lái xe) và **bài 96** (07/01 21:30, khuôn bài 41 — ảnh hoá đơn → bảng, đổi góc sang chia tiền nhóm bạn). Không đụng bài 85 (Shopee).
 - Kiểm chéo nền tảng khác (Meta Business Suite Content, 1 lần đọc hết 90 ngày, loại bình luận chính trang): **bài 16** thêm FB 1 like/0 bình luận/238 view (số đọc lại ngay sau đó, +51 so với lần đọc trước trong cùng lượt — view tăng tự nhiên, không đổi kết luận); **bài 41** thêm FB 1 like/0 bình luận/205 view (khớp 2 lần đọc). Instagram: không đăng nhập được qua instagram.com (màn đòi đăng ký, không tự đăng nhập) — chuyển sang Business Suite, mục "Việc cần làm" báo "đã cập nhật đầy đủ" (không có bình luận/tin nhắn chưa đọc) → xác nhận lại 0 bình luận mới, khớp kết luận trước. TikTok: rà toàn bộ trang Bài đăng (không chỉ hàng chờ tương lai mà cả bài cũ 10/12–25/12 đã qua ngày đăng thật) — **100% vẫn 0 lượt xem/0 thích/0 bình luận**, kể cả bài đăng đã 2 tuần; xác nhận chắc hơn nhận định cũ, không phải do chưa tới ngày đăng.
 - 4 bài ĐÁNG THỬ LẠI cũng tra FB: bài 45 thêm 1 like/0 bình luận/36 view (bài này có gắn Shopee — là 1 trong 2 bài thử gốc 19/12, không phải bài 85); bài 21 thêm 1 like/0 bình luận/37 view; bài 51 thêm 1 like/0 bình luận/327 view + 5 share. Bài 04: không tìm thấy trong danh sách FB quét được (đăng trước 10/12, ngoài phạm vi trang tải — bỏ qua, không ảnh hưởng xếp loại vì report.md đã có số YouTube). Không bài nào đổi xếp loại so với report.md 25/12 — mọi bình luận FB vẫn 0 trên toàn bộ danh sách quét (xem mục Khán giả hỏi gì).
@@ -31,11 +32,11 @@
 - TB view/nhóm (TB kênh mới 203/bài): **ảnh 342 (4: 08,22,41,42)** mới nổi · học tập/tiếng Anh 386 (6: 15,16,18,21,44,45) · email khó nói 222 (5) · câu lệnh 54 (6) · Excel/bảng 24 (4). Bài view cao trong nhóm ảnh/học tập đăng sát ngày nhau → có thể do đợt đẩy, chưa chắc do đề tài.
 
 ## Số liệu
-- Script gom 26/12 18:11 (0 token), bảng đủ: `docs/scout/report.md`. Cả kênh: 32 phản ứng (32 like + 0 bình luận) / 6943 view = 0.46%.
-- THẮNG (theo like + bình luận): bài 16 (4 like, 0 bình luận / 673 view), bài 41 (3 like, 0 bình luận / 605 view)
+- Script gom 27/12 01:23 (0 token), bảng đủ: `docs/scout/report.md`. Cả kênh: 36 phản ứng (36 like + 0 bình luận) / 7383 view = 0.49%.
+- THẮNG (theo like + bình luận): bài 53 (4 like, 0 bình luận / 440 view), bài 16 (4 like, 0 bình luận / 673 view), bài 41 (3 like, 0 bình luận / 605 view)
 - Đáng thử lại: bài 45 (2 like, 0 bình luận / 109 view), bài 04 (2 like, 0 bình luận / 205 view), bài 21 (2 like, 0 bình luận / 265 view), bài 51 (2 like, 0 bình luận / 315 view)
-- Có view mà không ai phản ứng: bài 13 (0 like, 0 bình luận / 209 view), bài 27 (0 like, 0 bình luận / 199 view), bài 35 (0 like, 0 bình luận / 186 view), bài 30 (0 like, 0 bình luận / 165 view), bài 48 (0 like, 0 bình luận / 156 view)
-- Phản ứng theo nhóm: câu lệnh 0.72% (5 phản ứng / 696 view, 11 bài) · khác 0.66% (9 phản ứng / 1357 view, 23 bài) · ảnh 0.51% (9 phản ứng / 1776 view, 16 bài) · học tập/tiếng Anh 0.34% (6 phản ứng / 1762 view, 16 bài) · email/tin nhắn 0.27% (3 phản ứng / 1117 view, 13 bài) · Excel/bảng 0.00% (0 phản ứng / 235 view, 7 bài)
+- Có view mà không ai phản ứng: bài 13 (0 like, 0 bình luận / 209 view), bài 35 (0 like, 0 bình luận / 186 view), bài 30 (0 like, 0 bình luận / 165 view), bài 27 (0 like, 0 bình luận / 159 view), bài 48 (0 like, 0 bình luận / 156 view)
+- Phản ứng theo nhóm: câu lệnh 0.72% (5 phản ứng / 699 view, 11 bài) · khác 0.67% (9 phản ứng / 1346 view, 24 bài) · ảnh 0.51% (9 phản ứng / 1776 view, 19 bài) · email/tin nhắn 0.45% (7 phản ứng / 1557 view, 13 bài) · học tập/tiếng Anh 0.34% (6 phản ứng / 1770 view, 18 bài) · Excel/bảng 0.00% (0 phản ứng / 235 view, 7 bài)
 
 ## Khán giả hỏi gì (từ bình luận)
 - Kiểm lại 21/12 13:28 (cách lần trước ~3 ngày, sau khi bài 41/42/44 lên trăm view và bài 45 mới đăng): **vẫn không đổi** — 0 bình luận khán giả thật cần trả lời trên cả 4 nền tảng, dù view đã tăng mạnh.

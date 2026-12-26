@@ -1,16 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 26/12 18:48 [35a3ce13] ▶ Bắt đầu (pipe_fix, pipe_posted, sonnet)
-- 26/12 18:55 ✔ Dây chuyền bài 97: đã hẹn giờ 08/01 07:00, nghiệm thu bởi AI sonnet ($0.08). Đã hẹn giờ 08/01/2027 07:00: https://youtube.com/shorts/9CsbPvxwKCU · nhãn AI: bật
-- 26/12 18:56 [35a3ce13] Content: bai 96 (chia tien hoa don nhom) da len du 3 nen tang - YouTube hen 07/01 21:30 (https://youtube.com/shorts/J22YJnKzlXs), FB Reel hen 07/01 21:30 (xac nhan qua Content Library Scheduled, nhan AI bat, Share to Instagram tu tat Off khi Schedule - bug cu da biet), TikTok hen 17/01 07:00 (noi sau bai 94 16/01 12:00, dung nhip 2 bai/ngay cach >=3h; nhan AI tao bat + xac nhan that qua tiktokstudio/content). Da cap nhat content/calendar.md dong bai 96. Xong viec PM giao.
-- 26/12 18:57 [35a3ce13] PM: su kien pipe_fix bai 95 la CU/stale - da PM tu sua va add lai tu vong truoc (18:46), pipeline.py status xac nhan 95 dang "dang chay . dung video" (khong con ket o nghiem thu) - bo qua, khong sua lai. Su kien pipe_posted bai 96: giao Content dang FB Reel (hen 07/01 21:30, xac nhan that qua Content Library) + TikTok (hen 17/01 07:00, noi dung hang doi da kin toi 16/01, dung nhip 2 bai/ngay cach >=3h), da xac nhan that qua calendar.md dong 96 va pipeline status. Ca 2 su kien XONG.
-- 26/12 18:58 [35a3ce13] ■ Xong: Đã xử lý xong 2 sự kiện: bài 95 pipe_fix hoá ra là sự kiện cũ (đã PM tự sửa ở vòng trước, `pipeline.py status` xác nhận đang dựng lại bình thường, không kẹt) nên bỏ qua. Bài 96 pipe_posted: giao team 
-- 26/12 18:58 [4437c5d7] ▶ Bắt đầu (pipe_posted, sonnet)
-- 26/12 19:05 [4437c5d7] Content: bai 97: FB Reel da hen gio THANH CONG 08/01/2027 07:00 (xac nhan qua Content Library > Scheduled, dong dau dung noi dung). Nhan AI bat, Share to Instagram tu tat ve Off khi chon Schedule (bug cu da biet, ghi lai, khong sua). Tiep theo: TikTok.
-- 26/12 19:05 [4437c5d7] Content: bai 97: TikTok da hen gio THANH CONG 17/01/2027 12:00 (GMT+7), noi tiep sau bai 96 (17/01 07:00), dung nhip 2 bai/ngay cach >=3h. Nhan 'Noi dung do AI tao' bat va xac nhan qua find + preview 'Nha sang tao da gan nhan do AI tao', kiem tra ban quyen/noi dung deu 'Khong phat hien van de nao'. Xac nhan THAT qua tiktokstudio/content: bai dung dau danh sach, dung gio 17/01/2027 12:00 CH. Da cap nhat content/calendar.md dong 97 (FB + TT). Bai 97 xong het 3 nen tang: YouTube, FB, TikTok. Xong viec PM giao.
-- 26/12 19:05 [4437c5d7] PM: su kien pipe_posted bai 97 (Xoa sang tao Paint) - giao Content dang FB Reel (hen 08/01 07:00) + TikTok (hen 17/01 12:00, noi sau bai 96, dung nhip 2 bai/ngay cach >=3h). Da xac nhan THAT qua calendar.md dong 97 (ca FB+TT da co) va progress.md Content tu ghi. Bai 97 xong du 3 nen tang.
-- 26/12 19:05 [4437c5d7] ■ Xong: Xong vòng này: bài 97 đã lên đủ 3 nền tảng (YouTube, FB hẹn 08/01 07:00, TikTok hẹn 17/01 12:00), xác nhận thật qua calendar.md + progress.md, đã commit & push. Không có gì cần báo anh (im lặng theo m
-- 26/12 19:11 ✖ Dây chuyền bài 95 kẹt ở đăng YouTube: DỪNG: API lỗi 400: The request metadata specifies an invalid video description. — ghi nhật ký, không thử lại liên tục.
 - 26/12 19:14 Boss: bài 95 lỗi đăng YouTube do mô tả có dấu < > (câu lệnh '<câu hỏi>'). Đã sửa tools/upload.py tự đổi thành [ ], chạy lại bước đăng. Sự kiện pipe_fix bài 95 cũ: bỏ qua, KHÔNG sửa hay dựng lại.
 - 26/12 19:14 ✔ Dây chuyền bài 95: đã hẹn giờ 07/01 19:00, nghiệm thu bởi AI sonnet ($0.41). Đã hẹn giờ 07/01/2027 19:00: https://youtube.com/shorts/1ACPc0mAUcM · nhãn AI: bật
 - 26/12 19:16 [9086c825] ▶ Bắt đầu (pipe_fix, pipe_posted, sonnet)
@@ -80,3 +69,14 @@
 - 27/12 01:16 [0e9339f0] ▶ Bắt đầu (mkt_trend, sonnet)
 - 27/12 01:20 [0e9339f0] Marketing: tra xu huong tuan (27/12) - lich da dang het toi bai 100, da them bai 101 (09/01 07:00, Gemini Skills goc ca nhan - email dung giong van) va bai 102 (09/01 12:00, NotebookLM/Gemini Notebook tren dien thoai, da kiem WebSearch free+VN). Cap nhat docs/research.md va memory/brief.md.
 - 27/12 01:21 [0e9339f0] mkt_trend: giao Marketing tra xu huong, da xac nhan that - them bai 101 (09/01 07:00 Gemini Skills email ca nhan) va bai 102 (09/01 12:00 NotebookLM dien thoai) vao calendar.md, cap nhat research.md + brief.md. Lich y tuong san sang con 2 dong, van duoi muc 12.
+- 27/12 01:21 [0e9339f0] ■ Xong: Đã xong vòng mkt_trend: giao team Marketing tra xu hướng, xác nhận thật thêm bài 101 (09/01 07:00, Gemini Skills — email cá nhân) và bài 102 (09/01 12:00, NotebookLM trên điện thoại) vào lịch, cập nhậ
+- 27/12 01:21 ⏭ Hẹn mkt_report lúc 01:21
+- 27/12 01:23 [f78dbd7d] ▶ Bắt đầu (mkt_report, haiku)
+- 27/12 01:31 [f78dbd7d] ■ Xong: t mốc mới | ý tưởng | thắng: bài 53 · loạt khó nói | | 105 | 11/01/2027 | 12:00 | Email xin mở rộng phạm vi hợp đồng khi khách đòi thêm việc, so sánh chi phí | ý tưởng | thắng: bài 53 · loạt khó nói |
+- 27/12 01:31 ⏭ Hẹn mkt_comments lúc 01:31
+- 27/12 01:31 ⏭ Bỏ qua Bình luận — script đã làm, 0 token Claude: YouTube không có bình luận mới chưa trả lời (Claude kiểm lại sau 61 giờ) (không mở Claude, 0 token)
+- 27/12 01:31 ⏭ Hẹn content_make lúc 01:31
+- 27/12 01:31 [87c75081] ▶ Bắt đầu (content_make, sonnet)
+- 27/12 01:42 [87c75081] Content: bai 101 (Gemini Skills - giong van email ca nhan): da try_prompt.py xac nhan dung giong (giu ten Minh, ly do, loi cam on), sua hook qua 2s roi pipeline.py add THANH CONG (dat, 0.033 USD). Dang cho day chuyen tu dung/hen gio. Tiep: viet kich ban bai 102.
+- 27/12 01:45 [87c75081] Content: bai 102 (NotebookLM/Gemini Notebook tren dien thoai): da tu thu THAT qua Chrome (notebook.google.com, so 'Bo Luat Lao Dong' da luu san, hoi cau moi nhan dap that ve bao truoc 30 ngay Dieu 36) - khong cai duoc app di dong that trong moi truong nay nen dung web tuong duong, ghi ro trong kich ban khong bia. Viet kich ban content/scripts/102-notebooklm-dien-thoai.md, pipeline.py add DAT ngay lan dau (0.057 USD). Da cap nhat calendar.md dong 101, 102 sang 'kich ban xong'. Ca 2 bai dang cho day chuyen tu dung/kiem tra/nghiem thu/hen gio YouTube, khong lam gi them.
+- 27/12 01:46 [87c75081] PM: content_make bai 101, 102 - da soan kich ban style anim, pipeline.py add DAT ca 2 (101 dang dung video, 102 cho chay thu cau lenh). Lich 'y tuong' san sang ve 0, can Marketing them y moi >=103 luot sau.

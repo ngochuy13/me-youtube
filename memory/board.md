@@ -1,18 +1,21 @@
 # Bảng việc của PM
 
-Vòng 27/12 09:xx — mkt_trend: lịch "ý tưởng" sẵn sàng = 0 (bài 90-100 đều đã "đã hẹn giờ"/"đã đăng";
-chỉ còn 34, 37-39 ghi "ý tưởng" nhưng đều bị chặn). Giao Marketing tra xu hướng, ĐÃ XÁC NHẬN THẬT:
-- Thêm **bài 101** (09/01/2027 07:00, Gemini Skills góc email cá nhân, khác góc bài 100) và
-  **bài 102** (09/01/2027 12:00, NotebookLM/Gemini Notebook trên điện thoại, hỏi đáp lúc di chuyển)
-  vào `content/calendar.md` dòng 112-113, trạng thái "ý tưởng". Nguồn: `docs/scout/trend.md` 26/12 +
-  1 WebSearch kiểm NotebookLM mobile free+VN (đạt). `docs/research.md` mục Trend 27/12 + `memory/brief.md`
-  đã cập nhật khớp.
-- Lưu ý Content: bài 102 chưa tự thử thao tác mobile thật — phải tự thử qua notebooklm.google.com/app
-  (hoặc app) trước khi viết kịch bản/dựng.
+Vòng 27/12 01:31 — content_make: giao team Content soạn kịch bản + đưa vào dây chuyền bài 101, 102
+(2 bài "ý tưởng" sớm nhất, dòng 112-113). ĐÃ XÁC NHẬN THẬT (`pipeline.py status`, `calendar.md`):
+- Bài 101 (Gemini Skills — giọng email cá nhân): tự thử câu lệnh qua `try_prompt.py`, sửa hook quá dài
+  rồi `pipeline.py add` ĐẠT ($0.033). File `content/scripts/101-giong-email-ca-nhan.md`. Trạng thái
+  pipeline: đang dựng video.
+- Bài 102 (NotebookLM điện thoại): tự thử thật qua Chrome (notebook.google.com, sổ "Bộ Luật Lao Động"),
+  không cài được app di động thật trong môi trường này nên dùng web tương đương (ghi rõ trong kịch bản).
+  `pipeline.py add` ĐẠT lần đầu ($0.057). File `content/scripts/102-notebooklm-dien-thoai.md`. Trạng thái
+  pipeline: chờ chạy (thử câu lệnh).
+- Cả 2 đã cập nhật `content/calendar.md` → "kịch bản xong". Không chờ dây chuyền dựng xong (đúng luật).
+
+Vòng 27/12 01:21 — mkt_trend (đã xong trước đó): thêm bài 101, 102 vào lịch (trạng thái lúc đó "ý tưởng").
 
 Việc dở — ƯU TIÊN lượt sau:
-1. Lịch "ý tưởng" sẵn sàng giờ = 2 (bài 101, 102) — vẫn dưới mức tối thiểu 12 dòng. Lượt Marketing/PM
-   kế tiếp vẫn cần thêm ý tưởng mới (≥103), trừ khi gỡ được chặn cũ (37-39 khó nói tạm dừng đổi hook,
+1. Lịch "ý tưởng" sẵn sàng giờ = 0 (101, 102 đã sang "kịch bản xong"). Lượt Marketing/PM kế tiếp vẫn
+   cần thêm ý tưởng mới (≥103), trừ khi gỡ được chặn cũ (37-39 khó nói tạm dừng đổi hook,
    40 OAuth anh duyệt, 50 Microsoft anh đăng nhập, 34 chờ số liệu bài 33 ≥2% bấm).
 2. Hàng đợi TikTok kín tới 19/01/2027 10:00 (bài 100) — bài kế cần TikTok xếp sau mốc này, cách ≥3h,
    ≤2 bài/ngày; luôn kiểm lại thật qua TikTok Studio trước khi hẹn.
