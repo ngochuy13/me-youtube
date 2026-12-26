@@ -34,3 +34,4 @@
 - 25/12 10:16 [alert] Gói Claude hết lượt, 13:22 25/12 tự làm tiếp. Bài đã hẹn giờ vẫn lên bình thường.
 - 25/12 16:10 [msg] Agent làm liên tục xong: các bài 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83 đã hẹn giờ/đăng hết.
 - 25/12 17:27 [alert] Gói Claude hết lượt, 19:52 25/12 tự làm tiếp. Bài đã hẹn giờ vẫn lên bình thường.
+- 26/12 09:12 [alert] Token YouTube hỏng/hết hạn — anh chạy `.venv\Scripts\python tools\upload.py login` giúp em. Trong lúc chờ, em đăng YouTube qua Chrome.

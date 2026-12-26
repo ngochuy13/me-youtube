@@ -14,6 +14,13 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 
 ---
 
+## 2026-12-26
+- 08:5x-09:1x Content: dọn nốt FB+TikTok bảng 84-92 (bài 88,89,91,92) — cả 8 bài 84-92 đã xong cả 3 nền tảng.
+- 08:5x-09:1x Marketing: thêm bài 93 (NotebookLM Tổng quan bằng video), 94 (trào lưu ảnh linh vật) theo xu hướng tuần.
+- 09:1x-09:2x Marketing: việc Số liệu — bài 16, 41 vẫn THẮNG (kiểm chéo YT+FB+IG+TikTok); nối loạt bằng bài 95, 96.
+- 09:1x Phát hiện quy trình: always-on tick tự bắt sự kiện mkt_report trước khi PM giao tay — không gây đăng trùng, đã kiểm calendar.md sạch.
+- Việc cần anh: (không có) — đang chờ anh trả lời việc xoá bản Reel cũ bài 85 (affiliate), PM không tự xử lý.
+
 ## 2026-12-25
 - 08:25 Xử lý hàng đợi đêm 24/12: pipe_fix bài 58/60 đã tự sửa+đăng từ phiên trước (xác nhận XONG qua pipeline status, không làm lại). Sửa calendar.md dòng 62 (mô tả cũ "phục chế ảnh" sai, đổi đúng thành "3 concept chụp ảnh Tết" khớp video thật).
 - 08:30-08:51 Content: bài 63 "giảm cân/calo" PM chặn (trái luật y tế) → bỏ hẳn, thay ý mới "agenda họp chia phút" (youtube.com/shorts/pC81BGv4PLo, 30/12 12:00). Bài 64 "dọn nhà Tết" (shorts/5X0p-Ql-UC0, 30/12 19:00), bài 65 "caption bán hàng 3 giọng" (shorts/HhztXDelg4w, 30/12 21:30) — cả 3 đã hẹn YouTube.

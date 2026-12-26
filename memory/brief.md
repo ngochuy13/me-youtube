@@ -1,4 +1,4 @@
-# Bản tin Marketing — 26/12 (cập nhật mục Xu hướng; các mục khác giữ nguyên bản 24/12)
+# Bản tin Marketing — 26/12 (cập nhật mục Số liệu + Bài thắng lần 2: kiểm chéo FB/IG/TikTok; mục Xu hướng giữ bản 26/12 trước, còn lại giữ bản 24/12)
 
 ## Xu hướng đáng làm (xếp theo ưu tiên — cập nhật 26/12: kiểm 2 ứng viên script + web search 1 lượt + Chrome thử thật Gemini Notebook + tab Nghiên cứu Studio)
 - **MỚI — ĐÃ THÊM BÀI 93, 94 (lịch đang hết ý sau 92, bắt buộc ra bài theo luật xu hướng):**
@@ -16,8 +16,11 @@
 - Mùa lễ Noel/tổng kết năm — đã gán bài 20, 26, 29.
 - Lịch sau khi thêm bài 54, 55: các dòng "ý tưởng" dùng được thật tăng từ 2 lên 4 (bài 26, 30, 54, 55); các dòng ý tưởng khác vẫn bị chặn (37/38/39 tạm dừng loạt khó nói, 40 chờ anh duyệt OAuth, 50 chờ anh đăng nhập Microsoft, 34 chờ số liệu bài 33) — Content/PM lưu ý vẫn cần bù thêm ý tưởng mới ở lượt sau nếu các chặn trên chưa gỡ.
 
-## Bài thắng — 21/12 13:2x: VẪN CHƯA CÓ BÀI THẮNG, "đề tài hút view" mở rộng 3→6 bài
-- Script 23/12 09:35: BÀI THẮNG MỚI chờ Claude làm loạt tiếp theo: bài 16 (4 like, 0 bình luận / 673 view), bài 41 (3 like, 0 bình luận / 611 view)
+## Bài thắng — cập nhật 26/12 (kiểm chéo FB/IG/TikTok cho bài 16, 41 + 4 bài đáng thử lại)
+- **Bài 16, 41 đã CÓ loạt tiếp theo** (kiểm `content/calendar.md`): bài 52 (24/12 19:00, "thắng: bài 16") và bài 27 (25/12 19:00, "thắng: bài 41") — nhưng mỗi bài mới chỉ 1 dòng, chưa đủ 3-4 ý theo luật. Đã thêm bổ sung: **bài 95** (07/01 19:00, khuôn bài 16 — tài liệu → 10 câu trắc nghiệm, đổi đề tài sang ôn thi bằng lái xe) và **bài 96** (07/01 21:30, khuôn bài 41 — ảnh hoá đơn → bảng, đổi góc sang chia tiền nhóm bạn). Không đụng bài 85 (Shopee).
+- Kiểm chéo nền tảng khác (Meta Business Suite Content, 1 lần đọc hết 90 ngày, loại bình luận chính trang): **bài 16** thêm FB 1 like/0 bình luận/238 view (số đọc lại ngay sau đó, +51 so với lần đọc trước trong cùng lượt — view tăng tự nhiên, không đổi kết luận); **bài 41** thêm FB 1 like/0 bình luận/205 view (khớp 2 lần đọc). Instagram: không đăng nhập được qua instagram.com (màn đòi đăng ký, không tự đăng nhập) — chuyển sang Business Suite, mục "Việc cần làm" báo "đã cập nhật đầy đủ" (không có bình luận/tin nhắn chưa đọc) → xác nhận lại 0 bình luận mới, khớp kết luận trước. TikTok: rà toàn bộ trang Bài đăng (không chỉ hàng chờ tương lai mà cả bài cũ 10/12–25/12 đã qua ngày đăng thật) — **100% vẫn 0 lượt xem/0 thích/0 bình luận**, kể cả bài đăng đã 2 tuần; xác nhận chắc hơn nhận định cũ, không phải do chưa tới ngày đăng.
+- 4 bài ĐÁNG THỬ LẠI cũng tra FB: bài 45 thêm 1 like/0 bình luận/36 view (bài này có gắn Shopee — là 1 trong 2 bài thử gốc 19/12, không phải bài 85); bài 21 thêm 1 like/0 bình luận/37 view; bài 51 thêm 1 like/0 bình luận/327 view + 5 share. Bài 04: không tìm thấy trong danh sách FB quét được (đăng trước 10/12, ngoài phạm vi trang tải — bỏ qua, không ảnh hưởng xếp loại vì report.md đã có số YouTube). Không bài nào đổi xếp loại so với report.md 25/12 — mọi bình luận FB vẫn 0 trên toàn bộ danh sách quét (xem mục Khán giả hỏi gì).
+- Script 23/12 09:35: BÀI THẮNG đã làm loạt (xem trên): bài 16 (4 like, 0 bình luận / 673 view), bài 41 (3 like, 0 bình luận / 611 view)
 - Script 21/12 16:44: ỨNG VIÊN THẮNG chờ Claude đọc % ở lại xem Studio: bài 41 (603 view, tương tác None%), bài 42 (656 view, tương tác None%), bài 44 (544 view, tương tác None%)
 - **Đề tài hút view (đổi hook, không làm loạt mới):** bài 16(669 view),17(541),18(615) + **MỚI 41(603, 4,3% ở lại xem),42(656, 5,0%),44(544, 6,0%)** — 94–97% view từ Trang Shorts, ở lại xem 4–7%. 41/42/44 đăng liền 3 ngày 19–20/12 giống hệt mẫu 16/17/18 cùng ngày 13/12 → nghi sóng đẩy thuật toán theo đợt, không do đề tài (41,42 = ảnh; 44 = tiếng Anh, vẫn cùng % ở lại xem thấp). Hook vẫn là nút thắt chính.
 - **Đáng theo dõi, chưa kết luận:** bài 45 "chấm bài sai bước" — 169 view (mới 1h), ở lại xem 25,4% (gấp 4-6 lần nhóm trên, vẫn <40%) — Content theo dõi thêm, chưa làm loạt.
@@ -25,11 +28,12 @@
 - TB view/nhóm (TB kênh mới 203/bài): **ảnh 342 (4: 08,22,41,42)** mới nổi · học tập/tiếng Anh 386 (6: 15,16,18,21,44,45) · email khó nói 222 (5) · câu lệnh 54 (6) · Excel/bảng 24 (4). Bài view cao trong nhóm ảnh/học tập đăng sát ngày nhau → có thể do đợt đẩy, chưa chắc do đề tài.
 
 ## Số liệu
-- Script gom 25/12 18:04 (0 token), bảng đủ: `docs/scout/report.md`. Cả kênh: 32 phản ứng (32 like + 0 bình luận) / 6788 view = 0.47%.
-- THẮNG (theo like + bình luận): bài 16 (4 like, 0 bình luận / 673 view), bài 41 (3 like, 0 bình luận / 604 view)
-- Đáng thử lại: bài 45 (2 like, 0 bình luận / 109 view), bài 04 (2 like, 0 bình luận / 205 view), bài 21 (2 like, 0 bình luận / 265 view), bài 51 (2 like, 0 bình luận / 315 view)
+- Script gom 25/12 18:04 (0 token), bảng đủ: `docs/scout/report.md`. Cả kênh (YouTube): 32 phản ứng (32 like + 0 bình luận) / 6788 view = 0.47%.
+- THẮNG (theo like + bình luận, YouTube): bài 16 (4 like, 0 bình luận / 673 view — +FB 1 like/0 bình luận/238 view), bài 41 (3 like, 0 bình luận / 604 view — +FB 1 like/0 bình luận/205 view). Xếp loại không đổi sau khi kiểm chéo FB/IG/TikTok (chi tiết mục Bài thắng). Đã chạy `tools/scout.py checked 16 41` (2 lần, 2 phiên khác nhau cùng trùng lượt — xem ghi chú dưới).
+- Đáng thử lại: bài 45 (2 like, 0 bình luận / 109 view — +FB 1 like/0 bình luận/36 view, có Shopee), bài 04 (2 like, 0 bình luận / 205 view — chưa tìm thấy trên FB, đăng trước 10/12), bài 21 (2 like, 0 bình luận / 265 view — +FB 1 like/0 bình luận/37 view), bài 51 (2 like, 0 bình luận / 315 view — +FB 1 like/0 bình luận/327 view + 5 share)
 - Có view mà không ai phản ứng: bài 30 (0 like, 0 bình luận / 233 view), bài 13 (0 like, 0 bình luận / 209 view), bài 35 (0 like, 0 bình luận / 186 view), bài 19 (0 like, 0 bình luận / 154 view), bài 48 (0 like, 0 bình luận / 154 view)
 - Phản ứng theo nhóm: khác 0.78% (9 phản ứng / 1147 view, 23 bài) · câu lệnh 0.66% (5 phản ứng / 756 view, 10 bài) · ảnh 0.51% (9 phản ứng / 1772 view, 15 bài) · học tập/tiếng Anh 0.34% (6 phản ứng / 1763 view, 16 bài) · email/tin nhắn 0.27% (3 phản ứng / 1117 view, 13 bài) · Excel/bảng 0.00% (0 phản ứng / 233 view, 7 bài)
+- Kiểm chéo FB (Meta Business Suite Content, đọc hết danh sách 90 ngày 1 lần): toàn bộ ~40 bài quét được đều 0 bình luận khán giả thật (chỉ có like lẻ tẻ 0-6/bài) — không đổi kết luận "chưa có bình luận cần trả lời". Instagram/TikTok: vẫn 0 bài hiển thị / toàn hàng chờ tương lai, chưa có số mới.
 
 ## Khán giả hỏi gì (từ bình luận)
 - Kiểm lại 21/12 13:28 (cách lần trước ~3 ngày, sau khi bài 41/42/44 lên trăm view và bài 45 mới đăng): **vẫn không đổi** — 0 bình luận khán giả thật cần trả lời trên cả 4 nền tảng, dù view đã tăng mạnh.
