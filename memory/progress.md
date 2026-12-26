@@ -1,10 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 25/12 18:04 ⏭ Hẹn mkt_comments lúc 18:04
-- 25/12 18:04 ⏭ Bỏ qua Bình luận — 5 giờ qua đã tiêu $61.0 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 25/12 18:04 ⏭ Hẹn content_make lúc 18:04
-- 25/12 18:04 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $61.0 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 25/12 18:04 ⏭ Hẹn content_optimize lúc 18:04
 - 25/12 18:04 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $61.0 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
 - 25/12 18:04 ⏭ Hẹn mkt_trend lúc 19:04
 - 26/12 08:52 [d38b2057] ▶ Bắt đầu (auth_problem, mkt_trend, pipe_fix, pipe_posted, sonnet)
@@ -80,3 +75,8 @@
 - 26/12 14:32 ✔ Dây chuyền bài 94: đã hẹn giờ 07/01 12:00, nghiệm thu bởi AI sonnet ($0.14). Đã hẹn giờ 07/01/2027 12:00: https://youtube.com/shorts/UvGYsX6JuIc · nhãn AI: bật
 - 26/12 14:35 [fc4fa613] Content: bai 93: FB Reel da hen gio THANH CONG 07/01/2027 07:00 (xac nhan qua toast 'Your post is scheduled' + Planner dung o Thu7 7:00 AM). Nhan AI bat, Share to Instagram tu tat ve Off khi chon Schedule (bug cu da biet). Tiep theo: xep gio TikTok (hang doi da kin toi 15/01 12:00, bai 93 se noi tiep sau).
 - 26/12 14:50 [fc4fa613] Content: bai 93: xac nhan THAT qua TikTok Studio - draft truoc do (phien fc4fa613) chi moi dien xong, chua bam Len lich that (cong tac AI tao da bat, kiem ban quyen OK, nhung Kiem tra noi dung nhanh con dang chay). Da bam Len lich -> hop thoai 'Tiep tuc dang truoc khi kiem tra hoan tat?' -> chon Dang ngay (lich dat 16/01/2027 xa, du thoi gian TikTok kiem xong truoc khi cong khai that). Kiem lai qua tiktokstudio/content: bai 'PDF/tai lieu dai...' da nam trong danh sach dung '16 thang 1 2027, 7:00 SA (GMT+7) Saigon'. content/calendar.md dong bai 93 da dung, khong can sua. Xong viec PM giao.
+- 26/12 14:51 [fc4fa613] ■ Xong: Xong bài 93: FB Reel hẹn 07/01/2027 07:00 (đã xác nhận qua toast), TikTok hẹn 16/01/2027 07:00 (xác nhận thật qua TikTok Studio sau khi phát hiện phiên đầu chỉ mới điền nháp chưa bấm Lên lịch). Đã cập
+- 26/12 14:51 [08616b34] ▶ Bắt đầu (pipe_posted, sonnet)
+- 26/12 14:54 [08616b34] Content: bai 94: FB Reel da hen gio THANH CONG 07/01/2027 12:00 (xac nhan qua Content Library > Scheduled, dong tren cung 'Jan 7, 2027, 12:00 PM', khop noi dung). Nhan AI bat, Share to Instagram tu tat ve Off khi chon Schedule (bug cu da biet, ghi lai). Tiep theo: kiem hang doi TikTok that qua TikTok Studio truoc khi hen (bai 93 da hen 16/01/2027 07:00, noi sau bai 91).
+- 26/12 14:58 [08616b34] Content: bai 94: TikTok da hen gio THANH CONG 16/01/2027 12:00 (GMT+7), noi tiep sau bai 93 (16/01 07:00), dung nhip 2 bai/ngay cach >=3h. Nhan 'Noi dung do AI tao' bat va xac nhan 2 lan qua find + screenshot, kiem tra ban quyen/noi dung deu 'Khong phat hien van de nao'. Xac nhan THAT qua tiktokstudio/content (get_page_text): bai '1 anh chan dung -> AI ve con vat giong minh' nam dau danh sach, dung gio 16/01/2027 12:00 CH. Da cap nhat content/calendar.md dong bai 94 (FB hen 07/01 12:00 IG off bug cu, TT hen 16/01 12:00). Vay la bai 94 xong het 3 nen tang: YouTube (da hen 07/01 12:00), FB (da hen 07/01 12:00), TikTok (da hen 16/01 12:00). Xong viec PM giao.
+- 26/12 14:59 [08616b34] Bai 94: xong FB (hen 07/01 12:00) + TikTok (hen 16/01 12:00, noi sau bai 93) - xac nhan that qua calendar.md dong 105 + TikTok Studio. Bai 93+94 da xong ca 3 nen tang. Viec con: bai 95,96 van 'y tuong'.
