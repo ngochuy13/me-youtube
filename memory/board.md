@@ -1,27 +1,23 @@
 # Bảng việc của PM
 
-Vòng 26/12 23:49-27/12 00:00 — content_make: bài 100 (Gemini Skills, mẫu biên bản công ty) là ý
-tưởng DUY NHẤT còn chưa hẹn giờ phía trước (93-99 đã đủ "đã hẹn giờ"). Content viết kịch bản
-`content/scripts/100-mau-bien-ban-cong-ty.md`, `pipeline.py add` nhận (SOÁT ĐẠT $0.044), đang dựng
-(`pipeline.py status` xác nhận thật). Content tiện sửa luôn bug số bài 2 chữ số (`p.stem[:2]`) ở
-pipeline.py/upload.py/agent.py vì bài 100 là số 3 chữ số đầu tiên — đã rà diff, đổi nhất quán sang
-tách theo `-`, không ảnh hưởng bài cũ.
-
-- **Bài 98** (NotebookLM flashcard): YouTube hẹn 08/01/2027 12:00 (G4OzOPn6lxA) · FB hẹn 08/01 12:00
-  (IG Off — bug cũ) · TikTok hẹn 18/01/2027 12:00 (nối sau bài 95, đúng nhịp ≥3h/2 bài-ngày).
-- **Bài 99** (Nano Banana tách nền ảnh sản phẩm): YouTube hẹn 08/01/2027 19:00 (MuIXhDxy7oo) · FB hẹn
-  08/01 19:00 (IG Off) · TikTok hẹn 19/01/2027 07:00 (18/01 đã đủ 2 bài 95+98).
+Vòng 27/12 00:16-00:23 — pipe_posted: bài 100 đã lên YouTube (hẹn 08/01/2027 21:30,
+https://youtube.com/shorts/VsyiMd5WGV4), Content làm nốt FB+TikTok:
+- **Bài 100**: FB Reel hẹn 08/01/2027 21:30 (IG Off — bug cũ) · TikTok hẹn 19/01/2027 10:00 (xác
+  nhận thật qua Studio, nối sau bài 99 @19/01 07:00, cách 3h đúng nhịp ≤2 bài/ngày). XONG trọn 3
+  nền tảng, đã cập nhật content/calendar.md dòng 100.
+- **Bài 98**: YouTube hẹn 08/01/2027 12:00 (G4OzOPn6lxA) · FB hẹn 08/01 12:00 (IG Off) · TikTok hẹn
+  18/01/2027 12:00.
+- **Bài 99**: YouTube hẹn 08/01/2027 19:00 (MuIXhDxy7oo) · FB hẹn 08/01 19:00 (IG Off) · TikTok hẹn
+  19/01/2027 07:00.
 
 Việc dở — ƯU TIÊN lượt sau:
-1. XONG 27/12 00:00: bài 100 đã có kịch bản + vào dây chuyền (đang dựng, status xác nhận thật).
-2. Lịch "ý tưởng" sẵn sàng = 0 (chỉ còn 37-39 khó nói + 34, cả 4 đều đang bị chặn) — DƯỚI mức tối
+1. Lịch "ý tưởng" sẵn sàng = 0 (chỉ còn 37-39 khó nói + 34, cả 4 đều đang bị chặn) — DƯỚI mức tối
    thiểu 12 dòng. Lượt Marketing/PM kế BẮT BUỘC thêm ý tưởng mới (≥101) vào khung giờ trống kế tiếp,
    trừ khi gỡ được 1 trong các chặn cũ (37-39 khó nói tạm dừng đổi hook, 40 OAuth anh duyệt, 50
    Microsoft anh đăng nhập, 34 chờ số liệu bài 33 ≥2% bấm).
-3. Hàng đợi TikTok kín tới 19/01/2027 07:00 (bài 99) — bài kế cần TikTok xếp sau mốc này, cách ≥3h,
-   ≤2 bài/ngày; luôn kiểm lại thật qua TikTok Studio trước khi hẹn (lượt này Content tự kiểm Studio,
-   không tin số PM đưa trước — đúng quy trình).
-4. Instagram 0 bài (bug Off khi Schedule) — không gấp, đã báo anh nhiều lượt, không tự xử lý thêm.
+2. Hàng đợi TikTok kín tới 19/01/2027 10:00 (bài 100) — bài kế cần TikTok xếp sau mốc này, cách ≥3h,
+   ≤2 bài/ngày; luôn kiểm lại thật qua TikTok Studio trước khi hẹn.
+3. Instagram 0 bài (bug Off khi Schedule) — không gấp, đã báo anh nhiều lượt, không tự xử lý thêm.
 
 SỰ CỐ QUY TRÌNH (ghi nhớ, gộp):
 1. SendMessage resume agent cũ mặc định chạy NỀN → báo cáo giả. Luôn dùng Agent mới + run_in_background:false,
