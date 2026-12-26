@@ -1,13 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 26/12 13:01 ⏭ Hẹn content_optimize lúc 13:01
-- 26/12 13:01 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $11.3 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 26/12 13:01 ⏭ Hẹn mkt_trend lúc 14:01
-- 26/12 13:24 PM: anh đã duyệt, đã xoá bản cũ không gắn link của Reels Facebook bài 85. Chỉ còn 1 bản có gắn vở Hồng Hà, hẹn 05/01/2027 12:00. Đừng đăng lại bài 85 lên Facebook.
-- 26/12 14:16 [092298ac] ▶ Bắt đầu (mkt_trend, sonnet)
-- 26/12 14:17 [092298ac] PM: bỏ qua mkt_trend 14:16 — đã làm xong sáng nay (bài 93-96), tránh trùng + tiết kiệm ngân sách đang vượt mức. Hẹn lại 7 ngày.
-- 26/12 14:18 [092298ac] ■ Xong: **Tóm tắt:** Sự kiện mkt_trend 14:16 — bỏ qua, không giao Marketing (việc Xu hướng tuần đã xong sáng nay lúc 08:59/09:19, thêm bài 93-96; làm lại ngay sẽ trùng + tốn thêm ngân sách đang vượt mức $11.3
-- 26/12 14:18 ⏭ Hẹn mkt_report lúc 14:18
 - 26/12 14:18 ⏭ Bỏ qua Số liệu — script đã làm, 0 token Claude: số liệu đã gom lúc 10:35 (Claude kiểm lại sau 163 giờ) (không mở Claude, 0 token)
 - 26/12 14:18 ⏭ Hẹn mkt_comments lúc 14:18
 - 26/12 14:18 [dac1edba] ▶ Bắt đầu (mkt_comments, haiku)
@@ -80,3 +72,11 @@
 - 26/12 19:05 [4437c5d7] Content: bai 97: FB Reel da hen gio THANH CONG 08/01/2027 07:00 (xac nhan qua Content Library > Scheduled, dong dau dung noi dung). Nhan AI bat, Share to Instagram tu tat ve Off khi chon Schedule (bug cu da biet, ghi lai, khong sua). Tiep theo: TikTok.
 - 26/12 19:05 [4437c5d7] Content: bai 97: TikTok da hen gio THANH CONG 17/01/2027 12:00 (GMT+7), noi tiep sau bai 96 (17/01 07:00), dung nhip 2 bai/ngay cach >=3h. Nhan 'Noi dung do AI tao' bat va xac nhan qua find + preview 'Nha sang tao da gan nhan do AI tao', kiem tra ban quyen/noi dung deu 'Khong phat hien van de nao'. Xac nhan THAT qua tiktokstudio/content: bai dung dau danh sach, dung gio 17/01/2027 12:00 CH. Da cap nhat content/calendar.md dong 97 (FB + TT). Bai 97 xong het 3 nen tang: YouTube, FB, TikTok. Xong viec PM giao.
 - 26/12 19:05 [4437c5d7] PM: su kien pipe_posted bai 97 (Xoa sang tao Paint) - giao Content dang FB Reel (hen 08/01 07:00) + TikTok (hen 17/01 12:00, noi sau bai 96, dung nhip 2 bai/ngay cach >=3h). Da xac nhan THAT qua calendar.md dong 97 (ca FB+TT da co) va progress.md Content tu ghi. Bai 97 xong du 3 nen tang.
+- 26/12 19:05 [4437c5d7] ■ Xong: Xong vòng này: bài 97 đã lên đủ 3 nền tảng (YouTube, FB hẹn 08/01 07:00, TikTok hẹn 17/01 12:00), xác nhận thật qua calendar.md + progress.md, đã commit & push. Không có gì cần báo anh (im lặng theo m
+- 26/12 19:11 ✖ Dây chuyền bài 95 kẹt ở đăng YouTube: DỪNG: API lỗi 400: The request metadata specifies an invalid video description. — ghi nhật ký, không thử lại liên tục.
+- 26/12 19:14 Boss: bài 95 lỗi đăng YouTube do mô tả có dấu < > (câu lệnh '<câu hỏi>'). Đã sửa tools/upload.py tự đổi thành [ ], chạy lại bước đăng. Sự kiện pipe_fix bài 95 cũ: bỏ qua, KHÔNG sửa hay dựng lại.
+- 26/12 19:14 ✔ Dây chuyền bài 95: đã hẹn giờ 07/01 19:00, nghiệm thu bởi AI sonnet ($0.41). Đã hẹn giờ 07/01/2027 19:00: https://youtube.com/shorts/1ACPc0mAUcM · nhãn AI: bật
+- 26/12 19:16 [9086c825] ▶ Bắt đầu (pipe_fix, pipe_posted, sonnet)
+- 26/12 19:19 [9086c825] Content: bai 95: FB Reel da hen gio THANH CONG 07/01/2027 19:00 (xac nhan qua Content Library > Scheduled, dung dong 'On ly thuyet thi bang lai... Jan 7, 2027, 7:00 PM'). Nhan AI bat, Share to Instagram tu tat ve Off khi chon Schedule (bug cu da biet, khong sua). Tiep theo: TikTok (hang doi da kin toi 17/01/2027 12:00 - bai 97, kiem lai that qua TikTok Studio truoc khi hen).
+- 26/12 19:22 [9086c825] Content: bai 95: TikTok da hen gio THANH CONG 18/01/2027 07:00 (GMT+7) - hang doi 17/01 da du 2 bai (96 07:00 + 97 12:00) nen doi sang ngay ke, dung luat toi da 2 bai/ngay. Nhan 'Noi dung do AI tao' bat, xac nhan qua find (switch on) + preview 'Nha sang tao da gan nhan do AI tao'; kiem ban quyen nhac 'Khong phat hien van de nao'. Xac nhan THAT qua tiktokstudio/content: bai nam dau danh sach, dung '18 thang 1 2027, 7:00 SA'. Da cap nhat content/calendar.md dong bai 95 (FB + TT). Bai 95 xong het 3 nen tang: YouTube, FB, TikTok. Xong viec PM giao.
+- 26/12 19:23 [9086c825] Vong 19:1x xong: su kien pipe_fix bai 95 (cu, bo qua) + pipe_posted bai 95 (Content hen FB 07/01 19:00 + TikTok 18/01 07:00, xac nhan that qua calendar.md dong 106). Cap nhat board.md + journal.md. Khong co gi bao anh.

@@ -1,21 +1,23 @@
 # Bảng việc của PM
 
-Vòng 26/12 19:0x — 1 sự kiện: pipe_posted bài 97.
+Vòng 26/12 19:1x — 2 sự kiện: pipe_fix bài 95 (cũ, bỏ qua) + pipe_posted bài 95.
 
-- **pipe_posted bài 97** (Xoá sáng tạo Paint): giao Content làm phần còn lại (Reel FB + TikTok),
-  đã CHỜ xong (không nền). Kết quả xác nhận THẬT qua calendar.md dòng 97 (cả FB + TT đã ghi) và
-  progress.md (Content tự ghi 2 bước). FB hẹn 08/01/2027 07:00 (cùng giờ YouTube), IG tự Off khi
-  Schedule (bug cũ, không phải lỗi mới). TikTok hẹn 17/01/2027 12:00 (nối sau bài 96 17/01 07:00,
-  đúng nhịp 2 bài/ngày cách ≥3h), nhãn AI tạo bật + xác nhận qua find. Bài 97 xong đủ 3 nền tảng.
+- **pipe_fix bài 95**: sự kiện CŨ — đã tự sửa lúc 19:14 (upload.py đổi dấu `< >` thành `[ ]` trong
+  mô tả, chạy lại đăng, thành công). Bỏ qua, không dựng lại.
+- **pipe_posted bài 95** (Ôn lý thuyết thi bằng lái xe): giao Content làm FB Reel + TikTok, đã CHỜ
+  xong (không nền). FB hẹn 07/01/2027 19:00 (cùng giờ YouTube, xác nhận qua Content Library >
+  Scheduled). TikTok hẹn 18/01/2027 07:00 (hàng đợi 17/01 đã đủ 2 bài — 96 07:00 + 97 12:00 — nên
+  dời sang ngày kế, đúng luật ≤2 bài/ngày cách ≥3h; xác nhận thật qua TikTok Studio). Nhãn AI bật
+  cả 2 nền tảng, xác nhận qua find/preview. calendar.md dòng 95 đã cập nhật. Bài 95 xong đủ 3 nền
+  tảng (YouTube, FB, TikTok).
 
 Việc dở — ƯU TIÊN lượt sau:
-1. Bài 95 — kiểm lại `pipeline.py status 95`: lượt trước đang "dựng lại" bản đã sửa ĐÁP ngắn;
-   nếu đã XONG/đăng thì cập nhật calendar + giao Content làm FB/TikTok như các bài khác.
-2. Lịch "ý tưởng" còn 98-100 (08/01) — đủ việc cho content_make kế tiếp; bài 99, 100 còn thiếu
+1. Lịch "ý tưởng" còn 98-100 (08/01) — đủ việc cho content_make kế tiếp; bài 99, 100 còn thiếu
    cả kịch bản.
-3. Hàng đợi TikTok hiện kín tới 17/01/2027 12:00 (bài 97) — bài kế tiếp cần TikTok thì xếp sau
-   mốc này, cách ≥3h, ≤2 bài/ngày.
-4. Instagram 0 bài (bug Off khi Schedule, lặp lại mọi bài gần đây) — không gấp, đã báo anh nhiều
+2. Hàng đợi TikTok hiện kín tới 18/01/2027 07:00 (bài 95) — bài kế tiếp cần TikTok thì xếp sau
+   mốc này, cách ≥3h, ≤2 bài/ngày. Luôn kiểm lại thật qua TikTok Studio trước khi hẹn (hàng đợi
+   hay lệch so với ghi chú do nhiều bài hẹn cùng lúc).
+3. Instagram 0 bài (bug Off khi Schedule, lặp lại mọi bài gần đây) — không gấp, đã báo anh nhiều
    lượt, không tự xử lý thêm.
 
 SỰ CỐ QUY TRÌNH (ghi nhớ, gộp):
@@ -32,3 +34,6 @@ SỰ CỐ QUY TRÌNH (ghi nhớ, gộp):
    ẩn phụ đề cả cảnh (bài 95, 26/12). Kịch bản quiz/trắc nghiệm `style: anim`: viết tay 1-2 dòng ĐÁP
    ngắn (rút gọn thật từ tested/*.md) thay vì `@thu` kéo nguyên dòng dài; dùng `@thu` thì chỉ n=1 và
    kiểm độ dài trước khi add.
+7. upload.py mô tả có dấu `< >` (vd. câu lệnh mẫu `<câu hỏi>`) → YouTube API trả lỗi 400 "invalid
+   video description". Đã sửa upload.py tự đổi `< >` thành `[ ]` (commit 29ff987, 26/12). Bài cũ lỗi
+   tương tự chỉ cần chạy lại bước đăng, không cần dựng lại.
