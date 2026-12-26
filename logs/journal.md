@@ -25,6 +25,7 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 - 09:1x Phát hiện quy trình: always-on tick tự bắt sự kiện mkt_report trước khi PM giao tay — không gây đăng trùng, đã kiểm calendar.md sạch.
 - 14:2x content_make: PM tự viết kịch bản bài 93 (NotebookLM Tổng quan bằng video) + 94 (ảnh → vẽ linh vật giống mình), cả 2 đã `pipeline.py add` ĐẠT, dây chuyền đang tự dựng/hẹn giờ.
 - Việc cần anh: (không có). Bài 85 affiliate: anh đã duyệt xoá bản cũ 13:24, xong.
+- 03:01-03:04 mkt_trend: lịch chỉ còn 4 dòng "ý tưởng" (37-39, 34) đều bị chặn → Marketing thêm bài 103 (09/01 19:00) + 104 (09/01 21:30), xu hướng Gemini Live (camera điện thoại, free mọi gói từ 05/2025); lưu ý Content phải tự thử thật bằng điện thoại, không kiểm qua Chrome được.
 
 ## 2026-12-25
 - 08:25 Xử lý hàng đợi đêm 24/12: pipe_fix bài 58/60 đã tự sửa+đăng từ phiên trước (xác nhận XONG qua pipeline status, không làm lại). Sửa calendar.md dòng 62 (mô tả cũ "phục chế ảnh" sai, đổi đúng thành "3 concept chụp ảnh Tết" khớp video thật).

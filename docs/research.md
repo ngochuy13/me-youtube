@@ -118,6 +118,14 @@ Nguồn: tìm trên YouTube (đã đăng nhập) với 3 truy vấn `mẹo chatg
   - Bài 101 (09/01 07:00): Gemini Skills — góc cá nhân (giọng văn email), khác bài 100 (mẫu biên bản công ty) để không trùng ý, dùng lại được tính năng đã tự thử qua Chrome cho bài 100.
   - Bài 102 (09/01 12:00): NotebookLM/Gemini Notebook trên điện thoại — hỏi đáp tài liệu ngay trên app lúc di chuyển, không cần máy tính; Content tự thử thao tác hỏi-đáp qua notebooklm.google.com hoặc app trước khi dựng (chưa tự thử thao tác mobile thật, chỉ xác nhận free+VN qua WebSearch).
 
+### Cập nhật 27/12/2026 lượt 2 (PM giao riêng — lịch chỉ còn 4 dòng "ý tưởng" và cả 4 đều đang bị chặn: 37/38/39 tạm dừng loạt khó nói, 34 chờ số liệu bài 33; bắt buộc ra ý mới dù lịch "đủ dòng")
+
+- 6/8 tiêu đề còn lại của `docs/scout/trend.md` không dùng được: "Gemini mở miễn phí cho tất cả" và "NotebookLM trên điện thoại" đã dùng hết (bài 101, 102); "Bà mẹ Mỹ kiện Google" (rủi ro/ngoài chủ đề), "ChatGPT/Gemini/Claude dẫn đầu tăng trưởng truy cập" + "5 Best Free ChatGPT Alternatives" (tin tức chung chung, không ra được 1 mẹo cụ thể), "Chủ ChatGPT cảnh báo AI thông minh hơn người" (hù doạ, ngoài chủ đề).
+- **Còn lại: "How to Use Gemini Live: Camera, Screen Sharing and Cost"** (Digital Boom, 20/12/2026) — kiểm bằng WebSearch (1 lần): Gemini Live (trỏ camera điện thoại vào vật thật, hỏi trực tiếp bằng giọng nói, AI trả lời ngay trong lúc nhìn) **miễn phí trên mọi gói từ 05/2025** (Android + iOS), không thấy nguồn nào loại trừ Việt Nam (khác các tính năng Computer Use/widget Android từng bị loại vì chỉ vài nước). Nguồn: techdailyai.com, plainaidaily.com, gsmarena.com (tra 27/12/2026).
+  - **Lưu ý cho Content:** đây là tính năng camera trực tiếp trên app điện thoại Gemini, không mở trong tab Chrome nên **không tự thử bằng Chrome/get_page_text được** — phải tự thử thật bằng điện thoại trước khi dựng (giống lưu ý bài 102); chưa tự thử thao tác thật, chỉ xác nhận free+VN qua WebSearch.
+  - Thêm 2 ý khác góc (không trùng bài 58 "chụp ảnh tĩnh dịch menu" hay bài 70/84 "chụp ảnh rồi hỏi"): **bài 103** (09/01 19:00) trỏ camera vào bài toán/bài tập khó, hỏi trực tiếp bằng giọng nói, AI giảng từng bước ngay — khác cơ chế "chụp 1 ảnh tĩnh" vì đây là camera sống, hỏi qua lại nhiều lần. **Bài 104** (09/01 21:30) trỏ camera vào đồ gia dụng hỏng (quạt, ổ cắm, xe đạp), hỏi AI cách sửa ngay khi đang nhìn trực tiếp vào chỗ hỏng.
+- Tab Nghiên cứu Studio (27/12, đọc lại `hub_research`): không có tín hiệu mới — vẫn các kênh cùng ngách lớn (Claude Duet, GPT-6.3 Astra, Gemini Helium, Skydive), không có mục "Tìm kiếm chủ đề" riêng của khán giả kênh (kênh còn nhỏ); khớp kết luận 24-26/12, không đổi ưu tiên.
+
 ## Bài học từ số liệu
 
 | Ngày | Bài | Xem | Xem có chủ đích | Xem TB / dài | Ở lại / lướt qua | Thích·Chia sẻ·Sub | Nhận xét → làm gì |
