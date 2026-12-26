@@ -1,14 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 25/12 16:54 ✔ Dây chuyền bài 86: đã hẹn giờ 05/01 19:00, nghiệm thu bởi AI sonnet ($0.32). Đã hẹn giờ 05/01/2027 19:00: https://youtube.com/shorts/c0Yv8vbFFUA · nhãn AI: bật
-- 25/12 16:55 [b1eb0c00] Content: XONG het 8 bai 84,85,86,87,88,89,91,92 - ca 8 bai da duoc day chuyen dung xong + hen gio YouTube that (xac nhan qua calendar.md): 84 shorts/xpqerfmGRWk (05/01 07:00), 85 IYX8keiv3Zs (05/01 12:00), 86 c0Yv8vbFFUA (05/01 19:00, phai sua 2 lan: doi ten Gemini->AI trung tinh va sua LENH tranh markdown code de @thu hien dung doan 'cho can sua'), 87 tZttb0c_iYM (05/01 21:30), 88 P6hy_e4RS7I (06/01 07:00, doi tu anh chup sang mo ta bang loi vi AI (Qwen8B) tra loi sai khi hoi rong ve mam ngu qua - da thu hep cau hoi + chi dung 1 dong ket luan an toan 'chuoi nen tranh mien Nam'), 89 ia6h1XuxxJk (06/01 12:00), 91 i6bv7XOgalU (06/01 19:00), 92 Zr2E1VDrn4M (06/01 21:30). Chua lam FB/TikTok cho 8 bai nay (cho su kien pipe_posted rieng). Het viec duoc giao lan nay, khong con bai nao viet them.
-- 25/12 16:56 [b1eb0c00] PM: bỏ qua pipe_posted bài 82 (stale, calendar.md xác nhận đã xong 3 nền tảng từ vòng trước). content_optimize: không có bài cũ cần sửa tiêu đề/mô tả (brief chỉ đề xuất đổi hook bài sau) -> giao Content viết trọn bài 84-92, cả 8 bài đã dựng xong + hẹn giờ YouTube thật (xác nhận qua calendar.md), còn thiếu FB+TikTok chờ pipe_posted.
-- 25/12 16:57 [b1eb0c00] ■ Xong: `pipe_posted` bài 82 (đã xong 3 nền tảng từ trước) và xử lý `content_optimize` bằng cách giao Content viết trọn 8 bài 84–92 — tất cả đã dựng xong, hẹn giờ YouTube thật (xác nhận qua calendar.md). Còn 
-- 25/12 16:57 ⏭ Hẹn mkt_trend lúc 17:57
-- 25/12 16:57 [6c8e9dbe] ▶ Bắt đầu (pipe_fix, pipe_posted, sonnet)
-- 25/12 17:02 [6c8e9dbe] Content: bai 84 - Reel FB da hen gio THANH CONG 05/01/2027 07:00 (xac nhan qua Content Library Scheduled, sap xep theo ngay giam dan, dung caption/hinh thumbnail), nhan AI bat, Share to Instagram tu tat ve Off khi chon Schedule (bug cu da biet). Da cap nhat content/calendar.md. Tiep theo: TikTok bai 84 (07:00 la 1 trong 2 khung duoc chon hen TikTok trong ngay 05/01).
-- 25/12 17:09 [6c8e9dbe] Content: bai 84: FB Reel hen 05/01 07:00 (IG off, bug cu) xong; TikTok hen gio 14/01/2027 07:00 (noi sau hang doi that, da kin toi 13/01 12:00 - lech voi khung PM giao 05/01 07:00 vi trung bai khac trong hang doi; da kiem cong tac Noi dung do AI tao = bat qua find truoc khi dang). Tiep theo: bai 85 FB Reel.
-- 25/12 17:12 [6c8e9dbe] Content: bai 85: FB Reel hen 05/01 12:00 (IG off, bug cu) xong, xac nhan qua Content Library. Bai 85 khong co TikTok theo phan cong PM. Tiep theo: bai 86 FB Reel + TikTok.
 - 25/12 17:17 [6c8e9dbe] Content: bai 86: FB Reel hen 05/01 19:00 (IG off, bug cu) xong, xac nhan qua Content Calendar tuan (Tue5: 7am,12pm,7pm du 3 bai 84/85/86). Tiep theo: TikTok bai 86 hen 14/01 12:00 (hang doi that da kin, noi FIFO sau bai 84->14/01 07:00).
 - 25/12 17:20 [6c8e9dbe] Content: bai 86: TikTok hen 14/01 12:00 xong, xac nhan trong tools/tiktokstudio/content (toggle Noi dung do AI tao da bat, xac minh 2 lan qua find). Bai 86 xong ca FB+TikTok. Tiep theo: bai 87 (chi FB, hen 05/01 21:30).
 - 25/12 17:22 [6c8e9dbe] Content: bai 87: FB Reel hen 05/01 21:30 (IG off, bug cu) xong, xac nhan ngay qua Planner (Tue5 9:30PM hien dung). Khong co TikTok cho bai nay (theo bang PM). Tiep theo: bai 88 (FB + TikTok hen 15/01 07:00).
@@ -80,3 +71,12 @@
 - 26/12 13:24 PM: anh đã duyệt, đã xoá bản cũ không gắn link của Reels Facebook bài 85. Chỉ còn 1 bản có gắn vở Hồng Hà, hẹn 05/01/2027 12:00. Đừng đăng lại bài 85 lên Facebook.
 - 26/12 14:16 [092298ac] ▶ Bắt đầu (mkt_trend, sonnet)
 - 26/12 14:17 [092298ac] PM: bỏ qua mkt_trend 14:16 — đã làm xong sáng nay (bài 93-96), tránh trùng + tiết kiệm ngân sách đang vượt mức. Hẹn lại 7 ngày.
+- 26/12 14:18 [092298ac] ■ Xong: **Tóm tắt:** Sự kiện mkt_trend 14:16 — bỏ qua, không giao Marketing (việc Xu hướng tuần đã xong sáng nay lúc 08:59/09:19, thêm bài 93-96; làm lại ngay sẽ trùng + tốn thêm ngân sách đang vượt mức $11.3
+- 26/12 14:18 ⏭ Hẹn mkt_report lúc 14:18
+- 26/12 14:18 ⏭ Bỏ qua Số liệu — script đã làm, 0 token Claude: số liệu đã gom lúc 10:35 (Claude kiểm lại sau 163 giờ) (không mở Claude, 0 token)
+- 26/12 14:18 ⏭ Hẹn mkt_comments lúc 14:18
+- 26/12 14:18 [dac1edba] ▶ Bắt đầu (mkt_comments, haiku)
+- 26/12 14:20 [dac1edba] ■ Xong: Lượt này chỉ có 1 sự kiện **mkt_comments** (14:18–14:19): - Team Marketing kiểm bình luận YouTube/FB/IG/TikTok từ 10:35 tới 14:18 - **Kết quả: 0 bình luận khách thật** trên cả 4 nền tảng - Không có câ
+- 26/12 14:20 ⏭ Hẹn content_make lúc 14:20
+- 26/12 14:20 [df38acd9] ▶ Bắt đầu (content_make, sonnet)
+- 26/12 14:25 [df38acd9] Content: viet kich ban bai 93 (NotebookLM Tong quan bang video, style anim, theme dem) va bai 94 (anh chan dung -> ve linh vat giong minh, trao luu VN, theme rung) roi pipeline.py add ca 2 - DA NHAN (93 dat ngay, 94 dat sau khi them 'Meo 94/30' vao cau ket, 1 canh bao HINH: o canh lenh khong chan). Day chuyen dang tu thu cau lenh/dung/kiem/nghiem thu/hen gio YouTube. Khong cho, xem pipeline.py status 93/94 lan sau.

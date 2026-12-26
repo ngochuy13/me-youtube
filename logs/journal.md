@@ -19,7 +19,8 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 - 08:5x-09:1x Marketing: thêm bài 93 (NotebookLM Tổng quan bằng video), 94 (trào lưu ảnh linh vật) theo xu hướng tuần.
 - 09:1x-09:2x Marketing: việc Số liệu — bài 16, 41 vẫn THẮNG (kiểm chéo YT+FB+IG+TikTok); nối loạt bằng bài 95, 96.
 - 09:1x Phát hiện quy trình: always-on tick tự bắt sự kiện mkt_report trước khi PM giao tay — không gây đăng trùng, đã kiểm calendar.md sạch.
-- Việc cần anh: (không có) — đang chờ anh trả lời việc xoá bản Reel cũ bài 85 (affiliate), PM không tự xử lý.
+- 14:2x content_make: PM tự viết kịch bản bài 93 (NotebookLM Tổng quan bằng video) + 94 (ảnh → vẽ linh vật giống mình), cả 2 đã `pipeline.py add` ĐẠT, dây chuyền đang tự dựng/hẹn giờ.
+- Việc cần anh: (không có). Bài 85 affiliate: anh đã duyệt xoá bản cũ 13:24, xong.
 
 ## 2026-12-25
 - 08:25 Xử lý hàng đợi đêm 24/12: pipe_fix bài 58/60 đã tự sửa+đăng từ phiên trước (xác nhận XONG qua pipeline status, không làm lại). Sửa calendar.md dòng 62 (mô tả cũ "phục chế ảnh" sai, đổi đúng thành "3 concept chụp ảnh Tết" khớp video thật).
