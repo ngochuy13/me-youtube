@@ -1,28 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 25/12 18:04 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $61.0 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 25/12 18:04 ⏭ Hẹn mkt_trend lúc 19:04
-- 26/12 08:52 [d38b2057] ▶ Bắt đầu (auth_problem, mkt_trend, pipe_fix, pipe_posted, sonnet)
-- 26/12 08:58 [d38b2057] Content: bai 89: FB Reel da hen gio THANH CONG 06/01/2027 12:00 (xac nhan qua Content Calendar WEEK_HOURS, dung o Wed6 12:00 PM), nhan AI bat, Share to Instagram tu tat ve Off khi chon Schedule (bug cu da biet). Khung 12:00 khong xep TikTok theo bang PM -> bai 89 xong het.
-- 26/12 08:59 [d38b2057] Marketing: xong việc Xu hướng tuần 26/12. Kiểm docs/scout/trend.md + web search 1 lần + Chrome thử thật Gemini Notebook (NotebookLM đổi tên) + tab Nghiên cứu Studio. Thêm bài 93 (NotebookLM Tổng quan bằng video, free đã xác nhận, nối chủ đề NotebookLM) và bài 94 (trào lưu ảnh linh vật/con vật giống mình, VN đang hot) vào content/calendar.md làm TREND 26/12. Cập nhật docs/research.md mục Trend và memory/brief.md mục Xu hướng.
-- 26/12 09:00 [d38b2057] Content: bai 91: FB Reel da hen gio THANH CONG 06/01/2027 19:00 (xac nhan qua toast 'Your post is scheduled' + Planner dung o Wed6 7:00 PM, noi dung khop). Nhan AI bat, Share to Instagram tu tat ve Off khi chon Schedule (bug cu). Tiep theo: TikTok bai 88 va 91 (kiem hang doi that qua TikTok Studio truoc khi hen).
-- 26/12 09:02 [d38b2057] Content: bai 92: FB Reel da hen gio THANH CONG 06/01/2027 21:30 (xac nhan qua toast 'Your post is scheduled' + Planner dung o Wed6 9:30 PM). Nhan AI bat, Share to Instagram tu tat ve Off khi chon Schedule (bug cu). Khung 21:30 khong xep TikTok -> bai 92 xong het. Vay la FB xong ca 3 bai 89,91,92. Tiep theo: kiem hang doi TikTok that qua TikTok Studio, hen TikTok bai 88 (07:00) va 91 (19:00).
-- 26/12 09:06 PM: Reels Facebook bài 85 bản có gắn vở Hồng Hà đã hẹn 05/01/2027 12:00 (reel 1901226024413148), dòng lịch 85 đã ghi FB AFF. Còn 1 bản cũ không gắn link cùng giờ, PM đang hỏi anh để xoá. ĐỪNG đăng lại, đừng sửa hay xoá bản nào.
-- 26/12 09:08 [d38b2057] Content: bai 88 TikTok da hen gio 15/01/2027 07:00 (GMT+7), nhan 'Noi dung do AI tao' bat va xac nhan 2 lan qua find, kiem tra ban quyen/noi dung OK, xac nhan qua danh sach Bai dang (hang dau). Tiep theo: TikTok bai 91.
-- 26/12 09:11 [d38b2057] Content: bai 91 TikTok da hen gio 15/01/2027 12:00 (GMT+7), nhan 'Noi dung do AI tao' bat va xac nhan 2 lan qua find, kiem tra ban quyen/noi dung OK, xac nhan qua tim kiem trong danh sach Bai dang. Vay la het bang PM giao: bai 88,89,91,92 da xong FB; bai 88,91 da xong TikTok (89,92 khong can TikTok theo luat khung gio). Xong viec.
-- 26/12 09:12 [d38b2057] ■ Xong: Xong lượt này: bảng 84-92 đã hoàn tất cả 3 nền tảng (88 TT hẹn 15/01 07:00, 89 FB 06/01 12:00, 91 FB 06/01 19:00 + TT 15/01 12:00, 92 FB 06/01 21:30); Marketing thêm bài 93, 94 theo xu hướng tuần vào 
-- 26/12 09:12 ⏭ Hẹn mkt_report lúc 09:12
-- 26/12 09:12 [89c04bc2] ▶ Bắt đầu (mkt_report, user, sonnet)
-- 26/12 09:19 [89c04bc2] Marketing: Da kiem Facebook/Instagram/TikTok cho bai thang 16,41 va 4 bai dang thu lai (45,04,21,51). Khong doi xep loai: bai 16 them FB 1 like/187 view, bai 41 them FB 1 like/205 view, 45/21/51 moi bai them 1 like FB, khong co binh luan khan gia moi o dau. Xac nhan bai 16/41 da co 1 bai loat (52, 27) nhung chua du 3-4 y nen them bai 95 (on thi bang lai - khuon trac nghiem 16) va bai 96 (chia tien hoa don nhom ban - khuon anh->bang 41) vao lich 07/01 19:00 va 21:30. Da chay scout.py checked 16 41 45 04 21 51. Khong dung vao bai 85.
-- 26/12 09:20 [89c04bc2] Marketing: Da tu lam viec So lieu (bai 16, 41) bang Read/Bash/Chrome that, khong goi Agent/subagent, khong chay nen. Phat hien: mot phien always-on khac (89c04bc2, 09:12-09:19) da tu dong chay song song cung viec nay va ghi brief.md/calendar.md truoc (them bai 95, 96). Da doc lai va gop so lieu cua minh (FB bai 16 = 238 view/1 like/0 binh luan luc doc lai, bai 41 = 205 view/1 like/0 binh luan, khop nhau), khong doi xep loai: bai 16, 41 van THANG. Instagram: Business Suite 'da cap nhat day du' (0 binh luan moi). TikTok: ra soat het danh sach Bai dang (ca bai cu da qua 2 tuan) - 100% van 0 view/0 like/0 binh luan, khong phai do chua toi ngay dang. Khong dung bai 85.
-- 26/12 09:21 [89c04bc2] PM: xac nhan Marketing xong viec So lieu (mkt_report) - bai 16,41 giu THANG (YT+FB kiem cheo), 4 bai thu lai (45,04,21,51) khong doi, noi loat bang bai 95 (on thi bang lai, khuon 16) va 96 (chia tien hoa don nhom ban, khuon 41) vao lich 07/01 19:00+21:30. Da chay scout.py checked 16 41 45 04 21 51. calendar.md khong bi trung/hong. Khong dung bai 85.
-- 26/12 09:22 [89c04bc2] ■ Xong: Xong lượt này: bài 16, 41 vẫn xếp THẮNG (kiểm chéo YouTube+FB+IG+TikTok), đã nối loạt bằng bài 95 (ôn thi bằng lái) và 96 (chia tiền hoá đơn nhóm bạn); không đụng bài 85. Đã commit + push. Việc tiếp t
-- 26/12 09:22 ⏭ Hẹn mkt_comments lúc 09:22
-- 26/12 09:22 ⏭ Bỏ qua Bình luận — 5 giờ qua đã tiêu $11.3 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 26/12 09:22 ⏭ Hẹn content_make lúc 09:22
-- 26/12 09:22 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $11.3 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 26/12 09:22 ⏭ Hẹn content_optimize lúc 09:22
-- 26/12 09:22 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $11.3 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
 - 26/12 09:22 ⏭ Hẹn mkt_trend lúc 10:22
 - 26/12 10:35 ⏭ Bỏ qua Xu hướng — 5 giờ qua đã tiêu $11.3 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
 - 26/12 10:35 ⏭ Hẹn mkt_report lúc 10:35
@@ -80,3 +57,26 @@
 - 26/12 14:54 [08616b34] Content: bai 94: FB Reel da hen gio THANH CONG 07/01/2027 12:00 (xac nhan qua Content Library > Scheduled, dong tren cung 'Jan 7, 2027, 12:00 PM', khop noi dung). Nhan AI bat, Share to Instagram tu tat ve Off khi chon Schedule (bug cu da biet, ghi lai). Tiep theo: kiem hang doi TikTok that qua TikTok Studio truoc khi hen (bai 93 da hen 16/01/2027 07:00, noi sau bai 91).
 - 26/12 14:58 [08616b34] Content: bai 94: TikTok da hen gio THANH CONG 16/01/2027 12:00 (GMT+7), noi tiep sau bai 93 (16/01 07:00), dung nhip 2 bai/ngay cach >=3h. Nhan 'Noi dung do AI tao' bat va xac nhan 2 lan qua find + screenshot, kiem tra ban quyen/noi dung deu 'Khong phat hien van de nao'. Xac nhan THAT qua tiktokstudio/content (get_page_text): bai '1 anh chan dung -> AI ve con vat giong minh' nam dau danh sach, dung gio 16/01/2027 12:00 CH. Da cap nhat content/calendar.md dong bai 94 (FB hen 07/01 12:00 IG off bug cu, TT hen 16/01 12:00). Vay la bai 94 xong het 3 nen tang: YouTube (da hen 07/01 12:00), FB (da hen 07/01 12:00), TikTok (da hen 16/01 12:00). Xong viec PM giao.
 - 26/12 14:59 [08616b34] Bai 94: xong FB (hen 07/01 12:00) + TikTok (hen 16/01 12:00, noi sau bai 93) - xac nhan that qua calendar.md dong 105 + TikTok Studio. Bai 93+94 da xong ca 3 nen tang. Viec con: bai 95,96 van 'y tuong'.
+- 26/12 14:59 [08616b34] ■ Xong: Xong lượt: bài 94 đã lên đủ cả 3 nền tảng — FB Reel hẹn 07/01 12:00, TikTok hẹn 16/01 12:00 (nối sau bài 93, đúng nhịp ≥3h/2 bài-ngày), đã xác nhận thật qua calendar.md + Studio. Đã cập nhật board/jou
+- 26/12 15:31 ⏭ Bỏ qua Xu hướng — 5 giờ qua đã tiêu $10.1 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 26/12 15:31 ⏭ Hẹn mkt_report lúc 15:31
+- 26/12 15:31 ⏭ Bỏ qua Số liệu — script đã làm, 0 token Claude: số liệu đã gom lúc 10:35 (Claude kiểm lại sau 162 giờ) (không mở Claude, 0 token)
+- 26/12 15:31 ⏭ Hẹn mkt_comments lúc 15:31
+- 26/12 15:31 ⏭ Bỏ qua Bình luận — script đã làm, 0 token Claude: YouTube không có bình luận mới chưa trả lời (Claude kiểm lại sau 71 giờ) (không mở Claude, 0 token)
+- 26/12 15:31 ⏭ Hẹn content_make lúc 15:31
+- 26/12 15:31 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $10.1 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 26/12 15:31 ⏭ Hẹn content_optimize lúc 15:31
+- 26/12 15:31 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $10.1 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 26/12 15:31 ⏭ Hẹn mkt_trend lúc 16:31
+- 26/12 16:46 ⏭ Bỏ qua Xu hướng — 5 giờ qua đã tiêu $10.1 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 26/12 16:46 ⏭ Hẹn mkt_report lúc 16:46
+- 26/12 16:46 ⏭ Bỏ qua Số liệu — 5 giờ qua đã tiêu $10.1 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 26/12 16:46 ⏭ Hẹn mkt_comments lúc 16:46
+- 26/12 16:46 ⏭ Bỏ qua Bình luận — script đã làm, 0 token Claude: YouTube không có bình luận mới chưa trả lời (Claude kiểm lại sau 70 giờ) (không mở Claude, 0 token)
+- 26/12 16:46 ⏭ Hẹn content_make lúc 16:46
+- 26/12 16:46 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $10.1 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 26/12 16:46 ⏭ Hẹn content_optimize lúc 16:46
+- 26/12 16:46 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $10.1 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 26/12 16:46 ⏭ Hẹn mkt_trend lúc 17:46
+- 26/12 17:49 [7242148d] ▶ Bắt đầu (mkt_trend, sonnet)
+- 26/12 18:08 [7242148d] Marketing: ra brief + trend.md tim 4 y chua dung, them bai 97-100 vao calendar (08/01 4 khung gio): 97 Windows Paint Xoa sang tao (tu thu that bang app Paint tren may, khong qua Chrome - xoa vat trong ~5-8s, khong doi tai khoan Microsoft, van free dung Yahoo Tech 25/12), 98 Gemini Notebook Flashcards (noi bai 23), 99 Nano Banana tach nen anh san pham (noi 08/20), 100 Gemini Skills mau bien ban hop (noi 47). Da cap nhat brief.md (danh dau 3 y da dung) va research.md muc Trend 26/12 luot 2.
