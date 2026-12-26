@@ -2,7 +2,9 @@
 
 Vòng 26/12 20:1x-20:3x — 2 sự kiện pipe_posted (bài 98, bài 99 — 99 tự chạy xong dây chuyền
 trong lúc xử lý 98, gộp luôn 1 lượt). Cả 2 nay XONG đủ 3 nền tảng, xác nhận thật qua calendar.md
-dòng 109-110 (không chỉ tin báo cáo Content):
+dòng 109-110 (không chỉ tin báo cáo Content).
+Vòng 26/12 20:4x — nhận lại sự kiện pipe_posted bài 99 (CŨ, gửi lại) → kiểm calendar.md dòng 110
+đã đủ 3 nền tảng từ lượt trước → bỏ qua, không giao lại Content (đúng sự cố #3 bên dưới).
 
 - **Bài 98** (NotebookLM flashcard): YouTube hẹn 08/01/2027 12:00 (G4OzOPn6lxA) · FB hẹn 08/01 12:00
   (IG Off — bug cũ) · TikTok hẹn 18/01/2027 12:00 (nối sau bài 95, đúng nhịp ≥3h/2 bài-ngày).
