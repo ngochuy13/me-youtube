@@ -1,11 +1,12 @@
 # Shopee Affiliate: nghiên cứu và kế hoạch thử (19/12/2026)
 
-> **TRẠNG THÁI: ANH DUYỆT THỬ 19/12/2026**, đúng **2 bài Facebook**. Ngoài 2 bài này vẫn là không affiliate.
+> **TRẠNG THÁI: ANH DUYỆT THỬ 19/12/2026**, đúng **2 bài Facebook** (45, 46); **26/12/2026 anh duyệt thêm bài 85** để thử băng sản phẩm. Ngoài 3 bài này vẫn là không affiliate.
 >
 > | Bài | Món | Link affiliate | Gắn được chưa |
 > |---|---|---|---|
 > | 45, 21/12 12:00, chụp bài làm sai | Đế để bàn C02 tay ngang (Nhất Anh Shop) | https://s.shopee.vn/3g699KoU9s | **ĐƯỢC** (anh duyệt 19/12, đã biết vướng mục "Luật phải theo"); bắt buộc nói rõ là chưa dùng |
 > | 46, 22/12 12:00, vở ghi thành đề cương | Vở Hồng Hà "Đậu Xã Hội" 200 trang, mã 1471 | https://s.shopee.vn/9fNMIQ85Jx | **ĐƯỢC** (anh duyệt 19/12) |
+> | 85, 05/01/2027 12:00, đề cương ra bộ câu hỏi | Vở Hồng Hà "Đậu Xã Hội" 200 trang, mã 1471 | https://s.shopee.vn/9fNMIQ85Jx | **ĐƯỢC** (anh duyệt 26/12); **PM đã tự gắn và hẹn giờ, agent không đăng lại** |
 >
 > **Chỉ gắn khi cột cuối ghi ĐƯỢC.** Ghi CHƯA thì làm và đăng bài đó bình thường, đúng giờ, không gắn, không hỏi lại. Không tự lấy link, không tự chọn món, không tự đổi CHƯA thành ĐƯỢC. Được duyệt trễ thì dời sang bài chưa hẹn giờ kế tiếp có chụp giấy; không sửa bài đã đăng hay đã hẹn.
 >
@@ -19,7 +20,12 @@
 - Link đặt sau phần mẹo, kèm 1 câu nói món đó giúp gì cho đúng việc trong bài. Hướng viết: nói khó khăn khi chụp tay, nói cách không cần mua (kê điện thoại lên chồng sách), hoặc nói ai không cần món này.
 - Chỉ nói điều anh đã kể về món đó. Không bịa trải nghiệm, số sao, độ bền; không ghi giá, không hối mua.
 - Video không nhắc tới món hàng, vì video dùng chung cho cả 3 nền tảng.
-- Đăng xong ghi `· FB AFF` vào cột ghi chú của `content/calendar.md`. Đủ 2 bài thì dừng, chờ anh.
+- Đăng xong ghi `· FB AFF` vào cột ghi chú của `content/calendar.md`. Đủ các bài trong bảng thì dừng, chờ anh.
+
+### Băng sản phẩm trên Reels (thử ở bài 85, 26/12/2026)
+- **Add product** lúc tạo Reels: chọn giờ hẹn xong thì mục này bị mờ ("can't be combined…"); vẫn hẹn được, nhưng mở bài đã hẹn không thấy thẻ.
+- Cách khác: ở **Edit post** của bài đã hẹn, dán link Shopee vào chú thích → hiện "Sharing an affiliate link?" → **Customize it** → đặt tên có chữ "(link quảng cáo)" → Save → Save. Đợi hết "Saving" (có thể hơn 10 giây).
+- Bài đang hẹn không hiện băng khi xem trên web. **Chưa biết băng có hiện sau khi đăng không:** xem lại bài 85 sau 12:00 ngày 05/01/2027. Link trong chú thích là phần chắc chắn có.
 
 ## Kết luận
 Chưa phải nguồn tiền lúc này: kênh khoảng 3,4K view/28 ngày, 2 sub. Đáng chuẩn bị sớm vì miễn phí, nhưng chỉ thử nhỏ trên Facebook với món anh đang dùng thật.
@@ -87,6 +93,6 @@ Từ 01/01/2026 ([VOH](https://voh.com.vn/phap-luat/nguoi-chuyen-tai-quang-cao-a
 1. Anh: ~~đăng ký ở affiliate.shopee.vn~~ (xong 19/12/2026, vào được trang quản trị); ~~nối tài khoản vào trang Facebook~~ (xong 26/12/2026: Bảng điều khiển > Kiếm tiền > Affiliate partnerships ghi Shopee "Connected", trang đủ điều kiện, có thể gắn băng sản phẩm bấm được trên Reels).
 2. ~~Chọn món, lấy link~~ (xong 19/12/2026, xem bảng đầu trang).
 3. Agent: gắn vào **2 bài Facebook** đúng ngữ cảnh. Mẹo phải làm được khi không mua gì. Có dòng báo quảng cáo. Tối đa 1/7 số bài.
-   **Kết quả tới 25/12:** bài 45 và 46 dùng link dán trong chú thích, Báo cáo click của Shopee 19–25/12 ghi **0 lượt bấm**. Chưa thử băng sản phẩm; muốn gắn thêm bài phải chờ anh duyệt.
+   **Kết quả tới 25/12:** bài 45 và 46 dùng link dán trong chú thích, Báo cáo click của Shopee 19–25/12 ghi **0 lượt bấm**. Băng sản phẩm đang thử ở bài 85; muốn gắn thêm bài khác phải chờ anh duyệt.
 4. Đo: lượt bấm, đơn, và % ở lại xem so với bài không gắn.
 5. Dừng nếu bài gắn link giữ người xem kém hẳn. Dưới 100 lượt bấm thì chưa kết luận về tỉ lệ mua.

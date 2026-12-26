@@ -13,7 +13,7 @@
 ### Chủ đề "Mẹo AI dùng ngay" — phạm vi
 - **Trong chủ đề:** câu lệnh (prompt) mẫu cho việc thật (email, Excel, CV, học, tóm tắt, dịch); tính năng ít người biết của công cụ AI phổ biến; công cụ AI miễn phí giải quyết 1 việc cụ thể; so sánh nhanh 2 cách làm.
 - **Ngoài chủ đề:** tin tức AI chung chung, dự đoán tương lai, "kiếm tiền với AI", tool trả phí không có bản free, nội dung hù dọa "AI thay thế bạn".
-- **Bắt buộc:** mọi mẹo phải **tự thử lại được** và đúng với phiên bản công cụ hiện tại; ghi tên công cụ + ngày kiểm tra trong kịch bản. Không quảng cáo/affiliate, **trừ đợt thử anh duyệt 19/12/2026: đúng 2 bài, chỉ trên Facebook**, làm theo `docs/affiliate-shopee.md` (chỉ gắn khi bảng ở đó ghi **ĐƯỢC** cho đúng bài đó; không thì đăng bài bình thường).
+- **Bắt buộc:** mọi mẹo phải **tự thử lại được** và đúng với phiên bản công cụ hiện tại; ghi tên công cụ + ngày kiểm tra trong kịch bản. Không quảng cáo/affiliate, **trừ đợt thử anh duyệt 19/12/2026: đúng 2 bài, chỉ trên Facebook** (26/12/2026 anh duyệt thêm bài 85), làm theo `docs/affiliate-shopee.md` (chỉ gắn khi bảng ở đó ghi **ĐƯỢC** cho đúng bài đó; không thì đăng bài bình thường).
 - Mỗi video kết bằng 1 câu hỏi thật **gắn với chính mẹo của bài** (không dùng lại câu hỏi chung chung giữa các bài). Hướng hỏi, đổi luân phiên: hỏi tình huống của người xem (họ hay gặp việc đó lúc nào), hỏi họ sẽ dùng cho việc gì, mời họ kể cách làm của họ, cho chọn A hay B.
 
 ---
