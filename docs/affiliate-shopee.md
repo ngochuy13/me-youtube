@@ -84,8 +84,9 @@ Từ 01/01/2026 ([VOH](https://voh.com.vn/phap-luat/nguoi-chuyen-tai-quang-cao-a
 → Chỉ gắn món anh có thật (ngoại lệ duy nhất: đế C02 ở bài 45, anh tự quyết 19/12/2026), và nói rõ ở chú thích (và trong video nếu video nhắc tới món) là link có hoa hồng.
 
 ## Thử 2 tuần (đã duyệt 19/12/2026)
-1. Anh: ~~đăng ký ở affiliate.shopee.vn~~ (xong 19/12/2026, vào được trang quản trị); nối tài khoản vào trang Facebook.
+1. Anh: ~~đăng ký ở affiliate.shopee.vn~~ (xong 19/12/2026, vào được trang quản trị); ~~nối tài khoản vào trang Facebook~~ (xong 26/12/2026: Bảng điều khiển > Kiếm tiền > Affiliate partnerships ghi Shopee "Connected", trang đủ điều kiện, có thể gắn băng sản phẩm bấm được trên Reels).
 2. ~~Chọn món, lấy link~~ (xong 19/12/2026, xem bảng đầu trang).
 3. Agent: gắn vào **2 bài Facebook** đúng ngữ cảnh. Mẹo phải làm được khi không mua gì. Có dòng báo quảng cáo. Tối đa 1/7 số bài.
+   **Kết quả tới 25/12:** bài 45 và 46 dùng link dán trong chú thích, Báo cáo click của Shopee 19–25/12 ghi **0 lượt bấm**. Chưa thử băng sản phẩm; muốn gắn thêm bài phải chờ anh duyệt.
 4. Đo: lượt bấm, đơn, và % ở lại xem so với bài không gắn.
 5. Dừng nếu bài gắn link giữ người xem kém hẳn. Dưới 100 lượt bấm thì chưa kết luận về tỉ lệ mua.
