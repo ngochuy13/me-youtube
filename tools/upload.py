@@ -102,6 +102,11 @@ def set_row(num, status, note, date=None):
 
 
 # ---------- đăng ----------
+def no_angle(s):
+    """YouTube từ chối tiêu đề/mô tả có dấu < > (lỗi 400, bài 95 26/12/2026): <câu hỏi> → [câu hỏi], dấu lẻ → ‹ ›."""
+    return re.sub(r"<([^<>\s][^<>\n]*)>", r"[\1]", s).replace("<", "‹").replace(">", "›")
+
+
 def compose(script):
     """Tiêu đề + mô tả đúng như sẽ đăng (nghiệm thu trong pipeline.py đọc cùng bản này)."""
     script = Path(script)
@@ -123,7 +128,7 @@ def compose(script):
             ch = [[0, "Mở đầu"]] + ch
         desc += "\n\n" + "\n".join(f"{t // 60}:{t % 60:02d} {n}" for t, n in ch)
     desc += f"\n\nCông cụ: {meta.get('tool', '')} · kiểm tra {meta['tested']}\n{meta.get('tags', '#Shorts')}"
-    return dict(ai_voice=ai_voice, long=long, title=title, desc=desc,
+    return dict(ai_voice=ai_voice, long=long, title=no_angle(title), desc=no_angle(desc),
                 tags=[t.lstrip("#") for t in meta.get("tags", "").split()])
 
 
