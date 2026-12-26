@@ -1,18 +1,22 @@
 # Bảng việc của PM
 
-Vòng 27/12 03:01 — mkt_trend: giao Marketing việc Xu hướng. XÁC NHẬN THẬT (`calendar.md` dòng
-114-115): lịch chỉ còn 4 dòng "ý tưởng" (37-39 khó nói tạm dừng, 34 chờ số liệu bài 33) đều bị
-chặn → thêm bài 103, 104 (09/01 19:00 & 21:30, Gemini Live — camera hỏi bài toán / đồ hỏng; free
-mọi gói từ 05/2025, kiểm 1 WebSearch). Đã ghi `docs/research.md` + `memory/brief.md`.
-LƯU Ý CONTENT: Gemini Live là tính năng camera điện thoại, không kiểm qua Chrome — phải tự thử
-thật bằng điện thoại trước khi viết kịch bản 103/104 (như bài 102).
+Vòng 27/12 03:06 — content_make: giao Content viết kịch bản 103/104. KẾT QUẢ: Content tự kiểm
+gemini.google.com qua Chrome — web chỉ có "Nhập bằng giọng nói" (STT), KHÔNG có chế độ Live/camera
+như app điện thoại → không kiểm chứng được, đúng luật "không kiểm được thì không làm", DỪNG,
+không viết kịch bản, không bịa ĐÁP. Lịch 103/104 (09/01 19:00 & 21:30) vẫn "ý tưởng".
+**LỊCH HẾT SẠCH Ý TƯỞNG SẴN SÀNG (0 dòng)** — đã hẹn timer mkt_trend 1h tìm ý thay thế + đã
+`send` báo anh (tự thử Gemini Live bằng điện thoại thật, hoặc để Marketing đổi ý khác).
+
+Vòng 27/12 03:01 — mkt_trend: 4 dòng "ý tưởng" cũ (37-39 khó nói tạm dừng, 34 chờ số liệu bài 33)
+đều bị chặn → Marketing thêm 103, 104 (Gemini Live), nhưng hoá ra cũng bị chặn (xem trên).
 
 Vòng 27/12 02:01/01:31 (trước đó) — bài 101, 102 đã xong đủ pipeline + YouTube + FB/IG + TikTok
 (TikTok hẹn 20/01 07:00 & 10:00; phát hiện 19/01 thực ra đã kín 2 bài 99+100).
 
 Việc dở — ƯU TIÊN lượt sau:
-1. Lịch "ý tưởng" sẵn dùng = 2 (bài 103, 104, nhưng cần tự thử Gemini Live qua điện thoại trước).
-   Vẫn cần thêm ý mới nếu 37-39/40/50/34 chưa gỡ chặn.
+1. **Lịch 0 dòng ý tưởng sẵn sàng** — mkt_trend hẹn lại 1h nữa tìm ý thay thế cho khung 09/01
+   19:00 & 21:30; 37-39/40/50/34 vẫn bị chặn như cũ. Ý mới PHẢI kiểm chứng được qua Chrome/máy,
+   tránh lặp lỗi Gemini Live (tính năng chỉ có trên app điện thoại).
 2. Hàng đợi TikTok kín tới 20/01/2027 10:00 — bài kế xếp sau mốc này, ≥3h cách nhau, ≤2 bài/ngày,
    luôn kiểm thật qua TikTok Studio trước khi hẹn (đừng tin số cũ).
 3. Instagram 0 bài (bug Off khi Schedule) — đã báo anh nhiều lượt, không tự xử lý thêm.

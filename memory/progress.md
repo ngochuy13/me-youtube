@@ -1,14 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 26/12 20:13 [79bcadca] ■ Xong: Xong vòng content_make: giao Content viết kịch bản bài 98 (NotebookLM flashcard) và 99 (Nano Banana tách nền ảnh sản phẩm), cả 2 đã `pipeline.py add` thành công, dây chuyền đang tự chạy (98 dựng video
-- 26/12 20:13 ⏭ Hẹn content_optimize lúc 20:13
-- 26/12 20:13 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $38.4 (mức ngày $31), để dành cho làm bài (không mở Claude, 0 token)
-- 26/12 20:13 ⏭ Hẹn mkt_trend lúc 21:13
-- 26/12 20:14 ✔ Dây chuyền bài 98: đã hẹn giờ 08/01 12:00, nghiệm thu bởi AI sonnet ($0.12). Đã hẹn giờ 08/01/2027 12:00: https://youtube.com/shorts/G4OzOPn6lxA · nhãn AI: bật
-- 26/12 20:16 [4dfb995b] ▶ Bắt đầu (pipe_posted, sonnet)
-- 26/12 20:19 ✔ Dây chuyền bài 99: đã hẹn giờ 08/01 19:00, nghiệm thu bởi AI sonnet ($0.15). Đã hẹn giờ 08/01/2027 19:00: https://youtube.com/shorts/MuIXhDxy7oo · nhãn AI: bật
-- 26/12 20:27 [4dfb995b] Content: bai 98 (NotebookLM flashcard) xong du 3 nen tang: YouTube da hen 08/01 12:00 (link cu), FB hen 08/01/2027 12:00 (xac nhan that qua Content Library > Scheduled, IG tu tat Off khi Schedule - bug cu), TikTok hen 18/01/2027 12:00 (tu kiem lai hang doi that qua tiktokstudio/content truoc khi hen - kin toi 18/01 07:00 la bai 95, dung nhu PM noi; nhan AI da bat + xac nhan qua find; xac nhan that bai nam dau danh sach). Da cap nhat content/calendar.md dong 98. Khong con viec do.
-- 26/12 20:39 [4dfb995b] Content: bai 99 (tach nen anh san pham) xong du 3 nen tang - YouTube da hen 08/01/2027 19:00 (https://youtube.com/shorts/MuIXhDxy7oo), FB Reel hen dung gio 08/01/2027 19:00 (lan dau bam Schedule khong ra ket qua, lam lai tu dau thi thanh cong, xac nhan qua Content Library > Scheduled; Share to Instagram tu tat ve Off - bug cu), TikTok hen 19/01/2027 07:00 (kiem hang doi THAT: 18/01 da kin 07:00=bai95 va 12:00=bai98, noi tiep sang 19/01 07:00; nhan AI tao da bat va xac nhan qua find; kiem ban quyen nhac khong co van de, kiem noi dung nhanh con chay nen bam Dang ngay o hop xac nhan). Da cap nhat content/calendar.md dong 99. Buoc tiep theo: khong co, bai 99 da xong toan bo.
 - 26/12 20:40 [4dfb995b] ■ Xong: Xong vòng này: bài 98 (NotebookLM flashcard) và bài 99 (Nano Banana tách nền ảnh sản phẩm) đã lên đủ cả 3 nền tảng — YouTube, Facebook Reel (cùng giờ), TikTok (98 hẹn 18/01 12:00, 99 hẹn 19/01 07:00, 
 - 26/12 20:40 [1c3f9202] ▶ Bắt đầu (pipe_posted, sonnet)
 - 26/12 20:40 [1c3f9202] PM: sự kiện pipe_posted bài 99 là sự kiện CŨ gửi lại (đã xong từ 20:39 lượt trước) — kiểm lại calendar.md dòng 110 xác nhận đủ YouTube+FB+TikTok, không làm gì thêm.
@@ -80,3 +71,12 @@
 - 27/12 03:01 [ba2b67e6] ▶ Bắt đầu (mkt_trend, sonnet)
 - 27/12 03:04 [ba2b67e6] Marketing: Xu hướng lượt 2 - lich chi con 4 dong y tuong deu bi chan (37/38/39 tam dung, 34 cho so lieu bai 33) nen them y moi bat buoc. Dung tieu de con lai cua trend.md (Gemini Live camera+screen sharing, free moi goi tu 05/2025, khong thay loai tru VN - kiem 1 WebSearch). Them bai 103 (09/01 19:00, camera vao bai toan kho, hoi giang tung buoc) va bai 104 (09/01 21:30, camera vao do gia dung hong, hoi cach sua ngay) vao content/calendar.md. Luu y Content: tinh nang camera app dien thoai, khong test qua Chrome duoc, phai tu thu that bang dien thoai truoc khi dung. Tab Nghien cuu Studio: khong co tin hieu moi. Da ghi docs/research.md muc Trend 27/12 luot 2 va memory/brief.md muc Xu huong.
 - 27/12 03:05 [ba2b67e6] PM: mkt_trend - giao Marketing them bai 103,104 (Gemini Live camera, da xac nhan that qua calendar.md dong 114-115); da gon board.md ve duoi 30 dong.
+- 27/12 03:06 [ba2b67e6] ■ Xong: Xong vòng mkt_trend: Marketing đã thêm bài 103, 104 (Gemini Live — camera điện thoại hỏi bài toán khó / đồ hỏng) vào `content/calendar.md`, xác nhận thật qua file. Đã dọn `memory/board.md` về dưới 30 
+- 27/12 03:06 ⏭ Hẹn mkt_report lúc 03:06
+- 27/12 03:06 ⏭ Bỏ qua Số liệu — script đã làm, 0 token Claude: số liệu đã gom lúc 01:23 (Claude kiểm lại sau 166 giờ) (không mở Claude, 0 token)
+- 27/12 03:06 ⏭ Hẹn mkt_comments lúc 03:06
+- 27/12 03:06 ⏭ Bỏ qua Bình luận — script đã làm, 0 token Claude: YouTube không có bình luận mới chưa trả lời (Claude kiểm lại sau 59 giờ) (không mở Claude, 0 token)
+- 27/12 03:06 ⏭ Hẹn content_make lúc 03:06
+- 27/12 03:06 [e4c951c1] ▶ Bắt đầu (content_make, sonnet)
+- 27/12 03:08 [e4c951c1] Content: bai 103, 104 (Gemini Live camera dien thoai) BI CHAN - da kiem qua Chrome tai gemini.google.com/app (dang nhap san), chi thay nut 'Nhap bang giong noi' (giong noi -> chu, khong phai Live), khong co nut camera/chia se man hinh/che do hoi thoai truc tiep nao o web. Xac nhan day la tinh nang rieng cua app dien thoai, khong co ban web de tu thu that qua Chrome. Theo CLAUDE.md muc 3 (khong kiem duoc thi khong lam) - KHONG viet kich ban, KHONG bia DAP. Dung lai, bao PM: can nguoi co dien thoai that tu thu Gemini Live camera truoc, hoac doi y khac cho khung 09/01 19:00 va 21:30.
+- 27/12 03:08 [e4c951c1] PM: content_make bai 103,104 - Content kiem Gemini Live qua gemini.google.com (Chrome): web chi co 'Nhap bang giong noi' (STT), khong co che do Live/camera nhu app dien thoai -> khong kiem chung duoc, dung dung theo luat 'khong kiem duoc thi khong lam', KHONG viet kich ban. Lich 09/01 19:00 va 21:30 van 'y tuong', hien 0 dong y tuong san sang (het sach). Da hen timer mkt_trend tim y thay the + bao anh.
