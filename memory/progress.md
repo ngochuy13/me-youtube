@@ -1,18 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 26/12 22:31 ⏭ Bỏ qua Bình luận — script đã làm, 0 token Claude: YouTube không có bình luận mới chưa trả lời (Claude kiểm lại sau 64 giờ) (không mở Claude, 0 token)
-- 26/12 22:31 ⏭ Hẹn content_make lúc 22:31
-- 26/12 22:31 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $25.4 (mức $20), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 26/12 22:31 ⏭ Hẹn content_optimize lúc 22:31
-- 26/12 22:31 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $25.4 (mức $20), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 26/12 22:31 ⏭ Hẹn mkt_trend lúc 23:31
-- 26/12 23:49 ⏭ Bỏ qua Xu hướng — hôm nay đã tiêu $46.7 (mức ngày $31), để dành cho làm bài (không mở Claude, 0 token)
-- 26/12 23:49 ⏭ Hẹn mkt_report lúc 23:49
-- 26/12 23:49 ⏭ Bỏ qua Số liệu — script đã làm, 0 token Claude: số liệu đã gom lúc 18:11 (Claude kiểm lại sau 154 giờ) (không mở Claude, 0 token)
-- 26/12 23:49 ⏭ Hẹn mkt_comments lúc 23:49
-- 26/12 23:49 ⏭ Bỏ qua Bình luận — script đã làm, 0 token Claude: YouTube không có bình luận mới chưa trả lời (Claude kiểm lại sau 63 giờ) (không mở Claude, 0 token)
-- 26/12 23:49 ⏭ Hẹn content_make lúc 23:49
-- 26/12 23:49 [f850590c] ▶ Bắt đầu (content_make, sonnet)
 - 27/12 00:00 [f850590c] Content: bai 100 (Gemini Skills mau bien ban cong ty): viet kich ban xong tai content/scripts/100-mau-bien-ban-cong-ty.md (style anim, da try_prompt.py xac nhan dung 5 muc), da pipeline.py add thanh cong (soat kich ban DAT, 0.044 USD). Sua them bug tools/pipeline.py + upload.py + agent.py: quy uoc so bai 2 chu so (p.stem[:2]) khong chay voi bai 100 (3 chu so) - da doi sang tach so truoc dau '-'. Buoc tiep: cho day chuyen tu dung/kiem tra/nghiem thu/hen gio YouTube, khong can lam gi them.
 - 27/12 00:01 [f850590c] ■ Xong: t kịch bản bài 100 (Gemini Skills — mẫu biên bản công ty) và đã `pipeline.py add` thành công (soát đạt, đang dựng video). Content tiện sửa bug số bài 3 chữ số trong pipeline.py/upload.py/agent.py (đã 
 - 27/12 00:01 ⏭ Hẹn content_optimize lúc 00:01
@@ -80,3 +67,16 @@
 - 27/12 09:07 [a3cf5cdd] bai 103,104: da tu kiem THAT qua Chrome (google.com, Che do AI) 2 cau hoi that - bai 103 'thuc don an sang re 5 ngay' ra thuc don 5 ngay gia 12-18k/mon; bai 104 'laptop 15 trieu CNTT so sanh' ra tieu chi RAM16GB/SSD512GB/chip H + 3-4 mau may gia that. Da viet kich ban content/scripts/103-chedo-ai-len-ke-hoach.md va 104-chedo-ai-so-sanh-mua-gi.md (style anim, theme chanh/giay, DAP dung cau tra loi that, khong bia). Buoc tiep: cap nhat calendar.md dong 114-115 roi pipeline.py add ca 2.
 - 27/12 09:11 [a3cf5cdd] bai 103,104: da cap nhat calendar.md dong 114-115 sang 'kich ban xong', pipeline.py add bai 103 DAT ngay lan dau (0.063 USD). Bai 104 lan dau soat haiku bao 1 loi (cau hoi ket chua gan voi chinh meo Che do AI) - da sua lai cau hoi ket thanh 'Lan sau phan van mua gi, ban co thu Che do AI khong?', add lai DAT (0.052 USD). Ca 2 bai dang cho day chuyen tu dung/kiem tra/nghiem thu/hen gio YouTube, khong lam gi them.
 - 27/12 09:12 [a3cf5cdd] bai 103,104: PM giao Content soan kich ban (Google Che do AI, 2 goc khac nhau), da pipeline.py add ca 2 DAT, dang de day chuyen tu chay (103 dung video, 104 thu cau lenh)
+- 27/12 09:13 [a3cf5cdd] ■ Xong: Xong vòng này: giao Content soạn kịch bản bài 103, 104 (Google "Chế độ AI", thay thế Gemini Live đã huỷ) — đã tự kiểm thật qua Chrome, `pipeline.py add` cả 2 ĐẠT, đang để dây chuyền tự dựng/hẹn giờ Yo
+- 27/12 09:13 ⏭ Hẹn content_optimize lúc 09:13
+- 27/12 09:13 ⏭ Bỏ qua Tối ưu — vừa chạy 14 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
+- 27/12 09:13 ⏭ Hẹn mkt_trend lúc 10:13
+- 27/12 09:15 ✔ Dây chuyền bài 103: đã hẹn giờ 09/01 19:00, nghiệm thu bởi AI sonnet ($0.17). Đã hẹn giờ 09/01/2027 19:00: https://youtube.com/shorts/EQnIwGiFYIE · nhãn AI: bật
+- 27/12 09:16 [119a74e8] ▶ Bắt đầu (pipe_posted, sonnet)
+- 27/12 09:20 ✔ Dây chuyền bài 104: đã hẹn giờ 09/01 21:30, nghiệm thu bởi AI sonnet ($0.11). Đã hẹn giờ 09/01/2027 21:30: https://youtube.com/shorts/OHbvzU-csnY · nhãn AI: bật
+- 27/12 09:21 [119a74e8] bai 103: FB Reel da hen gio THANH CONG 09/01/2027 19:00 (xac nhan that qua Content Library > Scheduled, tim bang tu khoa 'Google tra loi gop san' ra dung dong Jan 9, 2027, 7:00 PM). Nhan AI bat, Share to Instagram tu tat ve Off khi chon Schedule (bug cu da biet). Tiep theo: TikTok - can kiem hang doi THAT qua tiktokstudio/content truoc khi hen.
+- 27/12 09:30 [119a74e8] bai 103: TikTok BI CHAN - hang doi TikTok da dat MAX 30 bai len lich (thong bao 'Ban chi co the len lich dang toi da 30 bai' hien khi bam Len lich, xac nhan qua Network request + screenshot). Da thu voi cau hinh dung: 21/01/2027 07:00, nhan AI bat that qua find(), kiem ban quyen/noi dung deu OK. Khong the hen them bai nao cho toi khi hang doi giam bot (video cu duoc dang that). Da Huy bo draft an toan, KHONG dang 'Bay gio'. Cho toi khi hang doi <30 moi thu lai bai 103.
+- 27/12 09:30 [119a74e8] bai 103: da cap nhat content/calendar.md dong 103 - FB hen 09/01/2027 19:00 xac nhan that qua Content Library, TikTok BI CHAN do hang doi dat MAX 30 bai len lich (xem chi tiet note truoc). Viec con lai: cho hang doi TikTok giam bot roi hen lai bai 103 cung gio YouTube.
+- 27/12 09:38 [119a74e8] bai 104: FB Reel da hen gio THANH CONG 09/01/2027 21:30 (xac nhan that qua Content Library > Scheduled, dong dau 'Mua gi cung duoc... Jan 9, 2027, 9:30 PM'). Nhan AI bat, Share to Instagram tu tat ve Off khi chon Schedule (bug cu da biet, khong sua). Tiep theo: kiem hang doi TikTok THAT truoc khi hen (nghi van da day MAX 30 giong bai 103).
+- 27/12 09:45 [119a74e8] bai 104: TikTok BI CHAN - dung du 'Ban chi co the len lich dang toi da 30 bai' khi bam Len lich (da thu dung cau hinh: 09/01/2027 21:30 GMT+7, nhan AI tao bat that qua find/preview 'Nha sang tao da gan nhan do AI tao', kiem ban quyen nhac OK). Da bam Huy bo an toan, KHONG dung Bay gio. Hang doi van con day tu bai 103, chua ro bot. Cho toi khi hang doi <30 moi thu lai ca bai 103 va 104.
+- 27/12 09:46 [119a74e8] bai 104: XONG FB (da hen 09/01/2027 21:30, xac nhan qua Content Library > Scheduled, nhan AI bat, IG tu tat Off - bug cu). TikTok BI CHAN giong bai 103 (MAX 30 bai len lich), da Huy bo draft an toan, KHONG dang Bay gio. Da cap nhat content/calendar.md dong 104 (cot ghi chu). Cho hang doi TikTok giam roi hen lai ca bai 103 va 104.
