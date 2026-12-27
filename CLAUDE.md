@@ -143,6 +143,7 @@ Không bài nào được đăng chỉ để đủ số. Trước khi đăng, t�
 - 22/12/2026: **Thử kênh tiếng Anh** (anh: user nước ngoài nhiều hơn): kênh riêng **Copy This Prompt AI · @copythisprompt** (`UCqvVfny9f-mPHoEwIU7Yl7A`), 5 bài làm lại bằng tiếng Anh từ bài thắng, 1 bài/ngày 08:00 VN, đo sau 14 ngày. Kế hoạch + luật dừng/mở rộng: `docs/en-pilot.md`. Chưa đưa vào vòng agent. Làm gì trên kênh mới bằng Chrome xong phải chuyển Studio về kênh VN.
 - 24/12/2026: **Dây chuyền làm video** (anh: "Làm luôn dây chuyền đó đi", để tiết kiệm token): agent chỉ tìm xu hướng + viết kịch bản, rồi `tools/pipeline.py add <kịch bản>`; code lo từ thử câu lệnh tới hẹn giờ YouTube, 1 phiên AI riêng nghiệm thu trước khi lên. FB/TikTok vẫn làm bằng Chrome sau đó. Không dựng/đăng tay ngoài dây chuyền. Trước đó mỗi phiên Sản xuất tốn trung bình $4.87. Xem `playbooks/always-on.md`.
 - 27/12/2026: **Ngưng làm bài mới tới 09/01/2027 để sửa mở đầu** (94 bài, 6 sub, 0,48% phản ứng) — lấy bài 53 làm kiểu mẫu: câu hỏi đời thật → đáp án cụ thể. Bài đã hẹn giờ vẫn lên. Công tắc: `agent.py make-off`. **Mốc 31/01/2027**: bài mới trung bình < 500 view và kênh < 50 sub → đổi hướng.
+- 27/12/2026 (chiều): **ĐÓNG KÊNH** (anh quyết) — 47 bài công khai, 7.441 view, 36 like, 0 bình luận, 6 sub sau 19 ngày. Không làm bài mới, không sửa mở đầu; mốc 31/01/2027 bỏ. Bài đã hẹn giờ cứ để tự lên. Tác vụ Windows `AI-Dung-Ngay-Agent` và `AI-Dung-Ngay-Canh` đã tắt (Disabled), agent ở trạng thái dừng. Chỉ bật lại khi anh bảo.
 
 ## Bản đồ repo
 

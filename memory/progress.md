@@ -1,38 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 27/12 00:01 ⏭ Bỏ qua Tối ưu — vừa chạy 5 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
-- 27/12 00:01 ⏭ Hẹn mkt_trend lúc 01:01
-- 27/12 00:05 ✔ Dây chuyền bài 100: đã hẹn giờ 08/01 21:30, nghiệm thu bởi AI sonnet ($0.18). Đã hẹn giờ 08/01/2027 21:30: https://youtube.com/shorts/VsyiMd5WGV4 · nhãn AI: bật
-- 27/12 00:16 [3330450f] ▶ Bắt đầu (pipe_posted, sonnet)
-- 27/12 00:20 [3330450f] Content: bai 100 (bien ban cong ty Gemini Skills): FB Reel da hen gio THANH CONG 08/01/2027 21:30 (xac nhan that qua Content Library > Scheduled, dung dong 'Ghi chu hop tho... Jan 8, 2027, 9:30 PM'). Nhan AI bat, Share to Instagram tu tat ve Off khi chon Schedule (bug cu da biet, khong sua). Tiep theo: TikTok (hang doi hien PM dua: bai 98 18/01 12:00, bai 99 19/01 07:00 - can tu kiem lai that qua TikTok Studio truoc khi hen).
-- 27/12 00:23 [3330450f] Content: bai 100: TikTok da hen gio THANH CONG 19/01/2027 10:00 (GMT+7) - kiem lai hang doi THAT qua TikTok Studio truoc khi hen: kin toi 19/01 07:00 (bai 99), con trong tu 10:00 cung ngay (dung nhip 2 bai/ngay cach >=3h, khong dong khuon, doi chu thich/hashtag #MeoAI #Gemini #AI #hoccungtiktok). Nhan 'Noi dung do AI tao' bat va xac nhan qua find (switch on) + preview 'Nha sang tao da gan nhan do AI tao'; kiem ban quyen nhac 'Khong phat hien van de nao', kiem noi dung nhanh con chay nen bam Dang ngay o hop xac nhan. Xac nhan THAT qua tiktokstudio/content: bai dung dau danh sach, dung '19 thang 1 2027, 10:00 SA'. Bai 100 xong het 3 nen tang: YouTube, FB (hen 08/01 21:30), TikTok (hen 19/01 10:00). Da cap nhat content/calendar.md dong 100.
-- 27/12 00:25 [3330450f] ■ Xong: Bài 100 (Gemini Skills — mẫu biên bản công ty) đã xong trọn 3 nền tảng: YouTube hẹn 08/01/2027 21:30, FB Reel hẹn cùng giờ (IG vẫn Off do bug cũ), TikTok hẹn 19/01/2027 10:00 (xác nhận thật qua Studio
-- 27/12 01:16 [0e9339f0] ▶ Bắt đầu (mkt_trend, sonnet)
-- 27/12 01:20 [0e9339f0] Marketing: tra xu huong tuan (27/12) - lich da dang het toi bai 100, da them bai 101 (09/01 07:00, Gemini Skills goc ca nhan - email dung giong van) va bai 102 (09/01 12:00, NotebookLM/Gemini Notebook tren dien thoai, da kiem WebSearch free+VN). Cap nhat docs/research.md va memory/brief.md.
-- 27/12 01:21 [0e9339f0] mkt_trend: giao Marketing tra xu huong, da xac nhan that - them bai 101 (09/01 07:00 Gemini Skills email ca nhan) va bai 102 (09/01 12:00 NotebookLM dien thoai) vao calendar.md, cap nhat research.md + brief.md. Lich y tuong san sang con 2 dong, van duoi muc 12.
-- 27/12 01:21 [0e9339f0] ■ Xong: Đã xong vòng mkt_trend: giao team Marketing tra xu hướng, xác nhận thật thêm bài 101 (09/01 07:00, Gemini Skills — email cá nhân) và bài 102 (09/01 12:00, NotebookLM trên điện thoại) vào lịch, cập nhậ
-- 27/12 01:21 ⏭ Hẹn mkt_report lúc 01:21
-- 27/12 01:23 [f78dbd7d] ▶ Bắt đầu (mkt_report, haiku)
-- 27/12 01:31 [f78dbd7d] ■ Xong: t mốc mới | ý tưởng | thắng: bài 53 · loạt khó nói | | 105 | 11/01/2027 | 12:00 | Email xin mở rộng phạm vi hợp đồng khi khách đòi thêm việc, so sánh chi phí | ý tưởng | thắng: bài 53 · loạt khó nói |
-- 27/12 01:31 ⏭ Hẹn mkt_comments lúc 01:31
-- 27/12 01:31 ⏭ Bỏ qua Bình luận — script đã làm, 0 token Claude: YouTube không có bình luận mới chưa trả lời (Claude kiểm lại sau 61 giờ) (không mở Claude, 0 token)
-- 27/12 01:31 ⏭ Hẹn content_make lúc 01:31
-- 27/12 01:31 [87c75081] ▶ Bắt đầu (content_make, sonnet)
-- 27/12 01:42 [87c75081] Content: bai 101 (Gemini Skills - giong van email ca nhan): da try_prompt.py xac nhan dung giong (giu ten Minh, ly do, loi cam on), sua hook qua 2s roi pipeline.py add THANH CONG (dat, 0.033 USD). Dang cho day chuyen tu dung/hen gio. Tiep: viet kich ban bai 102.
-- 27/12 01:45 [87c75081] Content: bai 102 (NotebookLM/Gemini Notebook tren dien thoai): da tu thu THAT qua Chrome (notebook.google.com, so 'Bo Luat Lao Dong' da luu san, hoi cau moi nhan dap that ve bao truoc 30 ngay Dieu 36) - khong cai duoc app di dong that trong moi truong nay nen dung web tuong duong, ghi ro trong kich ban khong bia. Viet kich ban content/scripts/102-notebooklm-dien-thoai.md, pipeline.py add DAT ngay lan dau (0.057 USD). Da cap nhat calendar.md dong 101, 102 sang 'kich ban xong'. Ca 2 bai dang cho day chuyen tu dung/kiem tra/nghiem thu/hen gio YouTube, khong lam gi them.
-- 27/12 01:46 [87c75081] PM: content_make bai 101, 102 - da soan kich ban style anim, pipeline.py add DAT ca 2 (101 dang dung video, 102 cho chay thu cau lenh). Lich 'y tuong' san sang ve 0, can Marketing them y moi >=103 luot sau.
-- 27/12 01:47 [87c75081] ■ Xong:  vòng content_make: giao Content soạn kịch bản bài 101 (Gemini Skills — giọng email cá nhân) và 102 (NotebookLM điện thoại), cả hai `pipeline.py add` ĐẠT — xác nhận thật qua `pipeline.py status` (101 
-- 27/12 01:47 ⏭ Hẹn content_optimize lúc 01:47
-- 27/12 01:47 ⏭ Bỏ qua Tối ưu — vừa chạy 7 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
-- 27/12 01:47 ⏭ Hẹn mkt_trend lúc 02:47
-- 27/12 01:48 ✔ Dây chuyền bài 101: đã hẹn giờ 09/01 07:00, nghiệm thu bởi AI sonnet ($0.23). Đã hẹn giờ 09/01/2027 07:00: https://youtube.com/shorts/-nFCGr2V-PI · nhãn AI: bật
-- 27/12 01:53 ✔ Dây chuyền bài 102: đã hẹn giờ 09/01 12:00, nghiệm thu bởi AI sonnet ($0.18). Đã hẹn giờ 09/01/2027 12:00: https://youtube.com/shorts/VOkjVehX4c4 · nhãn AI: bật
-- 27/12 02:01 [2ef1b9d3] ▶ Bắt đầu (pipe_posted, sonnet)
-- 27/12 02:05 [2ef1b9d3] Content: bai 101 (email giong ca nhan): FB Reel da hen gio THANH CONG 09/01/2027 07:00 (xac nhan that qua Content Library > Scheduled, dung dong dau 'Email dung giong ban... Jan 9, 2027, 7:00 AM'). Nhan AI bat, Share to Instagram tu tat ve Off khi chon Schedule (bug cu da biet). Tiep theo: dang FB bai 102, roi TikTok ca 2 bai.
-- 27/12 02:08 [2ef1b9d3] Content: bai 102 (NotebookLM dien thoai): FB Reel da hen gio THANH CONG 09/01/2027 12:00 (xac nhan that qua Content Library > Scheduled, tim kiem thay dung dong 'On bai ngay tren xe buyt... Jan 9, 2027, 12:00 PM'). Nhan AI bat, Share to Instagram tu tat ve Off khi chon Schedule (bug cu da biet). Ca 2 bai 101, 102 da xong FB. Tiep theo: TikTok ca 2 bai - can tu kiem lai hang doi THAT qua tiktokstudio/content truoc khi hen (board.md ghi kin toi bai 100 19/01 10:00, phai xac nhan lai).
-- 27/12 02:14 [2ef1b9d3] Content: bai 101: da hen TikTok 20/01/2027 07:00 (hang doi that da kin 19/01 2 bai, noi sang 20/01; nhan AI bat xac nhan qua find; kiem ban quyen nhac + kiem noi dung nhanh deu qua; xac nhan that qua tiktokstudio/content). Buoc tiep: dang len FB/TikTok cho bai 102 (10:00 cung ngay).
-- 27/12 02:16 [2ef1b9d3] Content: bai 102: da hen FB 09/01/2027 12:00 va TikTok 20/01/2027 10:00 (hang doi that: 19/01 kin 2 bai, 20/01 07:00 da la bai 101 nen noi 10:00; nhan AI bat tay + xac nhan qua find; kiem ban quyen nhac + noi dung nhanh deu qua; xac nhan that qua tiktokstudio/content). Ca bai 101 va 102 da xong du 3 nen tang (YouTube, FB, TikTok). Dong tab Chrome, viec xong.
-- 27/12 02:17 [2ef1b9d3] PM: pipe_posted bai 101, 102 - da xac nhan that qua calendar.md: FB+IG hen dung gio YouTube (nhan AI bat, IG tu tat - bug cu), TikTok hen 20/01 07:00 va 10:00 (phat hien 19/01 da kin 2 bai 99+100, khong phai 1 bai nhu board cu ghi). Ca 2 bai xong du 3 nen tang. Khong con viec dang dang do.
 - 27/12 02:17 [2ef1b9d3] ■ Xong: Xong vòng: bài 101 và 102 đã lên đủ 3 nền tảng (YouTube 09/01 07:00/12:00, FB+IG cùng giờ, TikTok 20/01 07:00/10:00 — phát hiện 19/01 thực ra đã kín 2 bài chứ không phải 1 như ghi trước). Đã cập nhật 
 - 27/12 03:01 [ba2b67e6] ▶ Bắt đầu (mkt_trend, sonnet)
 - 27/12 03:04 [ba2b67e6] Marketing: Xu hướng lượt 2 - lich chi con 4 dong y tuong deu bi chan (37/38/39 tam dung, 34 cho so lieu bai 33) nen them y moi bat buoc. Dung tieu de con lai cua trend.md (Gemini Live camera+screen sharing, free moi goi tu 05/2025, khong thay loai tru VN - kiem 1 WebSearch). Them bai 103 (09/01 19:00, camera vao bai toan kho, hoi giang tung buoc) va bai 104 (09/01 21:30, camera vao do gia dung hong, hoi cach sua ngay) vao content/calendar.md. Luu y Content: tinh nang camera app dien thoai, khong test qua Chrome duoc, phai tu thu that bang dien thoai truoc khi dung. Tab Nghien cuu Studio: khong co tin hieu moi. Da ghi docs/research.md muc Trend 27/12 luot 2 va memory/brief.md muc Xu huong.
@@ -80,3 +47,36 @@
 - 27/12 09:48 [119a74e8] ■ Xong: Xong vòng này: bài 103 + 104 (dây chuyền tự chạy nối tiếp nhau) đều đã lên YouTube, FB Reel + Instagram đã hẹn giờ thành công cùng giờ. TikTok cả 2 bài bị chặn vì hàng đợi tiktokstudio đã kín MAX 30 b
 - 27/12 09:48 [2fa9d6b4] ▶ Bắt đầu (pipe_posted, sonnet)
 - 27/12 09:48 [2fa9d6b4] bai 104: su kien pipe_posted nay TRUNG voi viec da xong trong phien truoc (119a74e8) - FB da hen 09/01 21:30 (xac nhan that), TikTok bi chan MAX 30 bai (da ghi calendar + board). Bo qua, khong lam lai, khong dang trung. Cho timer check_stats 28/12 09:46 kiem hang doi TikTok.
+- 27/12 09:48 [2fa9d6b4] ■ Xong: Xong vòng này: sự kiện `pipe_posted` bài 104 là bản trùng — đã xử lý đủ cả 3 nền tảng từ phiên trước (FB hẹn giờ thành công, TikTok bị chặn vì hàng đợi MAX 30 đã ghi vào calendar/board). Không làm lại
+- 27/12 09:57 ⏸ Ngưng làm bài mới tới 09/01/2027, dồn sức sửa mở đầu; bài đã hẹn giờ vẫn lên
+- 27/12 10:16 ⏭ Bỏ qua Xu hướng — script đã làm, 0 token Claude: xu hướng đã tra lúc 23:46 (Claude kiểm lại sau 167 giờ) (không mở Claude, 0 token)
+- 27/12 10:16 ⏭ Hẹn mkt_report lúc 10:16
+- 27/12 10:16 ⏭ Bỏ qua Số liệu — script đã làm, 0 token Claude: số liệu đã gom lúc 08:59 (Claude kiểm lại sau 167 giờ) (không mở Claude, 0 token)
+- 27/12 10:16 ⏭ Hẹn mkt_comments lúc 10:16
+- 27/12 10:16 ⏭ Bỏ qua Bình luận — script đã làm, 0 token Claude: YouTube không có bình luận mới chưa trả lời (Claude kiểm lại sau 52 giờ) (không mở Claude, 0 token)
+- 27/12 10:16 ⏭ Hẹn content_make lúc 10:16
+- 27/12 10:16 ⏭ Bỏ qua Sản xuất — ngưng làm bài mới tới 09/01/2027 (anh duyệt 27/12), dồn sức sửa mở đầu (không mở Claude, 0 token)
+- 27/12 10:16 ⏭ Hẹn content_optimize lúc 10:16
+- 27/12 10:16 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $29.2 (mức ngày $27), để dành cho làm bài (không mở Claude, 0 token)
+- 27/12 10:16 ⏭ Hẹn mkt_trend lúc 11:16
+- 27/12 11:31 ⏭ Bỏ qua Xu hướng — script đã làm, 0 token Claude: xu hướng đã tra lúc 23:46 (Claude kiểm lại sau 165 giờ) (không mở Claude, 0 token)
+- 27/12 11:31 ⏭ Hẹn mkt_report lúc 11:31
+- 27/12 11:31 ⏭ Bỏ qua Số liệu — script đã làm, 0 token Claude: số liệu đã gom lúc 08:59 (Claude kiểm lại sau 166 giờ) (không mở Claude, 0 token)
+- 27/12 11:31 ⏭ Hẹn mkt_comments lúc 11:31
+- 27/12 11:31 ⏭ Bỏ qua Bình luận — script đã làm, 0 token Claude: YouTube không có bình luận mới chưa trả lời (Claude kiểm lại sau 51 giờ) (không mở Claude, 0 token)
+- 27/12 11:31 ⏭ Hẹn content_make lúc 11:31
+- 27/12 11:31 ⏭ Bỏ qua Sản xuất — ngưng làm bài mới tới 09/01/2027 (anh duyệt 27/12), dồn sức sửa mở đầu (không mở Claude, 0 token)
+- 27/12 11:31 ⏭ Hẹn content_optimize lúc 11:31
+- 27/12 11:31 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $29.2 (mức ngày $27), để dành cho làm bài (không mở Claude, 0 token)
+- 27/12 11:31 ⏭ Hẹn mkt_trend lúc 12:31
+- 27/12 12:48 ⏭ Bỏ qua Xu hướng — script đã làm, 0 token Claude: 12 tin mới, chọn 3 xu hướng (qwen3:8b) (Claude kiểm lại sau 164 giờ) (không mở Claude, 0 token)
+- 27/12 12:48 ⏭ Hẹn mkt_report lúc 12:48
+- 27/12 12:48 ⏭ Bỏ qua Số liệu — script đã làm, 0 token Claude: số liệu đã gom lúc 08:59 (Claude kiểm lại sau 164 giờ) (không mở Claude, 0 token)
+- 27/12 12:48 ⏭ Hẹn mkt_comments lúc 12:48
+- 27/12 12:48 ⏭ Bỏ qua Bình luận — script đã làm, 0 token Claude: YouTube không có bình luận mới chưa trả lời (Claude kiểm lại sau 50 giờ) (không mở Claude, 0 token)
+- 27/12 12:48 ⏭ Hẹn content_make lúc 12:48
+- 27/12 12:48 ⏭ Bỏ qua Sản xuất — ngưng làm bài mới tới 09/01/2027 (anh duyệt 27/12), dồn sức sửa mở đầu (không mở Claude, 0 token)
+- 27/12 12:48 ⏭ Hẹn content_optimize lúc 12:48
+- 27/12 12:48 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $29.2 (mức ngày $27), để dành cho làm bài (không mở Claude, 0 token)
+- 27/12 12:48 ⏭ Hẹn mkt_trend lúc 13:48
+- 27/12 13:15 👆 Anh bấm DỪNG agent — không tự chạy việc mới cho tới khi bật lại
