@@ -1,14 +1,16 @@
 # Bảng việc của PM
 
-Vòng 27/12 03:06 — content_make: giao Content viết kịch bản 103/104. KẾT QUẢ: Content tự kiểm
-gemini.google.com qua Chrome — web chỉ có "Nhập bằng giọng nói" (STT), KHÔNG có chế độ Live/camera
-như app điện thoại → không kiểm chứng được, đúng luật "không kiểm được thì không làm", DỪNG,
-không viết kịch bản, không bịa ĐÁP. Lịch 103/104 (09/01 19:00 & 21:30) vẫn "ý tưởng".
-**LỊCH HẾT SẠCH Ý TƯỞNG SẴN SÀNG (0 dòng)** — đã hẹn timer mkt_trend 1h tìm ý thay thế + đã
-`send` báo anh (tự thử Gemini Live bằng điện thoại thật, hoặc để Marketing đổi ý khác).
+Vòng 27/12 ~03:30 — mkt_trend: giao Marketing tìm ý thay thế cho 103/104 (Gemini Live bị huỷ).
+KẾT QUẢ: Marketing đổi 103/104 sang **Google Tìm kiếm "Chế độ AI"** (103: câu hỏi dài lên kế
+hoạch; 104: so sánh 2 lựa chọn mua sắm) — đã tự kiểm THẬT qua Chrome (google.com tài khoản VN,
+gõ 2 câu hỏi thật, ra "Câu trả lời của Chế độ AI" tiếng Việt, free, không đòi nâng cấp). Đã sửa
+`content/calendar.md` dòng 114-115 + `memory/brief.md` mục Xu hướng. Xác nhận thật qua file.
+**Lịch 103/104 nay sẵn sàng viết kịch bản** (Content cần tự đọc lại câu trả lời bằng
+`get_page_text` trước khi chốt ĐÁP:, Marketing chưa chốt nội dung câu trả lời dùng trong video).
 
-Vòng 27/12 03:01 — mkt_trend: 4 dòng "ý tưởng" cũ (37-39 khó nói tạm dừng, 34 chờ số liệu bài 33)
-đều bị chặn → Marketing thêm 103, 104 (Gemini Live), nhưng hoá ra cũng bị chặn (xem trên).
+Vòng 27/12 03:06 — content_make: Content kiểm gemini.google.com qua Chrome — web chỉ có "Nhập
+bằng giọng nói" (STT), KHÔNG có chế độ Live/camera như app điện thoại → không kiểm chứng được,
+DỪNG đúng luật, không viết kịch bản 103/104 cũ (đã thay thế, xem trên).
 
 Vòng 27/12 02:01/01:31 (trước đó) — bài 101, 102 đã xong đủ pipeline + YouTube + FB/IG + TikTok
 (TikTok hẹn 20/01 07:00 & 10:00; phát hiện 19/01 thực ra đã kín 2 bài 99+100).

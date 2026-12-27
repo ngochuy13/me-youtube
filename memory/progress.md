@@ -1,12 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 26/12 20:40 [4dfb995b] ■ Xong: Xong vòng này: bài 98 (NotebookLM flashcard) và bài 99 (Nano Banana tách nền ảnh sản phẩm) đã lên đủ cả 3 nền tảng — YouTube, Facebook Reel (cùng giờ), TikTok (98 hẹn 18/01 12:00, 99 hẹn 19/01 07:00, 
-- 26/12 20:40 [1c3f9202] ▶ Bắt đầu (pipe_posted, sonnet)
-- 26/12 20:40 [1c3f9202] PM: sự kiện pipe_posted bài 99 là sự kiện CŨ gửi lại (đã xong từ 20:39 lượt trước) — kiểm lại calendar.md dòng 110 xác nhận đủ YouTube+FB+TikTok, không làm gì thêm.
-- 26/12 20:40 [1c3f9202] ■ Xong: Xong vòng này: sự kiện `pipe_posted` bài 99 là sự kiện cũ gửi lại — đã xác nhận qua calendar.md bài 99 đủ cả 3 nền tảng (YouTube, FB Reel, TikTok) từ lượt trước, không cần giao lại cho Content. Đã ghi
-- 26/12 21:16 ⏭ Bỏ qua Xu hướng — 5 giờ qua đã tiêu $25.4 (mức $20), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 26/12 21:16 ⏭ Hẹn mkt_report lúc 21:16
-- 26/12 21:16 ⏭ Bỏ qua Số liệu — script đã làm, 0 token Claude: số liệu đã gom lúc 18:11 (Claude kiểm lại sau 156 giờ) (không mở Claude, 0 token)
 - 26/12 21:16 ⏭ Hẹn mkt_comments lúc 21:16
 - 26/12 21:16 ⏭ Bỏ qua Bình luận — script đã làm, 0 token Claude: YouTube không có bình luận mới chưa trả lời (Claude kiểm lại sau 65 giờ) (không mở Claude, 0 token)
 - 26/12 21:16 ⏭ Hẹn content_make lúc 21:16
@@ -80,3 +73,10 @@
 - 27/12 03:06 [e4c951c1] ▶ Bắt đầu (content_make, sonnet)
 - 27/12 03:08 [e4c951c1] Content: bai 103, 104 (Gemini Live camera dien thoai) BI CHAN - da kiem qua Chrome tai gemini.google.com/app (dang nhap san), chi thay nut 'Nhap bang giong noi' (giong noi -> chu, khong phai Live), khong co nut camera/chia se man hinh/che do hoi thoai truc tiep nao o web. Xac nhan day la tinh nang rieng cua app dien thoai, khong co ban web de tu thu that qua Chrome. Theo CLAUDE.md muc 3 (khong kiem duoc thi khong lam) - KHONG viet kich ban, KHONG bia DAP. Dung lai, bao PM: can nguoi co dien thoai that tu thu Gemini Live camera truoc, hoac doi y khac cho khung 09/01 19:00 va 21:30.
 - 27/12 03:08 [e4c951c1] PM: content_make bai 103,104 - Content kiem Gemini Live qua gemini.google.com (Chrome): web chi co 'Nhap bang giong noi' (STT), khong co che do Live/camera nhu app dien thoai -> khong kiem chung duoc, dung dung theo luat 'khong kiem duoc thi khong lam', KHONG viet kich ban. Lich 09/01 19:00 va 21:30 van 'y tuong', hien 0 dong y tuong san sang (het sach). Da hen timer mkt_trend tim y thay the + bao anh.
+- 27/12 03:09 [e4c951c1] ■ Xong: _make: Content kiểm Gemini Live qua Chrome (gemini.google.com chỉ có nhập giọng nói, không có chế độ camera/Live như app điện thoại) → không kiểm chứng được, dừng đúng luật, không viết kịch bản bài 10
+- 27/12 03:09 ⏭ Hẹn content_optimize lúc 03:09
+- 27/12 03:09 ⏭ Bỏ qua Tối ưu — vừa chạy 8 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
+- 27/12 03:09 ⏭ Hẹn mkt_trend lúc 04:09
+- 27/12 08:53 [5ec77da2] ▶ Bắt đầu (mkt_trend, sonnet)
+- 27/12 08:57 [5ec77da2] Marketing: da doi y tuong bai 103, 104 (Gemini Live camera khong kiem duoc qua Chrome -> huy) sang Google Tim kiem 'Che do AI' (AI Mode) - da tu kiem that qua Chrome, free+VN+web. Da sua content/calendar.md va memory/brief.md.
+- 27/12 08:58 [5ec77da2] mkt_trend: Marketing doi bai 103,104 sang Google Tim kiem 'Che do AI' (thay the Gemini Live bi huy) - da kiem that qua Chrome (google.com VN, 2 cau hoi that ra dung cau tra loi tieng Viet, free, khong doi nang cap). Sua calendar.md dong 114-115 + brief.md. Lich 103/104 san sang viet kich ban.
