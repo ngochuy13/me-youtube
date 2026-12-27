@@ -1,5 +1,14 @@
 # Bảng việc của PM
 
+Vòng 27/12 ~09:10 — content_make: giao Content soạn kịch bản bài 103, 104 (2 bài "ý tưởng" duy
+nhất, giờ đăng gần nhất phía trước, không bị chặn). Content tự kiểm THẬT qua Chrome (Google "Chế
+độ AI", 2 câu hỏi thật khác góc nhau) lấy ĐÁP đúng, viết `content/scripts/103-chedo-ai-len-ke-
+hoach.md` + `104-chedo-ai-so-sanh-mua-gi.md`, cập nhật calendar dòng 114-115 → "kịch bản xong",
+`pipeline.py add` cả 2 ĐẠT (103 $0.063, 104 $0.052 sau 1 lần sửa câu hỏi kết theo soát Haiku).
+Đã KIỂM LẠI thật: calendar khớp, 2 file tồn tại, `pipeline.py status` xác nhận 103 "đang chạy ·
+dựng video", 104 "chờ chạy · thử câu lệnh" — không phải báo cáo giả. Không cần chờ, dây chuyền tự
+báo khi xong/kẹt.
+
 Vòng 27/12 ~03:30 — mkt_trend: giao Marketing tìm ý thay thế cho 103/104 (Gemini Live bị huỷ).
 KẾT QUẢ: Marketing đổi 103/104 sang **Google Tìm kiếm "Chế độ AI"** (103: câu hỏi dài lên kế
 hoạch; 104: so sánh 2 lựa chọn mua sắm) — đã tự kiểm THẬT qua Chrome (google.com tài khoản VN,

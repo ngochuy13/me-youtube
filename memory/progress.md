@@ -1,16 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 26/12 21:16 ⏭ Hẹn mkt_comments lúc 21:16
-- 26/12 21:16 ⏭ Bỏ qua Bình luận — script đã làm, 0 token Claude: YouTube không có bình luận mới chưa trả lời (Claude kiểm lại sau 65 giờ) (không mở Claude, 0 token)
-- 26/12 21:16 ⏭ Hẹn content_make lúc 21:16
-- 26/12 21:16 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $25.4 (mức $20), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 26/12 21:16 ⏭ Hẹn content_optimize lúc 21:16
-- 26/12 21:16 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $25.4 (mức $20), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 26/12 21:16 ⏭ Hẹn mkt_trend lúc 22:16
-- 26/12 22:31 ⏭ Bỏ qua Xu hướng — 5 giờ qua đã tiêu $25.4 (mức $20), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 26/12 22:31 ⏭ Hẹn mkt_report lúc 22:31
-- 26/12 22:31 ⏭ Bỏ qua Số liệu — script đã làm, 0 token Claude: số liệu đã gom lúc 18:11 (Claude kiểm lại sau 155 giờ) (không mở Claude, 0 token)
-- 26/12 22:31 ⏭ Hẹn mkt_comments lúc 22:31
 - 26/12 22:31 ⏭ Bỏ qua Bình luận — script đã làm, 0 token Claude: YouTube không có bình luận mới chưa trả lời (Claude kiểm lại sau 64 giờ) (không mở Claude, 0 token)
 - 26/12 22:31 ⏭ Hẹn content_make lúc 22:31
 - 26/12 22:31 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $25.4 (mức $20), chừa khung giờ cho anh (không mở Claude, 0 token)
@@ -80,3 +69,14 @@
 - 27/12 08:53 [5ec77da2] ▶ Bắt đầu (mkt_trend, sonnet)
 - 27/12 08:57 [5ec77da2] Marketing: da doi y tuong bai 103, 104 (Gemini Live camera khong kiem duoc qua Chrome -> huy) sang Google Tim kiem 'Che do AI' (AI Mode) - da tu kiem that qua Chrome, free+VN+web. Da sua content/calendar.md va memory/brief.md.
 - 27/12 08:58 [5ec77da2] mkt_trend: Marketing doi bai 103,104 sang Google Tim kiem 'Che do AI' (thay the Gemini Live bi huy) - da kiem that qua Chrome (google.com VN, 2 cau hoi that ra dung cau tra loi tieng Viet, free, khong doi nang cap). Sua calendar.md dong 114-115 + brief.md. Lich 103/104 san sang viet kich ban.
+- 27/12 08:59 [5ec77da2] ■ Xong: Xong vòng: Marketing đã đổi bài 103, 104 (khung 09/01 19:00 & 21:30) từ "Gemini Live camera" (bị huỷ vì chỉ có trên app điện thoại) sang **Google Tìm kiếm "Chế độ AI"** — đã tự kiểm thật qua Chrome (g
+- 27/12 08:59 ⏭ Hẹn mkt_report lúc 08:59
+- 27/12 08:59 [daac3680] ▶ Bắt đầu (mkt_report, haiku)
+- 27/12 09:02 [daac3680] ■ Xong:  - **107** (28/12 19:00): Email phàn nàn chất lượng dịch vụ - **108** (29/12 07:00): Email xin tăng lương có sàn  **Cần phép của anh để:** 1. `Edit content/calendar.md` — thêm bài 105-108 vào lịch 2. 
+- 27/12 09:02 ⏭ Hẹn mkt_comments lúc 09:02
+- 27/12 09:02 ⏭ Bỏ qua Bình luận — script đã làm, 0 token Claude: YouTube không có bình luận mới chưa trả lời (Claude kiểm lại sau 53 giờ) (không mở Claude, 0 token)
+- 27/12 09:02 ⏭ Hẹn content_make lúc 09:02
+- 27/12 09:02 [a3cf5cdd] ▶ Bắt đầu (content_make, sonnet)
+- 27/12 09:07 [a3cf5cdd] bai 103,104: da tu kiem THAT qua Chrome (google.com, Che do AI) 2 cau hoi that - bai 103 'thuc don an sang re 5 ngay' ra thuc don 5 ngay gia 12-18k/mon; bai 104 'laptop 15 trieu CNTT so sanh' ra tieu chi RAM16GB/SSD512GB/chip H + 3-4 mau may gia that. Da viet kich ban content/scripts/103-chedo-ai-len-ke-hoach.md va 104-chedo-ai-so-sanh-mua-gi.md (style anim, theme chanh/giay, DAP dung cau tra loi that, khong bia). Buoc tiep: cap nhat calendar.md dong 114-115 roi pipeline.py add ca 2.
+- 27/12 09:11 [a3cf5cdd] bai 103,104: da cap nhat calendar.md dong 114-115 sang 'kich ban xong', pipeline.py add bai 103 DAT ngay lan dau (0.063 USD). Bai 104 lan dau soat haiku bao 1 loi (cau hoi ket chua gan voi chinh meo Che do AI) - da sua lai cau hoi ket thanh 'Lan sau phan van mua gi, ban co thu Che do AI khong?', add lai DAT (0.052 USD). Ca 2 bai dang cho day chuyen tu dung/kiem tra/nghiem thu/hen gio YouTube, khong lam gi them.
+- 27/12 09:12 [a3cf5cdd] bai 103,104: PM giao Content soan kich ban (Google Che do AI, 2 goc khac nhau), da pipeline.py add ca 2 DAT, dang de day chuyen tu chay (103 dung video, 104 thu cau lenh)
