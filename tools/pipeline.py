@@ -4,7 +4,8 @@ Claude chỉ làm 2 đầu: soạn kịch bản, và nghiệm thu (1 phiên rẻ
   thử câu lệnh (Qwen/Gemini free) → dựng → kiểm tra máy (qa_video) → NGHIỆM THU → đăng/hẹn giờ + ghi lịch
 
   pipeline.py add <kịch bản> [--thu-lai]   kiểm đầu vào + soát kịch bản, rồi tự chạy nền. Mã 0 = đã nhận, 3 = cần sửa
-                                           (--thu-lai: hỏi lại AI dù câu lệnh không đổi)
+                                           (--thu-lai: hỏi lại AI dù câu lệnh không đổi; --anh-giao: anh bảo làm bài này
+                                           dù đang `agent.py make-off`)
   pipeline.py status [NN]                  đang tới đâu
   pipeline.py wait <NN> [giây=540]         chờ; mã 0 = đã hẹn giờ, 2 = còn chạy, 3 = cần sửa kịch bản, 1 = kẹt máy
   pipeline.py duyet <NN>                   người/PM đã tự xem video và cho đăng (bỏ qua nghiệm thu tự động)
@@ -210,6 +211,10 @@ def add(script, *flags):
         return 1
     if j.get("fixes", 0) > MAX_FIX:
         print(f"DỪNG: bài {p.stem.split('-', 1)[0]} đã hỏng {MAX_FIX} lần, đã báo anh. Làm bài khác (đổi ý tưởng khác vào khung giờ này).")
+        return 1
+    until = agent.make_off(agent.db())
+    if until and not j and "--anh-giao" not in flags:     # bài đã từng vào dây chuyền (trả về để sửa) thì vẫn nhận
+        print(f"DỪNG: đang ngưng làm bài mới tới {until:%d/%m/%Y} (anh duyệt 27/12/2026). Giữ kịch bản lại, chưa đưa vào.")
         return 1
     bad = problems(p)
     if bad:

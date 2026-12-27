@@ -13,6 +13,7 @@ tiến độ việc, tin đã gửi anh), content/calendar.md, logs/journal.md. 
 Lệnh:
   tick                         (Task Scheduler gọi) hẹn giờ → nguồn → worker → gửi tin
   sprint <bài> <bài> … | off   làm liên tục, không nghỉ, tới khi các bài này hẹn giờ xong
+  make-off <YYYY-MM-DD> | off  ngưng làm bài mới tới ngày đó (tự bật lại), dồn sức sửa mở đầu; bài đã hẹn giờ vẫn lên
   enqueue <loại> [ghi chú]     lịch ngoài thả sự kiện (1 lần/ngày/loại), vd. enqueue daily_run
   say "<lời nhắn>"             anh giao việc bất kỳ lúc nào → agent làm ở lần tick tới (≤ 15 phút)
   answer <id> "<trả lời>"      anh trả lời câu agent hỏi (ask)
@@ -295,7 +296,7 @@ memory/sent.md (tin đã báo anh — đừng lặp lại), memory/board.md (b�
 
 SỔ TIẾN ĐỘ — 15 dòng cuối của memory/progress.md:
 {progress}
-{resume}
+{resume}{pause}
 SỰ KIỆN CẦN XỬ LÝ (gom thành 1 lần chạy):
 {events}
 
@@ -478,6 +479,26 @@ def sprint_left(ids):
     return [i for i in ids if not st.get(i, "ý tưởng").startswith(("đã hẹn giờ", "đã đăng"))]
 
 
+# NGƯNG LÀM BÀI MỚI (anh duyệt 27/12/2026: "ngừng luôn đi để làm sửa lại chất lượng"): `agent.py make-off 2027-01-09`.
+# Hết hạn tự bật lại. Vẫn chạy: hẹn FB/TikTok bài đã xong (pipe_posted), sửa bài dây chuyền trả về (pipe_fix), bình luận, số liệu.
+HOOK_BODY = (
+    "ĐANG NGƯNG LÀM BÀI MỚI — giao team CONTENT việc SỬA CHẤT LƯỢNG MỞ ĐẦU (thay cho việc 5 thường lệ, mỗi ngày 1 phiên). "
+    "Lần đầu: từ docs/scout/report.md so 2 giây đầu của bài 53, 16, 41 với các bài còn lại (đọc cảnh `## hook` trong content/scripts), "
+    "ghi 3–4 kiểu mở đầu khác hẳn nhau kèm mẫu vào docs/research.md mục 'Kiểu mở đầu để thử' (mẫu còn nhỏ: ghi là giả thuyết, không "
+    "phải kết luận). Kiểu số 1 là kiểu bài 53: câu hỏi đời thật người xem đang có → đáp án là con số/điều cụ thể kiểm được. "
+    "Các lần sau (mục đó đã có): viết sẵn 2 kịch bản cho các khung từ 10/01/2027, mỗi bài 1 kiểu mở đầu, ghi `kieu_mo_dau: <tên>` ở "
+    "đầu kịch bản và cột ghi chú lịch để so được. Có sẵn 8 kịch bản thì chuyển sang soát lại chúng, không viết thêm. "
+    "KHÔNG chạy pipeline.py add, KHÔNG dựng, KHÔNG gỡ hay thay bài đã hẹn giờ. "
+    "Được sửa tiêu đề ≤ 2 video/ngày bằng upload.py meta nếu tiêu đề mới đúng với nội dung video.")
+
+
+def make_off(c):
+    """Ngày hết ngưng làm bài mới (date), None = đang làm bình thường. `sprint` do anh bật thì được ưu tiên hơn."""
+    r = c.execute("SELECT v FROM kv WHERE k='make_off'").fetchone()
+    until = dt.date.fromisoformat(r[0]) if r else None
+    return until if until and NOW().date() < until and not sprint_get(c) else None
+
+
 def sprint_body(left):
     return ("CHẾ ĐỘ LÀM LIÊN TỤC (anh giao 20/12/2026: làm suốt tới khi xong hết). Giao team CONTENT làm TRỌN các bài còn lại, đúng thứ "
             f"tự ưu tiên này: {', '.join(map(str, left))}. Mỗi phiên soạn 2–4 kịch bản, xong bài nào `tools/pipeline.py add` bài đó rồi "
@@ -579,9 +600,11 @@ def gate(c, typ):
     """Kiểm bằng Python (0 token) xem bước vòng có việc thật không. Trả lý do bỏ qua, hoặc None = chạy Claude."""
     h = hours_since_ok(c, typ)
     try:
+        if typ == "content_make" and (until := make_off(c)):
+            return f"ngưng làm bài mới tới {until:%d/%m/%Y} (anh duyệt 27/12), dồn sức sửa mở đầu"
         if typ in ("mkt_trend", "mkt_report", "mkt_comments"):
             need, why = scout({"mkt_trend": "trend", "mkt_report": "report", "mkt_comments": "comments"}[typ])
-            low = typ == "mkt_trend" and calendar_ahead()[2] < IDEAS_MIN
+            low = typ == "mkt_trend" and calendar_ahead()[2] < IDEAS_MIN and not make_off(c)
             if not (need or low or h >= STAGE_MIN_H[typ]):
                 return f"script đã làm, 0 token Claude: {why} (Claude kiểm lại sau {STAGE_MIN_H[typ] - h:.0f} giờ)"
         if (b := budget_gate(c, typ)):
@@ -688,9 +711,13 @@ def _work(c, force=False):
     c.execute(f"UPDATE events SET status='running', tries=tries+1 WHERE id IN ({','.join('?' * len(ids))})", ids)
     c.execute("DELETE FROM kv WHERE k='resume_session'")
     c.commit()
-    lines = "\n".join(f"- [{e['type']}] {e['body']}" for e in evs)
+    until = make_off(c)
+    lines = "\n".join(f"- [{e['type']}] {HOOK_BODY if until and e['type'] == 'content_optimize' else e['body']}" for e in evs)
+    pause = (f"\nĐANG NGƯNG LÀM BÀI MỚI tới {until:%d/%m/%Y} (anh duyệt 27/12/2026): không đưa kịch bản mới vào pipeline.py, kể cả khi lịch "
+             "trống; bài dây chuyền trả về (pipe_fix) và việc FB/TikTok của bài đã xong (pipe_posted) vẫn làm. "
+             "Anh nhắn thẳng bảo làm bài nào thì `pipeline.py add <kịch bản> --anh-giao`.\n" if until else "")
     prompt = PROMPT.format(root=ROOT, events=lines, py=PY.relative_to(ROOT), progress=progress_tail(),
-                           resume=RESUME_NOTE if resume else "")
+                           resume=RESUME_NOTE if resume else "", pause=pause)
     exe = shutil.which("claude") or str(Path.home() / ".local/bin/claude.exe")
     # Lời nhắc đi qua stdin (không qua dòng lệnh) để khỏi vỡ dấu ngoặc/xuống dòng trên Windows.
     # Nối lại phiên bị ngắt (giữ nguyên ngữ cảnh) nếu có; phiên mới luôn có id riêng để lần sau nối được.
@@ -1146,6 +1173,20 @@ def main():
             print("Bật làm liên tục, còn:", left)
         else:
             print(sprint_get(c) or "đang tắt")
+    elif cmd == "make-off":          # ngưng làm bài mới tới ngày này; `make-off off` = làm lại ngay, trống = xem
+        if a[:1] == ["off"]:
+            c.execute("DELETE FROM kv WHERE k='make_off'")
+            c.commit()
+            note("▶ Làm bài mới trở lại")
+        elif a:
+            until = dt.date.fromisoformat(a[0])
+            if until <= NOW().date():
+                sys.exit("Ngày làm lại phải ở tương lai.")
+            c.execute("INSERT OR REPLACE INTO kv VALUES('make_off',?)", (until.isoformat(),))
+            c.commit()
+            note(f"⏸ Ngưng làm bài mới tới {until:%d/%m/%Y}, dồn sức sửa mở đầu; bài đã hẹn giờ vẫn lên")
+        until = make_off(c)
+        print(f"Ngưng làm bài mới tới {until:%d/%m/%Y}" if until else "Đang làm bài mới bình thường")
     elif cmd == "enqueue":           # lịch ngoài (vd. lịch 21:30 của app Claude) chỉ thả sự kiện, agent tự làm
         new = add_event(c, a[0], " ".join(a[1:]) or a[0], src=f"{a[0]}:{NOW():%Y-%m-%d}", delay=0)
         print(f"Đã thả {a[0]} vào hộp sự kiện." if new else f"{a[0]} hôm nay đã có trong hộp — bỏ qua.")
@@ -1168,6 +1209,8 @@ def main():
         print("Đã xếp vào hộp thư đi.")
     elif cmd == "status":
         print("Lần tick cuối:", (c.execute("SELECT v FROM kv WHERE k='last_tick'").fetchone() or ["chưa"])[0])
+        if (until := make_off(c)):
+            print(f"Ngưng làm bài mới tới {until:%d/%m/%Y} (sửa mở đầu)")
         print("\nHộp thư đến (chưa xong):")
         for e in c.execute("SELECT id,type,status,ready,substr(body,1,90) b FROM events "
                            "WHERE status IN ('pending','running','failed') ORDER BY id"):

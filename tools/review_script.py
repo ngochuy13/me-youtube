@@ -24,7 +24,7 @@ MODEL = os.environ.get("REVIEW_MODEL", "haiku")
 NOWIN = getattr(subprocess, "CREATE_NO_WINDOW", 0)
 
 RULES = """Luật kịch bản Shorts kênh "Dev · AI Dùng Ngay" (mẹo AI người đi làm/sinh viên Việt làm theo được ngay):
-1. Cảnh `## hook` có cả dòng `CHỮ:` và `CLIP:`. Chữ hook nêu KẾT QUẢ người xem có (thời gian, tiền, điểm, đỡ ngại), không nêu vấn đề, không mở bằng tên tính năng/công cụ; (độ dài chữ qa_video.py đã đếm, đừng báo). ĐƯỢC PHÉP kiểu trước/sau: dòng 1 tả cách cũ lộn xộn, dòng 2 là kết quả — không tính là lỗi.
+1. Cảnh `## hook` có cả dòng `CHỮ:` và `CLIP:`. Chữ hook nêu KẾT QUẢ người xem có (thời gian, tiền, điểm, đỡ ngại), không nêu vấn đề, không mở bằng tên tính năng/công cụ; (độ dài chữ qa_video.py đã đếm, đừng báo). ĐƯỢC PHÉP kiểu câu hỏi đời thật cụ thể ("Nghỉ việc, báo trước?") nếu câu đọc hứa đáp án rõ và bài trả lời đúng câu đó. ĐƯỢC PHÉP kiểu trước/sau: dòng 1 tả cách cũ lộn xộn, dòng 2 là kết quả — không tính là lỗi.
 2. Câu đọc đầu tiên ngắn (≤ 2 giây), vào thẳng kết quả; không "xin chào", không giới thiệu kênh.
 3. Có 1 câu lệnh (prompt) người xem dán vào là chạy, hiện NGUYÊN VĂN trên màn hình và có trong mô tả (upload.py tự chép `LỆNH:` vào mô tả, đừng báo thiếu).
 4. Có tên công cụ + ngày tự thử lại; có nguồn. Không hứa quá sự thật ("kiếm tiền tự động", "100%", "triệu view").

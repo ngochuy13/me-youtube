@@ -52,6 +52,8 @@ Task Windows **`AI-Dung-Ngay-Canh`** chạy `tools\watchdog.py check` mỗi 5 ph
 
 **Làm liên tục**: `agent.py sprint 45 32 …` bỏ giờ nghỉ và mức ngày/5 giờ cho tới khi xong các bài đó, vẫn giữ mức tuần. Tắt: `agent.py sprint off`.
 
+**Ngưng làm bài mới**: `agent.py make-off 2027-01-09` (anh duyệt 27/12/2026) — tới ngày đó `content_make` bị bỏ qua, `pipeline.py add` không nhận bài mới (trừ `--anh-giao`), `content_optimize` đổi thành việc sửa mở đầu (`HOOK_BODY` trong `tools/agent.py`). Bài đã hẹn giờ, FB/TikTok, bình luận, số liệu vẫn chạy. Hết hạn tự làm lại; bật sớm: `agent.py make-off off`.
+
 **Anh vừa bấm đặt lại hạn mức gói giữa tuần**: `agent.py plan-reset [giờ ISO]` (trống = bây giờ) để tiền tuần đếm lại từ lúc đó; tự hết hiệu lực khi sang tuần mới (04:00 thứ Năm). Bỏ: `agent.py plan-reset off`.
 **Dây chuyền làm video** (`tools/pipeline.py`, 24/12/2026): Claude chỉ viết kịch bản rồi `add`. Code chạy tách phiên: thử câu lệnh → dựng → kiểm tra → nghiệm thu (1 phiên Sonnet chỉ đọc ảnh, ~$0.1–0.3) → hẹn giờ YouTube.
 - Lỗi máy/mạng: tự thử lại 3 lần, cách 10 phút. Lỗi nội dung: gửi agent sự kiện `pipe_fix`; quá 3 lần thì báo anh. Đăng xong: sự kiện `pipe_posted` để hẹn FB/TikTok.
