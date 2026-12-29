@@ -1,5 +1,9 @@
 # Bảng việc của PM
 
+Vòng 29/12 14:25 — sự kiện `content_optimize` (giao "sửa chất lượng mở đầu") BỊ BỎ QUA: đây là chỉ thị
+từ TRƯỚC quyết định ĐÓNG KÊNH (27/12 chiều), đã bị CLAUDE.md mới nhất ghi đè ("Không làm bài mới,
+không sửa mở đầu; mốc 31/01 bỏ"). Không giao team Content, không mở docs/scout/report.md.
+
 Vòng 29/12 13:58 — anh bấm BẬT LẠI agent (dừng từ 27/12 13:15) + tự bấm "chạy ngay" cho mkt_trend.
 Kênh vẫn ở trạng thái ĐÓNG KÊNH (quyết 27/12 chiều) — không làm bài mới trừ khi anh bảo thẳng.
 Xử lý 3 việc tồn: (1) mkt_trend — giao Marketing nghiên cứu xu hướng (chỉ research, không viết
@@ -19,9 +23,9 @@ quyết định 27/12 chiều, ưu tiên cao hơn luật "thắng → làm loạ
 
 Việc dở — ƯU TIÊN lượt sau:
 1. **Kênh vẫn ĐÓNG** — không tự ý coi việc anh bật lại agent hôm nay là mở lại kênh. Nếu lượt
-   sau có content_make/mkt_trend/mkt_report lại đòi thêm ý tưởng hay loạt bài 53, tiếp tục giữ
-   nguyên tắc không viết kịch bản mới / không pipeline.py cho tới khi anh nói rõ "mở lại" hoặc
-   giao thẳng 1 bài cụ thể.
+   sau có content_make/content_optimize/mkt_trend/mkt_report lại đòi thêm ý tưởng, loạt bài 53,
+   hay "sửa mở đầu", tiếp tục giữ nguyên tắc không viết kịch bản mới / không pipeline.py / không
+   sửa mở đầu cho tới khi anh nói rõ "mở lại" hoặc giao thẳng 1 bài cụ thể.
 2. Instagram 0 bài (bug Off khi Schedule) — đã báo anh nhiều lượt, không tự xử lý thêm.
 3. `memory/brief.md` — đã có mục lượt 29/12, canh lại nếu vượt ~40 dòng ở lượt sau.
 4. Bài 53 chưa có loạt tiếp theo — làm ngay khi kênh mở lại (khuôn: câu hỏi đời thật → đáp án

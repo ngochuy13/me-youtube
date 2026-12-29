@@ -1,17 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 27/12 03:06 [e4c951c1] ▶ Bắt đầu (content_make, sonnet)
-- 27/12 03:08 [e4c951c1] Content: bai 103, 104 (Gemini Live camera dien thoai) BI CHAN - da kiem qua Chrome tai gemini.google.com/app (dang nhap san), chi thay nut 'Nhap bang giong noi' (giong noi -> chu, khong phai Live), khong co nut camera/chia se man hinh/che do hoi thoai truc tiep nao o web. Xac nhan day la tinh nang rieng cua app dien thoai, khong co ban web de tu thu that qua Chrome. Theo CLAUDE.md muc 3 (khong kiem duoc thi khong lam) - KHONG viet kich ban, KHONG bia DAP. Dung lai, bao PM: can nguoi co dien thoai that tu thu Gemini Live camera truoc, hoac doi y khac cho khung 09/01 19:00 va 21:30.
-- 27/12 03:08 [e4c951c1] PM: content_make bai 103,104 - Content kiem Gemini Live qua gemini.google.com (Chrome): web chi co 'Nhap bang giong noi' (STT), khong co che do Live/camera nhu app dien thoai -> khong kiem chung duoc, dung dung theo luat 'khong kiem duoc thi khong lam', KHONG viet kich ban. Lich 09/01 19:00 va 21:30 van 'y tuong', hien 0 dong y tuong san sang (het sach). Da hen timer mkt_trend tim y thay the + bao anh.
-- 27/12 03:09 [e4c951c1] ■ Xong: _make: Content kiểm Gemini Live qua Chrome (gemini.google.com chỉ có nhập giọng nói, không có chế độ camera/Live như app điện thoại) → không kiểm chứng được, dừng đúng luật, không viết kịch bản bài 10
-- 27/12 03:09 ⏭ Hẹn content_optimize lúc 03:09
-- 27/12 03:09 ⏭ Bỏ qua Tối ưu — vừa chạy 8 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
-- 27/12 03:09 ⏭ Hẹn mkt_trend lúc 04:09
-- 27/12 08:53 [5ec77da2] ▶ Bắt đầu (mkt_trend, sonnet)
-- 27/12 08:57 [5ec77da2] Marketing: da doi y tuong bai 103, 104 (Gemini Live camera khong kiem duoc qua Chrome -> huy) sang Google Tim kiem 'Che do AI' (AI Mode) - da tu kiem that qua Chrome, free+VN+web. Da sua content/calendar.md va memory/brief.md.
-- 27/12 08:58 [5ec77da2] mkt_trend: Marketing doi bai 103,104 sang Google Tim kiem 'Che do AI' (thay the Gemini Live bi huy) - da kiem that qua Chrome (google.com VN, 2 cau hoi that ra dung cau tra loi tieng Viet, free, khong doi nang cap). Sua calendar.md dong 114-115 + brief.md. Lich 103/104 san sang viet kich ban.
-- 27/12 08:59 [5ec77da2] ■ Xong: Xong vòng: Marketing đã đổi bài 103, 104 (khung 09/01 19:00 & 21:30) từ "Gemini Live camera" (bị huỷ vì chỉ có trên app điện thoại) sang **Google Tìm kiếm "Chế độ AI"** — đã tự kiểm thật qua Chrome (g
-- 27/12 08:59 ⏭ Hẹn mkt_report lúc 08:59
 - 27/12 08:59 [daac3680] ▶ Bắt đầu (mkt_report, haiku)
 - 27/12 09:02 [daac3680] ■ Xong:  - **107** (28/12 19:00): Email phàn nàn chất lượng dịch vụ - **108** (29/12 07:00): Email xin tăng lương có sàn  **Cần phép của anh để:** 1. `Edit content/calendar.md` — thêm bài 105-108 vào lịch 2. 
 - 27/12 09:02 ⏭ Hẹn mkt_comments lúc 09:02
@@ -80,3 +68,15 @@
 - 29/12 14:19 ⏭ Hẹn mkt_report lúc 14:19
 - 29/12 14:22 [03ea1b06] ▶ Bắt đầu (mkt_report, mkt_trend, sonnet)
 - 29/12 14:23 [03ea1b06] PM: mkt_report 29/12 - so lieu da gom san 0 token (report.md+brief.md script 14:22), THANG: bai 53/16/41 (like+binh luan). 16&41 da co loat (bai 52,27,95,96) du. Bai 53 CHUA co loat nhung KHONG them y/kich ban moi vi kenh dang DONG (quyet dinh 27/12 chieu) - chan cao hon luat thang-lam-loat; khong chay scout.py checked 53 de con nhac lai khi mo kenh. Da ghi board.md viec do #4.
+- 29/12 14:24 [03ea1b06] ■ Xong: 41 đã có loạt tiếp theo (bài 52, 27, 95, 96) nên đủ. Bài 53 chưa có loạt nhưng **không** thêm ý tưởng/kịch bản mới vì kênh vẫn đang ĐÓNG (quyết định 27/12 chiều) — luật đóng kênh ưu tiên cao hơn luật 
+- 29/12 14:24 ⏭ Hẹn mkt_report lúc 14:24
+- 29/12 14:24 ⏭ Bỏ qua Số liệu — script đã làm, 0 token Claude: số liệu đã gom lúc 14:22 (Claude kiểm lại sau 168 giờ) (không mở Claude, 0 token)
+- 29/12 14:24 ⏭ Hẹn mkt_comments lúc 14:24
+- 29/12 14:24 [29790238] ▶ Bắt đầu (mkt_comments, haiku)
+- 29/12 14:25 [29790238] ■ Xong:  kiện hôm nay (29/12 14:24):** - `mkt_comments` (trả lời bình luận) → **BỎ QUA** vì không có gì để trả lời  **Lượt sau cần chú ý:** 1. Kênh vẫn ĐÓNG — không tự làm bài mới/thêm ý tưởng mới 2. Bài 53 c
+- 29/12 14:25 ⏭ Hẹn content_make lúc 14:25
+- 29/12 14:25 ⏭ Bỏ qua Sản xuất — ngưng làm bài mới tới 09/01/2027 (anh duyệt 27/12), dồn sức sửa mở đầu (không mở Claude, 0 token)
+- 29/12 14:25 ⏭ Hẹn content_optimize lúc 14:25
+- 29/12 14:25 [9fd5972e] ▶ Bắt đầu (content_optimize, sonnet)
+- 29/12 14:26 [9fd5972e] content_optimize 29/12 14:25: BO QUA - viec 'sua mo dau' trong su kien nay la chi thi TRUOC quyet dinh DONG KENH (27/12 chieu), da bi ghi de boi CLAUDE.md moi nhat (khong lam bai moi, khong sua mo dau, bo moc 31/01). Khong giao team Content, khong doc docs/scout/report.md, khong viet kich ban/nghien cuu kieu mo dau. Kenh van DONG tu 27/12 chieu, chi lam viec khi anh bao thang.
+- 29/12 14:26 [9fd5972e] Xong vong nay: su kien content_optimize bi bo qua vi kenh dang DONG (27/12 chieu), chi thi 'sua mo dau' da bi CLAUDE.md moi nhat ghi de. Da cap nhat board.md. Khong co viec nao khac trong vong.
