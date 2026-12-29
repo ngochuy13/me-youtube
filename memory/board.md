@@ -1,28 +1,22 @@
 # Bảng việc của PM
 
-Vòng 27/12 ~09:16 — pipe_posted bài 103 (và bài 104 tự chạy xong trong lúc xử lý, xử lý luôn
-cùng lượt): giao Content hẹn Reel FB (+ Instagram) cho cả 2 bài, đúng giờ YouTube (103: 09/01
-19:00, 104: 09/01 21:30). KẾT QUẢ: FB cả 2 bài hẹn giờ THÀNH CÔNG (xác nhận thật qua Content
-Library > Scheduled); Instagram vẫn Off (bug cũ, đã biết). TikTok CẢ 2 bài BỊ CHẶN — hàng đợi
-tiktokstudio đã kín MAX 30 bài lên lịch (lỗi thật "Bạn chỉ có thể lên lịch đăng tối đa 30 bài"),
-đã xác nhận qua find()/network, Hủy bỏ draft an toàn, KHÔNG đăng "Bây giờ" để né luật ≥3h/2
-bài-ngày. Đã cập nhật calendar.md dòng 114 (bài 103) + 115 (bài 104) ghi rõ tình trạng. Đã hẹn
-timer `check_stats` 28/12 09:46 "kiểm hàng đợi TikTok vơi chưa, hẹn lại cả 2 bài" — lúc đó PM
-phải giao CONTENT (không phải marketing) vì đây là việc hẹn giờ đăng, không phải đọc số liệu.
-
-Vòng 27/12 ~09:10 — content_make: giao Content soạn kịch bản bài 103, 104 (Google Tìm kiếm
-"Chế độ AI", thay thế Gemini Live đã huỷ). Content tự kiểm THẬT qua Chrome, viết kịch bản,
-`pipeline.py add` cả 2 ĐẠT → dây chuyền tự dựng + hẹn giờ YouTube (103: 09/01 19:00
-https://youtube.com/shorts/EQnIwGiFYIE, 104: 09/01 21:30 https://youtube.com/shorts/OHbvzU-csnY).
+Vòng 29/12 13:58 — anh bấm BẬT LẠI agent (dừng từ 27/12 13:15) + tự bấm "chạy ngay" cho mkt_trend.
+Kênh vẫn ở trạng thái ĐÓNG KÊNH (quyết 27/12 chiều) — không làm bài mới trừ khi anh bảo thẳng.
+Xử lý 2 việc tồn: (1) mkt_trend — giao Marketing nghiên cứu xu hướng (chỉ research, không viết
+kịch bản/không pipeline.py). KẾT QUẢ: cả 3 ứng viên trend.md đều loại (Mac-only, gắn phần cứng
+ô tô không tự kiểm qua Chrome được, hoặc quá chung chung) → không thêm dòng ý tưởng vào
+calendar.md, chỉ cập nhật docs/research.md + brief.md. (2) check_stats — giao Content kiểm hàng
+đợi TikTok (timer hẹn từ 27/12 cho bài 103+104). KẾT QUẢ: hàng đợi đã vơi, hẹn TikTok THÀNH CÔNG
+cho cả 2 bài đúng giờ YouTube/FB (103: 09/01 19:00, 104: 09/01 21:30), nhãn AI xác nhận bật qua
+find(), xác nhận thật qua tiktokstudio/content?tab=scheduled. calendar.md dòng 114+115 cập nhật
+đủ cả 3 nền tảng — bài 103/104 KHÔNG còn việc dở.
 
 Việc dở — ƯU TIÊN lượt sau:
-1. **TikTok hàng đợi đầy MAX 30 bài** — bài 103 + 104 đang chờ. Timer 28/12 09:46 sẽ nhắc kiểm
-   lại; PM giao CONTENT kiểm tiktokstudio/content, nếu đã vơi chỗ thì hẹn lại cả 2 bài cùng giờ
-   YouTube, giữ luật ≥3h cách nhau/≤2 bài-ngày.
-2. **Lịch 0 dòng ý tưởng sẵn sàng sau bài 104** — lượt sau cần mkt_trend tìm ý mới ≥105, ý phải
-   tự kiểm chứng được qua Chrome/máy (tránh lặp lỗi Gemini Live).
-3. Instagram 0 bài (bug Off khi Schedule) — đã báo anh nhiều lượt, không tự xử lý thêm.
-4. `memory/brief.md` ~62 dòng, vượt mức ≤40 — cần dọn gọn (giao riêng lượt sau).
+1. **Kênh vẫn ĐÓNG** — không tự ý coi việc anh bật lại agent hôm nay là mở lại kênh. Nếu lượt
+   sau có content_make/mkt_trend lại đòi thêm ý tưởng, tiếp tục giữ nguyên tắc không viết kịch
+   bản mới / không pipeline.py cho tới khi anh nói rõ "mở lại" hoặc giao thẳng 1 bài cụ thể.
+2. Instagram 0 bài (bug Off khi Schedule) — đã báo anh nhiều lượt, không tự xử lý thêm.
+3. `memory/brief.md` — đã có mục lượt 29/12, canh lại nếu vượt ~40 dòng ở lượt sau.
 
 SỰ CỐ QUY TRÌNH (ghi nhớ, gộp):
 1. SendMessage resume agent cũ mặc định chạy NỀN → báo cáo giả. Dùng Agent mới + run_in_background:false,

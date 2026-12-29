@@ -1,11 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 27/12 02:17 [2ef1b9d3] ■ Xong: Xong vòng: bài 101 và 102 đã lên đủ 3 nền tảng (YouTube 09/01 07:00/12:00, FB+IG cùng giờ, TikTok 20/01 07:00/10:00 — phát hiện 19/01 thực ra đã kín 2 bài chứ không phải 1 như ghi trước). Đã cập nhật 
-- 27/12 03:01 [ba2b67e6] ▶ Bắt đầu (mkt_trend, sonnet)
-- 27/12 03:04 [ba2b67e6] Marketing: Xu hướng lượt 2 - lich chi con 4 dong y tuong deu bi chan (37/38/39 tam dung, 34 cho so lieu bai 33) nen them y moi bat buoc. Dung tieu de con lai cua trend.md (Gemini Live camera+screen sharing, free moi goi tu 05/2025, khong thay loai tru VN - kiem 1 WebSearch). Them bai 103 (09/01 19:00, camera vao bai toan kho, hoi giang tung buoc) va bai 104 (09/01 21:30, camera vao do gia dung hong, hoi cach sua ngay) vao content/calendar.md. Luu y Content: tinh nang camera app dien thoai, khong test qua Chrome duoc, phai tu thu that bang dien thoai truoc khi dung. Tab Nghien cuu Studio: khong co tin hieu moi. Da ghi docs/research.md muc Trend 27/12 luot 2 va memory/brief.md muc Xu huong.
-- 27/12 03:05 [ba2b67e6] PM: mkt_trend - giao Marketing them bai 103,104 (Gemini Live camera, da xac nhan that qua calendar.md dong 114-115); da gon board.md ve duoi 30 dong.
-- 27/12 03:06 [ba2b67e6] ■ Xong: Xong vòng mkt_trend: Marketing đã thêm bài 103, 104 (Gemini Live — camera điện thoại hỏi bài toán khó / đồ hỏng) vào `content/calendar.md`, xác nhận thật qua file. Đã dọn `memory/board.md` về dưới 30 
-- 27/12 03:06 ⏭ Hẹn mkt_report lúc 03:06
 - 27/12 03:06 ⏭ Bỏ qua Số liệu — script đã làm, 0 token Claude: số liệu đã gom lúc 01:23 (Claude kiểm lại sau 166 giờ) (không mở Claude, 0 token)
 - 27/12 03:06 ⏭ Hẹn mkt_comments lúc 03:06
 - 27/12 03:06 ⏭ Bỏ qua Bình luận — script đã làm, 0 token Claude: YouTube không có bình luận mới chưa trả lời (Claude kiểm lại sau 59 giờ) (không mở Claude, 0 token)
@@ -80,3 +74,9 @@
 - 27/12 12:48 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $29.2 (mức ngày $27), để dành cho làm bài (không mở Claude, 0 token)
 - 27/12 12:48 ⏭ Hẹn mkt_trend lúc 13:48
 - 27/12 13:15 👆 Anh bấm DỪNG agent — không tự chạy việc mới cho tới khi bật lại
+- 29/12 13:58 👆 Anh bấm BẬT LẠI agent
+- 29/12 13:58 [6776796d] ▶ Bắt đầu (check_stats, mkt_trend, sonnet)
+- 29/12 13:58 👆 Anh bấm chạy ngay: mkt_trend
+- 29/12 14:03 [6776796d] Marketing: tra xu huong 29/12 (chi nghien cuu, kenh dang DONG tu 27/12) - doc trend.md 3 ung vien (Gemini Mac, Gemini CarPlay, 3 app thay ChatGPT) deu loai (Mac/Computer Use da loai 3 lan, CarPlay khong tu thu qua Chrome duoc, 3-app qua chung chung/trung cong cu da dung); tab Nghien cuu Studio khong co tin hieu moi; KHONG them dong y tuong nao vao calendar, KHONG viet kich ban. Da cap nhat docs/research.md + memory/brief.md.
+- 29/12 14:17 [6776796d] Content: check_stats TikTok - hang doi tiktokstudio da voi (het bao MAX 30). Hen lai TikTok THANH CONG ca bai 103 (09/01/2027 19:00) va bai 104 (09/01/2027 21:30), dung gio YouTube/FB, nhan AI xac nhan bat qua find, kiem ban quyen/noi dung deu OK. Da cap nhat calendar.md dong 114 (bai 103) va 115 (bai 104). Khong con viec do cua 2 bai nay.
+- 29/12 14:18 [6776796d] PM: bat lai agent 29/12, xu ly check_stats (TikTok bai 103+104 da hen thanh cong 09/01 19:00 & 21:30, vơi hang doi) va mkt_trend (3 ung vien deu loai, khong them y tuong - kenh van DONG). Da gon board.md.
