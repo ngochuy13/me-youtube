@@ -1,9 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 27/12 03:06 ⏭ Bỏ qua Số liệu — script đã làm, 0 token Claude: số liệu đã gom lúc 01:23 (Claude kiểm lại sau 166 giờ) (không mở Claude, 0 token)
-- 27/12 03:06 ⏭ Hẹn mkt_comments lúc 03:06
-- 27/12 03:06 ⏭ Bỏ qua Bình luận — script đã làm, 0 token Claude: YouTube không có bình luận mới chưa trả lời (Claude kiểm lại sau 59 giờ) (không mở Claude, 0 token)
-- 27/12 03:06 ⏭ Hẹn content_make lúc 03:06
 - 27/12 03:06 [e4c951c1] ▶ Bắt đầu (content_make, sonnet)
 - 27/12 03:08 [e4c951c1] Content: bai 103, 104 (Gemini Live camera dien thoai) BI CHAN - da kiem qua Chrome tai gemini.google.com/app (dang nhap san), chi thay nut 'Nhap bang giong noi' (giong noi -> chu, khong phai Live), khong co nut camera/chia se man hinh/che do hoi thoai truc tiep nao o web. Xac nhan day la tinh nang rieng cua app dien thoai, khong co ban web de tu thu that qua Chrome. Theo CLAUDE.md muc 3 (khong kiem duoc thi khong lam) - KHONG viet kich ban, KHONG bia DAP. Dung lai, bao PM: can nguoi co dien thoai that tu thu Gemini Live camera truoc, hoac doi y khac cho khung 09/01 19:00 va 21:30.
 - 27/12 03:08 [e4c951c1] PM: content_make bai 103,104 - Content kiem Gemini Live qua gemini.google.com (Chrome): web chi co 'Nhap bang giong noi' (STT), khong co che do Live/camera nhu app dien thoai -> khong kiem chung duoc, dung dung theo luat 'khong kiem duoc thi khong lam', KHONG viet kich ban. Lich 09/01 19:00 va 21:30 van 'y tuong', hien 0 dong y tuong san sang (het sach). Da hen timer mkt_trend tim y thay the + bao anh.
@@ -80,3 +76,7 @@
 - 29/12 14:03 [6776796d] Marketing: tra xu huong 29/12 (chi nghien cuu, kenh dang DONG tu 27/12) - doc trend.md 3 ung vien (Gemini Mac, Gemini CarPlay, 3 app thay ChatGPT) deu loai (Mac/Computer Use da loai 3 lan, CarPlay khong tu thu qua Chrome duoc, 3-app qua chung chung/trung cong cu da dung); tab Nghien cuu Studio khong co tin hieu moi; KHONG them dong y tuong nao vao calendar, KHONG viet kich ban. Da cap nhat docs/research.md + memory/brief.md.
 - 29/12 14:17 [6776796d] Content: check_stats TikTok - hang doi tiktokstudio da voi (het bao MAX 30). Hen lai TikTok THANH CONG ca bai 103 (09/01/2027 19:00) va bai 104 (09/01/2027 21:30), dung gio YouTube/FB, nhan AI xac nhan bat qua find, kiem ban quyen/noi dung deu OK. Da cap nhat calendar.md dong 114 (bai 103) va 115 (bai 104). Khong con viec do cua 2 bai nay.
 - 29/12 14:18 [6776796d] PM: bat lai agent 29/12, xu ly check_stats (TikTok bai 103+104 da hen thanh cong 09/01 19:00 & 21:30, vơi hang doi) va mkt_trend (3 ung vien deu loai, khong them y tuong - kenh van DONG). Da gon board.md.
+- 29/12 14:19 [6776796d] ■ Xong: **Xong vòng này:** Anh bật lại agent, xử lý 2 việc tồn — TikTok bài 103+104 đã hẹn giờ thành công (09/01 19:00 & 21:30, hàng đợi đã vơi), và mkt_trend nghiên cứu xong nhưng cả 3 ứng viên xu hướng đều 
+- 29/12 14:19 ⏭ Hẹn mkt_report lúc 14:19
+- 29/12 14:22 [03ea1b06] ▶ Bắt đầu (mkt_report, mkt_trend, sonnet)
+- 29/12 14:23 [03ea1b06] PM: mkt_report 29/12 - so lieu da gom san 0 token (report.md+brief.md script 14:22), THANG: bai 53/16/41 (like+binh luan). 16&41 da co loat (bai 52,27,95,96) du. Bai 53 CHUA co loat nhung KHONG them y/kich ban moi vi kenh dang DONG (quyet dinh 27/12 chieu) - chan cao hon luat thang-lam-loat; khong chay scout.py checked 53 de con nhac lai khi mo kenh. Da ghi board.md viec do #4.

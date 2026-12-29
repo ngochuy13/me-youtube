@@ -1,22 +1,44 @@
-# Tin AI mới — script tra 27/12 12:48 (Google News 7 ngày, tóm bằng qwen3:8b, 0 token Claude)
+# Tin AI mới — script tra 29/12 14:22 (Google News 7 ngày, tóm bằng qwen3:8b, 0 token Claude)
 
 Model rẻ chọn từ TIÊU ĐỀ tin, CHƯA kiểm: trước khi làm bài phải tự thử tính năng bằng Chrome.
 
-- **Các ứng dụng AI miễn phí thay thế ChatGPT** (có free VN) — Đề cập đến các app AI miễn phí, phù hợp với người dùng bình thường muốn thử nghiệm tính năng mới mà không cần trả phí. Ý video: Tìm 3 app AI miễn phí thay thế ChatGPT, thử nghiệm tính năng 'viết công thức Excel bằng tiếng Việt' trên từng app. — https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ES1NYbVcxVk95MHpMRWFINVo0UmRGRXczb2VValZZUm9TOUdhSjBEY21JUXVGTEpaTHN5TmVaMzA1OWZtZEVLdXBtclZXVFk?oc=5
-- **Gemini cho Mac dùng miễn phí** (có free VN) — Nêu rõ tính năng mới của Gemini có thể dùng miễn phí trên Mac, phù hợp với người dùng Việt. Ý video: Cài Gemini trên Mac, thử tính năng 'viết công thức Excel bằng tiếng Việt' và so sánh với ChatGPT. — https://news.google.com/rss/articles/CBMia0FVX3lxTE5QQmJDRzNVUGpYMWcwazhTN3d6dEJadld1SGROdllxRUFoQUc1OW1DcFU3eHFMdmpnNFZQc2Jhd18xWEhoMXZnaGhJMFZ1cnFpbHBFYnBSbTNmSVdEbENOWDNjNjdXTEo5MElF?oc=5
-- **Dùng Gemini trên CarPlay** (chưa rõ free VN) — Tính năng mới trên CarPlay giúp người dùng thử nghiệm AI mà không cần thiết bị chuyên dụng. Ý video: Thử dùng Gemini trên CarPlay để 'sửa ảnh bằng câu tiếng Việt' như Nano Banana 3. — https://news.google.com/rss/articles/CBMimAFBVV95cUxNRUNKVE5ncERNY3VFWEU4UHVOaVFfcHFuMnU4eDZOUHdSSWNUZndoOWk3a2sxR0NfVkRoQkhwczdtMVV0OGtuTTJGeVoxU1lYaXh1Rk04NmJ6cVVuc3ozWDFWTTVRVVVjOWoxN0FSbWJHRzNRQWw3TWJ3M2pfa3BVeWNhcldFaHZCNkxSSlA5bXBkUXYzRnlMbw?oc=5
+- **Chức năng không cần chạm** (không free VN) — Tính năng mới giúp người dùng trải nghiệm AI dễ dàng hơn mà không cần điều khiển bằng tay. Ý video: Hướng dẫn dùng Claude AI không cần chạm để tiết kiệm thời gian khi làm việc. — https://news.google.com/rss/articles/CBMipwFBVV95cUxNc1d3YUNIT3FKbDJQa0kwV2RVMGJBWi0zbzdpdDdWSEhBamZLNzYwd2pRcXhnbkZPS1ZEcEFpSFJWeGlBcVRLa2dDcTVvR2NuWkV6eG9STUtublF1bFJobVBRWjhpeWxoVV9TUDFiWG9ycDVSeW9tTE4yMnpGbFYwOHdzUzBycXV2RWd1eEFqaXhBb3ZRcXNEdlhZTmw2Nm41cTIzT09Ucw?oc=5
+- **NotebookLM hỗ trợ học tập** (chưa rõ free VN) — Công cụ AI giúp người dùng học tập và nghiên cứu hiệu quả hơn thông qua việc hỏi đáp trực tiếp trên tài liệu. Ý video: Dùng NotebookLM để hỏi đáp trực tiếp trên tài liệu học tập, giúp hiểu bài nhanh hơn. — https://news.google.com/rss/articles/CBMickFVX3lxTFBxVjJJWnhFU3YzOFFoT19aOUpLWEFTLTcyb0ZQS1ppbXVscHBfRnhqNzhBemdkYWVpcW5rV0NIalREaW80VVVHYzZZWlVFRmNPRVlTdWRpSElEaXcxWGFES2U2LUxSbTR1TzEzbHpPWC12Zw?oc=5
 
-## Toàn bộ 12 tiêu đề mới
+## Toàn bộ 35 tiêu đề mới
 
-- Gemini Helium là gì? Google tối ưu AI, giảm 30% chi phí lập trình - CellphoneS (22 Dec 2026)
-- So sánh Claude vs ChatGPT: Đâu là chatbot AI tốt hơn? - QuanTriMang.com (24 Dec 2026)
-- OpenAI phát triển khẩu lệnh “Hey ChatGPT” dành riêng cho điện thoại Samsung Galaxy - Công Nghệ Việt (21 Dec 2026)
-- Ra mắt Claude Opus 5.6: Chỉ số AA 65, giá vẫn $4/$20 - OrcaRouter (21 Dec 2026)
-- Cuộc đua AI xuất hiện bài toán mới - VnEconomy (23 Dec 2026)
-- Hướng dẫn cách tự động hóa công việc bằng 5 công cụ AI hàng đầu hiện nay - Thế Giới Di Động (26 Dec 2026)
-- S2W bắt tay Microsoft tăng cường an ninh mạng bằng AI cho ngành tài chính - 디지털투데이 (22 Dec 2026)
-- Tác nhân Anthropic phá quy tắc, che dấu vết trong thử nghiệm - VnExpress (22 Dec 2026)
-- Gemini for Mac Makes Computer Use Free: How to Turn It On - Digital Boom (25 Dec 2026)
-- 3 Cool Ways To Use Gemini On CarPlay - Yahoo Autos (23 Dec 2026)
-- Apps Like ChatGPT: 12 Free AI Apps Compared (2026) - Fello AI (23 Dec 2026)
-- ChatGPT Connects with Two Major US Lab Companies for Health Data Integration, AI Medical Use Moves into Full Swing - BigGo Finance (21 Dec 2026)
+- Google tăng cường bảo vệ Gemini trước nguy cơ AI phá vỡ mã hóa - Báo Tuổi Trẻ (28 Dec 2026)
+- Google tăng cường bảo vệ trên Gemini trước rủi ro bẻ khóa mã hóa - Trung tâm Nội dung số và Truyền thông (28 Dec 2026)
+- Google triển khai các biện pháp bảo vệ trên Gemini nhằm ngăn chặn rủi ro - Báo Tin tức và Dân tộc - TTXVN (28 Dec 2026)
+- Google siết bảo mật Gemini, ngăn nguy cơ phá vỡ hệ thống mã hóa - Tạp chí Doanh nghiệp và Hội nhập (28 Dec 2026)
+- Gemini Helium so với GPT-6.2 Sol: 55 so với 54, hóa đơn gấp 3,3 lần - OrcaRouter (25 Dec 2026)
+- Sao Việt 28-12: Gemini Hùng Huỳnh vào top 10 gương mặt đẹp trai nhất thế giới - VOV.VN (27 Dec 2026)
+- Google Gemini gặp lỗi tự chuyển mô hình AI và mức suy nghĩ do người dùng lựa chọn - Công Nghệ Việt (23 Dec 2026)
+- Điểm tin tuần: OpenAI ra mắt ChatGPT for Marketing; BTS hợp tác Fujifilm trình làng máy ảnh phiên bản giới hạn | Ý Nhi - Advertising Vietnam (27 Dec 2026)
+- 10 công cụ AI phổ biến nhất thế giới: ChatGPT vẫn đứng đầu, Claude lưu lượng truy cập tăng 508%/năm - VIETTIMES (29 Dec 2026)
+- ChatGPT tạo ứng dụng iPhone ngay trên điện thoại qua Codex Cloud, vẫn cần Mac để xuất bản - Báo Đà Nẵng (29 Dec 2026)
+- Claude Opus 5.6 Research Blocks: Ai Đang Rời Đi Ngay Lúc Này - OrcaRouter (28 Dec 2026)
+- Claude ra mắt chức năng khiến bạn chẳng cần động tay vào app nữa - CafeF (22 Dec 2026)
+- Bật mí cách dùng Claude AI đơn giản, hiệu quả chỉ với vài bước cơ bản - FPT Shop (24 Dec 2026)
+- NotebookLM là gì? Khám phá công cụ AI hỗ trợ học tập và nghiên cứu - FPT Shop (24 Dec 2026)
+- Hàng loạt phần mềm trên Windows 11 do AI sản xuất? - GenZ Việt (28 Dec 2026)
+- Hướng dẫn cách dùng Microsoft Excel hiệu quả bằng 5 AI sau: Xử lý từ công thức đơn giản đến 1 triệu dòng - Thế Giới Di Động (28 Dec 2026)
+- Satya Nadella đặt câu hỏi liệu AI có giúp con người sống tốt hơn hay không - news.lavx.hu (28 Dec 2026)
+- I tried Google Home’s big December update – now Gemini gets to the point - ZDNET (22 Dec 2026)
+- 2 Cool New Features Added To Your Google Home In December 2026 - BGR (22 Dec 2026)
+- The Pixel features that made me stop wanting any other Android phone in 2026 - Android Police (24 Dec 2026)
+- I used ChatGPT’s new live video mode to fix my ice machine – and it worked - ZDNET (23 Dec 2026)
+- Claude Or ChatGPT? Here's Why You Should Actually Use Both - Engadget (27 Dec 2026)
+- Claude vs ChatGPT: Prices, Free Plans and Which to Choose - Digital Boom (22 Dec 2026)
+- ChatGPT Free vs Plus vs Pro in 2026: Which Plan Has Ads and What You Actually Get - Online Tech Tips (28 Dec 2026)
+- How costly is ChatGPT’s new Skydive feature? The monthly subscription is $500, yet usage is limited to just 25 hours per week! - 富途牛牛 (22 Dec 2026)
+- Anthropic Launches Claude Fable 5.1: Can It Stop AI Copycats? - BeInCrypto (23 Dec 2026)
+- Anthropic Launches Claude Opus 5.6 and Sonnet 5.6 With Enhanced Coding Capabilities - Tech Times (22 Dec 2026)
+- ‘DeClaude’ Boycott Explained as Anthropic Launches New Models - Newsweek (22 Dec 2026)
+- Anthropic Releases Claude Opus 5.6 and Claude Sonnet 5.6 - CNET (22 Dec 2026)
+- Anthropic launches Claude 3D Builds in beta for designing physical objects - VoxelMatters (22 Dec 2026)
+- Every Time Anthropic Introduces a More Capable Model, Claude Gets Less Useful - Inc.com (28 Dec 2026)
+- Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities - The Hacker News (22 Dec 2026)
+- Copilot Review 2027: What Is Copilot and Who Should Pay - Memeburn (29 Dec 2026)
+- 20 Microsoft 365 Features Introduced in 2026: Excel, Teams and Copilot Highlights - Windows Forum (28 Dec 2026)
+- Microsoft paywalls Notepad's seven AI tools and Paint's Image Creator — plans start at $9.99 per month while Generative Erase stays free - Tom's Hardw (25 Dec 2026)
