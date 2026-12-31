@@ -14,6 +14,12 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 
 ---
 
+## 2026-12-31
+- Lỗi OAuth Claude 2 lần (19:33, 21:36) chặn mkt_report; anh đăng nhập lại 21:50, chạy lại thành công.
+- mkt_report (21:51): bỏ qua giao Marketing — số liệu script gom sẵn 19:33 cho kết luận giống hệt vòng 29/12 (bài 53 vẫn thắng 4 like/506v, bài 16/41 đã có loạt đủ). Kênh vẫn ĐÓNG (27/12 chiều), không thêm loạt.
+- content_optimize (21:52): bỏ qua lần 2 (giống vòng 29/12 14:25) — chỉ thị "sửa mở đầu" vẫn là chỉ thị từ trước quyết định ĐÓNG KÊNH, bị CLAUDE.md mới nhất ghi đè.
+- Việc cần anh: không có.
+
 ## 2026-12-27
 - 01:31-01:47 content_make: bài 101 (Gemini Skills — giọng email cá nhân) và 102 (NotebookLM điện thoại) viết kịch bản `style: anim`, cả 2 `pipeline.py add` ĐẠT ngay lần đầu; dây chuyền tự dựng/kiểm/nghiệm thu/hẹn giờ YouTube.
 - 01:48-01:53 Dây chuyền xong: bài 101 hẹn YouTube 09/01 07:00, bài 102 hẹn 09/01 12:00 (nghiệm thu AI đạt cả 2).

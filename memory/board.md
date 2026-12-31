@@ -1,5 +1,10 @@
 # Bảng việc của PM
 
+Vòng 31/12 21:52 — sự kiện `content_optimize` BỊ BỎ QUA lần nữa (giống hệt vòng 29/12 14:25 bên dưới):
+chỉ thị "sửa mở đầu" vẫn là chỉ thị TỪ TRƯỚC quyết định ĐÓNG KÊNH (27/12 chiều), CLAUDE.md mới nhất
+vẫn ghi đè ("không làm bài mới, không sửa mở đầu, bỏ mốc 31/01"). Không có gì thay đổi từ vòng 29/12
+nên không giao team Content, không mở docs/scout/report.md.
+
 Vòng 31/12 21:51 — sự kiện `mkt_report` (sau lỗi OAuth 2 lần 19:33/21:36, anh đăng nhập lại 21:50) BỊ
 BỎ QUA: số liệu script đã gom 0 token lúc 19:33 (brief.md mục Số liệu/Bài thắng) — kết luận GIỐNG HỆT
 vòng 29/12 đã xử lý (bài 53 thắng 4 like/506v, bài 16/41 đã có loạt đủ). Kênh vẫn ĐÓNG (27/12 chiều)
