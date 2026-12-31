@@ -1,19 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 27/12 08:59 [daac3680] ▶ Bắt đầu (mkt_report, haiku)
-- 27/12 09:02 [daac3680] ■ Xong:  - **107** (28/12 19:00): Email phàn nàn chất lượng dịch vụ - **108** (29/12 07:00): Email xin tăng lương có sàn  **Cần phép của anh để:** 1. `Edit content/calendar.md` — thêm bài 105-108 vào lịch 2. 
-- 27/12 09:02 ⏭ Hẹn mkt_comments lúc 09:02
-- 27/12 09:02 ⏭ Bỏ qua Bình luận — script đã làm, 0 token Claude: YouTube không có bình luận mới chưa trả lời (Claude kiểm lại sau 53 giờ) (không mở Claude, 0 token)
-- 27/12 09:02 ⏭ Hẹn content_make lúc 09:02
-- 27/12 09:02 [a3cf5cdd] ▶ Bắt đầu (content_make, sonnet)
-- 27/12 09:07 [a3cf5cdd] bai 103,104: da tu kiem THAT qua Chrome (google.com, Che do AI) 2 cau hoi that - bai 103 'thuc don an sang re 5 ngay' ra thuc don 5 ngay gia 12-18k/mon; bai 104 'laptop 15 trieu CNTT so sanh' ra tieu chi RAM16GB/SSD512GB/chip H + 3-4 mau may gia that. Da viet kich ban content/scripts/103-chedo-ai-len-ke-hoach.md va 104-chedo-ai-so-sanh-mua-gi.md (style anim, theme chanh/giay, DAP dung cau tra loi that, khong bia). Buoc tiep: cap nhat calendar.md dong 114-115 roi pipeline.py add ca 2.
-- 27/12 09:11 [a3cf5cdd] bai 103,104: da cap nhat calendar.md dong 114-115 sang 'kich ban xong', pipeline.py add bai 103 DAT ngay lan dau (0.063 USD). Bai 104 lan dau soat haiku bao 1 loi (cau hoi ket chua gan voi chinh meo Che do AI) - da sua lai cau hoi ket thanh 'Lan sau phan van mua gi, ban co thu Che do AI khong?', add lai DAT (0.052 USD). Ca 2 bai dang cho day chuyen tu dung/kiem tra/nghiem thu/hen gio YouTube, khong lam gi them.
-- 27/12 09:12 [a3cf5cdd] bai 103,104: PM giao Content soan kich ban (Google Che do AI, 2 goc khac nhau), da pipeline.py add ca 2 DAT, dang de day chuyen tu chay (103 dung video, 104 thu cau lenh)
-- 27/12 09:13 [a3cf5cdd] ■ Xong: Xong vòng này: giao Content soạn kịch bản bài 103, 104 (Google "Chế độ AI", thay thế Gemini Live đã huỷ) — đã tự kiểm thật qua Chrome, `pipeline.py add` cả 2 ĐẠT, đang để dây chuyền tự dựng/hẹn giờ Yo
-- 27/12 09:13 ⏭ Hẹn content_optimize lúc 09:13
-- 27/12 09:13 ⏭ Bỏ qua Tối ưu — vừa chạy 14 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
-- 27/12 09:13 ⏭ Hẹn mkt_trend lúc 10:13
-- 27/12 09:15 ✔ Dây chuyền bài 103: đã hẹn giờ 09/01 19:00, nghiệm thu bởi AI sonnet ($0.17). Đã hẹn giờ 09/01/2027 19:00: https://youtube.com/shorts/EQnIwGiFYIE · nhãn AI: bật
 - 27/12 09:16 [119a74e8] ▶ Bắt đầu (pipe_posted, sonnet)
 - 27/12 09:20 ✔ Dây chuyền bài 104: đã hẹn giờ 09/01 21:30, nghiệm thu bởi AI sonnet ($0.11). Đã hẹn giờ 09/01/2027 21:30: https://youtube.com/shorts/OHbvzU-csnY · nhãn AI: bật
 - 27/12 09:21 [119a74e8] bai 103: FB Reel da hen gio THANH CONG 09/01/2027 19:00 (xac nhan that qua Content Library > Scheduled, tim bang tu khoa 'Google tra loi gop san' ra dung dong Jan 9, 2027, 7:00 PM). Nhan AI bat, Share to Instagram tu tat ve Off khi chon Schedule (bug cu da biet). Tiep theo: TikTok - can kiem hang doi THAT qua tiktokstudio/content truoc khi hen.
@@ -80,3 +66,17 @@
 - 29/12 14:25 [9fd5972e] ▶ Bắt đầu (content_optimize, sonnet)
 - 29/12 14:26 [9fd5972e] content_optimize 29/12 14:25: BO QUA - viec 'sua mo dau' trong su kien nay la chi thi TRUOC quyet dinh DONG KENH (27/12 chieu), da bi ghi de boi CLAUDE.md moi nhat (khong lam bai moi, khong sua mo dau, bo moc 31/01). Khong giao team Content, khong doc docs/scout/report.md, khong viet kich ban/nghien cuu kieu mo dau. Kenh van DONG tu 27/12 chieu, chi lam viec khi anh bao thang.
 - 29/12 14:26 [9fd5972e] Xong vong nay: su kien content_optimize bi bo qua vi kenh dang DONG (27/12 chieu), chi thi 'sua mo dau' da bi CLAUDE.md moi nhat ghi de. Da cap nhat board.md. Khong co viec nao khac trong vong.
+- 29/12 14:27 [9fd5972e] ■ Xong: mize` (giao sửa chất lượng mở đầu) bị **bỏ qua** — đây là chỉ thị từ trước quyết định ĐÓNG KÊNH (27/12 chiều), đã bị CLAUDE.md mới nhất ghi đè ("không làm bài mới, không sửa mở đầu"). Không giao team 
+- 29/12 14:27 ⏭ Hẹn mkt_trend lúc 15:27
+- 31/12 19:33 👆 Anh bấm chạy ngay: mkt_trend
+- 31/12 19:33 ⏭ Bỏ qua Xu hướng — script đã làm, 0 token Claude: tra được 46 tin mới nhưng model tóm tắt lỗi: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it> (Claude kiểm lại sau 115 giờ) (không mở Claude, 0 token)
+- 31/12 19:33 ⏭ Hẹn mkt_report lúc 19:33
+- 31/12 19:33 [13d9fb14] ▶ Bắt đầu (mkt_report, haiku)
+- 31/12 19:34 [13d9fb14] ✖ Lỗi: Failed to authenticate: OAuth session expired and could not be refreshed
+- 31/12 21:36 👆 Anh bấm chạy lại: mkt_report
+- 31/12 21:36 [0235abb4] ▶ Bắt đầu (mkt_report, sonnet)
+- 31/12 21:36 [0235abb4] ✖ Lỗi: Failed to authenticate: OAuth session expired and could not be refreshed
+- 31/12 21:50 👆 Anh đăng nhập lại Claude: xong
+- 31/12 21:51 👆 Anh bấm chạy lại: mkt_report
+- 31/12 21:51 [e6961744] ▶ Bắt đầu (mkt_report, sonnet)
+- 31/12 21:52 [e6961744] mkt_report 31/12 21:51: BO QUA giao team Marketing - so lieu script da gom 0 token luc 19:33 (brief.md), ket luan giong het vong 29/12 da xu ly: bai 53 van thang (4 like/506v), bai 16/41 da co loat du. Kenh van DONG (27/12 chieu) nen KHONG them loat bai 53 - giu dung quyet dinh board vong 29/12. Khong co gi moi de phan tich, khong giao agent de tiet kiem token.

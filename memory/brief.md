@@ -27,6 +27,7 @@
 - Lịch sau khi thêm bài 97-100: dòng "ý tưởng" sẵn sàng tăng từ 2 lên 6 (bài 95, 96, 97, 98, 99, 100); các dòng ý tưởng khác vẫn bị chặn (37/38/39 tạm dừng loạt khó nói, 40 chờ anh duyệt OAuth, 50 chờ anh đăng nhập Microsoft, 34 chờ số liệu bài 33) — Content/PM lưu ý vẫn cần bù thêm ý tưởng mới ở lượt sau nếu các chặn trên chưa gỡ.
 
 ## Bài thắng — cập nhật 26/12 (kiểm chéo FB/IG/TikTok cho bài 16, 41 + 4 bài đáng thử lại)
+- Script 31/12 19:33: BÀI THẮNG MỚI chờ Claude làm loạt tiếp theo: bài 53 (4 like, 0 bình luận / 506 view)
 - Script 29/12 14:22: BÀI THẮNG MỚI chờ Claude làm loạt tiếp theo: bài 53 (4 like, 0 bình luận / 509 view)
 - Script 27/12 08:59: BÀI THẮNG MỚI chờ Claude làm loạt tiếp theo: bài 53 (4 like, 0 bình luận / 506 view)
 - Script 27/12 01:23: BÀI THẮNG MỚI chờ Claude làm loạt tiếp theo: bài 53 (4 like, 0 bình luận / 440 view)
@@ -41,11 +42,11 @@
 - TB view/nhóm (TB kênh mới 203/bài): **ảnh 342 (4: 08,22,41,42)** mới nổi · học tập/tiếng Anh 386 (6: 15,16,18,21,44,45) · email khó nói 222 (5) · câu lệnh 54 (6) · Excel/bảng 24 (4). Bài view cao trong nhóm ảnh/học tập đăng sát ngày nhau → có thể do đợt đẩy, chưa chắc do đề tài.
 
 ## Số liệu
-- Script gom 29/12 14:22 (0 token), bảng đủ: `docs/scout/report.md`. Cả kênh: 36 phản ứng (36 like + 0 bình luận) / 7734 view = 0.47%.
-- THẮNG (theo like + bình luận): bài 53 (4 like, 0 bình luận / 509 view), bài 16 (4 like, 0 bình luận / 673 view), bài 41 (3 like, 0 bình luận / 607 view)
-- Đáng thử lại: bài 45 (2 like, 0 bình luận / 109 view), bài 04 (2 like, 0 bình luận / 205 view), bài 21 (2 like, 0 bình luận / 265 view), bài 51 (2 like, 0 bình luận / 315 view)
-- Có view mà không ai phản ứng: bài 50 (0 like, 0 bình luận / 271 view), bài 13 (0 like, 0 bình luận / 209 view), bài 35 (0 like, 0 bình luận / 186 view), bài 30 (0 like, 0 bình luận / 165 view), bài 27 (0 like, 0 bình luận / 159 view)
-- Phản ứng theo nhóm: khác 0.68% (9 phản ứng / 1331 view, 26 bài) · câu lệnh 0.51% (5 phản ứng / 977 view, 11 bài) · ảnh 0.50% (9 phản ứng / 1784 view, 19 bài) · email/tin nhắn 0.43% (7 phản ứng / 1626 view, 15 bài) · học tập/tiếng Anh 0.34% (6 phản ứng / 1779 view, 18 bài) · Excel/bảng 0.00% (0 phản ứng / 237 view, 7 bài)
+- Script gom 31/12 19:33 (0 token), bảng đủ: `docs/scout/report.md`. Cả kênh: 40 phản ứng (40 like + 0 bình luận) / 8952 view = 0.45%.
+- THẮNG (theo like + bình luận): bài 53 (4 like, 0 bình luận / 506 view), bài 16 (4 like, 0 bình luận / 673 view), bài 41 (3 like, 0 bình luận / 607 view)
+- Đáng thử lại: bài 45 (2 like, 0 bình luận / 109 view), bài 65 (2 like, 0 bình luận / 128 view), bài 04 (2 like, 0 bình luận / 205 view), bài 21 (2 like, 0 bình luận / 265 view), bài 51 (2 like, 0 bình luận / 315 view)
+- Có view mà không ai phản ứng: bài 50 (0 like, 0 bình luận / 246 view), bài 13 (0 like, 0 bình luận / 209 view), bài 67 (0 like, 0 bình luận / 190 view), bài 35 (0 like, 0 bình luận / 186 view), bài 30 (0 like, 0 bình luận / 166 view)
+- Phản ứng theo nhóm: ảnh 0.52% (10 phản ứng / 1916 view, 19 bài) · câu lệnh 0.52% (5 phản ứng / 969 view, 11 bài) · email/tin nhắn 0.51% (9 phản ứng / 1751 view, 15 bài) · khác 0.47% (10 phản ứng / 2145 view, 26 bài) · học tập/tiếng Anh 0.33% (6 phản ứng / 1803 view, 18 bài) · Excel/bảng 0.00% (0 phản ứng / 368 view, 7 bài)
 
 ## Khán giả hỏi gì (từ bình luận)
 - Kiểm lại 21/12 13:28 (cách lần trước ~3 ngày, sau khi bài 41/42/44 lên trăm view và bài 45 mới đăng): **vẫn không đổi** — 0 bình luận khán giả thật cần trả lời trên cả 4 nền tảng, dù view đã tăng mạnh.
