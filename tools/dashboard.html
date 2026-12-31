@@ -22,6 +22,7 @@
   nav a.on { background: var(--panel2); color: var(--cyan); box-shadow: inset 0 -2px 0 var(--cyan); }
   .grow { flex: 1; }
   .alertbar { background: #7f1d1d; color: #fee2e2; border-bottom: 1px solid #ef4444; padding: 10px 20px; font-size: 14px; }
+  .alertbar a { color: #fff; text-decoration: underline; }
   .alertbar code { background: rgba(0,0,0,.35); padding: 1px 6px; border-radius: 4px; }
   .pill { padding: 4px 12px; border-radius: 999px; font-size: 13px; background: var(--panel2); border: 1px solid var(--line); }
   .pill.run { border-color: var(--run); color: #bfdbfe; }
@@ -131,9 +132,16 @@
   <div class="grow"></div>
   <div id="status" class="pill">…</div>
   <button class="btn" id="nextBtn" style="display:none">Chạy việc tiếp ngay</button>
+  <button class="btn ghost" id="loginBtn">Đăng nhập lại Claude</button>
   <button class="btn ghost" id="pauseBtn">Dừng agent</button>
 </header>
 <div id="alertBar" class="alertbar" style="display:none"></div>
+<div id="loginBar" class="alertbar" style="display:none">
+  <span id="loginText"></span> <a id="loginUrl" target="_blank" rel="noopener noreferrer"><b>Mở trang đăng nhập</b></a>
+  <span id="loginCodeBox"> · Trang có hiện mã thì dán vào đây:
+    <input id="loginCode" autocomplete="off" placeholder="mã" style="padding:6px 8px;border-radius:8px;border:1px solid #8886;max-width:180px">
+    <button class="btn" id="loginSend">Gửi mã</button></span>
+</div>
 <main>
   <section class="page" id="p-agent">
     <h2>Vòng đang chạy</h2>
@@ -439,12 +447,23 @@ function renderHeader() {
   const bar = document.getElementById("alertBar");
   bar.style.display = s.auth_bad ? "" : "none";
   if (s.auth_bad) bar.innerHTML = `⚠ Token YouTube hỏng từ ${dmhm(s.auth_bad)}. Anh chạy <code>.venv\\Scripts\\python tools\\upload.py login</code> trong thư mục me-youtube. Trong lúc chờ, agent đăng YouTube qua Chrome.`;
+  const lg = s.login || {}, bad = s.claude_bad;      // đăng nhập lại Claude
+  document.getElementById("loginBar").style.display = bad || lg.on ? "" : "none";
+  document.getElementById("loginText").textContent = lg.on ? "Đang chờ anh đăng nhập Claude."
+    : `⚠ Claude hết phiên đăng nhập từ ${bad ? dmhm(bad) : ""}, agent không làm việc được. ${lg.msg || "Bấm nút Đăng nhập lại Claude ở trên."}`;
+  const lu = document.getElementById("loginUrl"), okUrl = lg.on && /^https:\/\/(claude\.(com|ai)|platform\.claude\.com)\//.test(lg.url || "");
+  lu.style.display = okUrl ? "" : "none"; if (okUrl) lu.href = lg.url;
+  document.getElementById("loginCodeBox").style.display = lg.on ? "" : "none";
+  document.getElementById("loginBtn").className = bad ? "btn" : "btn ghost";
+  if (wasLogin && !lg.on && lg.msg) toast(lg.msg);
+  wasLogin = !!lg.on;
   document.getElementById("nextBtn").style.display = !run && !s.paused && s.timers.some(t => s.stages.some(x => x.type === t.type)) ? "" : "none";
   const pb = document.getElementById("pauseBtn");
   pb.textContent = s.paused ? "Bật lại agent" : "Dừng agent";
   pb.className = s.paused ? "btn" : "btn ghost";
 }
 
+let wasLogin = false;
 function toast(msg) {
   const t = document.getElementById("toast"); t.textContent = msg; t.style.display = "block";
   clearTimeout(toast.h); toast.h = setTimeout(() => t.style.display = "none", 5000);
@@ -460,12 +479,12 @@ function confirmBox(text) {   // không dùng confirm(): trình duyệt trong ap
     box.onclick = e => { if (e.target === box) done(false); };
   });
 }
-async function act(kind, run, ask, btn) {
-  if (!(await confirmBox(ask))) return;
+async function act(kind, run, ask, btn, code) {
+  if (ask && !(await confirmBox(ask))) return;
   if (btn) btn.disabled = true;
   try {
     const r = await fetch("/api/action", { method: "POST", headers: { "Content-Type": "application/json", "X-Agent": "1" },
-                                          body: JSON.stringify({ act: kind, run }) });
+                                          body: JSON.stringify({ act: kind, run, code }) });
     toast(r.ok ? (await r.json()).msg : "Không gửi được (" + r.status + ")");
   } catch (e) { toast("Mất kết nối tới agent.py web"); }
   if (btn) btn.disabled = false;
@@ -474,6 +493,13 @@ async function act(kind, run, ask, btn) {
 document.getElementById("nextBtn").onclick = e =>
   act("next", null, "Không chờ hết giờ nghỉ — chạy việc tiếp theo của vòng ngay bây giờ?", e.target);
 
+document.getElementById("loginBtn").onclick = async e => {
+  await act("claude_login", null, "Mở trang đăng nhập Claude? Anh tự đăng nhập trên trang đó.", e.target);
+};
+document.getElementById("loginSend").onclick = async e => {
+  const i = document.getElementById("loginCode"), v = i.value.trim(); i.value = "";
+  if (v) { await act("claude_code", null, "", e.target, v); setTimeout(refresh, 6000); }
+};
 document.getElementById("pauseBtn").onclick = e => state && state.paused
   ? act("resume", null, "Bật lại agent — tự chạy việc theo vòng như cũ?", e.target)
   : act("pause", null, "Dừng agent tự chạy? Việc đang chạy dở (nếu có) sẽ làm cho xong rồi đứng yên, tới khi anh bấm Bật lại.", e.target);
@@ -490,6 +516,7 @@ async function refresh() {
 }
 refresh().then(show);
 setInterval(refresh, 15000);
+setInterval(() => wasLogin && refresh(), 3000);   // đang chờ đăng nhập → xem lại nhanh hơn
 </script>
 </body>
 </html>

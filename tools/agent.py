@@ -768,6 +768,12 @@ def _work(c, force=False):
     if wait:
         summary = f"Gói Claude hết lượt, {wait:%H:%M %d/%m} tự làm tiếp."
         queue_msg(c, "alert", summary + " Bài đã hẹn giờ vẫn lên bình thường.")
+    auth = not ok and not wait and bool(AUTH_ERR.search(summary))   # Claude hết phiên đăng nhập → chờ anh, không tính là 1 lần thử
+    if ok:
+        c.execute("DELETE FROM kv WHERE k='claude_bad'")
+    elif auth and c.execute("INSERT OR IGNORE INTO kv VALUES('claude_bad',?)", (NOW().isoformat(),)).rowcount:
+        queue_msg(c, "alert", "Claude hết phiên đăng nhập, agent không làm việc được. Mở trang theo dõi, bấm \"Đăng nhập lại Claude\".",
+                  urgent=1)
     note(("■ Xong: " if ok else "⏸ " if wait else "✖ Lỗi: ") + summary.replace("\n", " ")[:200], sid)
     log(("OK " if ok else "LỖI ") + summary.replace("\n", " ")[:400])
     if ok:
@@ -776,6 +782,9 @@ def _work(c, force=False):
     elif wait:
         c.execute(f"UPDATE events SET status='pending', tries=tries-1, ready=? WHERE id IN ({','.join('?' * len(ids))})",
                   [wait.isoformat()] + ids)
+    elif auth:
+        c.execute(f"UPDATE events SET status='pending', tries=tries-1, ready=? WHERE id IN ({','.join('?' * len(ids))})",
+                  [(NOW() + dt.timedelta(minutes=30)).isoformat()] + ids)
     else:  # thử lại lần sau; hỏng 3 lần → bỏ và báo anh
         c.execute(f"UPDATE events SET status=CASE WHEN tries>=3 THEN 'failed' ELSE 'pending' END, "
                   f"ready=? WHERE id IN ({','.join('?' * len(ids))})",
@@ -892,8 +901,84 @@ def paused(c):
     return (c.execute("SELECT v FROM kv WHERE k='paused'").fetchone() or [None])[0]
 
 
-def do_action(act, run_id=None):
-    """Nút trên trang theo dõi. Chỉ đụng tới hàng đợi của agent, không làm gì ngoài máy."""
+# ---------- đăng nhập lại Claude từ trang theo dõi (anh giao 31/12/2026) ----------
+# Chỉ chạy khi ANH bấm nút: `claude auth login` mở trang đăng nhập, anh tự đăng nhập. Agent không bao giờ gọi các hàm này.
+AUTH_ERR = re.compile(r"failed to authenticate|oauth (session|token)[^.]{0,30}expired|not logged in|please run /login", re.I)
+LOGIN = {"proc": None, "url": None, "msg": ""}
+
+
+def claude_exe():
+    return shutil.which("claude") or str(Path.home() / ".local/bin/claude.exe")
+
+
+def claude_logged_in():
+    try:
+        r = subprocess.run([claude_exe(), "auth", "status"], capture_output=True, text=True, encoding="utf-8",
+                           timeout=30, creationflags=NOWIN, stdin=subprocess.DEVNULL)
+        return bool(json.loads(r.stdout or "{}").get("loggedIn"))
+    except Exception:  # noqa: BLE001
+        return False
+
+
+def _login_watch(p, ready):
+    """Đọc link từ lệnh đăng nhập, chờ nó xong rồi kiểm lại trạng thái thật."""
+    import threading
+    killer = threading.Timer(600, p.kill)      # 10 phút không đăng nhập xong → huỷ
+    killer.start()
+    for line in p.stdout:
+        m = re.search(r"https://\S+", line)
+        if m and not LOGIN["url"] and LOGIN["proc"] is p:
+            LOGIN["url"] = m.group(0)
+            ready.set()
+    p.wait()
+    killer.cancel()
+    ready.set()
+    if LOGIN["proc"] is not p:                 # đã bấm lại, lượt này bỏ
+        return
+    ok = p.returncode == 0 and claude_logged_in()
+    LOGIN.update(proc=None, url=None,
+                 msg="Đăng nhập Claude xong. Bấm \"Chạy lại\" ở việc bị lỗi." if ok
+                 else "Chưa đăng nhập được, bấm nút làm lại.")
+    if ok:
+        c = db()
+        c.execute("DELETE FROM kv WHERE k='claude_bad'")
+        c.commit()
+    note("👆 Anh đăng nhập lại Claude: " + ("xong" if ok else "chưa được"))
+
+
+def claude_login():
+    import threading
+    old = LOGIN["proc"]
+    LOGIN.update(proc=None, url=None, msg="")
+    if old and old.poll() is None:
+        old.kill()
+    p = subprocess.Popen([claude_exe(), "auth", "login"], stdin=subprocess.PIPE, stdout=subprocess.PIPE,
+                         stderr=subprocess.STDOUT, text=True, encoding="utf-8", errors="replace", creationflags=NOWIN)
+    LOGIN["proc"] = p
+    ready = threading.Event()
+    threading.Thread(target=_login_watch, args=(p, ready), daemon=True).start()
+    ready.wait(15)
+    return "Đã mở trang đăng nhập Claude." if LOGIN["url"] else "Chưa lấy được link đăng nhập, bấm lại lần nữa."
+
+
+def claude_code(code):
+    """Mã anh dán từ trang đăng nhập (khi đăng nhập bằng điện thoại). Không ghi mã vào đâu cả."""
+    p, code = LOGIN["proc"], code.strip()
+    if not p or p.poll() is not None:
+        return "Lượt đăng nhập này đã hết, bấm nút làm lại."
+    if not re.fullmatch(r"[\w#.~-]{10,1000}", code):
+        return "Mã không đúng dạng, chép lại nguyên mã."
+    p.stdin.write(code + "\n")
+    p.stdin.flush()
+    return "Đã gửi mã, chờ vài giây."
+
+
+def do_action(act, run_id=None, code=""):
+    """Nút trên trang theo dõi. Chỉ đụng tới hàng đợi của agent, không làm gì ngoài máy (trừ nút đăng nhập lại Claude)."""
+    if act == "claude_login":
+        return claude_login()
+    if act == "claude_code":
+        return claude_code(code)
     c = db()
     lock = LOCK.exists() and pid_alive((json.loads(LOCK.read_text() or "{}") or {}).get("pid", 0))
     if act == "pause":
@@ -1004,6 +1089,8 @@ def web_state(nr=5, nl=10):
     return {
         "now": NOW().isoformat(), "gap": CYCLE_GAP, "paused": paused(c),
         "auth_bad": (c.execute("SELECT v FROM kv WHERE k='auth_bad'").fetchone() or [None])[0],
+        "claude_bad": (c.execute("SELECT v FROM kv WHERE k='claude_bad'").fetchone() or [None])[0],
+        "login": {"on": LOGIN["proc"] is not None, "url": LOGIN["url"], "msg": LOGIN["msg"]},
         "stages": [{"type": t, "team": STAGE_LABEL[t][0], "name": STAGE_LABEL[t][1]} for t in CYCLE_TYPES],
         "rounds": rounds, "runs": runs, "running": lock,
         "total_rounds": c.execute("SELECT COUNT(*) FROM rounds").fetchone()[0],
@@ -1097,7 +1184,8 @@ def serve(port):
             try:
                 n = min(int(self.headers.get("Content-Length") or 0), 4096)
                 body = json.loads(self.rfile.read(n) or "{}")
-                msg = do_action(str(body.get("act", "")), int(body["run"]) if body.get("run") else None)
+                msg = do_action(str(body.get("act", "")), int(body["run"]) if body.get("run") else None,
+                                str(body.get("code") or ""))
                 self.send(json.dumps({"msg": msg}, ensure_ascii=False), "application/json")
             except Exception as e:  # noqa: BLE001
                 self.send(json.dumps({"msg": f"Lỗi: {e}"}, ensure_ascii=False), "application/json")
