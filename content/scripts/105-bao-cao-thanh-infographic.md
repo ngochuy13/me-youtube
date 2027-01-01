@@ -6,7 +6,7 @@ tags: #Shorts #GeminiCanvas #MeoAI
 tool: Gemini Canvas (gemini.google.com), bản miễn phí mọi gói
 theme: dem
 style: anim
-tested: Gemini Canvas bản web miễn phí, 01/01/2027 — tự thử THẬT qua Chrome (dấu cộng > Các công cụ khác > Canvas), dán báo cáo mẫu (quán cà phê giả định, dữ liệu giả) kèm câu lệnh, AI ra đúng 1 trang Infographic khớp số liệu đã dán trong khoảng 20 giây
+tested: Qwen3 8B chạy trên máy (tools/try_prompt.py), 01/01/2027 — câu trả lời thật ở content/tested/105-bao-cao-thanh-infographic.md
 ---
 
 ## hook

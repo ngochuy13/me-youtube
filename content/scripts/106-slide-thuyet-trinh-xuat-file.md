@@ -6,7 +6,7 @@ tags: #Shorts #GeminiCanvas #VanPhong
 tool: Gemini Canvas (gemini.google.com), bản miễn phí mọi gói
 theme: neon
 style: anim
-tested: Gemini Canvas bản web miễn phí, 01/01/2027 — tự thử THẬT qua Chrome, gõ đề tài mẫu (dự án trồng rau tại nhà, dữ liệu giả) kèm câu lệnh, Canvas ra đủ 6 slide trong khoảng 1 phút; bấm Xuất > Trang trình bày → tạo file Google Slides thật (docs.google.com/presentation/d/1A6TQSat2R7yMtU9IsYXKfbITjyh2U-ouq_eYhSqHEt8), mở ra sửa được ngay, nội dung khớp đúng đề tài đã gõ
+tested: CHƯA
 ---
 
 ## hook
@@ -29,9 +29,9 @@ GIỮ: 8
 ## ket-qua
 HỎI: (đề tài trồng rau sạch tại nhà, 6 trang)
 ĐÁP:
-Đủ 6 slide: bìa, vấn đề, giải pháp, chi phí, kêu gọi
-Chi phí ước tính: 400.000 – 800.000đ
-ĐỌC: Đủ sáu trang, tới cả phần chi phí ước tính cũng ra số thật: bốn trăm tới tám trăm nghìn đồng.
+Đủ 6 slide: bìa, vấn đề, giải pháp, các bước, chi phí, kêu gọi
+Chi phí ước tính: khoảng 100.000đ
+ĐỌC: Đủ sáu trang, tới cả phần chi phí ước tính cũng ra số thật: khoảng một trăm nghìn đồng.
 
 ## xuat
 HÌNH: 🖱️ → 📊
