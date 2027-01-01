@@ -1,19 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 27/12 09:48 [2fa9d6b4] ■ Xong: Xong vòng này: sự kiện `pipe_posted` bài 104 là bản trùng — đã xử lý đủ cả 3 nền tảng từ phiên trước (FB hẹn giờ thành công, TikTok bị chặn vì hàng đợi MAX 30 đã ghi vào calendar/board). Không làm lại
-- 27/12 09:57 ⏸ Ngưng làm bài mới tới 09/01/2027, dồn sức sửa mở đầu; bài đã hẹn giờ vẫn lên
-- 27/12 10:16 ⏭ Bỏ qua Xu hướng — script đã làm, 0 token Claude: xu hướng đã tra lúc 23:46 (Claude kiểm lại sau 167 giờ) (không mở Claude, 0 token)
-- 27/12 10:16 ⏭ Hẹn mkt_report lúc 10:16
-- 27/12 10:16 ⏭ Bỏ qua Số liệu — script đã làm, 0 token Claude: số liệu đã gom lúc 08:59 (Claude kiểm lại sau 167 giờ) (không mở Claude, 0 token)
-- 27/12 10:16 ⏭ Hẹn mkt_comments lúc 10:16
-- 27/12 10:16 ⏭ Bỏ qua Bình luận — script đã làm, 0 token Claude: YouTube không có bình luận mới chưa trả lời (Claude kiểm lại sau 52 giờ) (không mở Claude, 0 token)
-- 27/12 10:16 ⏭ Hẹn content_make lúc 10:16
-- 27/12 10:16 ⏭ Bỏ qua Sản xuất — ngưng làm bài mới tới 09/01/2027 (anh duyệt 27/12), dồn sức sửa mở đầu (không mở Claude, 0 token)
-- 27/12 10:16 ⏭ Hẹn content_optimize lúc 10:16
-- 27/12 10:16 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $29.2 (mức ngày $27), để dành cho làm bài (không mở Claude, 0 token)
-- 27/12 10:16 ⏭ Hẹn mkt_trend lúc 11:16
-- 27/12 11:31 ⏭ Bỏ qua Xu hướng — script đã làm, 0 token Claude: xu hướng đã tra lúc 23:46 (Claude kiểm lại sau 165 giờ) (không mở Claude, 0 token)
-- 27/12 11:31 ⏭ Hẹn mkt_report lúc 11:31
 - 27/12 11:31 ⏭ Bỏ qua Số liệu — script đã làm, 0 token Claude: số liệu đã gom lúc 08:59 (Claude kiểm lại sau 166 giờ) (không mở Claude, 0 token)
 - 27/12 11:31 ⏭ Hẹn mkt_comments lúc 11:31
 - 27/12 11:31 ⏭ Bỏ qua Bình luận — script đã làm, 0 token Claude: YouTube không có bình luận mới chưa trả lời (Claude kiểm lại sau 51 giờ) (không mở Claude, 0 token)
@@ -80,3 +66,17 @@
 - 31/12 21:53 [73bc943b] Xong vong nay: su kien content_optimize bi bo qua lan 2 (giong het ly do vong 29/12) vi kenh van DONG tu 27/12 chieu. Khong co viec nao khac trong hang doi luc nay.
 - 31/12 21:54 [73bc943b] ■ Xong: Xong vòng này: sự kiện `content_optimize` bị **bỏ qua** vì lặp lại y hệt quyết định vòng 29/12 — chỉ thị "sửa mở đầu" vẫn là chỉ thị từ trước lúc ĐÓNG KÊNH (27/12 chiều), bị CLAUDE.md mới nhất ghi đè.
 - 31/12 21:54 ⏭ Hẹn mkt_trend lúc 22:54
+- 01/01 11:43 ⏭ Bỏ qua Xu hướng — script đã làm, 0 token Claude: tra được 24 tin mới nhưng model tóm tắt lỗi: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it> (Claude kiểm lại sau 99 giờ) (không mở Claude, 0 token)
+- 01/01 11:43 ⏭ Hẹn mkt_report lúc 11:43
+- 01/01 11:43 [6303abc9] ▶ Bắt đầu (mkt_report, haiku)
+- 01/01 11:49 [6303abc9] ■ Xong:  công ty — review trước ký 4. Bài 108 (21:30): Khiếu nại sai sót lương/phụ cấp — Gemini kiểm + gợi thư  **Cần anh:** 1. Chạy `.venv\Scripts\python.exe tools\scout.py checked 53` để đánh dấu bài 53 xử 
+- 01/01 11:49 ⏭ Hẹn mkt_comments lúc 11:49
+- 01/01 11:49 ⏭ Bỏ qua Bình luận — script đã làm, 0 token Claude: YouTube không có bình luận mới chưa trả lời (Claude kiểm lại sau 3 giờ) (không mở Claude, 0 token)
+- 01/01 11:49 ⏭ Hẹn content_make lúc 11:49
+- 01/01 11:49 ⏭ Bỏ qua Sản xuất — ngưng làm bài mới tới 09/01/2027 (anh duyệt 27/12), dồn sức sửa mở đầu (không mở Claude, 0 token)
+- 01/01 11:49 ⏭ Hẹn content_optimize lúc 11:49
+- 01/01 11:49 ⏭ Bỏ qua Tối ưu — vừa chạy 14 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
+- 01/01 11:49 ⏭ Hẹn mkt_trend lúc 12:49
+- 01/01 11:54 ▶ Làm bài mới trở lại
+- 01/01 11:55 [46a5d40b] ▶ Bắt đầu (mkt_trend, sonnet)
+- 01/01 11:59 [46a5d40b] Xu huong 01/01: WebSearch loai Gemini Ask Maps+Music (chi app di dong) va Gemini Student Offer (het han 31/12); them bai 105 (Gemini Canvas -> infographic), 106 (Canvas -> slide that), 107 (AI Hay VN) vao calendar.md, cap nhat research.md + brief.md. scout.py trend-done.

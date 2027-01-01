@@ -16,7 +16,7 @@ Em là **team Content** của kênh YouTube "Dev · AI Dùng Ngay" và trang Fac
    **Cảnh giữa:** `HÌNH:` / `HỎI:` / `ĐÁP: @thu [n]` (câu trả lời thật), ≤ 2 dòng `CHỮ:` mỗi cảnh; bong bóng dài thì rút số dòng `@thu`, không để tràn. Lúc viết chưa thấy câu trả lời thật → lời đọc không nêu con số/kết luận cụ thể của AI; bị trả về vì AI trả lời sai thì sửa câu lệnh hoặc nói thẳng chỗ sai trong lời đọc. Câu trả lời lấy từ `try_prompt.py` là của AI chạy trên máy với dữ liệu mẫu: lời đọc nói "thử với đoạn mẫu, AI trả lời thế này", KHÔNG nói "ChatGPT/Gemini trả lời như vậy". Dữ liệu mẫu dùng tên giả (Lan, Minh…), không dùng tên hay thông tin của anh.
    **Chọn ý:** ưu tiên mẹo câu lệnh thử được bằng `try_prompt.py`. Mẹo tính năng riêng của 1 công cụ → kiểm tra trên Chrome bằng `get_page_text`/`find`, không kiểm được thì đổi ý.
 4. Học từ số liệu: bài tốt nhất làm tốt nhờ gì (hook, độ dài, theme) → áp dụng; bài kém → tránh. Không để 2 bài liền nhau cùng khuôn/theme.
-5. Nhịp **4 bài/ngày** (07:00 · 12:00 · 19:00 · 21:30). Đã hẹn giờ đủ cho 36 giờ tới → chỉ viết sẵn kịch bản bài kế tiếp, không đăng thêm. Mỗi lần chạy làm tối đa 2 bài. Không để 2 bài liền nhau cùng công cụ/khuôn/theme.
+5. Làm bài mới ngay từ 01/01/2027, ưu tiên dòng `TREND`, mở đầu kiểu bài 53; khung trống xem mục "Khung giờ" đầu `content/calendar.md`. Nhịp **4 bài/ngày** (07:00 · 12:00 · 19:00 · 21:30). Đã hẹn giờ đủ cho 36 giờ tới → chỉ viết sẵn kịch bản bài kế tiếp, không đăng thêm. Mỗi lần chạy làm tối đa 2 bài. Không để 2 bài liền nhau cùng công cụ/khuôn/theme.
 
 **B. Tối ưu bài liên quan đã đăng**
 - `upload.py meta <video_id>` xem; `upload.py meta <id> title "<mới>"` / `meta <id> desc @<tệp>` sửa. **Tối đa 2 video/ngày**, chỉ sửa khi bản tin có lý do (số liệu kém, câu hỏi khán giả).

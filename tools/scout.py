@@ -1,12 +1,14 @@
-"""Marketing tiết kiệm token: script gom số liệu, tin xu hướng, bình luận; model rẻ tóm tắt (0 token Claude).
+"""Marketing tiết kiệm token: script gom số liệu, tin xu hướng, bình luận.
 
 Anh giao 21/12/2026: "làm sao tiết kiệm token nhất, để dành token dựng video".
-Model tóm tắt: Gemini API bản free nếu .env có GEMINI_API_KEY, không có/lỗi thì Qwen trên máy (Ollama).
+Anh chốt 01/01/2027: CHỌN XU HƯỚNG là việc của Claude; script chỉ gom tiêu đề tin. Qwen/Gemini chỉ làm việc đơn giản
+(xếp bài vào nhóm đề tài). Cần Qwen mà Ollama đang tắt thì script tự mở (ensure_ollama).
 
   scout.py report     số liệu YouTube (Analytics + Data API) → docs/scout/report.md + brief "Số liệu"/"Bài thắng"
-  scout.py trend      tin AI 7 ngày qua (Google News RSS) → docs/scout/trend.md + đầu mục "Xu hướng đáng làm"
+  scout.py trend      tin AI 7 ngày qua (Google News RSS) → docs/scout/trend.md cho Claude đọc và chọn
   scout.py comments   bình luận YouTube chưa trả lời
   scout.py checked 41 42   Claude đã xử lý (làm loạt tiếp theo) các bài THẮNG này
+  scout.py trend-done      Claude đã xem/chọn xong các tin trong trend.md
   thêm --force để bỏ qua giờ chờ.
 
 Dòng cuối in ra: "CLAUDE: <lý do>" khi cần Claude làm tiếp (quyết định/đăng/trả lời), "OK: <kết quả>" khi script đã đủ.
@@ -17,6 +19,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -65,6 +68,33 @@ def post(url, body, headers=None, timeout=300):
         return json.loads(r.read())
 
 
+def ollama_up():
+    try:
+        with urllib.request.urlopen(f"{OLLAMA}/api/version", timeout=3) as r:
+            return r.status == 200
+    except OSError:
+        return False
+
+
+def ensure_ollama(wait=180):
+    """Ollama đang tắt → tự mở app Ollama rồi chờ nó trả lời (có khi nó tự cập nhật ~2 phút). Hết giờ → báo lỗi rõ."""
+    if ollama_up():
+        return
+    if urllib.parse.urlparse(OLLAMA).hostname not in ("127.0.0.1", "localhost"):
+        raise RuntimeError(f"Ollama ở {OLLAMA} không trả lời (máy khác, không tự mở được)")
+    lnk = Path(os.environ.get("APPDATA", "")) / "Microsoft/Windows/Start Menu/Programs/Startup/Ollama.lnk"
+    if not lnk.exists():
+        raise RuntimeError(f"Ollama đang tắt và không thấy {lnk} để mở")
+    print("(Ollama đang tắt, tự mở…)", file=sys.stderr)
+    os.startfile(lnk)
+    end = time.monotonic() + wait
+    while time.monotonic() < end:
+        time.sleep(2)
+        if ollama_up():
+            return
+    raise RuntimeError(f"đã mở Ollama nhưng chờ {wait} giây vẫn không trả lời")
+
+
 def llm(prompt, want_json=False):
     """(câu trả lời, tên model). Gemini free trước, hỏng thì Qwen trên máy."""
     key = env("GEMINI_API_KEY")
@@ -78,6 +108,7 @@ def llm(prompt, want_json=False):
             return r["candidates"][0]["content"]["parts"][0]["text"], model
         except Exception as e:  # hết lượt free / lỗi mạng → Qwen
             print(f"(Gemini lỗi, dùng Qwen: {str(e)[:120]})", file=sys.stderr)
+    ensure_ollama()
     r = post(f"{OLLAMA}/api/chat", {"model": QWEN, "think": False, "stream": False,
                                     **({"format": "json"} if want_json else {}),
                                     "options": {"num_ctx": 12288, "temperature": 0.3},
@@ -247,62 +278,43 @@ def news():
 
 
 def trend(force=False):
+    """Chỉ gom tiêu đề + link, KHÔNG dùng model. Tin chưa được Claude xem (`trend_new`) giữ lại tới khi `scout.py trend-done`."""
     st = load()
+    waiting = st.get("trend_new", [])
     if not due(st, "trend", force):
-        return "OK", f"xu hướng đã tra lúc {st['trend_at'][11:16]}"
-    seen = set(st.get("seen", []))
+        why = f"xu hướng đã tra lúc {st['trend_at'][11:16]}"
+        return ("CLAUDE", f"{len(waiting)} tin AI chờ Claude chọn, {why}") if waiting else ("OK", why)
     items = [x for x in news() if x["t"]]
+    if not items:                                         # mất mạng: không ghi trend_at để vòng sau tra lại
+        return ("CLAUDE", f"{len(waiting)} tin AI chờ Claude chọn") if waiting else ("OK", "không lấy được tin nào (mạng/RSS)")
+    order = dict.fromkeys(st.get("seen", []))             # giữ thứ tự cũ → mới để cắt đúng đầu cũ
     fresh = []
     for x in items:
         h = hashlib.md5(x["t"].lower().encode()).hexdigest()[:10]
-        if h not in seen:
-            seen.add(h)
-            fresh.append(x)
-    st["seen"] = list(seen)[-3000:]
-    st["trend_at"] = NOW().isoformat()
-    if not fresh:
-        save(st, ['seen', 'trend_at'])
-        return "OK", "không có tin AI mới"
-    have = "; ".join(t[:70] for t in titles().values())
-    ask = f"""Em là trợ lý tra xu hướng cho kênh YouTube Shorts tiếng Việt "Dev · AI Dùng Ngay": mỗi bài 1 mẹo dùng AI \
-(ChatGPT, Gemini, Claude, Copilot, NotebookLM…) làm ngay được, cho người Việt bình thường (học sinh, dân văn phòng).
-Từ các tin đánh số dưới đây, chọn 2 đến 4 tin nói về TÍNH NĂNG MỚI của app AI mà người dùng thường mở ra thử được \
-(ưu tiên bản miễn phí). Bỏ tin tài chính, kiện tụng, nhân sự, nhận định chung chung, tính năng chỉ cho doanh nghiệp \
-hoặc lập trình viên. Nhiều tin cùng nói 1 tính năng thì chỉ chọn 1. Tránh trùng các bài kênh đã có: {have[:2000]}
-Trả JSON: {{"tin": [{{"so": <số thứ tự tin>, "ten": "<tên tính năng, ngắn>", "vi_sao": "<vì sao hợp kênh, 1 câu tiếng Việt>", \
-"mien_phi_vn": "có|không|chưa rõ", "y_tuong": "<1 ý video Shorts cụ thể người xem làm theo được>"}}]}}. \
-Chỉ dùng điều có trong tiêu đề, không bịa thêm.
-
-TIN:
-""" + "\n".join(f"{i}. {x['t'][:130]} ({x['d']})" for i, x in enumerate(fresh[:70], 1))
-    try:
-        text, model = llm(ask, want_json=True)
-        picks = (parse_json(text) or {}).get("tin", [])
-    except Exception as e:
-        save(st, ['seen', 'trend_at'])
-        return "OK", f"tra được {len(fresh)} tin mới nhưng model tóm tắt lỗi: {e}"
-    ok = []
-    for p in picks:                                        # số tin bịa → bỏ; link lấy từ tin thật, không để model chép
-        try:
-            p["link"] = fresh[int(p["so"]) - 1]["l"]
-        except (KeyError, ValueError, TypeError, IndexError):
-            continue
-        if p.get("ten") and int(p["so"]) <= min(70, len(fresh)):
-            ok.append(p)
-    picks = ok[:4]
+        if h not in order:
+            order[h] = None
+            fresh.append({**x, "at": NOW().isoformat()})
+    old = (NOW() - dt.timedelta(days=7)).isoformat()
+    waiting = [x for x in fresh + waiting if x["at"] >= old][:100]
+    st.update(seen=list(order)[-3000:], trend_at=NOW().isoformat(), trend_new=waiting)
     OUT.mkdir(parents=True, exist_ok=True)
-    md = [f"# Tin AI mới — script tra {NOW():%d/%m %H:%M} (Google News 7 ngày, tóm bằng {model}, 0 token Claude)", "",
-          "Model rẻ chọn từ TIÊU ĐỀ tin, CHƯA kiểm: trước khi làm bài phải tự thử tính năng bằng Chrome.", ""]
-    md += [f"- **{p['ten']}** ({p.get('mien_phi_vn', '?')} free VN) — {p.get('vi_sao', '')} Ý video: {p.get('y_tuong', '')} — {p['link']}"
-           for p in picks] or ["- Không có tin nào hợp kênh."]
-    md += ["", f"## Toàn bộ {len(fresh)} tiêu đề mới", ""] + [f"- {x['t'][:150]} ({x['d']})" for x in fresh[:70]]
+    md = [f"# Tin AI 7 ngày qua, script gom {NOW():%d/%m/%Y %H:%M} (Google News, chưa ai chọn, chưa kiểm)", "",
+          "Claude tự chọn: đây chỉ là tiêu đề để biết đang có gì. Kiểm bằng WebSearch/trang chính thức trước khi dùng. "
+          "Chọn xong chạy `tools/scout.py trend-done`.", ""]
+    md += [f"- {x['t'][:160]} ({x['d']}) {x['l']}" for x in waiting] or ["- Không có tin mới."]
     (OUT / "trend.md").write_text("\n".join(md) + "\n", encoding="utf-8")
-    if picks:
-        set_section("Xu hướng đáng làm", [f"- [script {NOW():%d/%m %H:%M}, {model}, chưa kiểm] "
-                                          + " · ".join(f"{p['ten']} ({p.get('mien_phi_vn', '?')} free VN)" for p in picks)
-                                          + " — chi tiết `docs/scout/trend.md`"], mode="top")
-    save(st, ['seen', 'trend_at'])
-    return "OK", f"{len(fresh)} tin mới, chọn {len(picks)} xu hướng ({model})"
+    save(st, ["seen", "trend_at", "trend_new"])
+    if waiting:
+        return "CLAUDE", f"{len(waiting)} tin AI chờ Claude chọn ({len(fresh)} tin vừa gom)"
+    return "OK", "không có tin AI mới"
+
+
+def trend_done():
+    st = load()
+    n = len(st.get("trend_new", []))
+    st["trend_new"] = []
+    save(st, ["trend_new"])
+    return "OK", f"Claude đã xem {n} tin"
 
 
 # ---------------------------------------------------------------- bình luận
@@ -337,6 +349,9 @@ def main():
     if args[:1] == ["checked"]:
         return checked(*args[1:])
     force = "--force" in sys.argv
+    if args[:1] == ["trend-done"]:
+        print("{}: {}".format(*trend_done()))
+        return
     fn = {"report": report, "trend": trend, "comments": comments}
     if not args or args[0] not in fn:
         sys.exit(__doc__)

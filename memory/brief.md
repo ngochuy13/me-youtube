@@ -1,9 +1,8 @@
 # Bản tin Marketing — 29/12 13:xx (lượt 4: anh bật lại agent sau khi đóng kênh 27/12, chỉ làm việc Xu hướng — nghiên cứu thuần, KHÔNG viết kịch bản/KHÔNG pipeline.py; các mục khác giữ nguyên lượt 3)
 
-## Xu hướng đáng làm (xếp theo ưu tiên — cập nhật 29/12: không có ứng viên mới đạt chuẩn, xem lượt 3 bên dưới để biết ưu tiên cũ)
-- [script 29/12 14:22, qwen3:8b, chưa kiểm] Chức năng không cần chạm (không free VN) · NotebookLM hỗ trợ học tập (chưa rõ free VN) — chi tiết `docs/scout/trend.md`
-- **MỚI 29/12 — KHÔNG CÓ Ý MỚI, không thêm dòng lịch nào:** 3 ứng viên của `docs/scout/trend.md` (script 27/12 12:48) đều loại: "Gemini cho Mac" = đúng tính năng Computer Use đã loại 3 lần trước (18,22,24/12 — chỉ chạy Mac, kênh demo Windows/Chrome); "Gemini trên CarPlay" = gắn phần cứng ô tô, không tự thử/quay qua Chrome được (lặp đúng lỗi "Gemini Live camera" đã bị huỷ 27/12 — không lặp lại); "3 app AI miễn phí thay ChatGPT" (WebSearch kiểm 1 lần) = toàn Gemini/Claude/Copilot/DeepSeek, đều là công cụ kênh đã dùng làm demo chính, ý này gần tin tức AI chung chung hơn là 1 mẹo cụ thể mới → loại. Tab Nghiên cứu Studio (29/12): vẫn chỉ gợi ý kênh dev/AI lớn cùng ngách (Claude Duet, Skydive, GPT-6.3 Astra, Gemini Helium), không có từ khoá tìm kiếm riêng của khán giả kênh — không đổi ưu tiên. Chi tiết: `docs/research.md` mục Trend 29/12.
-- **Nhắc: kênh đang ĐÓNG (quyết định 27/12)** — dù có ứng viên hợp cũng chỉ ghi vào kho ý tưởng/nghiên cứu, không viết kịch bản, không pipeline.py cho tới khi anh bảo mở lại.
+## Xu hướng đáng làm (xếp theo ưu tiên — cập nhật 01/01/2027: 2 ý mới ĐÃ THÊM bài 105-107, xem lượt 3 bên dưới để biết ưu tiên cũ)
+- **MỚI 01/01/2027 — ĐÃ THÊM BÀI 105, 106, 107 vào calendar (PM tự WebSearch, kênh mới mở lại, lịch hết sạch ý tưởng sau bài 104 09/01):** 24 tiêu đề Google News 7 ngày (`docs/scout/trend.md`) hầu hết là tin AI chung chung, không dùng được; loại "Gemini Ask Maps + Ask Music" (phải chuyền tay 2 app di động/Android Auto, không demo web được, giống lý do loại CarPlay/Mac trước) và "Gemini Student Offer" (hạn nhận đã hết 31/12/2026, qua ngày). 2 ý đạt chuẩn (free + VN + web + tự thử được): **Gemini Canvas** (free mọi gói, gemini.google.com, nút Create → Infographic/Slide thật) → bài 105 (báo cáo dài → infographic) + bài 106 (mô tả → trọn bộ slide, khác bài 89 chỉ dàn ý); **AI Hay** (ai-hay.vn, ứng dụng Việt Nam, hỏi-đáp kèm nguồn, 8 lượt free chưa đăng nhập) → bài 107 góc học tập. Cả 3 chưa tự thao tác qua Chrome — Content làm khi viết kịch bản. Chi tiết: `docs/research.md` mục Trend 01/01/2027.
+- **29/12 — KHÔNG CÓ Ý MỚI lúc đó:** 3 ứng viên của `docs/scout/trend.md` (script 27/12 12:48) đều loại: "Gemini cho Mac" = đúng tính năng Computer Use đã loại 3 lần trước (18,22,24/12 — chỉ chạy Mac, kênh demo Windows/Chrome); "Gemini trên CarPlay" = gắn phần cứng ô tô, không tự thử/quay qua Chrome được (lặp đúng lỗi "Gemini Live camera" đã bị huỷ 27/12 — không lặp lại); "3 app AI miễn phí thay ChatGPT" (WebSearch kiểm 1 lần) = toàn Gemini/Claude/Copilot/DeepSeek, đều là công cụ kênh đã dùng làm demo chính, ý này gần tin tức AI chung chung hơn là 1 mẹo cụ thể mới → loại. Tab Nghiên cứu Studio (29/12): vẫn chỉ gợi ý kênh dev/AI lớn cùng ngách (Claude Duet, Skydive, GPT-6.3 Astra, Gemini Helium), không có từ khoá tìm kiếm riêng của khán giả kênh — không đổi ưu tiên. Chi tiết: `docs/research.md` mục Trend 29/12.
 
 ## Xu hướng đáng làm — lượt 3 (27/12, giữ nguyên để tham khảo)
 - [script 27/12 12:48, qwen3:8b, chưa kiểm] Các ứng dụng AI miễn phí thay thế ChatGPT (có free VN) · Gemini cho Mac dùng miễn phí (có free VN) · Dùng Gemini trên CarPlay (chưa rõ free VN) — chi tiết `docs/scout/trend.md`
@@ -27,6 +26,7 @@
 - Lịch sau khi thêm bài 97-100: dòng "ý tưởng" sẵn sàng tăng từ 2 lên 6 (bài 95, 96, 97, 98, 99, 100); các dòng ý tưởng khác vẫn bị chặn (37/38/39 tạm dừng loạt khó nói, 40 chờ anh duyệt OAuth, 50 chờ anh đăng nhập Microsoft, 34 chờ số liệu bài 33) — Content/PM lưu ý vẫn cần bù thêm ý tưởng mới ở lượt sau nếu các chặn trên chưa gỡ.
 
 ## Bài thắng — cập nhật 26/12 (kiểm chéo FB/IG/TikTok cho bài 16, 41 + 4 bài đáng thử lại)
+- Script 01/01 11:43: BÀI THẮNG MỚI chờ Claude làm loạt tiếp theo: bài 53 (4 like, 0 bình luận / 506 view)
 - Script 31/12 19:33: BÀI THẮNG MỚI chờ Claude làm loạt tiếp theo: bài 53 (4 like, 0 bình luận / 506 view)
 - Script 29/12 14:22: BÀI THẮNG MỚI chờ Claude làm loạt tiếp theo: bài 53 (4 like, 0 bình luận / 509 view)
 - Script 27/12 08:59: BÀI THẮNG MỚI chờ Claude làm loạt tiếp theo: bài 53 (4 like, 0 bình luận / 506 view)
@@ -42,11 +42,11 @@
 - TB view/nhóm (TB kênh mới 203/bài): **ảnh 342 (4: 08,22,41,42)** mới nổi · học tập/tiếng Anh 386 (6: 15,16,18,21,44,45) · email khó nói 222 (5) · câu lệnh 54 (6) · Excel/bảng 24 (4). Bài view cao trong nhóm ảnh/học tập đăng sát ngày nhau → có thể do đợt đẩy, chưa chắc do đề tài.
 
 ## Số liệu
-- Script gom 31/12 19:33 (0 token), bảng đủ: `docs/scout/report.md`. Cả kênh: 40 phản ứng (40 like + 0 bình luận) / 8952 view = 0.45%.
+- Script gom 01/01 11:43 (0 token), bảng đủ: `docs/scout/report.md`. Cả kênh: 42 phản ứng (42 like + 0 bình luận) / 9411 view = 0.45%.
 - THẮNG (theo like + bình luận): bài 53 (4 like, 0 bình luận / 506 view), bài 16 (4 like, 0 bình luận / 673 view), bài 41 (3 like, 0 bình luận / 607 view)
-- Đáng thử lại: bài 45 (2 like, 0 bình luận / 109 view), bài 65 (2 like, 0 bình luận / 128 view), bài 04 (2 like, 0 bình luận / 205 view), bài 21 (2 like, 0 bình luận / 265 view), bài 51 (2 like, 0 bình luận / 315 view)
-- Có view mà không ai phản ứng: bài 50 (0 like, 0 bình luận / 246 view), bài 13 (0 like, 0 bình luận / 209 view), bài 67 (0 like, 0 bình luận / 190 view), bài 35 (0 like, 0 bình luận / 186 view), bài 30 (0 like, 0 bình luận / 166 view)
-- Phản ứng theo nhóm: ảnh 0.52% (10 phản ứng / 1916 view, 19 bài) · câu lệnh 0.52% (5 phản ứng / 969 view, 11 bài) · email/tin nhắn 0.51% (9 phản ứng / 1751 view, 15 bài) · khác 0.47% (10 phản ứng / 2145 view, 26 bài) · học tập/tiếng Anh 0.33% (6 phản ứng / 1803 view, 18 bài) · Excel/bảng 0.00% (0 phản ứng / 368 view, 7 bài)
+- Đáng thử lại: bài 45 (2 like, 0 bình luận / 109 view), bài 04 (2 like, 0 bình luận / 205 view), bài 21 (2 like, 0 bình luận / 265 view), bài 51 (2 like, 0 bình luận / 315 view)
+- Có view mà không ai phản ứng: bài 50 (0 like, 0 bình luận / 248 view), bài 13 (0 like, 0 bình luận / 209 view), bài 67 (0 like, 0 bình luận / 192 view), bài 35 (0 like, 0 bình luận / 186 view), bài 30 (0 like, 0 bình luận / 166 view)
+- Phản ứng theo nhóm: ảnh 0.52% (10 phản ứng / 1920 view, 19 bài) · câu lệnh 0.51% (5 phản ứng / 974 view, 11 bài) · email/tin nhắn 0.51% (9 phản ứng / 1778 view, 15 bài) · khác 0.47% (12 phản ứng / 2564 view, 26 bài) · học tập/tiếng Anh 0.33% (6 phản ứng / 1807 view, 18 bài) · Excel/bảng 0.00% (0 phản ứng / 368 view, 7 bài)
 
 ## Khán giả hỏi gì (từ bình luận)
 - Kiểm lại 21/12 13:28 (cách lần trước ~3 ngày, sau khi bài 41/42/44 lên trăm view và bài 45 mới đăng): **vẫn không đổi** — 0 bình luận khán giả thật cần trả lời trên cả 4 nền tảng, dù view đã tăng mạnh.

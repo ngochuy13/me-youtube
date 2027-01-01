@@ -144,6 +144,7 @@ Không bài nào được đăng chỉ để đủ số. Trước khi đăng, t�
 - 24/12/2026: **Dây chuyền làm video** (anh: "Làm luôn dây chuyền đó đi", để tiết kiệm token): agent chỉ tìm xu hướng + viết kịch bản, rồi `tools/pipeline.py add <kịch bản>`; code lo từ thử câu lệnh tới hẹn giờ YouTube, 1 phiên AI riêng nghiệm thu trước khi lên. FB/TikTok vẫn làm bằng Chrome sau đó. Không dựng/đăng tay ngoài dây chuyền. Trước đó mỗi phiên Sản xuất tốn trung bình $4.87. Xem `playbooks/always-on.md`.
 - 27/12/2026: **Ngưng làm bài mới tới 09/01/2027 để sửa mở đầu** (94 bài, 6 sub, 0,48% phản ứng) — lấy bài 53 làm kiểu mẫu: câu hỏi đời thật → đáp án cụ thể. Bài đã hẹn giờ vẫn lên. Công tắc: `agent.py make-off`. **Mốc 31/01/2027**: bài mới trung bình < 500 view và kênh < 50 sub → đổi hướng.
 - 27/12/2026 (chiều): **ĐÓNG KÊNH** (anh quyết) — 47 bài công khai, 7.441 view, 36 like, 0 bình luận, 6 sub sau 19 ngày. Không làm bài mới, không sửa mở đầu; mốc 31/01/2027 bỏ. Bài đã hẹn giờ cứ để tự lên. Tác vụ Windows `AI-Dung-Ngay-Agent` và `AI-Dung-Ngay-Canh` đã tắt (Disabled), agent ở trạng thái dừng. Chỉ bật lại khi anh bảo.
+- 01/01/2027: **MỞ LẠI KÊNH** (anh quyết: "nên mở lại kênh đi, đừng đóng kênh nữa") — thay cho quyết định đóng kênh 27/12. Agent và canh lỗi chạy lại. Mốc 31/01/2027 có hiệu lực lại.
 
 ## Bản đồ repo
 
@@ -171,3 +172,4 @@ Không bài nào được đăng chỉ để đủ số. Trước khi đăng, t�
 | `tools/` | Công cụ dựng video, đăng bài |
 | `logs/journal.md` | Nhật ký hằng ngày |
 | `output/` | Video đã dựng (không commit) |
+- 01/01/2027 (trưa): **Làm bài mới ngay, mức chi agent về như trước 26/12** (anh: "chạy luôn từ bây giờ là video mới, theo xu hướng mới"; "hạn chế agent chạy, để dành token cho tao"; "hồi phục về lại trước 26/12, trước khi tao nói chạy full"). Bỏ mốc chờ 09/01. Mức chi $200 → **$105/tuần**, $20 → **$8/5 giờ**. Bài mới theo xu hướng, kiểu hoạt hình, mở đầu kiểu bài 53; khung giờ ở đầu `content/calendar.md`. **Tìm + chọn xu hướng do Claude làm**, Qwen chỉ làm việc đơn giản, script tự mở Ollama khi cần.

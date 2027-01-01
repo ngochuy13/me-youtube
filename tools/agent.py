@@ -67,13 +67,16 @@ BATCH_DELAY = {"user": 0, "answer": 0}
 # xong việc 5 thì nghỉ CYCLE_GAP phút rồi mới bắt đầu vòng mới.
 CYCLE_GAP = int(os.environ.get("AGENT_GAP_MIN", "60"))
 CYCLE = [
-    ("mkt_trend", "Giao team MARKETING — việc 1 (Xu hướng, TUẦN 1 lần hoặc khi lịch sắp hết ý): tin AI 7 ngày qua script đã gom + "
-                  "chọn sẵn ở docs/scout/trend.md (0 token, model rẻ, CHƯA kiểm) → đọc tệp đó thay cho WebSearch (chỉ WebSearch tối đa "
-                  "1 lần để kiểm tin định chọn có ở VN/miễn phí không). Rồi Chrome mở YouTube Studio › Số liệu phân tích › tab Nghiên "
-                  "cứu (Research): đọc 'khán giả của bạn đang tìm gì' (get_page_text max_chars 4000, 1 lần, đóng tab). Ghi gọn vào "
-                  "docs/research.md mục Trend, cập nhật 'Xu hướng đáng làm' trong memory/brief.md. "
-                  "BẮT BUỘC có kết quả trong content/calendar.md: đưa 1–2 xu hướng dùng được miễn phí ở VN thành dòng 'ý tưởng' "
-                  "(ghi chú 'TREND dd/mm: <tên>'), kể cả khi lịch đã đủ ý; không có xu hướng nào hợp thì ghi rõ lý do vào brief."),
+    ("mkt_trend", "Giao team MARKETING — việc 1 (Xu hướng): EM TỰ TÌM VÀ TỰ CHỌN bằng WebSearch (anh chốt 01/01/2027: tìm xu "
+                  "hướng là việc của Claude, không giao model trên máy). Đọc docs/scout/trend.md (script chỉ gom tiêu đề 7 ngày, chưa ai "
+                  "chọn) để biết đang có gì, rồi WebSearch 3–5 lượt: tính năng AI mới ra, mẹo AI đang được xem nhiều, câu hỏi đời thật "
+                  "người Việt đang tìm dịp này. Ý nào định chọn phải kiểm ở nguồn chính thức/uy tín: còn đúng, MIỄN PHÍ, dùng được ở VN, trên "
+                  "web máy tính, thử được bằng 1 câu lệnh. Chrome mở YouTube Studio › Số liệu phân tích › tab Nghiên cứu 1 lần "
+                  "(get_page_text max_chars 4000, đóng tab). BẮT BUỘC có kết quả trong content/calendar.md: thêm 3–4 dòng 'ý tưởng' "
+                  "(ghi chú 'TREND dd/mm: <tên>' + link nguồn) vào khung trống gần nhất phía trước theo mục 'Khung giờ' đầu lịch, mở đầu "
+                  "theo kiểu bài 53 (câu hỏi đời thật → con số/điều cụ thể kiểm được). Ý nhạt thì thà thêm ít hơn và ghi lý do vào brief. "
+                  "Ghi gọn docs/research.md mục Trend (ngày + nguồn), cập nhật 'Xu hướng đáng làm' trong memory/brief.md. Xong chạy "
+                  "`tools/scout.py trend-done`."),
     ("mkt_report", "Giao team MARKETING — việc 2 (Số liệu): số liệu YouTube script đã gom sẵn ở docs/scout/report.md + mục 'Số liệu' "
                    "của brief (0 token) — KHÔNG chạy lại upload.py stats. CHẤM BÀI THEO LIKE + BÌNH LUẬN của người xem, KHÔNG theo view "
                    "(script đã xếp loại sẵn). Facebook/Instagram/TikTok xem 1 lần mỗi nơi, cũng ghi like + bình luận. XẾP LOẠI BÀI theo mục 'Xếp loại bài' trong .claude/agents/marketing.md (view cao mà không ai "
@@ -84,7 +87,8 @@ CYCLE = [
                      "Instagram, TikTok nếu được); gom câu hỏi khán giả; chốt 'Đề xuất cho Content' trong memory/brief.md "
                      "(đọc mục 'Số liệu' + 'Xu hướng' script đã cập nhật trong brief, không gom lại)."),
     ("content_make", "Giao team CONTENT — việc 4 (Sản xuất): theo memory/brief.md, chỉnh ý tưởng sắp tới trong lịch và SOẠN KỊCH "
-                     "BẢN (`style: anim`) cho 1–2 bài chưa hẹn giờ có giờ đăng gần nhất PHÍA TRƯỚC (ý tưởng quá giờ chỉ để lấp khung trống), "
+                     "BẢN (`style: anim`, mở đầu kiểu bài 53: câu hỏi đời thật → con số/điều cụ thể) cho 1–2 bài chưa hẹn giờ có giờ đăng gần "
+                     "nhất PHÍA TRƯỚC, ưu tiên dòng ghi chú `TREND` (ý tưởng quá giờ chỉ để lấp khung trống), "
                      "rồi `tools/pipeline.py add <kịch bản>` cho từng bài và KẾT THÚC. Dây chuyền tự thử câu lệnh, dựng, kiểm tra, "
                      "nghiệm thu, hẹn giờ YouTube rồi tự báo; KHÔNG chờ, KHÔNG tự dựng/đăng. Bài `pipeline.py status` báo KẸT thì bỏ qua, làm bài khác."),
     ("content_optimize", "Giao team CONTENT — việc 5 (Tối ưu): theo 'Bài cũ nên tối ưu' trong memory/brief.md, sửa tiêu đề/mô "
@@ -407,8 +411,10 @@ LEAN = ["--strict-mcp-config", "--disable-slash-commands", "--tools",
         "Bash,PowerShell,Read,Edit,Write,Glob,Grep,Agent,WebSearch,WebFetch,ToolSearch"]
 # Bước của vòng cách lần chạy THẬT trước ít nhất bấy nhiêu giờ mới đáng mở phiên Claude (0 = chỉ theo điều kiện riêng).
 STAGE_MIN_H = {"mkt_trend": 168, "mkt_report": 168, "mkt_comments": 72, "content_make": 0, "content_optimize": 20}
+TREND_LOW_H = 24         # lịch < IDEAS_MIN ý tưởng → tìm xu hướng sớm hơn, nhưng cách lần trước ít nhất bấy nhiêu giờ
+# 01/01/2027 (anh: "tìm xu hướng nên tìm bằng Claude"): mkt_trend luôn do Claude tìm + chọn, scout.py chỉ gom tiêu đề.
 # 21/12/2026 (anh: "tiết kiệm token nhất có thể, để dành dựng video"): việc Marketing gom bằng tools/scout.py trước
-# (API YouTube + Google News + Qwen trên máy/Gemini free, 0 token Claude); Claude chỉ mở khi script báo cần quyết định
+# (API YouTube + Google News; Qwen trên máy chỉ xếp nhóm đề tài, 0 token Claude); Claude chỉ mở khi script báo cần quyết định
 # (ứng viên thắng, bình luận cần trả lời) hoặc theo nhịp ở trên (Studio Research/FB/IG/TikTok không có API).
 
 
@@ -433,14 +439,18 @@ def hours_since_ok(c, typ):
 
 
 def calendar_ahead():
-    """(giờ đăng của bài sớm nhất chưa hẹn giờ, trạng thái của nó, số dòng "ý tưởng" còn lại) — đọc content/calendar.md."""
+    """(giờ đăng của bài sớm nhất chưa hẹn giờ, trạng thái của nó, số dòng "ý tưởng" còn lại) — đọc content/calendar.md.
+    Dòng "ý tưởng" đã quá giờ không tính: không thì vài ý cũ bị kẹt làm vòng nào cũng mở Claude."""
     first, ideas = None, 0
     for ln in (ROOT / "content/calendar.md").read_text(encoding="utf-8").splitlines():
         m = re.match(r"\|\s*\d+\s*\|\s*(\d\d/\d\d/\d{4} \d\d:\d\d)[^|]*\|[^|]*\|[^|]*\|\s*([^|]+?)\s*\|", ln)
         if not m or m[2] in ("đã hẹn giờ", "đã đăng"):
             continue
-        ideas += m[2] == "ý tưởng"
         when = dt.datetime.strptime(m[1], "%d/%m/%Y %H:%M")
+        if m[2] == "ý tưởng":
+            if when < NOW():
+                continue
+            ideas += 1
         if first is None or when < first[0]:
             first = (when, m[2])
     return (first or (None, None)) + (ideas,)
@@ -541,8 +551,8 @@ def sprint_next(c, worked):
 # khung 5 giờ, dùng chung với anh. Đo bằng cost ước tính của các phiên agent (đô API, chỉ để so tương đối).
 # 13/12/2026 anh: tuần này agent được dùng phần còn lại của gói tới thứ Ba (anh đi du lịch tới thứ Sáu) → 105.
 # 26/12/2026 anh duyệt nâng: 8 → 20 mỗi 5 giờ, 105 → 200 mỗi tuần (gói mới dùng 17% tuần mà agent phải đứng chờ).
-WEEK_USD = float(os.environ.get("AGENT_WEEK_USD", "200"))      # phần của agent trong 1 tuần hạn mức
-WINDOW_USD = float(os.environ.get("AGENT_5H_USD", "20"))       # tối đa trong 5 giờ gần nhất, chừa khung cho anh
+WEEK_USD = float(os.environ.get("AGENT_WEEK_USD", "105"))      # phần của agent trong 1 tuần hạn mức
+WINDOW_USD = float(os.environ.get("AGENT_5H_USD", "8"))       # tối đa trong 5 giờ gần nhất, chừa khung cho anh
 RESET_WD, RESET_H = 3, 4                                       # thứ Năm 04:00
 
 
@@ -604,9 +614,13 @@ def gate(c, typ):
             return f"ngưng làm bài mới tới {until:%d/%m/%Y} (anh duyệt 27/12), dồn sức sửa mở đầu"
         if typ in ("mkt_trend", "mkt_report", "mkt_comments"):
             need, why = scout({"mkt_trend": "trend", "mkt_report": "report", "mkt_comments": "comments"}[typ])
-            low = typ == "mkt_trend" and calendar_ahead()[2] < IDEAS_MIN and not make_off(c)
-            if not (need or low or h >= STAGE_MIN_H[typ]):
-                return f"script đã làm, 0 token Claude: {why} (Claude kiểm lại sau {STAGE_MIN_H[typ] - h:.0f} giờ)"
+            min_h = STAGE_MIN_H[typ]
+            if typ == "mkt_trend":      # tin mới gần như lúc nào cũng có → đi theo nhịp giờ, không theo cờ CLAUDE của script
+                need = False
+                if calendar_ahead()[2] < IDEAS_MIN and not make_off(c):
+                    min_h = TREND_LOW_H
+            if not (need or h >= min_h):
+                return f"{why} (Claude làm lại sau {max(min_h - h, 0):.0f} giờ)"
         if (b := budget_gate(c, typ)):
             return b
         if typ == "content_make":
