@@ -1,7 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 27/12 09:48 [2fa9d6b4] ▶ Bắt đầu (pipe_posted, sonnet)
-- 27/12 09:48 [2fa9d6b4] bai 104: su kien pipe_posted nay TRUNG voi viec da xong trong phien truoc (119a74e8) - FB da hen 09/01 21:30 (xac nhan that), TikTok bi chan MAX 30 bai (da ghi calendar + board). Bo qua, khong lam lai, khong dang trung. Cho timer check_stats 28/12 09:46 kiem hang doi TikTok.
 - 27/12 09:48 [2fa9d6b4] ■ Xong: Xong vòng này: sự kiện `pipe_posted` bài 104 là bản trùng — đã xử lý đủ cả 3 nền tảng từ phiên trước (FB hẹn giờ thành công, TikTok bị chặn vì hàng đợi MAX 30 đã ghi vào calendar/board). Không làm lại
 - 27/12 09:57 ⏸ Ngưng làm bài mới tới 09/01/2027, dồn sức sửa mở đầu; bài đã hẹn giờ vẫn lên
 - 27/12 10:16 ⏭ Bỏ qua Xu hướng — script đã làm, 0 token Claude: xu hướng đã tra lúc 23:46 (Claude kiểm lại sau 167 giờ) (không mở Claude, 0 token)
@@ -80,3 +78,5 @@
 - 31/12 21:52 [73bc943b] ▶ Bắt đầu (content_optimize, sonnet)
 - 31/12 21:53 [73bc943b] content_optimize 31/12 21:52: BO QUA - lap lai y het quyet dinh vong 29/12 14:25 (board.md dong 9-11): chi thi 'sua mo dau' trong su kien la chi thi TRUOC quyet dinh DONG KENH 27/12 chieu, da bi CLAUDE.md moi nhat ghi de (khong lam bai moi, khong sua mo dau, bo moc 31/01). Khong giao team Content, khong doc docs/scout/report.md. Kenh van DONG, chi lam khi anh bao thang 1 bai cu the.
 - 31/12 21:53 [73bc943b] Xong vong nay: su kien content_optimize bi bo qua lan 2 (giong het ly do vong 29/12) vi kenh van DONG tu 27/12 chieu. Khong co viec nao khac trong hang doi luc nay.
+- 31/12 21:54 [73bc943b] ■ Xong: Xong vòng này: sự kiện `content_optimize` bị **bỏ qua** vì lặp lại y hệt quyết định vòng 29/12 — chỉ thị "sửa mở đầu" vẫn là chỉ thị từ trước lúc ĐÓNG KÊNH (27/12 chiều), bị CLAUDE.md mới nhất ghi đè.
+- 31/12 21:54 ⏭ Hẹn mkt_trend lúc 22:54
