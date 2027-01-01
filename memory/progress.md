@@ -1,14 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 27/12 11:31 ⏭ Bỏ qua Số liệu — script đã làm, 0 token Claude: số liệu đã gom lúc 08:59 (Claude kiểm lại sau 166 giờ) (không mở Claude, 0 token)
-- 27/12 11:31 ⏭ Hẹn mkt_comments lúc 11:31
-- 27/12 11:31 ⏭ Bỏ qua Bình luận — script đã làm, 0 token Claude: YouTube không có bình luận mới chưa trả lời (Claude kiểm lại sau 51 giờ) (không mở Claude, 0 token)
-- 27/12 11:31 ⏭ Hẹn content_make lúc 11:31
-- 27/12 11:31 ⏭ Bỏ qua Sản xuất — ngưng làm bài mới tới 09/01/2027 (anh duyệt 27/12), dồn sức sửa mở đầu (không mở Claude, 0 token)
-- 27/12 11:31 ⏭ Hẹn content_optimize lúc 11:31
-- 27/12 11:31 ⏭ Bỏ qua Tối ưu — hôm nay đã tiêu $29.2 (mức ngày $27), để dành cho làm bài (không mở Claude, 0 token)
-- 27/12 11:31 ⏭ Hẹn mkt_trend lúc 12:31
-- 27/12 12:48 ⏭ Bỏ qua Xu hướng — script đã làm, 0 token Claude: 12 tin mới, chọn 3 xu hướng (qwen3:8b) (Claude kiểm lại sau 164 giờ) (không mở Claude, 0 token)
 - 27/12 12:48 ⏭ Hẹn mkt_report lúc 12:48
 - 27/12 12:48 ⏭ Bỏ qua Số liệu — script đã làm, 0 token Claude: số liệu đã gom lúc 08:59 (Claude kiểm lại sau 164 giờ) (không mở Claude, 0 token)
 - 27/12 12:48 ⏭ Hẹn mkt_comments lúc 12:48
@@ -80,3 +71,12 @@
 - 01/01 11:54 ▶ Làm bài mới trở lại
 - 01/01 11:55 [46a5d40b] ▶ Bắt đầu (mkt_trend, sonnet)
 - 01/01 11:59 [46a5d40b] Xu huong 01/01: WebSearch loai Gemini Ask Maps+Music (chi app di dong) va Gemini Student Offer (het han 31/12); them bai 105 (Gemini Canvas -> infographic), 106 (Canvas -> slide that), 107 (AI Hay VN) vao calendar.md, cap nhat research.md + brief.md. scout.py trend-done.
+- 01/01 12:00 [46a5d40b] ■ Xong: Gemini Student Offer đã hết hạn nhận 31/12/2026), thêm 3 dòng ý tưởng bài 105–107 (Gemini Canvas → infographic/slide thật; AI Hay, app Việt Nam) vào khung trống 10/01/2027. Đã cập nhật `docs/research.
+- 01/01 12:00 ⏭ Hẹn mkt_report lúc 12:00
+- 01/01 12:00 ⏭ Bỏ qua Số liệu — số liệu đã gom lúc 11:43 (Claude làm lại sau 168 giờ) (không mở Claude, 0 token)
+- 01/01 12:00 ⏭ Hẹn mkt_comments lúc 12:00
+- 01/01 12:00 ⏭ Bỏ qua Bình luận — YouTube không có bình luận mới chưa trả lời (Claude làm lại sau 2 giờ) (không mở Claude, 0 token)
+- 01/01 12:00 ⏭ Hẹn content_make lúc 12:00
+- 01/01 12:00 [fb4baa83] ▶ Bắt đầu (content_make, sonnet)
+- 01/01 12:07 [fb4baa83] Content: bai 105+106: da tu thu Gemini Canvas THAT qua Chrome (gemini.google.com, + > Cac cong cu khac > Canvas). Bai 105: dan bao cao gia (quan ca phe Goc Pho, Lan quan ly) + xin Infographic -> ra that 1 trang (anh 16:9, so lieu dung: doanh thu 450tr, loi nhuan rong 90tr, khach hang chinh 45% sinh vien, best-seller ca phe sua da 30%, muc tieu quy sau 500tr), ~20s. Bai 106: xin soan 6 slide de tai trong rau sach tai nha (Minh trinh bay) -> Canvas ra du 6 slide (~70s, co tim web), bam Xuat > Trang trinh bay -> THAT su tao file Google Slides that (docs.google.com/presentation/d/1A6TQSat2R7yMtU9IsYXKfbITjyh2U-ouq_eYhSqHEt8), mo duoc, slide 5 Chi phi uoc tinh: Khay trong 150-300k, Dat sach 100-200k, Hat giong 50-100k, Dung cu 100-200k, Tong 400-800k. Tiep theo: viet kich ban content/scripts/105-*.md va 106-*.md roi pipeline.py add.
+- 01/01 12:12 [fb4baa83] Content: bai 105, 106: da viet kich ban (content/scripts/105-bao-cao-thanh-infographic.md, 106-slide-thuyet-trinh-xuat-file.md), ca 2 da tu thu Gemini Canvas THAT qua Chrome truoc khi viet. pipeline.py add ca 2 bai deu tra ma 0 (DAT, SOAT KICH BAN dat /usr/bin/bash.056 va /usr/bin/bash.065) - da vao hang doi day chuyen (tu thu cau lenh/dung/qa/nghiem thu/hen gio YouTube). Khong can lam gi them, cho day chuyen bao ket qua.

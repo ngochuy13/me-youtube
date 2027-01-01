@@ -269,3 +269,4 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 
 ## 2027-01-01
 - 11:54 mkt_trend: PM tu WebSearch (tim xu huong gio la viec cua Claude, khong giao Marketing). Loai Gemini Ask Maps+Ask Music (phai chuyen tay 2 app di dong, khong demo web duoc) va Gemini Student Offer (het han nhan 31/12/2026). Them 3 dong y tuong vao calendar.md: bai 105+106 (Gemini Canvas - infographic & slide that, free moi goi) va bai 107 (AI Hay - app Viet, 8 luot free chua dang nhap), khung 10/01 07:00/12:00/19:00. Cap nhat research.md + brief.md, chay scout.py trend-done.
+- 12:00-12:07 content_make: giao Content viet kich ban bai 105, 106 (uu tien TREND 01/01, bo qua loat kho noi 37-39 tam dung va bai 34 cho so lieu). Content tu thu Gemini Canvas THAT qua Chrome (infographic + xuat file Google Slides that), viet content/scripts/105-*.md + 106-*.md, pipeline.py add ca 2 tra ma 0 (DAT) - da vao hang cho day chuyen (status: 105 dang chay thu cau lenh, 106 cho chay). Khong can lam gi them.

@@ -13,10 +13,20 @@ free chưa đăng nhập), khung 10/01/2027 07:00/12:00/19:00. Cập nhật `doc
 01/01/2027 + `memory/brief.md`. Chạy `scout.py trend-done`. Cả 3 bài CHƯA tự thử qua Chrome — Content
 phải tự thử khi viết kịch bản, không bịa ĐÁP.
 
+Vòng 01/01 12:00 — sự kiện `content_make`: giao Content viết kịch bản bài 105, 106 (TREND 01/01, Gemini
+Canvas, ưu tiên vì là TREND mới nhất còn giờ đăng tương lai; bỏ qua 37-39 tạm dừng và 34 chờ số liệu).
+Content đã tự thử Gemini Canvas THẬT qua Chrome (infographic + xuất file Google Slides thật,
+docs.google.com/presentation/d/1A6TQSat2R7yMtU9IsYXKfbITjyh2U-ouq_eYhSqHEt8), viết
+`content/scripts/105-bao-cao-thanh-infographic.md` + `106-slide-thuyet-trinh-xuat-file.md`, cả 2
+`pipeline.py add` trả mã 0 (ĐẠT) — đã vào hàng chờ dây chuyền (`pipeline.py status` xác nhận: 105 "đang
+chạy · thử câu lệnh", 106 "chờ chạy"). Không cần làm gì thêm, chờ dây chuyền tự báo xong/hỏng.
+
 Việc dở — ƯU TIÊN lượt sau:
-1. Bài 105-107 mới chỉ "ý tưởng" — Content viết kịch bản + `pipeline.py add`, tự thử Canvas/AI Hay thật.
-2. Lịch chỉ còn 3 dòng ý tưởng sau bài 104 — cần thêm tiếp để giữ ≥12 dòng (luật calendar.md) khi vòng
-   sau có thời gian; ưu tiên bài 53 làm loạt tiếp (câu hỏi đời thật → đáp án cụ thể) nếu còn trend hợp.
+1. Bài 107 (AI Hay VN) vẫn "ý tưởng" — Content viết kịch bản + `pipeline.py add` lượt sau, tự thử AI Hay
+   thật (quota free 8 lượt chưa đăng nhập).
+2. Lịch chỉ còn 1 dòng ý tưởng sẵn sàng (bài 107) sau khi 105/106 vào dây chuyền — cần thêm tiếp để giữ
+   ≥12 dòng (luật calendar.md) khi vòng sau có thời gian; ưu tiên bài 53 làm loạt tiếp (câu hỏi đời thật
+   → đáp án cụ thể) nếu còn trend hợp.
 3. Instagram 0 bài (bug Off khi Schedule) — đã báo anh nhiều lượt, không tự xử lý thêm.
 4. Bài 34 (video dài tuần 4) — chỉ làm khi bài 33 đạt tỉ lệ bấm ≥ 2% (chưa đủ số).
 5. Loạt "khó nói" (37-39) tạm dừng — % ở lại xem thấp, chưa đổi hook.
