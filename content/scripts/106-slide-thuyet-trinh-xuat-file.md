@@ -6,7 +6,7 @@ tags: #Shorts #GeminiCanvas #VanPhong
 tool: Gemini Canvas (gemini.google.com), bản miễn phí mọi gói
 theme: neon
 style: anim
-tested: CHƯA
+tested: Qwen3 8B chạy trên máy (tools/try_prompt.py), 01/01/2027 — câu trả lời thật ở content/tested/106-slide-thuyet-trinh-xuat-file.md
 ---
 
 ## hook

@@ -1,21 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 27/12 12:48 ⏭ Hẹn mkt_trend lúc 13:48
-- 27/12 13:15 👆 Anh bấm DỪNG agent — không tự chạy việc mới cho tới khi bật lại
-- 29/12 13:58 👆 Anh bấm BẬT LẠI agent
-- 29/12 13:58 [6776796d] ▶ Bắt đầu (check_stats, mkt_trend, sonnet)
-- 29/12 13:58 👆 Anh bấm chạy ngay: mkt_trend
-- 29/12 14:03 [6776796d] Marketing: tra xu huong 29/12 (chi nghien cuu, kenh dang DONG tu 27/12) - doc trend.md 3 ung vien (Gemini Mac, Gemini CarPlay, 3 app thay ChatGPT) deu loai (Mac/Computer Use da loai 3 lan, CarPlay khong tu thu qua Chrome duoc, 3-app qua chung chung/trung cong cu da dung); tab Nghien cuu Studio khong co tin hieu moi; KHONG them dong y tuong nao vao calendar, KHONG viet kich ban. Da cap nhat docs/research.md + memory/brief.md.
-- 29/12 14:17 [6776796d] Content: check_stats TikTok - hang doi tiktokstudio da voi (het bao MAX 30). Hen lai TikTok THANH CONG ca bai 103 (09/01/2027 19:00) va bai 104 (09/01/2027 21:30), dung gio YouTube/FB, nhan AI xac nhan bat qua find, kiem ban quyen/noi dung deu OK. Da cap nhat calendar.md dong 114 (bai 103) va 115 (bai 104). Khong con viec do cua 2 bai nay.
-- 29/12 14:18 [6776796d] PM: bat lai agent 29/12, xu ly check_stats (TikTok bai 103+104 da hen thanh cong 09/01 19:00 & 21:30, vơi hang doi) va mkt_trend (3 ung vien deu loai, khong them y tuong - kenh van DONG). Da gon board.md.
-- 29/12 14:19 [6776796d] ■ Xong: **Xong vòng này:** Anh bật lại agent, xử lý 2 việc tồn — TikTok bài 103+104 đã hẹn giờ thành công (09/01 19:00 & 21:30, hàng đợi đã vơi), và mkt_trend nghiên cứu xong nhưng cả 3 ứng viên xu hướng đều 
-- 29/12 14:19 ⏭ Hẹn mkt_report lúc 14:19
-- 29/12 14:22 [03ea1b06] ▶ Bắt đầu (mkt_report, mkt_trend, sonnet)
-- 29/12 14:23 [03ea1b06] PM: mkt_report 29/12 - so lieu da gom san 0 token (report.md+brief.md script 14:22), THANG: bai 53/16/41 (like+binh luan). 16&41 da co loat (bai 52,27,95,96) du. Bai 53 CHUA co loat nhung KHONG them y/kich ban moi vi kenh dang DONG (quyet dinh 27/12 chieu) - chan cao hon luat thang-lam-loat; khong chay scout.py checked 53 de con nhac lai khi mo kenh. Da ghi board.md viec do #4.
-- 29/12 14:24 [03ea1b06] ■ Xong: 41 đã có loạt tiếp theo (bài 52, 27, 95, 96) nên đủ. Bài 53 chưa có loạt nhưng **không** thêm ý tưởng/kịch bản mới vì kênh vẫn đang ĐÓNG (quyết định 27/12 chiều) — luật đóng kênh ưu tiên cao hơn luật 
-- 29/12 14:24 ⏭ Hẹn mkt_report lúc 14:24
-- 29/12 14:24 ⏭ Bỏ qua Số liệu — script đã làm, 0 token Claude: số liệu đã gom lúc 14:22 (Claude kiểm lại sau 168 giờ) (không mở Claude, 0 token)
-- 29/12 14:24 ⏭ Hẹn mkt_comments lúc 14:24
 - 29/12 14:24 [29790238] ▶ Bắt đầu (mkt_comments, haiku)
 - 29/12 14:25 [29790238] ■ Xong:  kiện hôm nay (29/12 14:24):** - `mkt_comments` (trả lời bình luận) → **BỎ QUA** vì không có gì để trả lời  **Lượt sau cần chú ý:** 1. Kênh vẫn ĐÓNG — không tự làm bài mới/thêm ý tưởng mới 2. Bài 53 c
 - 29/12 14:25 ⏭ Hẹn content_make lúc 14:25
@@ -80,3 +64,19 @@
 - 01/01 12:23 ✖ Dây chuyền bài 106, nghiệm thu: Nghiệm thu chưa đạt: dòng 'tested' của kịch bản/mô tả: script ghi rõ 'tested: Gemini Canvas bản web miễn phí... tự thử THẬT qua Chrome' và mô tả khẳng định câu trả lời ra từ Gemini Canvas, nhưng tệp 'CÂU TRẢ LỜI THẬT CỦA AI' lại ghi metadata 'model: qwen3:8b' (một mô hình Ollama chạy local) chứ khôn
 - 01/01 12:31 [2c5e6079] ▶ Bắt đầu (pipe_fix, sonnet)
 - 01/01 12:37 [2c5e6079] bai 105,106: sua loi nghiem thu lan 1 - tested: tung sai ghi 'tu thu THAT qua Chrome (Gemini)' trong khi cau tra loi dung de dung video thuc ra tu Qwen3 8B (try_prompt.py); da dat tested: CHUA de pipeline tu ghi lai dung model (Qwen3 8B + content/tested/*.md). Bai 106 con sai so lieu: ĐÁP doi tu 'Chi phi 400-800k' va thieu 1/6 slide -> sua dung khop cau tra loi that: 'khoang 100.000d' va du 6 ten slide (bia, van de, giai phap, cac buoc, chi phi, keu goi). Da pipeline.py add lai ca 2, ma 0, vao hang cho day chuyen.
+- 01/01 12:37 [2c5e6079] ■ Xong: Đã xong vòng này: sửa lỗi nghiệm thu của bài 105 và 106 (dòng `tested:` sai khẳng định đã thử thật qua Gemini Canvas/Chrome trong khi câu trả lời dùng dựng video thực ra từ Qwen3 8B; bài 106 còn sai s
+- 01/01 12:38 ✔ Dây chuyền bài 105: đã hẹn giờ 10/01 07:00, nghiệm thu bởi AI sonnet ($0.31). Đã hẹn giờ 10/01/2027 07:00: https://youtube.com/shorts/CekBkZaUb9M · nhãn AI: bật
+- 01/01 12:41 ✔ Dây chuyền bài 106: đã hẹn giờ 10/01 12:00, nghiệm thu bởi AI sonnet ($0.48). Đã hẹn giờ 10/01/2027 12:00: https://youtube.com/shorts/HtxVbXA5GP0 · nhãn AI: bật
+- 01/01 12:46 [2809ee4d] ▶ Bắt đầu (pipe_posted, sonnet)
+- 01/01 12:50 [2809ee4d] Content: bai 105: da hen gio Reel FB (trang Dev . AI Dung Ngay) 10/01/2027 07:00, nhan AI bat. Share to Instagram bi tat va khoa khi chon Schedule (bug cu da biet, giong bai 76/78) - da hen FB khong co IG, ghi IG Off vao calendar. Tiep theo: TikTok bai 105.
+- 01/01 12:51 [2809ee4d] ⏸ Gói Claude hết lượt, 13:32 01/01 tự làm tiếp.
+- 01/01 13:16 ⏭ Bỏ qua Xu hướng — xu hướng đã tra lúc 11:51 (Claude làm lại sau 23 giờ) (không mở Claude, 0 token)
+- 01/01 13:16 ⏭ Hẹn mkt_report lúc 13:16
+- 01/01 13:16 ⏭ Bỏ qua Số liệu — số liệu đã gom lúc 11:43 (Claude làm lại sau 167 giờ) (không mở Claude, 0 token)
+- 01/01 13:16 ⏭ Hẹn mkt_comments lúc 13:16
+- 01/01 13:16 ⏭ Bỏ qua Bình luận — YouTube không có bình luận mới chưa trả lời (Claude làm lại sau 1 giờ) (không mở Claude, 0 token)
+- 01/01 13:16 ⏭ Hẹn content_make lúc 13:16
+- 01/01 13:16 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $8.7 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 01/01 13:16 ⏭ Hẹn content_optimize lúc 13:16
+- 01/01 13:16 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $8.7 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 01/01 13:16 ⏭ Hẹn mkt_trend lúc 14:16

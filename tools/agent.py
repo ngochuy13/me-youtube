@@ -73,7 +73,7 @@ CYCLE = [
                   "người Việt đang tìm dịp này. Ý nào định chọn phải kiểm ở nguồn chính thức/uy tín: còn đúng, MIỄN PHÍ, dùng được ở VN, trên "
                   "web máy tính, thử được bằng 1 câu lệnh. Chrome mở YouTube Studio › Số liệu phân tích › tab Nghiên cứu 1 lần "
                   "(get_page_text max_chars 4000, đóng tab). BẮT BUỘC có kết quả trong content/calendar.md: thêm 3–4 dòng 'ý tưởng' "
-                  "(ghi chú 'TREND dd/mm: <tên>' + link nguồn) vào khung trống gần nhất phía trước theo mục 'Khung giờ' đầu lịch, mở đầu "
+                  "(ghi chú 'TREND dd/mm: <tên>' + link nguồn) vào khung trống GẦN HÔM NAY NHẤT: ngày 02/01–09/01/2027 dùng khung tạm 16:00 (mỗi ngày 1 bài), từ 10/01 mới dùng 07:00/12:00/19:00/21:30, KHÔNG nhảy cóc sang 10/01 khi 16:00 còn trống; mở đầu "
                   "theo kiểu bài 53 (câu hỏi đời thật → con số/điều cụ thể kiểm được). Ý nhạt thì thà thêm ít hơn và ghi lý do vào brief. "
                   "Ghi gọn docs/research.md mục Trend (ngày + nguồn), cập nhật 'Xu hướng đáng làm' trong memory/brief.md. Xong chạy "
                   "`tools/scout.py trend-done`."),
