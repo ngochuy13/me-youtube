@@ -1,38 +1,43 @@
 ---
 title: Báo cáo dài dòng → 1 trang Infographic, AI tự vẽ
-description: Dán báo cáo/ghi chú dài vào Gemini (gemini.google.com), bấm dấu cộng chọn Canvas rồi xin Infographic → AI tự vẽ 1 trang tóm tắt trực quan, đăng mạng xã hội hay in ra đều được.
-Câu lệnh: Đây là báo cáo của mình: [dán báo cáo]. Tạo Infographic tóm tắt báo cáo này thành 1 trang trực quan, có biểu đồ tỉ lệ và các con số nổi bật.
+description: Dán báo cáo/ghi chú dài vào Gemini (gemini.google.com), bấm dấu cộng chọn Canvas rồi xin Infographic → AI tự vẽ 1 trang có biểu đồ, số liệu nổi bật, có sẵn nút In / Lưu PDF. Số liệu trong video là kết quả thật của Gemini với báo cáo mẫu của một quán cà phê.
+Câu lệnh: Đây là báo cáo của mình: [dán báo cáo]. Chọn Infographic: tóm tắt báo cáo này thành 1 trang trực quan có biểu đồ tỉ lệ và các con số nổi bật.
 tags: #Shorts #GeminiCanvas #MeoAI
 tool: Gemini Canvas (gemini.google.com), bản miễn phí mọi gói
 theme: dem
 style: anim
-tested: Qwen3 8B chạy trên máy (tools/try_prompt.py), 01/01/2027 — câu trả lời thật ở content/tested/105-bao-cao-thanh-infographic.md
+tested: Gemini Canvas (gemini.google.com), kiểm tay 01/01/2027 — câu hỏi, kết quả thật ở content/tested/105-bao-cao-thanh-infographic.md
 ---
 
 ## hook
 CHỮ:
-> Báo cáo dài → 1 trang
-HÌNH: 📄 → 🖼️
-ĐỌC: Báo cáo dài mấy trang, AI tự vẽ lại thành một trang nhìn là hiểu ngay.
+> Gọn 1 trang
+HÌNH: 📄 → 📊
+ĐỌC: Báo cáo dài, AI vẽ lại thành một trang.
 
 ## van-de
 HÌNH: 📊 😩
-ĐỌC: Viết xong báo cáo, tới lúc cần gửi cho sếp hay đăng lên nhóm lại không biết tóm gọn sao cho dễ nhìn.
+ĐỌC: Viết xong báo cáo, tới lúc gửi cho sếp lại không biết tóm gọn sao cho dễ nhìn.
 
 ## lenh
-LỆNH: Đây là báo cáo của mình: [dán báo cáo]. Tạo Infographic tóm tắt báo cáo này thành 1 trang trực quan, có biểu đồ tỉ lệ và các con số nổi bật.
-MẪU:
-Quán cà phê Góc Phố, quý 4: doanh thu 450 triệu, tăng 12%. Khách hàng: sinh viên 45%, văn phòng 35%, vãng lai 20%. Bán chạy nhất: cà phê sữa đá, 30% đơn.
+LỆNH: Đây là báo cáo của mình: [dán báo cáo]. Chọn Infographic: tóm tắt báo cáo này thành 1 trang trực quan có biểu đồ tỉ lệ và các con số nổi bật.
 ĐỌC: Mở Gemini, bấm dấu cộng, chọn Canvas, rồi dán báo cáo kèm câu lệnh này.
 GIỮ: 7
 
-## ket-qua
+## bieu-do
 HỎI: (dán báo cáo quán cà phê quý 4, xin Infographic)
 ĐÁP:
-Doanh thu Q4: 450 triệu
-Khách hàng chính: 45% sinh viên
-Best-seller: cà phê sữa đá, 30% đơn
-ĐỌC: Thử với đoạn mẫu, AI ra đúng những con số mình dán vào: doanh thu, khách hàng chính, món bán chạy nhất — gọn trong một trang.
+Doanh thu: 450 triệu, tăng 12%
+Lợi nhuận: 90 triệu (20%)
+Khách chính: 45% sinh viên
+ĐỌC: Mình thử với báo cáo mẫu của quán cà phê. Khoảng hai mươi giây, Gemini tự vẽ biểu đồ chi phí và biểu đồ khách hàng.
+
+## top-mon
+ĐÁP:
+Top 1: cà phê sữa đá 30%
+Top 2: trà đào 18%
+Top 3: bánh mì chảo 12%
+ĐỌC: Có luôn bảng ba món bán chạy nhất, số nào cũng khớp báo cáo mình dán vào.
 
 ## ket
 CHỮ:

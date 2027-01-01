@@ -352,7 +352,7 @@ def tts(text, out):
 
 def clone_all(scenes, work):
     """Đọc mọi dòng ĐỌC: bằng giọng nhân bản trong 1 lần nạp mô hình → [(wav, giây)].
-    Tệp cNN.wav đã có sẵn (phiên trước bị ngắt) và đọc được → giữ lại, không tạo lại."""
+    Tệp cNN.wav đã có sẵn (phiên trước bị ngắt), đọc được và đúng lời → giữ lại, không tạo lại."""
     jobs_all = [{"text": sc["voice"], "out": str(work / f"c{i:02d}.wav")}
                 for i, sc in enumerate(scenes) if sc["voice"]]
 
@@ -363,7 +363,15 @@ def clone_all(scenes, work):
         except Exception:
             return False
 
-    jobs = [j for j in jobs_all if not valid(j["out"])]
+    # cNN.txt ghi lời của cNN.wav: kịch bản đổi lời thì giọng cũ không được dùng lại
+    def fresh(j):
+        note = Path(j["out"]).with_suffix(".txt")
+        return note.exists() and note.read_text(encoding="utf-8") == j["text"] and valid(j["out"])
+
+    jobs = [j for j in jobs_all if not fresh(j)]
+    for j in jobs:
+        Path(j["out"]).unlink(missing_ok=True)
+        Path(j["out"]).with_suffix(".txt").write_text(j["text"], encoding="utf-8")
     if jobs:
         jp = work / "clone_jobs.json"
         jp.write_text(json.dumps(jobs, ensure_ascii=False), encoding="utf-8")

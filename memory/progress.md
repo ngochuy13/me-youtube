@@ -1,12 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 29/12 14:24 [29790238] ▶ Bắt đầu (mkt_comments, haiku)
-- 29/12 14:25 [29790238] ■ Xong:  kiện hôm nay (29/12 14:24):** - `mkt_comments` (trả lời bình luận) → **BỎ QUA** vì không có gì để trả lời  **Lượt sau cần chú ý:** 1. Kênh vẫn ĐÓNG — không tự làm bài mới/thêm ý tưởng mới 2. Bài 53 c
-- 29/12 14:25 ⏭ Hẹn content_make lúc 14:25
-- 29/12 14:25 ⏭ Bỏ qua Sản xuất — ngưng làm bài mới tới 09/01/2027 (anh duyệt 27/12), dồn sức sửa mở đầu (không mở Claude, 0 token)
-- 29/12 14:25 ⏭ Hẹn content_optimize lúc 14:25
-- 29/12 14:25 [9fd5972e] ▶ Bắt đầu (content_optimize, sonnet)
-- 29/12 14:26 [9fd5972e] content_optimize 29/12 14:25: BO QUA - viec 'sua mo dau' trong su kien nay la chi thi TRUOC quyet dinh DONG KENH (27/12 chieu), da bi ghi de boi CLAUDE.md moi nhat (khong lam bai moi, khong sua mo dau, bo moc 31/01). Khong giao team Content, khong doc docs/scout/report.md, khong viet kich ban/nghien cuu kieu mo dau. Kenh van DONG tu 27/12 chieu, chi lam viec khi anh bao thang.
 - 29/12 14:26 [9fd5972e] Xong vong nay: su kien content_optimize bi bo qua vi kenh dang DONG (27/12 chieu), chi thi 'sua mo dau' da bi CLAUDE.md moi nhat ghi de. Da cap nhat board.md. Khong co viec nao khac trong vong.
 - 29/12 14:27 [9fd5972e] ■ Xong: mize` (giao sửa chất lượng mở đầu) bị **bỏ qua** — đây là chỉ thị từ trước quyết định ĐÓNG KÊNH (27/12 chiều), đã bị CLAUDE.md mới nhất ghi đè ("không làm bài mới, không sửa mở đầu"). Không giao team 
 - 29/12 14:27 ⏭ Hẹn mkt_trend lúc 15:27
@@ -80,3 +73,10 @@
 - 01/01 13:16 ⏭ Hẹn content_optimize lúc 13:16
 - 01/01 13:16 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $8.7 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
 - 01/01 13:16 ⏭ Hẹn mkt_trend lúc 14:16
+- 01/01 14:01 ✔ Dây chuyền bài 105: đã hẹn giờ 03/01 16:00, nghiệm thu bởi AI sonnet ($0.44). Đã hẹn giờ 03/01/2027 16:00: https://youtube.com/shorts/32Jb-teyIBA · nhãn AI: bật
+- 01/01 14:05 ✔ Dây chuyền bài 106: đã hẹn giờ 04/01 16:00, nghiệm thu bởi AI sonnet ($0.61). Đã hẹn giờ 04/01/2027 16:00: https://youtube.com/shorts/NO-GCOeJuh8 · nhãn AI: bật
+- 01/01 14:16 [e58f89c6] ▶ Bắt đầu (pipe_posted, sonnet)
+- 01/01 14:21 [e58f89c6] Content: bai 106: da sua lai FB Reel cu bi sai (chu thich cu ghi nham Qwen3 8B va chi phi 100.000d trong khi ban cuoi dung Gemini Canvas + 400-800k) va hen lai dung gio YouTube moi 04/01/2027 16:00 (truoc do con hen nham 10/01 12:00 tu ban video cu). Tiep theo: tao moi FB Reel cho bai 105 (03/01 16:00) roi lam TikTok ca 2 bai.
+- 01/01 14:24 [e58f89c6] Content: bai 105: da hen Reel FB moi 03/01/2027 16:00 (dung gio YouTube), nhan AI bat. Share to Instagram bi tat/khoa khi chon Schedule (bug cu da biet) -> ghi IG Off. Ca 2 bai 105, 106 da xong FB. Tiep theo: TikTok ca 2 bai (kiem hang doi TikTok Studio truoc, xep khung trong cach nhau >=3h, toi da 2 bai/ngay).
+- 01/01 14:29 [e58f89c6] Content: bai 105+106: FB Reel da hen xong ca 2 (03/01 16:00 va 04/01 16:00, dung gio YouTube, IG Off do bug cu). TikTok: BO QUA ca 2 bai - kiem tra hang doi TikTok Studio thay da kin dac 2 bai/ngay lien tuc tu 02/01 toi it nhat 20/01/2027 (~38 bai da hen), vuot tran 30 bai dang hen cung luc (luat board.md muc 7) va vuot xa cua so hen 10 ngay cua TikTok. Khong tu y xoa/don hang doi cu hay hen qua tran - bao PM quyet dinh (don bot hang doi cu, hay cho hang doi tu giam dan). Da ghi ly do vao calendar.md dong 105,106. Xong viec duoc giao.
+- 01/01 14:30 [e58f89c6] Bai 105,106: da hen Reel FB dung gio YouTube (03/01 16:00, 04/01 16:00), IG Off (bug cu). TikTok bi chan: hang doi TikTok Studio da kin ~38 bai toi 20/01, vuot tran 30 bai (luat da biet) - chua hen, cho hang doi giam roi thu lai.

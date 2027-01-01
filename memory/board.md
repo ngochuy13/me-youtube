@@ -21,7 +21,17 @@ docs.google.com/presentation/d/1A6TQSat2R7yMtU9IsYXKfbITjyh2U-ouq_eYhSqHEt8), vi
 `pipeline.py add` trả mã 0 (ĐẠT) — đã vào hàng chờ dây chuyền (`pipeline.py status` xác nhận: 105 "đang
 chạy · thử câu lệnh", 106 "chờ chạy"). Không cần làm gì thêm, chờ dây chuyền tự báo xong/hỏng.
 
+Vòng 01/01 14:xx — sự kiện `pipe_posted` bài 105, 106 (đã lên YouTube, nghiệm thu đạt): giao Content làm
+Reel FB (xong cả 2, đúng giờ YouTube 03/01 16:00 và 04/01 16:00, IG Off do bug cũ) + TikTok. TikTok
+BỊ CHẶN: hàng đợi TikTok Studio đã kín 2 bài/ngày liên tục 02/01 → ~20/01/2027 (~38 bài đã hẹn), vượt
+trần 30 bài đang hẹn cùng lúc (board mục "SỰ CỐ" #7) và vượt cửa sổ hẹn 10 ngày của TikTok — Content
+đã đúng khi KHÔNG tự dồn/xoá hàng cũ hay hẹn vượt trần. Quyết định PM: để TikTok bài 105, 106 chờ
+hàng đợi tự giảm (bài cũ tới ngày đăng thật, trần tụt xuống) — lượt sau kiểm lại TikTok Studio trước khi
+thử hẹn. Không báo anh (đúng luật đã biết, không phải lỗi mới).
+
 Việc dở — ƯU TIÊN lượt sau:
+0. TikTok bài 105, 106 — kiểm lại hàng đợi TikTok Studio, hẹn ngay khi có khe trống (giữ ≥3h cách bài
+   khác, ≤2 bài/ngày).
 1. Bài 107 (AI Hay VN) vẫn "ý tưởng" — Content viết kịch bản + `pipeline.py add` lượt sau, tự thử AI Hay
    thật (quota free 8 lượt chưa đăng nhập).
 2. Lịch chỉ còn 1 dòng ý tưởng sẵn sàng (bài 107) sau khi 105/106 vào dây chuyền — cần thêm tiếp để giữ
