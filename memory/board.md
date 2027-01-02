@@ -2,14 +2,14 @@
 
 **01/01/2027 — KÊNH MỞ LẠI, LÀM BÀI MỚI NGAY.** Mức chi $8/5h, $105/tuần (về lại trước 26/12).
 
-Vòng 02/01 16:1x (content_make): 2 kịch bản bài 112 (Tết 2027 nghỉ mấy ngày, 10/01 07:00) và 113 (lương
-tháng 13 có thuế không, 10/01 12:00) đã được phiên trước (hết 60 phút) viết sẵn nhưng CHƯA `pipeline.py add`.
-Đã kiểm, sửa hook ĐỌC quá 2 giây ở cả 2 bài (haiku soát bắt lỗi), `pipeline.py add` lại — cả 2 ĐẠT, đang
-trong dây chuyền (tự thử câu lệnh → dựng → hẹn giờ YouTube). Không tự chờ, không dựng/đăng tay. Bài 114-117
-vẫn "ý tưởng", chưa viết kịch bản — làm ở lượt content_make sau.
+Vòng 02/01 16:3x (pipe_fix x2): bài 112 + 113 kẹt đăng YouTube vì token API vẫn hỏng — Content đã đăng
+qua Chrome Studio thành công, hẹn giờ đúng lịch: 112 → 10/01 07:00 (https://youtube.com/shorts/DeQP6jxBLyw),
+113 → 10/01 12:00 (https://youtube.com/shorts/OK6uZa1rGTs). FB Reel hẹn cùng giờ cả 2. TikTok bỏ qua (hàng
+đợi kín tới ~20/01). Instagram vẫn lỗi cũ (toggle Share-to-Instagram tự tắt khi chọn Lên lịch) — không tự
+xử lý thêm, đã báo anh nhiều lượt. Bài 114-117 vẫn "ý tưởng", chưa viết kịch bản.
 
 Việc dở — ƯU TIÊN lượt sau:
-1. Token YouTube API vẫn hỏng (kiểm 02/01 13:1x) — chờ anh `upload.py login`. Bài tới giờ đăng mà token
+1. Token YouTube API vẫn hỏng (kiểm 02/01 16:2x) — chờ anh `upload.py login`. Bài tới giờ đăng mà token
    vẫn hỏng → Chrome Studio (không tự đăng nhập), xem `playbooks/dang-youtube-chrome.md`.
 2. Bài 114, 115, 116, 117 (khuôn bài 53, TREND thuế/Tết) còn là "ý tưởng" — viết kịch bản lượt content_make
    kế tiếp, nhớ tự thử câu lệnh thật trước khi ghi ĐÁP, không bịa số liệu.
