@@ -1,25 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 02/01 08:01 [b81a0583] mkt_report: bài 53 (THẮNG, 4 like/508 view) đã có loạt tiếp — thêm bài 108-111 vào content/calendar.md (05-08/01 16:00, 'thắng: bài 53'), chạy scout.py checked 53, cập nhật memory/brief.md mục Bài thắng. Không bài THẮNG nào khác thiếu loạt (16, 41 đã đủ).
-- 02/01 08:03 [b81a0583] ■ Xong: _report xong: bài 53 (THẮNG) đã có loạt tiếp theo — thêm bài 108-111 vào calendar.md (05-08/01 16:00, khuôn "câu hỏi đời thật → đáp án cụ thể" theo Bộ luật Lao động VN), đã `scout.py checked 53`, cập 
-- 02/01 08:03 ⏭ Hẹn mkt_comments lúc 08:03
-- 02/01 08:03 [39a3e6e7] ▶ Bắt đầu (mkt_comments, haiku)
-- 02/01 08:05 [39a3e6e7] ■ Xong:  lượt chạy:  **[02/01 08:03, phiên b81a0583]** — Sự kiện mkt_comments: **0 bình luận khán giả** (YouTube, Facebook, Instagram, TikTok) → **BỎ QUA**. Bài 105+106 hẹn giờ YouTube 10/01 + Reel FB; TikTok
-- 02/01 08:05 ⏭ Hẹn content_make lúc 08:05
-- 02/01 08:05 [5249e53c] ▶ Bắt đầu (content_make, sonnet)
-- 02/01 08:09 [5249e53c] Content: bai 107 (AI Hay): da tu thu THAT qua Chrome tren ai-hay.vn 02/01 - ca 2 cach (hoi truc tiep 'Chien thang Dien Bien Phu ket thuc vao ngay nao?' va Giai bai tap 'Giai phuong trinh x^2-5x+6=0') deu hien popup 'Xem cau tra loi cua ban - Dang nhap de mo khoa cau tra loi va nhan them luot hoi mien phi' (Google/Facebook/Apple/Microsoft/QR) ngay tu cau hoi DAU TIEN, khong co luot xem tra loi nao truoc khi dang nhap. TREND ghi '8 luot mien phi chua can dang nhap' (nguon cellphones.com.vn) KHONG dung voi thuc te hom nay tren web - khong the lay cau tra loi that de lam DAP ma khong dang nhap (luat an toan: khong tu dang nhap/OAuth). KHONG viet kich ban, KHONG bia cau tra loi. Bao PM doi y cho khung 16:00 hom nay.
-- 02/01 08:11 [5249e53c] Content: bai 108 (hop dong lao dong): da tu thu THAT qua Chrome tren gemini.google.com (tai khoan Huy Pham, ban mien phi, khong bi chan dang nhap nhu bai 107) - dan tinh huong hop dong mau (thu viec 80% luong, phat 1 thang luong neu nghi truoc han, thieu muc luong dong BHXH), hoi theo Bo luat Lao dong 45/2019/QH14. Cau tra loi that: thu viec 80% la SAI (toi thieu 85%, Dieu 26); phat san 1 thang luong SAI (chi boi thuong khi nghi trai luat, Dieu 35/39/40); thieu muc luong dong BHXH la thieu noi dung bat buoc (Dieu 21). Tiep theo: viet kich ban content/scripts/108-hop-dong-lao-dong.md roi pipeline.py add.
-- 02/01 08:14 [5249e53c] Content: bai 108 (hop dong lao dong): da viet kich ban content/scripts/108-hop-dong-lao-dong.md (khuon bai 53, cau hoi that -> dap an theo Bo luat Lao dong 45/2019/QH14, da tu thu THAT qua Gemini truoc khi viet). pipeline.py add: lan 1 loi soat kich ban (hook doc qua dai, lenh thieu HINH/HOI/DAP, ket thieu loi hua meo tiep theo) - da sua ca 3, add lai: SOAT KICH BAN DAT ($0.030), da vao hang doi day chuyen (tu thu/dung/qa/nghiem thu/hen gio YouTube). Khong lam gi them, cho day chuyen bao ket qua.
-- 02/01 08:14 [5249e53c] PM vong 02/01: bai 107 (AI Hay) that bai - web doi dang nhap ngay cau dau, da ghi calendar.md + bao ket qua. Chuyen sang bai 108 (hop dong lao dong, loat bai 53) - Content da xong: tu thu that qua Gemini, kich ban 108-hop-dong-lao-dong.md, pipeline.py add DAT, hen YouTube 05/01 16:00
-- 02/01 08:15 [5249e53c] ■ Xong: ặn — web đòi đăng nhập ngay câu hỏi đầu, trái với thông tin "8 lượt miễn phí" đã ghi trước đó; đã cập nhật calendar để Marketing không đề xuất lại. Chuyển sang bài 108 (loạt bài thắng 53, chủ đề hợp đ
-- 02/01 08:15 ⏭ Hẹn content_optimize lúc 08:15
-- 02/01 08:15 [28c2872f] ▶ Bắt đầu (content_optimize, sonnet)
-- 02/01 08:20 ✖ Dây chuyền bài 108, nghiệm thu: Nghiệm thu chưa đạt: Lệnh ở giây 12.5s–16.5s hỏi rõ 3 điều khoản (thử việc 80%, bồi thường nghỉ trước hạn, KHÔNG ghi rõ mức lương đóng BHXH) và ĐỌC ở cảnh 'lenh' hứa 'kể đúng ba điều khoản... bắt nó đối chiếu'; mô tả video cũng liệt kê đủ 3 mục khớp (gồm 'hợp đồng phải ghi rõ mức đóng BHXH — Điều 21
-- 02/01 08:20 [28c2872f] Content: bai 109 (nghi khong luong): da tu thu THAT qua Gemini (Chrome, tai khoan Huy Pham) 02/01 - tinh huong lam 2 nam, HD khong xac dinh thoi han, muon nghi khong luong 1 thang. Cau tra loi that: cong ty KHONG bat buoc dong y, luat KHONG dat tran so tuan/ngay (Dieu 115 khoan 3 - do hai ben thoa thuan), khac voi gia thuyet ban dau cua dong lich (so tuan toi da co dinh) - da doi huong hook dung su that. Them 2 moc that: nghi >=14 ngay/thang mat dong BHXH (Luat BHXH 41/2024/QH15 khoan 5 Dieu 33), tinh phep nam neu cong don <=1 thang/nam (NĐ 145/2020 khoan 4 Dieu 65). Da viet content/scripts/109-nghi-khong-luong.md (khuon bai 53/108, style anim, theme neon). pipeline.py add: SOAT KICH BAN DAT ($0.064), da vao hang doi day chuyen (tu thu/dung/qa/nghiem thu/hen YouTube). Khong lam gi them, cho day chuyen bao ket qua.
-- 02/01 08:22 [28c2872f] PM: bai 108 bi nghiem thu tu choi (thieu canh DAP ve BHXH/Dieu 21 du da hua trong lenh+mo ta) - da them canh 'bhxh' giua nghi-truoc-han va ket, pipeline.py add lai SOAT DAT, vao hang doi lai. Content (song song) da xong bai 109 (nghi khong luong, tu thu Gemini that, doi huong hook dung su that vi luat khong dat tran so tuan), cung dang cho day chuyen.
-- 02/01 08:23 [28c2872f] ■ Xong: ần tối ưu lúc này nên chuyển sang viết kịch bản bài 109 (loạt bài thắng 53, "nghỉ không lương") — Content tự thử Gemini thật, phát hiện và sửa một giả thuyết sai trong lịch (luật không đặt trần số tuầ
-- 02/01 08:23 ⏭ Hẹn mkt_trend lúc 09:23
-- 02/01 08:23 [cf9c00b8] ▶ Bắt đầu (pipe_fix, sonnet)
 - 02/01 08:24 [cf9c00b8] PM: su kien pipe_fix bai 108 la SU KIEN CU (da xu ly luc 08:22 phien truoc - da them canh 'bhxh' vao kich ban, pipeline.py add lai DAT). Kiem state/pipeline.json xac nhan: 108 dang 'cho/thu', fixes:1, requeued 08:22:21, dang doi bai 109 dung video xong moi toi luot. KHONG lam lai (tranh add trung/ton chi phi). Dung sua loi quy trinh #3 trong board.md (tick co the gui lai su kien cu da xu ly). Khong co viec moi nao khac trong hang doi luc nay.
 - 02/01 08:25 [cf9c00b8] ■ Xong: Đã commit + push. Tóm tắt lượt này: sự kiện `pipe_fix` bài 108 là sự kiện cũ đã được xử lý ở phiên trước (08:22) — không làm lại, không có việc mới nào khác trong hàng đợi.
 - 02/01 08:25 ✔ Dây chuyền bài 109: đã hẹn giờ 06/01 16:00, nghiệm thu bởi AI sonnet ($0.15). Đã hẹn giờ 06/01/2027 16:00: https://youtube.com/shorts/Ul14RBZjVgQ · nhãn AI: bật
@@ -80,3 +60,23 @@
 - 02/01 12:01 ⏭ Hẹn mkt_trend lúc 13:01
 - 02/01 13:16 [1304e1df] ▶ Bắt đầu (auth_problem, mkt_trend, sonnet)
 - 02/01 13:19 [1304e1df] 02/01 13:0x: Xu huong vong 2 (10:46) - them bai 115 (10/01 21:30, di lam Tet luong 400%/490%), 116 (11/01 07:00, thuong Tet chiu thue TNCN), 117 (11/01 12:00, li xi KHONG chiu thue) - cung khuon bai 53, nguon luatvietnam/thuvienphapluat/tuoitre. Da scout.py trend-done. Token YouTube API van hong (kiem lai upload.py check, DUNG), cho anh login lai.
+- 02/01 13:19 [1304e1df] ■ Xong: Vòng này đã xong cả 2 sự kiện: token YouTube API vẫn hỏng (không báo lặp, chờ anh login), và Marketing đã thêm bài 115–117 (khuôn bài 53: đi làm ngày Tết lương 400%/490%, thưởng Tết chịu thuế, lì xì k
+- 02/01 13:19 ⏭ Hẹn mkt_report lúc 13:19
+- 02/01 13:19 ⏭ Bỏ qua Số liệu — số liệu đã gom lúc 07:57 (Claude làm lại sau 164 giờ) (không mở Claude, 0 token)
+- 02/01 13:19 ⏭ Hẹn mkt_comments lúc 13:19
+- 02/01 13:19 ⏭ Bỏ qua Bình luận — 5 giờ qua đã tiêu $17.2 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 02/01 13:19 ⏭ Hẹn content_make lúc 13:19
+- 02/01 13:19 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $17.2 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 02/01 13:19 ⏭ Hẹn content_optimize lúc 13:19
+- 02/01 13:19 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $17.2 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 02/01 13:19 ⏭ Hẹn mkt_trend lúc 14:19
+- 02/01 14:31 ⏭ Bỏ qua Xu hướng — xu hướng đã tra lúc 10:46 (Claude làm lại sau 23 giờ) (không mở Claude, 0 token)
+- 02/01 14:31 ⏭ Hẹn mkt_report lúc 14:31
+- 02/01 14:31 ⏭ Bỏ qua Số liệu — hôm nay đã tiêu $22.1 (mức ngày $18), để dành cho làm bài (không mở Claude, 0 token)
+- 02/01 14:31 ⏭ Hẹn mkt_comments lúc 14:31
+- 02/01 14:31 ⏭ Bỏ qua Bình luận — hôm nay đã tiêu $22.1 (mức ngày $18), để dành cho làm bài (không mở Claude, 0 token)
+- 02/01 14:31 ⏭ Hẹn content_make lúc 14:31
+- 02/01 14:31 [9fc467c7] ▶ Bắt đầu (content_make, sonnet)
+- 02/01 15:31 [9fc467c7] ✖ Lỗi: quá 60 phút
+- 02/01 16:16 [70b475f7] ▶ Bắt đầu (content_make, sonnet)
+- 02/01 16:21 [70b475f7] Bai 112 (Tet 2027 nghi may ngay) + 113 (luong thang 13 thue) da viet kich ban (style anim, khuon bai 53, script cu bi dang tu phien truoc het 60 phut) - sua loi hook doc qua 2s (haiku soat bao), pipeline.py add ca 2 bai DAT, dang trong day chuyen tu dung+hen gio YouTube.

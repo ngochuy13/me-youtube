@@ -111,8 +111,8 @@ def llm(prompt, want_json=False):
     ensure_ollama()
     r = post(f"{OLLAMA}/api/chat", {"model": QWEN, "think": False, "stream": False,
                                     **({"format": "json"} if want_json else {}),
-                                    "options": {"num_ctx": 12288, "temperature": 0.3},
-                                    "messages": [{"role": "user", "content": prompt}]})
+                                    "options": {"num_ctx": 12288, "temperature": 0.3, "num_predict": 600},
+                                    "messages": [{"role": "user", "content": prompt}]}, timeout=480)
     return r["message"]["content"], QWEN
 
 
