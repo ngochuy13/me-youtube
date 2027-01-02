@@ -1,10 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 01/01 14:30 ⏭ Bỏ qua Xu hướng — xu hướng đã tra lúc 11:51 (Claude làm lại sau 21 giờ) (không mở Claude, 0 token)
-- 01/01 14:30 ⏭ Hẹn mkt_report lúc 14:30
-- 01/01 14:30 ⏭ Bỏ qua Số liệu — số liệu đã gom lúc 11:43 (Claude làm lại sau 165 giờ) (không mở Claude, 0 token)
-- 01/01 14:30 ⏭ Hẹn mkt_comments lúc 14:30
-- 01/01 14:30 ⏭ Bỏ qua Bình luận — 5 giờ qua đã tiêu $13.2 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
 - 01/01 14:30 ⏭ Hẹn content_make lúc 14:30
 - 01/01 14:30 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $13.2 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
 - 01/01 14:30 ⏭ Hẹn content_optimize lúc 14:30
@@ -80,3 +75,8 @@
 - 02/01 09:39 [fd9acfd0] Content: bai 111: da hen Reel FB 08/01 16:00 (Content Library xac nhan), Share to Instagram tu dong tat lai (loi da biet, khong sua). Da cap nhat calendar.md bai 110+111. Tiep: kiem hang doi TikTok Studio that cho ca 2 bai.
 - 02/01 09:40 [fd9acfd0] Content: bai 110+111: da kiem hang doi that tiktokstudio/content?tab=scheduled -> 07/01 va 08/01 moi ngay da co du 2 bai (7:00 SA, 12:00 CH), nen BO QUA TikTok cho ca 2 bai (khong them bai thu 3/ngay). Da ghi ly do vao calendar.md. Hoan tat VIEC 1 + VIEC 2.
 - 02/01 09:41 [fd9acfd0] PM: vong 02/01 09:26 xong - bai 111 da dang YouTube qua Chrome (het thu viec/pha san xong), FB hen dung gio ca 110+111, TikTok bo qua (hang doi kin). Marketing them bai 112-114 (TREND thue/Tet, 10/01). Khong con su kien cho xu ly.
+- 02/01 09:41 [fd9acfd0] ■ Xong: Xong vòng này. Tóm tắt: bài 111 đã đăng YouTube qua Chrome Studio (token API vẫn hỏng) và hẹn giờ 08/01 16:00; bài 110+111 đã hẹn Reel FB cùng giờ, TikTok bỏ qua vì hàng đợi kín; Marketing thêm bài 11
+- 02/01 09:41 ⏭ Hẹn mkt_report lúc 09:41
+- 02/01 09:41 ✔ Dây chuyền bài 111: đã hẹn giờ 08/01 16:00, nghiệm thu bởi AI sonnet ($0.13). đăng qua Chrome
+- 02/01 09:41 [d18643c9] ▶ Bắt đầu (mkt_report, pipe_posted, sonnet)
+- 02/01 09:43 [d18643c9] PM vong 02/01 09:41: kiem that ca 2 su kien deu la SU KIEN CU da xu ly roi, khong lam lai (sua loi quy trinh #3 board.md). mkt_report: report.md van report_at=07:57:13 (chua gom lai), state/scout.json 'won' da co 53:4, calendar.md da co bai 108-111 (loat bai 53) - trung voi phien b81a0583 luc 08:03. pipe_posted bai 111: calendar.md dong 122 da ghi du FB hen 08/01 16:00 + TikTok bo qua (hang doi kin) - trung voi phien fd9acfd0 luc 09:39-09:40. Khong giao team nao, khong co viec moi.

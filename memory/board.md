@@ -3,6 +3,12 @@
 **01/01/2027 — KÊNH MỞ LẠI, LÀM BÀI MỚI NGAY.** Mọi dòng "kênh vẫn ĐÓNG"/"chờ 09/01" đã hết hiệu lực.
 Mức chi về lại trước 26/12 ($8/5h, $105/tuần). Tìm + chọn xu hướng do Claude tự WebSearch, Qwen chỉ làm việc đơn giản.
 
+Vòng 02/01 09:41 (mkt_report + pipe_posted 111): cả 2 sự kiện đều là SỰ KIỆN CŨ đã xử lý xong ở vòng 09:26
+trước đó — không làm lại. mkt_report: `report_at` trong state/scout.json vẫn 07:57:13 (chưa có script gom
+mới), `won` đã có "53":4, calendar.md đã có bài 108-111 (loạt bài 53) — trùng phiên b81a0583 08:03. pipe_posted
+111: calendar.md dòng 122 đã ghi đủ FB hẹn 08/01 16:00 + TikTok bỏ qua — trùng phiên fd9acfd0 09:39-09:40.
+Không giao team nào, không có việc mới trong hàng đợi.
+
 Vòng 02/01 09:26 (mkt_trend + pipe_fix 111 + pipe_posted 110/111, song song): Content đăng bài 111 qua Chrome
 Studio (token API vẫn hỏng) — nén bằng `fb_video.py` (14.4MB→6.75MB), hẹn 08/01/2027 16:00,
 https://youtube.com/shorts/JBwmJeTTCQM, nhãn AI bật, `upload.py mark` xong. Cả bài 110 (07/01 16:00) và 111
