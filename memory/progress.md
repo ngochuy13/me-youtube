@@ -1,42 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 29/12 14:26 [9fd5972e] Xong vong nay: su kien content_optimize bi bo qua vi kenh dang DONG (27/12 chieu), chi thi 'sua mo dau' da bi CLAUDE.md moi nhat ghi de. Da cap nhat board.md. Khong co viec nao khac trong vong.
-- 29/12 14:27 [9fd5972e] ■ Xong: mize` (giao sửa chất lượng mở đầu) bị **bỏ qua** — đây là chỉ thị từ trước quyết định ĐÓNG KÊNH (27/12 chiều), đã bị CLAUDE.md mới nhất ghi đè ("không làm bài mới, không sửa mở đầu"). Không giao team 
-- 29/12 14:27 ⏭ Hẹn mkt_trend lúc 15:27
-- 31/12 19:33 👆 Anh bấm chạy ngay: mkt_trend
-- 31/12 19:33 ⏭ Bỏ qua Xu hướng — script đã làm, 0 token Claude: tra được 46 tin mới nhưng model tóm tắt lỗi: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it> (Claude kiểm lại sau 115 giờ) (không mở Claude, 0 token)
-- 31/12 19:33 ⏭ Hẹn mkt_report lúc 19:33
-- 31/12 19:33 [13d9fb14] ▶ Bắt đầu (mkt_report, haiku)
-- 31/12 19:34 [13d9fb14] ✖ Lỗi: Failed to authenticate: OAuth session expired and could not be refreshed
-- 31/12 21:36 👆 Anh bấm chạy lại: mkt_report
-- 31/12 21:36 [0235abb4] ▶ Bắt đầu (mkt_report, sonnet)
-- 31/12 21:36 [0235abb4] ✖ Lỗi: Failed to authenticate: OAuth session expired and could not be refreshed
-- 31/12 21:50 👆 Anh đăng nhập lại Claude: xong
-- 31/12 21:51 👆 Anh bấm chạy lại: mkt_report
-- 31/12 21:51 [e6961744] ▶ Bắt đầu (mkt_report, sonnet)
-- 31/12 21:52 [e6961744] mkt_report 31/12 21:51: BO QUA giao team Marketing - so lieu script da gom 0 token luc 19:33 (brief.md), ket luan giong het vong 29/12 da xu ly: bai 53 van thang (4 like/506v), bai 16/41 da co loat du. Kenh van DONG (27/12 chieu) nen KHONG them loat bai 53 - giu dung quyet dinh board vong 29/12. Khong co gi moi de phan tich, khong giao agent de tiet kiem token.
-- 31/12 21:52 [e6961744] ■ Xong: Đã xử lý xong vòng này: **bỏ qua** sự kiện `mkt_report` vì số liệu script gom 0 token lúc 19:33 cho kết luận trùng hệt vòng 29/12 (bài 53 vẫn thắng nhưng kênh đang ĐÓNG nên không thêm loạt). Không gia
-- 31/12 21:52 ⏭ Hẹn mkt_comments lúc 21:52
-- 31/12 21:52 ⏭ Bỏ qua Bình luận — script đã làm, 0 token Claude: YouTube không có bình luận mới chưa trả lời (Claude kiểm lại sau 17 giờ) (không mở Claude, 0 token)
-- 31/12 21:52 ⏭ Hẹn content_make lúc 21:52
-- 31/12 21:52 ⏭ Bỏ qua Sản xuất — ngưng làm bài mới tới 09/01/2027 (anh duyệt 27/12), dồn sức sửa mở đầu (không mở Claude, 0 token)
-- 31/12 21:52 ⏭ Hẹn content_optimize lúc 21:52
-- 31/12 21:52 [73bc943b] ▶ Bắt đầu (content_optimize, sonnet)
-- 31/12 21:53 [73bc943b] content_optimize 31/12 21:52: BO QUA - lap lai y het quyet dinh vong 29/12 14:25 (board.md dong 9-11): chi thi 'sua mo dau' trong su kien la chi thi TRUOC quyet dinh DONG KENH 27/12 chieu, da bi CLAUDE.md moi nhat ghi de (khong lam bai moi, khong sua mo dau, bo moc 31/01). Khong giao team Content, khong doc docs/scout/report.md. Kenh van DONG, chi lam khi anh bao thang 1 bai cu the.
-- 31/12 21:53 [73bc943b] Xong vong nay: su kien content_optimize bi bo qua lan 2 (giong het ly do vong 29/12) vi kenh van DONG tu 27/12 chieu. Khong co viec nao khac trong hang doi luc nay.
-- 31/12 21:54 [73bc943b] ■ Xong: Xong vòng này: sự kiện `content_optimize` bị **bỏ qua** vì lặp lại y hệt quyết định vòng 29/12 — chỉ thị "sửa mở đầu" vẫn là chỉ thị từ trước lúc ĐÓNG KÊNH (27/12 chiều), bị CLAUDE.md mới nhất ghi đè.
-- 31/12 21:54 ⏭ Hẹn mkt_trend lúc 22:54
-- 01/01 11:43 ⏭ Bỏ qua Xu hướng — script đã làm, 0 token Claude: tra được 24 tin mới nhưng model tóm tắt lỗi: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it> (Claude kiểm lại sau 99 giờ) (không mở Claude, 0 token)
-- 01/01 11:43 ⏭ Hẹn mkt_report lúc 11:43
-- 01/01 11:43 [6303abc9] ▶ Bắt đầu (mkt_report, haiku)
-- 01/01 11:49 [6303abc9] ■ Xong:  công ty — review trước ký 4. Bài 108 (21:30): Khiếu nại sai sót lương/phụ cấp — Gemini kiểm + gợi thư  **Cần anh:** 1. Chạy `.venv\Scripts\python.exe tools\scout.py checked 53` để đánh dấu bài 53 xử 
-- 01/01 11:49 ⏭ Hẹn mkt_comments lúc 11:49
-- 01/01 11:49 ⏭ Bỏ qua Bình luận — script đã làm, 0 token Claude: YouTube không có bình luận mới chưa trả lời (Claude kiểm lại sau 3 giờ) (không mở Claude, 0 token)
-- 01/01 11:49 ⏭ Hẹn content_make lúc 11:49
-- 01/01 11:49 ⏭ Bỏ qua Sản xuất — ngưng làm bài mới tới 09/01/2027 (anh duyệt 27/12), dồn sức sửa mở đầu (không mở Claude, 0 token)
-- 01/01 11:49 ⏭ Hẹn content_optimize lúc 11:49
-- 01/01 11:49 ⏭ Bỏ qua Tối ưu — vừa chạy 14 giờ trước (chạy lại sau 20 giờ) (không mở Claude, 0 token)
-- 01/01 11:49 ⏭ Hẹn mkt_trend lúc 12:49
 - 01/01 11:54 ▶ Làm bài mới trở lại
 - 01/01 11:55 [46a5d40b] ▶ Bắt đầu (mkt_trend, sonnet)
 - 01/01 11:59 [46a5d40b] Xu huong 01/01: WebSearch loai Gemini Ask Maps+Music (chi app di dong) va Gemini Student Offer (het han 31/12); them bai 105 (Gemini Canvas -> infographic), 106 (Canvas -> slide that), 107 (AI Hay VN) vao calendar.md, cap nhat research.md + brief.md. scout.py trend-done.
@@ -80,3 +43,40 @@
 - 01/01 14:24 [e58f89c6] Content: bai 105: da hen Reel FB moi 03/01/2027 16:00 (dung gio YouTube), nhan AI bat. Share to Instagram bi tat/khoa khi chon Schedule (bug cu da biet) -> ghi IG Off. Ca 2 bai 105, 106 da xong FB. Tiep theo: TikTok ca 2 bai (kiem hang doi TikTok Studio truoc, xep khung trong cach nhau >=3h, toi da 2 bai/ngay).
 - 01/01 14:29 [e58f89c6] Content: bai 105+106: FB Reel da hen xong ca 2 (03/01 16:00 va 04/01 16:00, dung gio YouTube, IG Off do bug cu). TikTok: BO QUA ca 2 bai - kiem tra hang doi TikTok Studio thay da kin dac 2 bai/ngay lien tuc tu 02/01 toi it nhat 20/01/2027 (~38 bai da hen), vuot tran 30 bai dang hen cung luc (luat board.md muc 7) va vuot xa cua so hen 10 ngay cua TikTok. Khong tu y xoa/don hang doi cu hay hen qua tran - bao PM quyet dinh (don bot hang doi cu, hay cho hang doi tu giam dan). Da ghi ly do vao calendar.md dong 105,106. Xong viec duoc giao.
 - 01/01 14:30 [e58f89c6] Bai 105,106: da hen Reel FB dung gio YouTube (03/01 16:00, 04/01 16:00), IG Off (bug cu). TikTok bi chan: hang doi TikTok Studio da kin ~38 bai toi 20/01, vuot tran 30 bai (luat da biet) - chua hen, cho hang doi giam roi thu lai.
+- 01/01 14:30 [e58f89c6] ■ Xong: Vòng PM xong: Content đã hẹn Reel FB cho bài 105 (03/01 16:00) và bài 106 (04/01 16:00). TikTok bị chặn vì hàng đợi TikTok Studio đã kín ~38 bài tới 20/01, vượt trần 30 bài đã biết — đúng luật, không 
+- 01/01 14:30 ⏭ Bỏ qua Xu hướng — xu hướng đã tra lúc 11:51 (Claude làm lại sau 21 giờ) (không mở Claude, 0 token)
+- 01/01 14:30 ⏭ Hẹn mkt_report lúc 14:30
+- 01/01 14:30 ⏭ Bỏ qua Số liệu — số liệu đã gom lúc 11:43 (Claude làm lại sau 165 giờ) (không mở Claude, 0 token)
+- 01/01 14:30 ⏭ Hẹn mkt_comments lúc 14:30
+- 01/01 14:30 ⏭ Bỏ qua Bình luận — 5 giờ qua đã tiêu $13.2 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 01/01 14:30 ⏭ Hẹn content_make lúc 14:30
+- 01/01 14:30 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $13.2 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 01/01 14:30 ⏭ Hẹn content_optimize lúc 14:30
+- 01/01 14:30 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $13.2 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 01/01 14:30 ⏭ Hẹn mkt_trend lúc 15:30
+- 01/01 15:31 ⏭ Bỏ qua Xu hướng — xu hướng đã tra lúc 11:51 (Claude làm lại sau 20 giờ) (không mở Claude, 0 token)
+- 01/01 15:31 ⏭ Hẹn mkt_report lúc 15:31
+- 01/01 15:31 ⏭ Bỏ qua Số liệu — số liệu đã gom lúc 11:43 (Claude làm lại sau 164 giờ) (không mở Claude, 0 token)
+- 01/01 15:31 ⏭ Hẹn mkt_comments lúc 15:31
+- 01/01 15:31 ⏭ Bỏ qua Bình luận — 5 giờ qua đã tiêu $13.2 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 01/01 15:31 ⏭ Hẹn content_make lúc 15:31
+- 01/01 15:31 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $13.2 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 01/01 15:31 ⏭ Hẹn content_optimize lúc 15:31
+- 01/01 15:31 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $13.2 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 01/01 15:31 ⏭ Hẹn mkt_trend lúc 16:31
+- 01/01 16:46 ⏭ Bỏ qua Xu hướng — xu hướng đã tra lúc 11:51 (Claude làm lại sau 19 giờ) (không mở Claude, 0 token)
+- 01/01 16:46 ⏭ Hẹn mkt_report lúc 16:46
+- 01/01 16:46 ⏭ Bỏ qua Số liệu — số liệu đã gom lúc 11:43 (Claude làm lại sau 163 giờ) (không mở Claude, 0 token)
+- 01/01 16:46 ⏭ Hẹn mkt_comments lúc 16:46
+- 01/01 16:46 ⏭ Bỏ qua Bình luận — 5 giờ qua đã tiêu $12.5 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 01/01 16:46 ⏭ Hẹn content_make lúc 16:46
+- 01/01 16:46 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $12.5 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 01/01 16:46 ⏭ Hẹn content_optimize lúc 16:46
+- 01/01 16:46 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $12.5 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 01/01 16:46 ⏭ Hẹn mkt_trend lúc 17:46
+- 01/01 18:01 ⏭ Bỏ qua Xu hướng — xu hướng đã tra lúc 11:51 (Claude làm lại sau 18 giờ) (không mở Claude, 0 token)
+- 01/01 18:01 ⏭ Hẹn mkt_report lúc 18:01
+- 01/01 18:03 [a02fc203] ▶ Bắt đầu (mkt_report, haiku)
+- 02/01 07:57 [a02fc203] ⚠ Lần chạy trước bị ngắt (tắt máy/treo) — sẽ làm tiếp từ bước ghi cuối.
+- 02/01 07:57 [b81a0583] ▶ Bắt đầu (mkt_report, sonnet) — nối lại phiên a02fc203
+- 02/01 08:01 [b81a0583] mkt_report: bài 53 (THẮNG, 4 like/508 view) đã có loạt tiếp — thêm bài 108-111 vào content/calendar.md (05-08/01 16:00, 'thắng: bài 53'), chạy scout.py checked 53, cập nhật memory/brief.md mục Bài thắng. Không bài THẮNG nào khác thiếu loạt (16, 41 đã đủ).

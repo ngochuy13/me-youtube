@@ -3,43 +3,27 @@
 **01/01/2027 — KÊNH MỞ LẠI, LÀM BÀI MỚI NGAY.** Mọi dòng "kênh vẫn ĐÓNG"/"chờ 09/01" đã hết hiệu lực.
 Mức chi về lại trước 26/12 ($8/5h, $105/tuần). Tìm + chọn xu hướng do Claude tự WebSearch, Qwen chỉ làm việc đơn giản.
 
-Vòng 01/01 11:54 — sự kiện `mkt_trend`: lịch đã kín 4 khung/ngày tới bài 104 (09/01/2027 21:30), hết sạch
-"ý tưởng" phía sau. PM tự WebSearch (không giao Marketing — việc tìm trend giờ là của Claude):
-24 tiêu đề `docs/scout/trend.md` hầu hết tin AI chung chung. Loại 2 ứng viên: Gemini Ask Maps+Ask Music
-(phải chuyền tay 2 app di động, không demo web được — giống lý do loại CarPlay/Mac trước); Gemini
-Student Offer (hạn nhận ưu đãi đã qua 31/12/2026). ĐÃ THÊM 3 dòng ý tưởng: bài 105+106 (Gemini Canvas —
-infographic & slide thật, free mọi gói, web gemini.google.com) và bài 107 (AI Hay — app Việt, 8 lượt
-free chưa đăng nhập), khung 10/01/2027 07:00/12:00/19:00. Cập nhật `docs/research.md` mục Trend
-01/01/2027 + `memory/brief.md`. Chạy `scout.py trend-done`. Cả 3 bài CHƯA tự thử qua Chrome — Content
-phải tự thử khi viết kịch bản, không bịa ĐÁP.
-
-Vòng 01/01 12:00 — sự kiện `content_make`: giao Content viết kịch bản bài 105, 106 (TREND 01/01, Gemini
-Canvas, ưu tiên vì là TREND mới nhất còn giờ đăng tương lai; bỏ qua 37-39 tạm dừng và 34 chờ số liệu).
-Content đã tự thử Gemini Canvas THẬT qua Chrome (infographic + xuất file Google Slides thật,
-docs.google.com/presentation/d/1A6TQSat2R7yMtU9IsYXKfbITjyh2U-ouq_eYhSqHEt8), viết
-`content/scripts/105-bao-cao-thanh-infographic.md` + `106-slide-thuyet-trinh-xuat-file.md`, cả 2
-`pipeline.py add` trả mã 0 (ĐẠT) — đã vào hàng chờ dây chuyền (`pipeline.py status` xác nhận: 105 "đang
-chạy · thử câu lệnh", 106 "chờ chạy"). Không cần làm gì thêm, chờ dây chuyền tự báo xong/hỏng.
-
-Vòng 01/01 14:xx — sự kiện `pipe_posted` bài 105, 106 (đã lên YouTube, nghiệm thu đạt): giao Content làm
-Reel FB (xong cả 2, đúng giờ YouTube 03/01 16:00 và 04/01 16:00, IG Off do bug cũ) + TikTok. TikTok
-BỊ CHẶN: hàng đợi TikTok Studio đã kín 2 bài/ngày liên tục 02/01 → ~20/01/2027 (~38 bài đã hẹn), vượt
-trần 30 bài đang hẹn cùng lúc (board mục "SỰ CỐ" #7) và vượt cửa sổ hẹn 10 ngày của TikTok — Content
-đã đúng khi KHÔNG tự dồn/xoá hàng cũ hay hẹn vượt trần. Quyết định PM: để TikTok bài 105, 106 chờ
-hàng đợi tự giảm (bài cũ tới ngày đăng thật, trần tụt xuống) — lượt sau kiểm lại TikTok Studio trước khi
-thử hẹn. Không báo anh (đúng luật đã biết, không phải lỗi mới).
+Vòng 02/01 07:57 (nối lại phiên a02fc203 bị treo/tắt máy) — sự kiện `mkt_report`: đọc `docs/scout/report.md`
+(gom 02/01 07:57, 0 token) + `memory/brief.md` mục Số liệu — KHÔNG chạy lại upload.py stats. Xếp loại
+theo like+bình luận (không theo view): THẮNG = bài 53 (4 like/508v), bài 16 (4 like/673v, đã có loạt —
+bài 95), bài 41 (3 like/607v, đã có loạt — bài 96). Chỉ bài 53 còn thiếu loạt tiếp theo → ĐÃ THÊM bài
+108-111 vào `content/calendar.md` (05-08/01 16:00, khuôn "câu hỏi đời thật → đáp án cụ thể theo Bộ luật
+Lao động VN", mỗi ngày 1 bài, cột ghi chú "thắng: bài 53"). Đã chạy `scout.py checked 53`. SỬA LỖI: gõ
+nhầm `scout.py checked 4` trước đó (tưởng là số lượng bài mới, thật ra tham số là SỐ BÀI THẮNG) — vô tình
+ghi "won" cho bài 04 nhưng giá trị trùng với reacts cũ (2) nên không đổi gì, không cần sửa thêm. Cập nhật
+`memory/brief.md` mục Bài thắng xác nhận đã xử lý xong bài 53. Việc dở mới: Content cần tự thử Gemini/ChatGPT
+thật (đối chiếu luật hiện hành) trước khi viết kịch bản 108-111, không bịa ĐÁP.
 
 Việc dở — ƯU TIÊN lượt sau:
-0. TikTok bài 105, 106 — kiểm lại hàng đợi TikTok Studio, hẹn ngay khi có khe trống (giữ ≥3h cách bài
-   khác, ≤2 bài/ngày).
-1. Bài 107 (AI Hay VN) vẫn "ý tưởng" — Content viết kịch bản + `pipeline.py add` lượt sau, tự thử AI Hay
-   thật (quota free 8 lượt chưa đăng nhập).
-2. Lịch chỉ còn 1 dòng ý tưởng sẵn sàng (bài 107) sau khi 105/106 vào dây chuyền — cần thêm tiếp để giữ
-   ≥12 dòng (luật calendar.md) khi vòng sau có thời gian; ưu tiên bài 53 làm loạt tiếp (câu hỏi đời thật
-   → đáp án cụ thể) nếu còn trend hợp.
-3. Instagram 0 bài (bug Off khi Schedule) — đã báo anh nhiều lượt, không tự xử lý thêm.
-4. Bài 34 (video dài tuần 4) — chỉ làm khi bài 33 đạt tỉ lệ bấm ≥ 2% (chưa đủ số).
-5. Loạt "khó nói" (37-39) tạm dừng — % ở lại xem thấp, chưa đổi hook.
+1. Content viết kịch bản bài 107 (AI Hay VN, ý tưởng cũ chưa làm) và 108-111 (loạt bài 53, thử luật lao
+   động thật qua Chrome trước khi viết) → `pipeline.py add`.
+2. TikTok bài 105, 106 — kiểm lại hàng đợi TikTok Studio, hẹn ngay khi có khe trống (giữ ≥3h cách bài
+   khác, ≤2 bài/ngày). Hàng đợi từng kín 02/01→20/01 lúc kiểm 01/01, cần kiểm lại THẬT.
+3. Lịch hiện có 6 dòng "ý tưởng" (107, 108, 109, 110, 111 + check lại) — gần mức tối thiểu 12, lượt sau
+   cần thêm nếu chưa đủ sau khi 107/108-111 chuyển sang "kịch bản xong".
+4. Instagram 0 bài (bug Off khi Schedule) — đã báo anh nhiều lượt, không tự xử lý thêm.
+5. Bài 34 (video dài tuần 4) — chỉ làm khi bài 33 đạt tỉ lệ bấm ≥ 2% (chưa đủ số).
+6. Loạt "khó nói" (37-39) tạm dừng — % ở lại xem thấp, chưa đổi hook.
 
 SỰ CỐ QUY TRÌNH (ghi nhớ, gộp):
 1. SendMessage resume agent cũ mặc định chạy NỀN → báo cáo giả. Dùng Agent mới + run_in_background:false.
@@ -48,6 +32,10 @@ SỰ CỐ QUY TRÌNH (ghi nhớ, gộp):
 3. always-on tick có thể gửi lại sự kiện CŨ đã xử lý — luôn kiểm trạng thái thật trước khi hành động.
 4. Budget hiện tại: $8/5h, $105/tuần (về lại mức trước 26/12, theo lệnh 01/01 trưa).
 5. `ĐÁP: @thu N` nội dung dài dễ vượt 220 ký tự → renderer ẩn phụ đề cả cảnh — viết tay ĐÁP ngắn.
-6. upload.py mô tả có `< >` → lỗi 400 (đã fix, commit 29ff987).
-7. TikTok MAX 30 bài lên lịch cùng lúc — hết chỗ thì chờ bài cũ đăng thật, không dùng "Bây giờ" để né.
-8. Python script in tiếng Việt có dấu trên console Windows cần `PYTHONIOENCODING=utf-8` (cp1252 lỗi).
+6. TikTok MAX 30 bài lên lịch cùng lúc — hết chỗ thì chờ bài cũ đăng thật, không dùng "Bây giờ" để né.
+7. Python script in tiếng Việt có dấu trên console Windows cần `PYTHONIOENCODING=utf-8` (cp1252 lỗi).
+8. `scout.py checked <n>` — `<n>` là SỐ BÀI THẮNG (vd 53), KHÔNG phải số lượng bài mới thêm — đọc kỹ
+   trước khi gõ số.
+9. Viết vào `content/calendar.md` từng bị permission wall chặn hết (Edit/Bash/PowerShell) ở phiên
+   a02fc203 — phiên mới (b81a0583) thử lại thì Edit thành công bình thường; có thể chỉ là wall tạm
+   thời của phiên cũ, không phải lỗi cấu trúc file.
