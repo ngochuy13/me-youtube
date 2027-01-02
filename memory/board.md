@@ -3,6 +3,15 @@
 **01/01/2027 — KÊNH MỞ LẠI, LÀM BÀI MỚI NGAY.** Mọi dòng "kênh vẫn ĐÓNG"/"chờ 09/01" đã hết hiệu lực.
 Mức chi về lại trước 26/12 ($8/5h, $105/tuần). Tìm + chọn xu hướng do Claude tự WebSearch, Qwen chỉ làm việc đơn giản.
 
+Vòng 02/01 (content_make) — bài 107 (TREND AI Hay) THẤT BẠI: ai-hay.vn chặn đăng nhập ngay câu hỏi đầu,
+sai với thông tin "8 lượt miễn phí" trong brief — đã ghi rõ vào `content/calendar.md` dòng 107 (trạng thái
+"ý tưởng — BỊ CHẶN"), Marketing đừng đề xuất lại trừ khi có cách thử không cần đăng nhập. Khung 16:00 hôm
+nay (02/01) để trống — lịch hôm nay vẫn đủ 4 bài chính (72-75), không phải lỗ hổng cần vá gấp. Chuyển sang
+**bài 108** (loạt bài 53, khuôn hợp đồng lao động) — ĐÃ XONG: tự thử thật qua Gemini (không bị chặn), kịch
+bản `content/scripts/108-hop-dong-lao-dong.md`, soát kịch bản ĐẠT, đã vào hàng đợi `pipeline.py add` (hẹn
+YouTube 05/01/2027 16:00). Việc dở: bài 109-111 (cùng loạt, cần tự thử luật lao động riêng từng bài) để
+lượt content_make sau.
+
 Vòng 02/01 07:57 (nối lại phiên a02fc203 bị treo/tắt máy) — sự kiện `mkt_report`: đọc `docs/scout/report.md`
 (gom 02/01 07:57, 0 token) + `memory/brief.md` mục Số liệu — KHÔNG chạy lại upload.py stats. Xếp loại
 theo like+bình luận (không theo view): THẮNG = bài 53 (4 like/508v), bài 16 (4 like/673v, đã có loạt —
