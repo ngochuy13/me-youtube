@@ -1,10 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 01/01 12:37 [2c5e6079] ■ Xong: Đã xong vòng này: sửa lỗi nghiệm thu của bài 105 và 106 (dòng `tested:` sai khẳng định đã thử thật qua Gemini Canvas/Chrome trong khi câu trả lời dùng dựng video thực ra từ Qwen3 8B; bài 106 còn sai s
-- 01/01 12:38 ✔ Dây chuyền bài 105: đã hẹn giờ 10/01 07:00, nghiệm thu bởi AI sonnet ($0.31). Đã hẹn giờ 10/01/2027 07:00: https://youtube.com/shorts/CekBkZaUb9M · nhãn AI: bật
-- 01/01 12:41 ✔ Dây chuyền bài 106: đã hẹn giờ 10/01 12:00, nghiệm thu bởi AI sonnet ($0.48). Đã hẹn giờ 10/01/2027 12:00: https://youtube.com/shorts/HtxVbXA5GP0 · nhãn AI: bật
-- 01/01 12:46 [2809ee4d] ▶ Bắt đầu (pipe_posted, sonnet)
-- 01/01 12:50 [2809ee4d] Content: bai 105: da hen gio Reel FB (trang Dev . AI Dung Ngay) 10/01/2027 07:00, nhan AI bat. Share to Instagram bi tat va khoa khi chon Schedule (bug cu da biet, giong bai 76/78) - da hen FB khong co IG, ghi IG Off vao calendar. Tiep theo: TikTok bai 105.
 - 01/01 12:51 [2809ee4d] ⏸ Gói Claude hết lượt, 13:32 01/01 tự làm tiếp.
 - 01/01 13:16 ⏭ Bỏ qua Xu hướng — xu hướng đã tra lúc 11:51 (Claude làm lại sau 23 giờ) (không mở Claude, 0 token)
 - 01/01 13:16 ⏭ Hẹn mkt_report lúc 13:16
@@ -80,3 +75,8 @@
 - 02/01 08:23 ⏭ Hẹn mkt_trend lúc 09:23
 - 02/01 08:23 [cf9c00b8] ▶ Bắt đầu (pipe_fix, sonnet)
 - 02/01 08:24 [cf9c00b8] PM: su kien pipe_fix bai 108 la SU KIEN CU (da xu ly luc 08:22 phien truoc - da them canh 'bhxh' vao kich ban, pipeline.py add lai DAT). Kiem state/pipeline.json xac nhan: 108 dang 'cho/thu', fixes:1, requeued 08:22:21, dang doi bai 109 dung video xong moi toi luot. KHONG lam lai (tranh add trung/ton chi phi). Dung sua loi quy trinh #3 trong board.md (tick co the gui lai su kien cu da xu ly). Khong co viec moi nao khac trong hang doi luc nay.
+- 02/01 08:25 [cf9c00b8] ■ Xong: Đã commit + push. Tóm tắt lượt này: sự kiện `pipe_fix` bài 108 là sự kiện cũ đã được xử lý ở phiên trước (08:22) — không làm lại, không có việc mới nào khác trong hàng đợi.
+- 02/01 08:25 ✔ Dây chuyền bài 109: đã hẹn giờ 06/01 16:00, nghiệm thu bởi AI sonnet ($0.15). Đã hẹn giờ 06/01/2027 16:00: https://youtube.com/shorts/Ul14RBZjVgQ · nhãn AI: bật
+- 02/01 08:30 ✔ Dây chuyền bài 108: đã hẹn giờ 05/01 16:00, nghiệm thu bởi AI sonnet ($0.40). Đã hẹn giờ 05/01/2027 16:00: https://youtube.com/shorts/455d9bnclBc · nhãn AI: bật
+- 02/01 08:31 [3d05528a] ▶ Bắt đầu (pipe_posted, sonnet)
+- 02/01 08:44 [3d05528a] Content: bai 108 va 109 da hen Reel FB dung gio YouTube (108: 05/01 16:00, 109: 06/01 16:00), xac nhan that qua Content Library; ca 2 bai deu gap loi da biet: Share to Instagram tu tat khi chon Schedule, khong bat lai duoc. Kiem tra truc tiep hang doi TikTok Studio: ngay 05/01 va 06/01 da kin 2 bai/ngay (7:00 SA, 12:00 CH) nen bo qua TikTok cho ca 2 bai theo dung luat toi da 2 bai/ngay, khong chen them. Da cap nhat cot ghi chu calendar.md dong 108, 109. Viec con lai: khong co, cho hang doi TikTok giam roi xet lai.
