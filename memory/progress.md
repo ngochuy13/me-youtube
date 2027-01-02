@@ -1,9 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 01/01 12:51 [2809ee4d] ⏸ Gói Claude hết lượt, 13:32 01/01 tự làm tiếp.
-- 01/01 13:16 ⏭ Bỏ qua Xu hướng — xu hướng đã tra lúc 11:51 (Claude làm lại sau 23 giờ) (không mở Claude, 0 token)
-- 01/01 13:16 ⏭ Hẹn mkt_report lúc 13:16
-- 01/01 13:16 ⏭ Bỏ qua Số liệu — số liệu đã gom lúc 11:43 (Claude làm lại sau 167 giờ) (không mở Claude, 0 token)
 - 01/01 13:16 ⏭ Hẹn mkt_comments lúc 13:16
 - 01/01 13:16 ⏭ Bỏ qua Bình luận — YouTube không có bình luận mới chưa trả lời (Claude làm lại sau 1 giờ) (không mở Claude, 0 token)
 - 01/01 13:16 ⏭ Hẹn content_make lúc 13:16
@@ -80,3 +76,7 @@
 - 02/01 08:30 ✔ Dây chuyền bài 108: đã hẹn giờ 05/01 16:00, nghiệm thu bởi AI sonnet ($0.40). Đã hẹn giờ 05/01/2027 16:00: https://youtube.com/shorts/455d9bnclBc · nhãn AI: bật
 - 02/01 08:31 [3d05528a] ▶ Bắt đầu (pipe_posted, sonnet)
 - 02/01 08:44 [3d05528a] Content: bai 108 va 109 da hen Reel FB dung gio YouTube (108: 05/01 16:00, 109: 06/01 16:00), xac nhan that qua Content Library; ca 2 bai deu gap loi da biet: Share to Instagram tu tat khi chon Schedule, khong bat lai duoc. Kiem tra truc tiep hang doi TikTok Studio: ngay 05/01 va 06/01 da kin 2 bai/ngay (7:00 SA, 12:00 CH) nen bo qua TikTok cho ca 2 bai theo dung luat toi da 2 bai/ngay, khong chen them. Da cap nhat cot ghi chu calendar.md dong 108, 109. Viec con lai: khong co, cho hang doi TikTok giam roi xet lai.
+- 02/01 08:44 [3d05528a] ■ Xong: Đã xong vòng này: Content đã hẹn Reel Facebook cho bài 108 (05/01 16:00) và bài 109 (06/01 16:00) đúng giờ YouTube; TikTok bỏ qua cho cả hai vì hàng đợi TikTok Studio đã kín 2 bài/ngày tới ~20/01 (khô
+- 02/01 09:01 [59261ee5] ▶ Bắt đầu (auth_problem, sonnet)
+- 02/01 09:09 [59261ee5] Content: bai 110 (het thu viec) va 111 (cong ty pha san): da tu thu THAT qua Gemini (tai khoan Huy Pham) + doi chieu thuvienphapluat.vn 02/01/2027 truoc khi viet. Bai 110: Dieu 25 BLLD 45/2019/QH14, cao dang tro len toi da 60 ngay, bat dau 01/01/2027 het ngay 01/03/2027, luong thu viec toi thieu 85% (Dieu 26). Bai 111: phat hien gia thuyet cu trong lich SAI (ghi 'tro cap mat viec lam Dieu 47') - thuc te pha san la cham dut hoat dong nen dung la TRO CAP THOI VIEC Dieu 46 (lam du 12 thang), da sua huong dung su that; uu tien thanh toan thu 2/4 trong tai san pha san, chi sau chi phi pha san, truoc ca no Nha nuoc (Dieu 54 Luat Pha san 2014, doi chieu Dieu 48 khoan 4 BLLD). Ca 2 kich ban da viet xong (style: anim, theme 110=chanh, 111=sang, khac theme 108=rung/109=neon lien truoc). pipeline.py add: 110 lan 1 loi (hook doc qua 2 giay) da sua roi add lai DAT (/usr/bin/bash.032); 111 DAT ngay lan dau (/usr/bin/bash.022). Ca 2 da vao hang doi day chuyen (tu thu/dung/qa/nghiem thu/hen gio YouTube). Token YouTube van dang hong (RefreshError) - KHONG tu dang nhap, cho day chuyen bao neu ket o buoc hen gio; se xu ly qua Chrome Studio khi anh login lai. Khong lam TikTok/Facebook (viec cua buoc pipe_posted sau).
+- 02/01 09:10 [59261ee5] PM: auth_problem (token YouTube API hong - RefreshError) khong block gi ngay luc nay vi 108/109 da hen xong truoc do. Giao Content viet kich ban 110 (het thu viec, Dieu 25) + 111 (cong ty pha san - sua giai thuyet sai trong lich: dung la tro cap THOI VIEC Dieu 46 + thu tu uu tien Dieu 54 Luat Pha san, khong phai tro cap MAT VIEC Dieu 47), ca 2 tu thu that qua Gemini/tra cuu luat, pipeline.py add DAT, dang trong hang doi day chuyen (110 dang dung, 111 cho thu). Da bao anh ve token qua agent.py send.
