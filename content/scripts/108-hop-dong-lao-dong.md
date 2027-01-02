@@ -40,6 +40,13 @@ Không được ấn định sẵn mức phạt
 Chỉ bồi thường nếu nghỉ trái luật
 ĐỌC: Phạt sẵn một tháng lương là không đúng, luật chỉ bắt bồi thường khi nghỉ trái luật, theo Điều ba mươi lăm và bốn mươi.
 
+## bhxh
+HỎI: Không ghi rõ mức đóng BHXH — sao?
+ĐÁP:
+Thiếu nội dung bắt buộc
+Điều 21
+ĐỌC: Hợp đồng phải ghi rõ mức lương đóng bảo hiểm xã hội, thiếu là thiếu nội dung bắt buộc, theo Điều hai mươi mốt.
+
 ## ket
 CHỮ:
 ! Hợp đồng bạn có điều lạ?
