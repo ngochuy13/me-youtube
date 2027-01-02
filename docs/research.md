@@ -182,3 +182,12 @@ Cả 3 bài đều ghi rõ "Content tự thử lại thật qua Chrome trước 
 Loại (không đạt chuẩn hoặc chưa dùng được ngay): Gemini Agent mới (Gemini 4 Hydrogen) — theo Android Central, mới chỉ mở cho Mỹ/Canada/Úc/Hàn Quốc, chưa tới Việt Nam → không đạt "dùng được ở VN", để theo dõi thêm khi Google mở rộng "đầu 2027". ChatGPT nút "Think" cho free/Go + model GPT-5.6 Luna — là tin tức tính năng, không tự nhiên ra được 1 câu hỏi đời thật kiểu bài 53, cân nhắc làm góc khác (tính năng ít người biết) ở lượt sau nếu cần thêm ý, không thêm lượt này để ưu tiên khuôn đang thắng.
 
 Cả 3 bài đều cần Content tự thử hỏi thật Gemini/ChatGPT (`tools/try_prompt.py` hoặc Chrome) để lấy đúng câu trả lời cho `ĐÁP:`, đối chiếu lại với nguồn luật ở trên, không bịa số liệu.
+
+## Trend 02/01/2027 lượt 2 (10:46 — lịch vẫn dưới 12 ý tưởng sẵn sàng sau khi thêm 112-114, trend.md script 10:46 vẫn toàn tin AI chung chung đã loại ở lượt 1 — WebSearch thêm 3 ý cùng khuôn bài 53, góc Tết khác 112-114 để tránh lặp)
+
+3 ý ĐÃ THÊM vào `content/calendar.md` (bài 115 tại 10/01/2027 21:30, bài 116-117 tại 11/01/2027 07:00/12:00):
+- **Đi làm ngày Tết lương gấp mấy lần** — xác nhận qua LuatVietnam/ThuVienPhapLuat (Điều 98+112 Bộ luật Lao động 2019): ít nhất 400% lương ngày thường nếu làm ban ngày, 490% nếu làm ban đêm (gồm 300% phụ cấp lễ + 100% lương thường, cộng thêm phụ cấp đêm). Câu hỏi thật của người phải trực Tết → bài 115.
+- **Thưởng Tết có phải đóng thuế TNCN** — xác nhận qua ThuVienPhapLuat: CÓ tính vào thu nhập chịu thuế cùng lương; ngưỡng không phải nộp nếu tổng thu nhập tháng đó (lương+thưởng, đã trừ bảo hiểm bắt buộc) dưới ~15,5 triệu/tháng khi không có người phụ thuộc. Góc khác bài 113 (thưởng công ty, không phải lương tháng 13) → bài 116.
+- **Lì xì Tết có phải đóng thuế không** — xác nhận qua Tuổi Trẻ/Tạp chí Kinh tế Tài chính: KHÔNG, vì là quà tặng trong quan hệ dân sự (gia đình/bạn bè), không phải thu nhập từ tiền lương — khác hẳn thưởng Tết từ công ty (bài 116). Câu trả lời "KHÔNG" dứt khoát, nhẹ nhàng hơn 2 bài thuế trên, hợp để xen giữa loạt thuế/luật không bị nhàm → bài 117.
+
+Cả 3 bài cần Content tự thử hỏi thật Gemini/ChatGPT để lấy `ĐÁP:` đúng, đối chiếu nguồn luật ở trên, không bịa số liệu. Sau bài 117, lịch còn trống từ 11/01 19:00 trở đi — lượt sau cần thêm ý mới (ưu tiên đổi hẳn sang mảng khác ngoài luật/thuế Tết để không lặp khuôn quá nhiều lần liên tiếp).

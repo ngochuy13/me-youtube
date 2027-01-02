@@ -3,6 +3,15 @@
 **01/01/2027 — KÊNH MỞ LẠI, LÀM BÀI MỚI NGAY.** Mọi dòng "kênh vẫn ĐÓNG"/"chờ 09/01" đã hết hiệu lực.
 Mức chi về lại trước 26/12 ($8/5h, $105/tuần). Tìm + chọn xu hướng do Claude tự WebSearch, Qwen chỉ làm việc đơn giản.
 
+Vòng 02/01 13:0x (auth_problem + mkt_trend): token YouTube API kiểm lại qua `upload.py check` — VẪN HỎNG
+(DỪNG, chưa login lại), không gì mới để báo thêm (đã gửi tin 02/01 09:0x rồi, không lặp). mkt_trend: PM tự
+WebSearch (không giao Marketing) vì `docs/scout/trend.md` gom 10:46 vẫn toàn tin AI chung chung đã loại ở
+lượt 07:57 — tìm tiếp góc Tết/thuế cùng khuôn bài 53: thêm bài 115 (10/01 21:30, đi làm ngày Tết lương
+≥400%/490%), 116 (11/01 07:00, thưởng Tết vẫn chịu thuế TNCN, ngưỡng ~15,5tr), 117 (11/01 12:00, lì xì
+KHÔNG chịu thuế — quà dân sự). Nguồn: luatvietnam.vn, thuvienphapluat.vn, tuoitre.vn. Đã cập nhật
+`docs/research.md` mục Trend 02/01 lượt 2 + `memory/brief.md` + `scout.py trend-done`. Lịch vẫn dưới 12 ý
+sẵn sàng (115-117 + 3 dòng cũ bị chặn) — lượt sau cần đổi hẳn mảng khác ngoài luật/thuế Tết, tránh lặp khuôn.
+
 Vòng 02/01 09:41 (mkt_report + pipe_posted 111): cả 2 sự kiện đều là SỰ KIỆN CŨ đã xử lý xong ở vòng 09:26
 trước đó — không làm lại. mkt_report: `report_at` trong state/scout.json vẫn 07:57:13 (chưa có script gom
 mới), `won` đã có "53":4, calendar.md đã có bài 108-111 (loạt bài 53) — trùng phiên b81a0583 08:03. pipe_posted

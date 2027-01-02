@@ -1,35 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 01/01 14:30 ⏭ Hẹn content_make lúc 14:30
-- 01/01 14:30 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $13.2 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 01/01 14:30 ⏭ Hẹn content_optimize lúc 14:30
-- 01/01 14:30 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $13.2 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 01/01 14:30 ⏭ Hẹn mkt_trend lúc 15:30
-- 01/01 15:31 ⏭ Bỏ qua Xu hướng — xu hướng đã tra lúc 11:51 (Claude làm lại sau 20 giờ) (không mở Claude, 0 token)
-- 01/01 15:31 ⏭ Hẹn mkt_report lúc 15:31
-- 01/01 15:31 ⏭ Bỏ qua Số liệu — số liệu đã gom lúc 11:43 (Claude làm lại sau 164 giờ) (không mở Claude, 0 token)
-- 01/01 15:31 ⏭ Hẹn mkt_comments lúc 15:31
-- 01/01 15:31 ⏭ Bỏ qua Bình luận — 5 giờ qua đã tiêu $13.2 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 01/01 15:31 ⏭ Hẹn content_make lúc 15:31
-- 01/01 15:31 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $13.2 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 01/01 15:31 ⏭ Hẹn content_optimize lúc 15:31
-- 01/01 15:31 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $13.2 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 01/01 15:31 ⏭ Hẹn mkt_trend lúc 16:31
-- 01/01 16:46 ⏭ Bỏ qua Xu hướng — xu hướng đã tra lúc 11:51 (Claude làm lại sau 19 giờ) (không mở Claude, 0 token)
-- 01/01 16:46 ⏭ Hẹn mkt_report lúc 16:46
-- 01/01 16:46 ⏭ Bỏ qua Số liệu — số liệu đã gom lúc 11:43 (Claude làm lại sau 163 giờ) (không mở Claude, 0 token)
-- 01/01 16:46 ⏭ Hẹn mkt_comments lúc 16:46
-- 01/01 16:46 ⏭ Bỏ qua Bình luận — 5 giờ qua đã tiêu $12.5 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 01/01 16:46 ⏭ Hẹn content_make lúc 16:46
-- 01/01 16:46 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $12.5 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 01/01 16:46 ⏭ Hẹn content_optimize lúc 16:46
-- 01/01 16:46 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $12.5 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 01/01 16:46 ⏭ Hẹn mkt_trend lúc 17:46
-- 01/01 18:01 ⏭ Bỏ qua Xu hướng — xu hướng đã tra lúc 11:51 (Claude làm lại sau 18 giờ) (không mở Claude, 0 token)
-- 01/01 18:01 ⏭ Hẹn mkt_report lúc 18:01
-- 01/01 18:03 [a02fc203] ▶ Bắt đầu (mkt_report, haiku)
-- 02/01 07:57 [a02fc203] ⚠ Lần chạy trước bị ngắt (tắt máy/treo) — sẽ làm tiếp từ bước ghi cuối.
-- 02/01 07:57 [b81a0583] ▶ Bắt đầu (mkt_report, sonnet) — nối lại phiên a02fc203
 - 02/01 08:01 [b81a0583] mkt_report: bài 53 (THẮNG, 4 like/508 view) đã có loạt tiếp — thêm bài 108-111 vào content/calendar.md (05-08/01 16:00, 'thắng: bài 53'), chạy scout.py checked 53, cập nhật memory/brief.md mục Bài thắng. Không bài THẮNG nào khác thiếu loạt (16, 41 đã đủ).
 - 02/01 08:03 [b81a0583] ■ Xong: _report xong: bài 53 (THẮNG) đã có loạt tiếp theo — thêm bài 108-111 vào calendar.md (05-08/01 16:00, khuôn "câu hỏi đời thật → đáp án cụ thể" theo Bộ luật Lao động VN), đã `scout.py checked 53`, cập 
 - 02/01 08:03 ⏭ Hẹn mkt_comments lúc 08:03
@@ -80,3 +50,33 @@
 - 02/01 09:41 ✔ Dây chuyền bài 111: đã hẹn giờ 08/01 16:00, nghiệm thu bởi AI sonnet ($0.13). đăng qua Chrome
 - 02/01 09:41 [d18643c9] ▶ Bắt đầu (mkt_report, pipe_posted, sonnet)
 - 02/01 09:43 [d18643c9] PM vong 02/01 09:41: kiem that ca 2 su kien deu la SU KIEN CU da xu ly roi, khong lam lai (sua loi quy trinh #3 board.md). mkt_report: report.md van report_at=07:57:13 (chua gom lai), state/scout.json 'won' da co 53:4, calendar.md da co bai 108-111 (loat bai 53) - trung voi phien b81a0583 luc 08:03. pipe_posted bai 111: calendar.md dong 122 da ghi du FB hen 08/01 16:00 + TikTok bo qua (hang doi kin) - trung voi phien fd9acfd0 luc 09:39-09:40. Khong giao team nao, khong co viec moi.
+- 02/01 09:43 [d18643c9] ■ Xong: Vòng 02/01 09:41: cả 2 sự kiện (mkt_report, pipe_posted bài 111) đều là bản cũ đã xử lý xong ở vòng 09:26 trước đó (kiểm `state/scout.json`, `calendar.md` khớp hoàn toàn) — không làm lại, không giao t
+- 02/01 09:43 ⏭ Hẹn mkt_comments lúc 09:43
+- 02/01 09:43 ⏭ Bỏ qua Bình luận — 5 giờ qua đã tiêu $20.9 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 02/01 09:43 ⏭ Hẹn content_make lúc 09:43
+- 02/01 09:43 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $20.9 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 02/01 09:43 ⏭ Hẹn content_optimize lúc 09:43
+- 02/01 09:43 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $20.9 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 02/01 09:43 ⏭ Hẹn mkt_trend lúc 10:43
+- 02/01 10:46 ⏭ Bỏ qua Xu hướng — 29 tin AI chờ Claude chọn (29 tin vừa gom) (Claude làm lại sau 23 giờ) (không mở Claude, 0 token)
+- 02/01 10:46 ⏭ Hẹn mkt_report lúc 10:46
+- 02/01 10:46 ⏭ Bỏ qua Số liệu — số liệu đã gom lúc 07:57 (Claude làm lại sau 167 giờ) (không mở Claude, 0 token)
+- 02/01 10:46 ⏭ Hẹn mkt_comments lúc 10:46
+- 02/01 10:46 ⏭ Bỏ qua Bình luận — 5 giờ qua đã tiêu $20.9 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 02/01 10:46 ⏭ Hẹn content_make lúc 10:46
+- 02/01 10:46 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $20.9 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 02/01 10:46 ⏭ Hẹn content_optimize lúc 10:46
+- 02/01 10:46 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $20.9 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 02/01 10:46 ⏭ Hẹn mkt_trend lúc 11:46
+- 02/01 12:01 ⏭ Bỏ qua Xu hướng — 29 tin AI chờ Claude chọn, xu hướng đã tra lúc 10:46 (Claude làm lại sau 22 giờ) (không mở Claude, 0 token)
+- 02/01 12:01 ⏭ Hẹn mkt_report lúc 12:01
+- 02/01 12:01 ⏭ Bỏ qua Số liệu — số liệu đã gom lúc 07:57 (Claude làm lại sau 166 giờ) (không mở Claude, 0 token)
+- 02/01 12:01 ⏭ Hẹn mkt_comments lúc 12:01
+- 02/01 12:01 ⏭ Bỏ qua Bình luận — 5 giờ qua đã tiêu $20.9 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 02/01 12:01 ⏭ Hẹn content_make lúc 12:01
+- 02/01 12:01 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $20.9 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 02/01 12:01 ⏭ Hẹn content_optimize lúc 12:01
+- 02/01 12:01 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $20.9 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
+- 02/01 12:01 ⏭ Hẹn mkt_trend lúc 13:01
+- 02/01 13:16 [1304e1df] ▶ Bắt đầu (auth_problem, mkt_trend, sonnet)
+- 02/01 13:19 [1304e1df] 02/01 13:0x: Xu huong vong 2 (10:46) - them bai 115 (10/01 21:30, di lam Tet luong 400%/490%), 116 (11/01 07:00, thuong Tet chiu thue TNCN), 117 (11/01 12:00, li xi KHONG chiu thue) - cung khuon bai 53, nguon luatvietnam/thuvienphapluat/tuoitre. Da scout.py trend-done. Token YouTube API van hong (kiem lai upload.py check, DUNG), cho anh login lai.

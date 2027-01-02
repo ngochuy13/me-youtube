@@ -278,3 +278,4 @@ Mẫu mỗi lần chạy (mới nhất ở trên):
 - 09:13 pipe_fix bai 110: token YouTube van hong - dang qua Chrome Studio, nen video bang tools/fb_video.py (gioi han bridge <10MB, file goc giu nguyen). Hen gio 07/01 16:00: youtube.com/shorts/8cOIMH_C7kw. Chua hen FB/TikTok cho 110. Bai 111 van chay trong day chuyen (nghiem thu).
 - 09:26 mkt_trend+pipe_fix+pipe_posted: bai 111 dang qua Chrome (het hen 08/01 16:00), FB hen dung gio ca 110+111, TikTok bo qua (hang doi kin). Marketing them bai 112-114 (TREND thue/Tet dau nam, 10/01).
 - 09:41 mkt_report + pipe_posted(111): ca 2 su kien la BAN CU da xu ly o vong 09:26 - kiem that report_at/calendar.md trung khop, khong lam lai, khong giao team.
+- 13:0x auth_problem+mkt_trend: token van hong (DUNG, chua login lai). PM tu WebSearch them bai 115-117 (10/01 21:30, 11/01 07:00/12:00 - di lam Tet luong 400%/490%, thuong Tet chiu thue, li xi KHONG chiu thue - khuon bai 53). scout.py trend-done.
