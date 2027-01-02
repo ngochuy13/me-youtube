@@ -3,11 +3,18 @@
 **01/01/2027 — KÊNH MỞ LẠI, LÀM BÀI MỚI NGAY.** Mọi dòng "kênh vẫn ĐÓNG"/"chờ 09/01" đã hết hiệu lực.
 Mức chi về lại trước 26/12 ($8/5h, $105/tuần). Tìm + chọn xu hướng do Claude tự WebSearch, Qwen chỉ làm việc đơn giản.
 
-Vòng 02/01 09:13 (pipe_fix bài 110): token YouTube API vẫn hỏng — dây chuyền DỪNG ở bước đăng, video đã
-nghiệm thu đạt. Content đăng qua Chrome Studio (playbooks/dang-youtube-chrome.md); gặp thêm giới hạn Chrome
-file_upload bridge <10MB (file gốc 15MB) → nén bằng `tools/fb_video.py` (bản sao 9MB, file gốc giữ nguyên).
-Đã đăng XONG: hẹn giờ 07/01/2027 16:00, https://youtube.com/shorts/8cOIMH_C7kw, calendar.md = "đã hẹn giờ".
-Chưa hẹn FB/TikTok cho 110 (để lượt pipe_posted sau, như 108/109). Bài 111 còn chạy trong dây chuyền (nghiệm thu).
+Vòng 02/01 09:26 (mkt_trend + pipe_fix 111 + pipe_posted 110/111, song song): Content đăng bài 111 qua Chrome
+Studio (token API vẫn hỏng) — nén bằng `fb_video.py` (14.4MB→6.75MB), hẹn 08/01/2027 16:00,
+https://youtube.com/shorts/JBwmJeTTCQM, nhãn AI bật, `upload.py mark` xong. Cả bài 110 (07/01 16:00) và 111
+(08/01 16:00) đã hẹn Reel FB đúng giờ (Share to Instagram vẫn tự tắt — lỗi cũ, không sửa). TikTok bỏ qua cả
+2 bài: hàng đợi 07/01 và 08/01 đã kín đủ 2 bài/ngày. XONG cả 2 bài, không còn việc dở. Marketing: lịch hết
+ý tưởng (chỉ 4 dòng, dưới mức 12) → WebSearch thêm bài 112-114 (10/01 07:00/12:00/19:00, khung chuẩn vì
+02-09/01 đã kín), khuôn bài 53, nguồn luật/thuế đầu năm (Tết 2027, lương tháng 13, hạn quyết toán thuế TNCN
+2026) — đã `scout.py trend-done`.
+
+Vòng 02/01 09:13 (pipe_fix bài 110, lịch sử): token YouTube API hỏng — dây chuyền DỪNG ở bước đăng, video đã
+nghiệm thu đạt. Content đăng qua Chrome Studio, phát hiện giới hạn Chrome file_upload bridge <10MB → nén
+bằng `tools/fb_video.py`. Đã XONG ở vòng trên.
 
 Vòng 02/01 08:31 (pipe_posted 108+109): Content đã hẹn Reel FB đúng giờ YouTube (108: 05/01 16:00, 109:
 06/01 16:00). TikTok bỏ qua cả 2 vì hàng đợi TikTok Studio kín 2 bài/ngày tới ~20/01. Coi như XONG phần
@@ -15,10 +22,11 @@ Vòng 02/01 08:31 (pipe_posted 108+109): Content đã hẹn Reel FB đúng giờ
 
 Việc dở — ƯU TIÊN lượt sau:
 1. Token YouTube API — chờ anh `upload.py login`, timer tự kiểm 02/01 13:10. Bài tới giờ đăng mà token
-   vẫn hỏng → Chrome Studio (không tự đăng nhập). Bài 110 đã làm xong bằng cách này, dùng lại khi cần.
-2. TikTok bài 105, 106, 108, 109 — hàng đợi kín tới ~20/01 (kiểm 02/01), kiểm lại THẬT trước khi hẹn thêm.
+   vẫn hỏng → Chrome Studio (không tự đăng nhập). Bài 110, 111 đã làm xong bằng cách này, dùng lại khi cần.
+2. TikTok bài 105, 106, 108, 109, 110, 111 — hàng đợi kín tới ~20/01 (kiểm 02/01), kiểm lại THẬT trước khi hẹn thêm.
 3. Bài 107 (AI Hay VN, chặn đăng nhập) giữ nguyên, không đề xuất lại trừ khi có cách thử không cần đăng nhập.
-4. Lịch sau 111 gần hết ý tưởng sẵn sàng — dưới mức tối thiểu 12, lượt sau cần thêm ý mới (Claude WebSearch).
+4. Bài 112-114 (10/01, TREND thuế/Tết) mới chỉ là "ý tưởng" — Content cần tự thử Gemini/ChatGPT thật lấy
+   ĐÁP trước khi dựng, không bịa số liệu. Lịch vẫn dưới mức 12 ý tưởng sẵn sàng, lượt sau cần thêm nữa.
 5. Instagram 0 bài (bug Off khi Schedule) — đã báo anh nhiều lượt, không tự xử lý thêm.
 6. Bài 34 (video dài tuần 4) — chỉ làm khi bài 33 đạt tỉ lệ bấm ≥ 2% (chưa đủ số).
 7. Loạt "khó nói" (37-39) tạm dừng — % ở lại xem thấp, chưa đổi hook.

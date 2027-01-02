@@ -169,3 +169,16 @@ Script `tools/scout.py` gom 24 tiêu đề Google News 7 ngày (`docs/scout/tren
 - **AI Hay** (ai-hay.vn, cellphones.com.vn) — ứng dụng hỏi-đáp do kỹ sư Việt Nam làm, trả lời tiếng Việt kèm nguồn tham khảo, chụp ảnh đề bài để hỏi; có 8 lượt miễn phí chưa cần đăng nhập, 30 lượt sau khi đăng ký, dùng được trên web lẫn điện thoại. Bài 107, góc sinh viên/học tập, khác các công cụ ChatGPT/Gemini/Claude đã dùng nhiều lần.
 
 Cả 3 bài đều ghi rõ "Content tự thử lại thật qua Chrome trước khi viết kịch bản" trong cột ghi chú lịch — research này mới dừng ở mức xác nhận nguồn, chưa tự thao tác trên công cụ.
+
+## Trend 02/01/2027 (PM tự WebSearch — lịch lại hết ý tưởng sẵn sàng sau bài 111, xem `docs/scout/trend.md` gom cùng ngày)
+
+`docs/scout/trend.md` (69 dòng, script gom tới 01/01) gần như toàn tin tức AI chung chung lặp lại mô-típ cũ: Gemini bị hack mã nguồn, Claude/Anthropic dính lùm xùm quyền riêng tư + IPO, so sánh giá ChatGPT/Gemini/Claude, Codex Cloud tạo app iPhone (cần Mac để xuất bản — loại, gắn phần cứng). Không có mục nào mới đạt đủ free+VN+web+tự thử được ngoài 3 ý đã dùng 01/01 → chuyển sang WebSearch trực tiếp theo hướng "câu hỏi đời thật đầu năm" (đúng khuôn bài 53 đang thắng).
+
+3 ý ĐÃ THÊM vào `content/calendar.md` (bài 112, 113, 114, khung 10/01/2027 07:00/12:00/19:00 — khung chuẩn đầu tiên sau khi hết khung tạm 16:00), đều kiểm ở nguồn luật/thuế uy tín, đúng khuôn bài 53 (câu hỏi đời thật → AI tra ra đáp án cụ thể):
+- **Tết Nguyên đán 2027 nghỉ mấy ngày** — xác nhận qua Báo Tin Tức (TTXVN): nghỉ 7 ngày liên tục, từ thứ Năm 04/02/2027 (28 tháng Chạp) đến hết thứ Tư 10/02/2027 (mùng 5 Tết), gồm 5 ngày nghỉ quy định + 2 ngày nghỉ bù. Đang rất sát thời điểm tìm kiếm thật (còn ~1 tháng tới Tết) → bài 112.
+- **Lương tháng 13 có tính thuế thu nhập cá nhân không** — xác nhận qua thuvienphapluat.vn: CÓ tính, vì là thu nhập có tính chất tiền lương; lương tháng 13 của năm 2026 trả vào tháng 01/2027 thì tính vào kỳ thuế năm 2027 (không phải 2026), nhưng không phải ai cũng phát sinh số thuế phải nộp (còn tuỳ giảm trừ). Đúng lúc nhiều công ty trả lương tháng 13 đầu năm → bài 113.
+- **Hạn nộp quyết toán thuế TNCN năm 2026** — xác nhận qua Tạp chí Kinh tế Tài chính: 2 mốc khác nhau dễ nhầm — chậm nhất 31/03/2027 nếu uỷ quyền công ty quyết toán thay; chậm nhất 04/05/2027 (do 30/4 trùng nghỉ lễ) nếu cá nhân tự quyết toán. Câu hỏi thật của người làm công ăn lương mỗi đầu năm → bài 114.
+
+Loại (không đạt chuẩn hoặc chưa dùng được ngay): Gemini Agent mới (Gemini 4 Hydrogen) — theo Android Central, mới chỉ mở cho Mỹ/Canada/Úc/Hàn Quốc, chưa tới Việt Nam → không đạt "dùng được ở VN", để theo dõi thêm khi Google mở rộng "đầu 2027". ChatGPT nút "Think" cho free/Go + model GPT-5.6 Luna — là tin tức tính năng, không tự nhiên ra được 1 câu hỏi đời thật kiểu bài 53, cân nhắc làm góc khác (tính năng ít người biết) ở lượt sau nếu cần thêm ý, không thêm lượt này để ưu tiên khuôn đang thắng.
+
+Cả 3 bài đều cần Content tự thử hỏi thật Gemini/ChatGPT (`tools/try_prompt.py` hoặc Chrome) để lấy đúng câu trả lời cho `ĐÁP:`, đối chiếu lại với nguồn luật ở trên, không bịa số liệu.
