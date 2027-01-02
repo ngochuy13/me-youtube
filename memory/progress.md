@@ -1,10 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 02/01 09:13 ✖ Dây chuyền bài 110, đăng YouTube: DỪNG: token hết hạn/bị thu hồi — anh cần chạy lại `upload.py login`. Video đã nghiệm thu đạt: đăng qua Chrome theo playbooks/dang-youtube-chrome.md (`upload.py chrome content/scripts/110-het-thu-viec.md` rồi `upload.py mark`), KHÔNG sửa hay dựng lại
-- 02/01 09:16 [8bdfb1e5] ▶ Bắt đầu (pipe_fix, sonnet)
-- 02/01 09:17 ✖ Dây chuyền bài 111, đăng YouTube: DỪNG: token hết hạn/bị thu hồi — anh cần chạy lại `upload.py login`. Video đã nghiệm thu đạt: đăng qua Chrome theo playbooks/dang-youtube-chrome.md (`upload.py chrome content/scripts/111-cong-ty-pha-san.md` rồi `upload.py mark`), KHÔNG sửa hay dựng lại
-- 02/01 09:23 [8bdfb1e5] bài 110: YouTube qua Chrome https://youtube.com/shorts/8cOIMH_C7kw (đăng bằng bản nén fb_video.py vì Chrome bridge giới hạn 10MB), hẹn 07/01 16:00
-- 02/01 09:25 [8bdfb1e5] PM: xu ly pipe_fix bai 110 - dang YouTube qua Chrome Studio thanh cong (token API van hong), kett them gioi han Chrome bridge <10MB nen dung tools/fb_video.py nen ban sao de tai. Hen gio 07/01 16:00: https://youtube.com/shorts/8cOIMH_C7kw. Chua hen FB/TikTok cho 110, doi pipe_posted. Bai 111 van dang chay trong day chuyen.
 - 02/01 09:25 [8bdfb1e5] ■ Xong: ng vòng này: bài 110 bị kẹt ở bước đăng vì token YouTube API vẫn hỏng — Content đã đăng qua Chrome Studio thành công, hẹn giờ 07/01/2027 16:00 (https://youtube.com/shorts/8cOIMH_C7kw), dùng `tools/fb_
 - 02/01 09:26 ✔ Dây chuyền bài 110: đã hẹn giờ 07/01 16:00, nghiệm thu bởi AI sonnet ($0.18). đăng qua Chrome
 - 02/01 09:26 [fd9acfd0] ▶ Bắt đầu (mkt_trend, pipe_fix, pipe_posted, sonnet)
@@ -80,3 +75,8 @@
 - 02/01 16:38 [9953a193] bai 113: YouTube qua Chrome https://youtube.com/shorts/OK6uZa1rGTs (dang ban nen fb_video.py), hen 10/01/2027 12:00. upload.py mark 113 xong. Ca 2 bai 112+113 da hen gio YouTube. Tiep: hen Reel FB+IG va TikTok cung gio cho ca 2 bai.
 - 02/01 16:48 [9953a193] Content: bai 112+113: da hen gio Facebook Reel dung 10/01 07:00 va 12:00 (IG tu tat khi chon Len lich - bug cu da biet, ghi FB hen khong phai FB+IG). TikTok: bo qua ca 2 bai vi hang doi da kin dung 2 bai/ngay lien tuc tu 08/01 toi 20/01 (gom ca 2 khung 07:00+12:00 cua 10/01 da co bai khac), khong dang don theo luat toi da 2 bai/ngay. Da cap nhat calendar.md. Xong ca 2 YouTube+FB, TikTok cho bai nay coi nhu da xu ly (bo qua co ly do).
 - 02/01 16:48 [9953a193] PM vong 16:3x (pipe_fix x2): bai 112, 113 dang YouTube qua Chrome Studio thanh cong (token API van hong) - 112: https://youtube.com/shorts/DeQP6jxBLyw hen 10/01 07:00, 113: https://youtube.com/shorts/OK6uZa1rGTs hen 10/01 12:00. FB Reel hen cung gio ca 2. Instagram van loi cu (toggle tat khi Schedule). TikTok bo qua - hang doi kin toi 20/01. Cap nhat board + sent.
+- 02/01 16:50 [9953a193] ■ Xong: Xong vòng: bài 112, 113 đã kẹt đăng YouTube vì token API vẫn hỏng → Content đăng bù qua Chrome Studio thành công, hẹn đúng lịch 10/01 07:00 và 12:00, FB hẹn cùng giờ cả 2 (TikTok bỏ qua vì hàng đợi kí
+- 02/01 16:50 ✔ Dây chuyền bài 112: đã hẹn giờ 10/01 07:00, nghiệm thu bởi AI sonnet ($0.14). đăng qua Chrome
+- 02/01 16:50 ✔ Dây chuyền bài 113: đã hẹn giờ 10/01 12:00, nghiệm thu bởi AI sonnet ($0.14). đăng qua Chrome
+- 02/01 16:50 [54145ab8] ▶ Bắt đầu (pipe_posted, sonnet)
+- 02/01 16:50 [54145ab8] PM vong 02/01: 2 su kien pipe_posted (bai 112, 113) la su kien CU da xu ly xong o vong 16:48 truoc (YT Chrome + FB hen gio + TT bo qua da ghi trong calendar.md) - khong lam lai, khong giao team. Cho token YouTube API (anh can upload.py login) va lam kich ban bai 114-117.

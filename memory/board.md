@@ -8,6 +8,9 @@ qua Chrome Studio thành công, hẹn giờ đúng lịch: 112 → 10/01 07:00 (
 đợi kín tới ~20/01). Instagram vẫn lỗi cũ (toggle Share-to-Instagram tự tắt khi chọn Lên lịch) — không tự
 xử lý thêm, đã báo anh nhiều lượt. Bài 114-117 vẫn "ý tưởng", chưa viết kịch bản.
 
+Vòng 02/01 ~16:5x: nhận 2 sự kiện `pipe_posted` (bài 112, 113) nhưng là sự kiện CŨ gửi lại (khớp sự cố
+quy trình #3) — calendar.md đã ghi đủ YT+FB+TT cho cả 2 từ vòng 16:48. Không giao team, không làm lại.
+
 Việc dở — ƯU TIÊN lượt sau:
 1. Token YouTube API vẫn hỏng (kiểm 02/01 16:2x) — chờ anh `upload.py login`. Bài tới giờ đăng mà token
    vẫn hỏng → Chrome Studio (không tự đăng nhập), xem `playbooks/dang-youtube-chrome.md`.

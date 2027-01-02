@@ -42,3 +42,4 @@
 - 02/01 09:11 [msg] Token YouTube API lai hong (RefreshError) - can anh chay lai 'upload.py login'. Khong chan viec gi ngay luc nay (108/109 da hen xong truoc khi hong); bai 110/111 dang dung trong day chuyen, se cho toi buoc dang moi can token.
 - 02/01 12:01 [alert] Token YouTube hỏng/hết hạn — anh chạy `.venv\Scripts\python tools\upload.py login` giúp em. Trong lúc chờ, em đăng YouTube qua Chrome.
 - 02/01 15:46 [alert] Token YouTube hỏng/hết hạn — anh chạy `.venv\Scripts\python tools\upload.py login` giúp em. Trong lúc chờ, em đăng YouTube qua Chrome.
+- 02/01 16:50 [msg] Bai 112, 113 da dang/hen YouTube qua Chrome Studio (token API van hong tu sang) - 10/01 07:00 va 12:00, khong mat lich. Can anh upload.py login lai de do phai lam tay moi bai.
