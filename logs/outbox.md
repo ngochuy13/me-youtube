@@ -38,3 +38,5 @@
 - 26/12 19:23 [alert] Bài 95 kẹt ở bước đăng YouTube: DỪNG: API lỗi 400: The request metadata specifies an invalid video description. — ghi nhật ký, không thử lại liên tục.. Em đang cho agent xem.
 - 27/12 08:59 [msg] Lich het sach y tuong san sang: bai 103,104 (Gemini Live camera dien thoai) bi chan vi agent khong kiem chung duoc tinh nang nay qua Chrome (web Gemini khong co che do Live/camera, chi co app dien thoai). Anh tu thu Gemini Live tren dien thoai giup (tro camera vao 1 bai toan/do hong, hoi bang giong noi, xem AI tra loi the nao) roi bao lai cho em ghi vao kich ban - hoac de Marketing tim y khac khong can dien thoai thay the.
 - 01/01 12:51 [alert] Gói Claude hết lượt, 13:32 01/01 tự làm tiếp. Bài đã hẹn giờ vẫn lên bình thường.
+- 02/01 09:11 [alert] Token YouTube hỏng/hết hạn — anh chạy `.venv\Scripts\python tools\upload.py login` giúp em. Trong lúc chờ, em đăng YouTube qua Chrome.
+- 02/01 09:11 [msg] Token YouTube API lai hong (RefreshError) - can anh chay lai 'upload.py login'. Khong chan viec gi ngay luc nay (108/109 da hen xong truoc khi hong); bai 110/111 dang dung trong day chuyen, se cho toi buoc dang moi can token.

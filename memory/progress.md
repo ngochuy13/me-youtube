@@ -1,11 +1,5 @@
 # Sổ tiến độ (agent ghi sau mỗi bước; mở máy lại thì đọc 15 dòng cuối để làm tiếp)
 
-- 01/01 13:16 ⏭ Hẹn mkt_comments lúc 13:16
-- 01/01 13:16 ⏭ Bỏ qua Bình luận — YouTube không có bình luận mới chưa trả lời (Claude làm lại sau 1 giờ) (không mở Claude, 0 token)
-- 01/01 13:16 ⏭ Hẹn content_make lúc 13:16
-- 01/01 13:16 ⏭ Bỏ qua Sản xuất — 5 giờ qua đã tiêu $8.7 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
-- 01/01 13:16 ⏭ Hẹn content_optimize lúc 13:16
-- 01/01 13:16 ⏭ Bỏ qua Tối ưu — 5 giờ qua đã tiêu $8.7 (mức $8), chừa khung giờ cho anh (không mở Claude, 0 token)
 - 01/01 13:16 ⏭ Hẹn mkt_trend lúc 14:16
 - 01/01 14:01 ✔ Dây chuyền bài 105: đã hẹn giờ 03/01 16:00, nghiệm thu bởi AI sonnet ($0.44). Đã hẹn giờ 03/01/2027 16:00: https://youtube.com/shorts/32Jb-teyIBA · nhãn AI: bật
 - 01/01 14:05 ✔ Dây chuyền bài 106: đã hẹn giờ 04/01 16:00, nghiệm thu bởi AI sonnet ($0.61). Đã hẹn giờ 04/01/2027 16:00: https://youtube.com/shorts/NO-GCOeJuh8 · nhãn AI: bật
@@ -80,3 +74,9 @@
 - 02/01 09:01 [59261ee5] ▶ Bắt đầu (auth_problem, sonnet)
 - 02/01 09:09 [59261ee5] Content: bai 110 (het thu viec) va 111 (cong ty pha san): da tu thu THAT qua Gemini (tai khoan Huy Pham) + doi chieu thuvienphapluat.vn 02/01/2027 truoc khi viet. Bai 110: Dieu 25 BLLD 45/2019/QH14, cao dang tro len toi da 60 ngay, bat dau 01/01/2027 het ngay 01/03/2027, luong thu viec toi thieu 85% (Dieu 26). Bai 111: phat hien gia thuyet cu trong lich SAI (ghi 'tro cap mat viec lam Dieu 47') - thuc te pha san la cham dut hoat dong nen dung la TRO CAP THOI VIEC Dieu 46 (lam du 12 thang), da sua huong dung su that; uu tien thanh toan thu 2/4 trong tai san pha san, chi sau chi phi pha san, truoc ca no Nha nuoc (Dieu 54 Luat Pha san 2014, doi chieu Dieu 48 khoan 4 BLLD). Ca 2 kich ban da viet xong (style: anim, theme 110=chanh, 111=sang, khac theme 108=rung/109=neon lien truoc). pipeline.py add: 110 lan 1 loi (hook doc qua 2 giay) da sua roi add lai DAT (/usr/bin/bash.032); 111 DAT ngay lan dau (/usr/bin/bash.022). Ca 2 da vao hang doi day chuyen (tu thu/dung/qa/nghiem thu/hen gio YouTube). Token YouTube van dang hong (RefreshError) - KHONG tu dang nhap, cho day chuyen bao neu ket o buoc hen gio; se xu ly qua Chrome Studio khi anh login lai. Khong lam TikTok/Facebook (viec cua buoc pipe_posted sau).
 - 02/01 09:10 [59261ee5] PM: auth_problem (token YouTube API hong - RefreshError) khong block gi ngay luc nay vi 108/109 da hen xong truoc do. Giao Content viet kich ban 110 (het thu viec, Dieu 25) + 111 (cong ty pha san - sua giai thuyet sai trong lich: dung la tro cap THOI VIEC Dieu 46 + thu tu uu tien Dieu 54 Luat Pha san, khong phai tro cap MAT VIEC Dieu 47), ca 2 tu thu that qua Gemini/tra cuu luat, pipeline.py add DAT, dang trong hang doi day chuyen (110 dang dung, 111 cho thu). Da bao anh ve token qua agent.py send.
+- 02/01 09:11 [59261ee5] ■ Xong: : token YouTube API hỏng lại (RefreshError) — đã báo anh, hẹn timer kiểm lại lúc 13:10, không chặn việc gì vì bài 108/109 đã hẹn xong từ trước. Tranh thủ giao Content viết kịch bản bài 110 (hết thử vi
+- 02/01 09:13 ✖ Dây chuyền bài 110, đăng YouTube: DỪNG: token hết hạn/bị thu hồi — anh cần chạy lại `upload.py login`. Video đã nghiệm thu đạt: đăng qua Chrome theo playbooks/dang-youtube-chrome.md (`upload.py chrome content/scripts/110-het-thu-viec.md` rồi `upload.py mark`), KHÔNG sửa hay dựng lại
+- 02/01 09:16 [8bdfb1e5] ▶ Bắt đầu (pipe_fix, sonnet)
+- 02/01 09:17 ✖ Dây chuyền bài 111, đăng YouTube: DỪNG: token hết hạn/bị thu hồi — anh cần chạy lại `upload.py login`. Video đã nghiệm thu đạt: đăng qua Chrome theo playbooks/dang-youtube-chrome.md (`upload.py chrome content/scripts/111-cong-ty-pha-san.md` rồi `upload.py mark`), KHÔNG sửa hay dựng lại
+- 02/01 09:23 [8bdfb1e5] bài 110: YouTube qua Chrome https://youtube.com/shorts/8cOIMH_C7kw (đăng bằng bản nén fb_video.py vì Chrome bridge giới hạn 10MB), hẹn 07/01 16:00
+- 02/01 09:25 [8bdfb1e5] PM: xu ly pipe_fix bai 110 - dang YouTube qua Chrome Studio thanh cong (token API van hong), kett them gioi han Chrome bridge <10MB nen dung tools/fb_video.py nen ban sao de tai. Hen gio 07/01 16:00: https://youtube.com/shorts/8cOIMH_C7kw. Chua hen FB/TikTok cho 110, doi pipe_posted. Bai 111 van dang chay trong day chuyen.
